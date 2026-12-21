@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — Tu familia te dejó algo más que una granja",
+    "description": "Un RPG de acción de fantasía acogedora en 2D con granja, construcción y defensa nocturna, en solitario o en cooperativo de 1 a 4 jugadores. En desarrollo temprano; versión de prueba gratuita en itch.io.",
+    "ogAlt": "Un mercado de invierno lleno de puestos en The Ashgrove Debt"
+  },
+  "langName": "Español",
+  "nav": {
+    "game": "Juego",
+    "features": "Características",
+    "screenshots": "Capturas",
+    "development": "Hoja de ruta",
+    "links": "Enlaces",
+    "menu": "Menú",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "chooseLanguage": "Elige un idioma",
+    "home": "Inicio de The Ashgrove Debt",
+    "skip": "Saltar al contenido"
+  },
+  "hero": {
+    "tagline": "Tu familia te dejó algo más que una granja.",
+    "lede": "Desde hace 250 años, los goblins salen de la oscuridad cada noche y nadie sabe por qué. Eres un granjero que encuentra el diario de un tatarabuelo que fue un poderoso hechicero. Cultiva y construye de día, defiende tus muros de noche y descubre lo que el diario no te cuenta.",
+    "download": "Descargar",
+    "downloadBuild": "Descargar la versión de prueba gratis",
+    "wishlist": "Añadir a deseados en Steam",
+    "status": "En desarrollo temprano. Versiones de prueba para Windows, macOS, Linux y Android. Faltan cosas y quedan asperezas."
+  },
+  "features": {
+    "heading": "Ya en el juego",
+    "farm": {
+      "title": "Cultiva",
+      "text": "Labra, planta, riega y cosecha cultivos y árboles frutales.",
+      "imageAlt": "Un huerto y un corral vallado iluminados por hogueras de noche"
+    },
+    "home": {
+      "title": "Hazlo tu hogar",
+      "text": "Valla tu granja y amuebla tu casa, pieza a pieza.",
+      "imageAlt": "El interior de una casa de campo con camas, estanterías y chimenea"
+    },
+    "fight": {
+      "title": "Lucha",
+      "text": "Pelea con espadas y esquiva con rapidez cuando algo salga de la oscuridad.",
+      "imageAlt": "El granjero rodeado de goblins en una noche lluviosa"
+    },
+    "world": {
+      "title": "Explora",
+      "text": "Un mundo nuevo con cada semilla, con tierras salvajes y pueblos habitados. Día y noche, clima y cuatro estaciones.",
+      "imageAlt": "El granjero a caballo por un paisaje otoñal"
+    },
+    "town": {
+      "title": "Ve al pueblo",
+      "text": "Comercia en los puestos del mercado y lee los tablones de anuncios.",
+      "imageAlt": "Una plaza nevada con puestos de mercado y vecinos"
+    },
+    "together": {
+      "title": "Juega a tu manera",
+      "text": "En solitario o en cooperativo en línea de 1 a 4 jugadores, con uno como anfitrión. Teclado y ratón, panel táctil, mando o pantalla táctil. 10 idiomas: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
+    }
+  },
+  "screenshots": {
+    "heading": "Capturas",
+    "lede": "Todas las imágenes están tomadas en el juego.",
+    "captions": {
+      "town-market": "Día de mercado en invierno",
+      "night-orchard": "La granja de noche: huerto y corral",
+      "autumn-ride": "A caballo en otoño",
+      "coast-ship": "Un barco fondeado junto a la playa",
+      "mine-entrance": "La entrada de la mina, vigilada por lobos",
+      "mine-tunnels": "La luz de un farol en la mina",
+      "home-interior": "En casa junto al fuego",
+      "meadow-fight": "Una refriega en un prado primaveral",
+      "shore-fishing": "Pescando desde la orilla",
+      "fishmonger": "Comprando al pescadero",
+      "night-goblins": "Goblins bajo la lluvia",
+      "workbench": "Recetas en la mesa de trabajo",
+      "journal": "El glosario de tu cuaderno"
+    }
+  },
+  "lightbox": {
+    "open": "Ampliar captura",
+    "close": "Cerrar",
+    "prev": "Captura anterior",
+    "next": "Captura siguiente",
+    "counter": "Captura {current} de {total}",
+    "label": "Visor de capturas"
+  },
+  "media": {
+    "heading": "Vídeos",
+    "lede": "Mira The Ashgrove Debt en movimiento.",
+    "trailerTitle": "The Ashgrove Debt — primer tráiler",
+    "play": "Reproducir vídeo",
+    "playLabel": "Reproducir {title}",
+    "thumbAlt": "Miniatura del vídeo {title}"
+  },
+  "roadmap": {
+    "heading": "Hoja de ruta",
+    "lede": "Lo que ya puedes jugar y lo que está por llegar. Todavía sin fechas.",
+    "done": "Hecho",
+    "wip": "En curso",
+    "planned": "Previsto",
+    "statusLegend": "Estado",
+    "groups": {
+      "now": "Ya en el juego",
+      "next": "Por llegar"
+    },
+    "items": {
+      "farming": "Cultivos y árboles frutales",
+      "home": "Vallas y muebles",
+      "combat": "Espadas y esquivas",
+      "world": "Un mundo nuevo con cada semilla",
+      "trade": "Puestos de mercado y tablones de anuncios",
+      "seasons": "Día y noche, clima y cuatro estaciones",
+      "coop": "Cooperativo en línea de 1 a 4 jugadores",
+      "controls": "Teclado, ratón, mando y táctil",
+      "languages": "10 idiomas",
+      "raids": "Asaltos nocturnos de goblins a tu hogar",
+      "magic": "Arcos y una magia que despierta cuando el aire empieza a brillar",
+      "story": "La historia: el diario, las misiones y lo que hay más allá de la noche"
+    }
+  },
+  "cta": {
+    "heading": "Prueba la versión temprana",
+    "text": "La versión de prueba es gratuita. Juégala y cuéntanos qué falla.",
+    "button": "Descargar en itch.io",
+    "note": "Para Windows, macOS, Linux y Android."
+  },
+  "links": {
+    "heading": "Síguenos",
+    "lede": "Novedades del desarrollo y clips.",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "Correo"
+  },
+  "footer": {
+    "tagline": "Tu familia te dejó algo más que una granja.",
+    "madeBy": "Un juego de Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "Arte: Tiny Farm RPG de EmanuelleDev, con monstruos de pixelechoes, Tiny Tileset y Larchrow. Iconos de controles de Kenney.",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Esta página también está disponible en {language}.",
+    "switch": "Cambiar a {language}",
+    "dismiss": "Descartar"
+  }
+}

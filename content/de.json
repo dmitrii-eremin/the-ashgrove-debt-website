@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — Deine Familie hat dir mehr als einen Hof hinterlassen",
+    "description": "Ein gemütliches 2D-Fantasy-Action-RPG mit Landwirtschaft, Bauen und nächtlicher Verteidigung, allein oder im Koop für 1–4 Spieler. In früher Entwicklung; kostenlose Testversion auf itch.io.",
+    "ogAlt": "Ein Wintermarkt voller Stände in The Ashgrove Debt"
+  },
+  "langName": "Deutsch",
+  "nav": {
+    "game": "Spiel",
+    "features": "Features",
+    "screenshots": "Screenshots",
+    "development": "Fahrplan",
+    "links": "Links",
+    "menu": "Menü",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "chooseLanguage": "Sprache wählen",
+    "home": "The Ashgrove Debt Startseite",
+    "skip": "Zum Inhalt springen"
+  },
+  "hero": {
+    "tagline": "Deine Familie hat dir mehr als einen Hof hinterlassen.",
+    "lede": "Seit 250 Jahren kommen jede Nacht Goblins aus der Dunkelheit, und niemand weiß, warum. Du bist ein Bauer, der das Tagebuch eines Ururgroßvaters findet, der einst ein mächtiger Zauberer war. Bestelle und baue am Tag, halte nachts deine Mauern und finde heraus, was das Tagebuch dir verschweigt.",
+    "download": "Download",
+    "downloadBuild": "Kostenlose Testversion laden",
+    "wishlist": "Auf die Steam-Wunschliste",
+    "status": "In früher Entwicklung. Testversionen für Windows, macOS, Linux und Android. Es fehlt noch einiges, und nicht alles läuft rund."
+  },
+  "features": {
+    "heading": "Schon im Spiel",
+    "farm": {
+      "title": "Ackerbau",
+      "text": "Pflügen, pflanzen, gießen und ernten: Feldfrüchte und Obstbäume.",
+      "imageAlt": "Ein Obstgarten und ein eingezäunter Hof bei Nacht im Schein der Lagerfeuer"
+    },
+    "home": {
+      "title": "Mach es zu deinem Zuhause",
+      "text": "Zäune deinen Hof ein und richte dein Haus ein, Stück für Stück.",
+      "imageAlt": "Ein Bauernhaus von innen mit Betten, Bücherregalen und Kamin"
+    },
+    "fight": {
+      "title": "Kämpfen",
+      "text": "Kämpfe mit Schwertern und weiche blitzschnell aus, wenn etwas aus der Dunkelheit kommt.",
+      "imageAlt": "Der Bauer in einer Regennacht von Goblins umringt"
+    },
+    "world": {
+      "title": "Erkunden",
+      "text": "Aus jedem Seed entsteht eine neue Welt mit wilden Landstrichen und belebten Städten. Tag und Nacht, Wetter und vier Jahreszeiten.",
+      "imageAlt": "Der Bauer reitet durch eine Herbstlandschaft"
+    },
+    "town": {
+      "title": "Ab in die Stadt",
+      "text": "Handle an Marktständen und lies die Anschlagbretter.",
+      "imageAlt": "Ein verschneiter Marktplatz mit Ständen und Stadtvolk"
+    },
+    "together": {
+      "title": "Spiel, wie du willst",
+      "text": "Allein oder im Online-Koop für 1–4 Spieler, wobei einer als Host dient. Tastatur und Maus, Touchpad, Gamepad oder Touchscreen. 10 Sprachen: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
+    }
+  },
+  "screenshots": {
+    "heading": "Screenshots",
+    "lede": "Alle Bilder stammen aus dem Spiel.",
+    "captions": {
+      "town-market": "Markttag im Winter",
+      "night-orchard": "Der Hof bei Nacht: Obstgarten und Gehege",
+      "autumn-ride": "Ausritt im Herbst",
+      "coast-ship": "Ein Schiff vor dem Strand",
+      "mine-entrance": "Der Mineneingang, von Wölfen bewacht",
+      "mine-tunnels": "Laternenlicht in der Mine",
+      "home-interior": "Zu Hause am Feuer",
+      "meadow-fight": "Ein Gerangel auf der Frühlingswiese",
+      "shore-fishing": "Angeln vom Ufer",
+      "fishmonger": "Einkauf beim Fischhändler",
+      "night-goblins": "Goblins im Regen",
+      "workbench": "Rezepte an der Werkbank",
+      "journal": "Das Glossar in deinem Notizbuch"
+    }
+  },
+  "lightbox": {
+    "open": "Screenshot vergrößern",
+    "close": "Schließen",
+    "prev": "Vorheriger Screenshot",
+    "next": "Nächster Screenshot",
+    "counter": "Screenshot {current} von {total}",
+    "label": "Screenshot-Betrachter"
+  },
+  "media": {
+    "heading": "Videos",
+    "lede": "The Ashgrove Debt in Bewegung.",
+    "trailerTitle": "The Ashgrove Debt — erster Trailer",
+    "play": "Video abspielen",
+    "playLabel": "{title} abspielen",
+    "thumbAlt": "Vorschaubild zum Video {title}"
+  },
+  "roadmap": {
+    "heading": "Fahrplan",
+    "lede": "Was du heute spielen kannst und was noch kommt. Termine gibt es noch keine.",
+    "done": "Fertig",
+    "wip": "In Arbeit",
+    "planned": "Geplant",
+    "statusLegend": "Status",
+    "groups": {
+      "now": "Schon im Spiel",
+      "next": "Kommt noch"
+    },
+    "items": {
+      "farming": "Feldfrüchte und Obstbäume",
+      "home": "Zäune und Möbel",
+      "combat": "Schwerter und Ausweichen",
+      "world": "Aus jedem Seed eine neue Welt",
+      "trade": "Marktstände und Anschlagbretter",
+      "seasons": "Tag und Nacht, Wetter, vier Jahreszeiten",
+      "coop": "Online-Koop für 1–4 Spieler",
+      "controls": "Tastatur, Maus, Gamepad und Touch",
+      "languages": "10 Sprachen",
+      "raids": "Nächtliche Goblin-Überfälle auf dein Zuhause",
+      "magic": "Bögen und Magie, die erwacht, wenn die Luft zu leuchten beginnt",
+      "story": "Die Geschichte: das Tagebuch, Aufträge und was jenseits der Nacht liegt"
+    }
+  },
+  "cta": {
+    "heading": "Spiel die frühe Version",
+    "text": "Die Testversion ist kostenlos. Probier sie aus und sag uns, was kaputtgeht.",
+    "button": "Von itch.io laden",
+    "note": "Für Windows, macOS, Linux und Android."
+  },
+  "links": {
+    "heading": "Bleib dran",
+    "lede": "Neues aus der Entwicklung und Clips.",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "E-Mail"
+  },
+  "footer": {
+    "tagline": "Deine Familie hat dir mehr als einen Hof hinterlassen.",
+    "madeBy": "Von Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "Grafik: Tiny Farm RPG von EmanuelleDev, Monster von pixelechoes, Tiny Tileset und Larchrow. Eingabesymbole von Kenney.",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Diese Seite gibt es auch auf {language}.",
+    "switch": "Zu {language} wechseln",
+    "dismiss": "Ausblenden"
+  }
+}

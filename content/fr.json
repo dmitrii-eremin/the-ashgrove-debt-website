@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — Votre famille vous a légué plus qu’une ferme",
+    "description": "Un action-RPG 2D de fantasy chaleureuse avec agriculture, construction et défense nocturne, en solo ou en coopération de 1 à 4 joueurs. En début de développement ; version de test gratuite sur itch.io.",
+    "ogAlt": "Un marché d’hiver plein d’étals dans The Ashgrove Debt"
+  },
+  "langName": "Français",
+  "nav": {
+    "game": "Jeu",
+    "features": "Fonctionnalités",
+    "screenshots": "Captures",
+    "development": "Feuille de route",
+    "links": "Liens",
+    "menu": "Menu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue",
+    "chooseLanguage": "Choisir une langue",
+    "home": "Accueil The Ashgrove Debt",
+    "skip": "Aller au contenu"
+  },
+  "hero": {
+    "tagline": "Votre famille vous a légué plus qu’une ferme.",
+    "lede": "Depuis 250 ans, des gobelins sortent de l’obscurité chaque nuit, et personne ne sait pourquoi. Vous êtes un fermier qui découvre le journal d’un arrière-arrière-grand-père, autrefois un puissant sorcier. Cultivez et bâtissez le jour, tenez vos murs la nuit et découvrez ce que le journal ne vous dit pas.",
+    "download": "Télécharger",
+    "downloadBuild": "Télécharger la version de test gratuite",
+    "wishlist": "Ajouter à la liste de souhaits Steam",
+    "status": "En début de développement. Versions de test pour Windows, macOS, Linux et Android. Il manque des éléments et tout n’est pas encore poli."
+  },
+  "features": {
+    "heading": "Déjà dans le jeu",
+    "farm": {
+      "title": "Cultivez",
+      "text": "Labourez, plantez, arrosez et récoltez cultures et arbres fruitiers.",
+      "imageAlt": "Un verger et une cour clôturée éclairés par des feux de camp la nuit"
+    },
+    "home": {
+      "title": "Faites-en votre foyer",
+      "text": "Clôturez votre ferme et meublez votre maison, pièce par pièce.",
+      "imageAlt": "L’intérieur d’une ferme avec lits, bibliothèques et cheminée"
+    },
+    "fight": {
+      "title": "Combattez",
+      "text": "Maniez l’épée et esquivez vite quand quelque chose sort de l’obscurité.",
+      "imageAlt": "Le fermier entouré de gobelins par une nuit pluvieuse"
+    },
+    "world": {
+      "title": "Explorez",
+      "text": "Chaque graine crée un nouveau monde, avec des terres sauvages et des villes animées. Jour et nuit, météo et quatre saisons.",
+      "imageAlt": "Le fermier à cheval dans un paysage d’automne"
+    },
+    "town": {
+      "title": "Allez en ville",
+      "text": "Commercez aux étals du marché et lisez les tableaux d’affichage.",
+      "imageAlt": "Une place enneigée avec ses étals et ses habitants"
+    },
+    "together": {
+      "title": "Jouez à votre façon",
+      "text": "En solo ou en coopération en ligne de 1 à 4 joueurs, l’un d’eux faisant office d’hôte. Clavier et souris, pavé tactile, manette ou écran tactile. 10 langues : English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
+    }
+  },
+  "screenshots": {
+    "heading": "Captures d’écran",
+    "lede": "Toutes les images sont prises dans le jeu.",
+    "captions": {
+      "town-market": "Jour de marché en hiver",
+      "night-orchard": "La ferme de nuit : verger et enclos",
+      "autumn-ride": "Balade à cheval en automne",
+      "coast-ship": "Un navire au mouillage près de la plage",
+      "mine-entrance": "L’entrée de la mine, surveillée par des loups",
+      "mine-tunnels": "La lueur d’une lanterne dans la mine",
+      "home-interior": "Chez soi au coin du feu",
+      "meadow-fight": "Une échauffourée dans un pré au printemps",
+      "shore-fishing": "Pêche depuis la rive",
+      "fishmonger": "Achats chez le poissonnier",
+      "night-goblins": "Des gobelins sous la pluie",
+      "workbench": "Les recettes à l’établi",
+      "journal": "Le glossaire de votre carnet"
+    }
+  },
+  "lightbox": {
+    "open": "Agrandir la capture",
+    "close": "Fermer",
+    "prev": "Capture précédente",
+    "next": "Capture suivante",
+    "counter": "Capture {current} sur {total}",
+    "label": "Visionneuse de captures"
+  },
+  "media": {
+    "heading": "Vidéos",
+    "lede": "Découvrez The Ashgrove Debt en mouvement.",
+    "trailerTitle": "The Ashgrove Debt — première bande-annonce",
+    "play": "Lire la vidéo",
+    "playLabel": "Lire {title}",
+    "thumbAlt": "Miniature de la vidéo {title}"
+  },
+  "roadmap": {
+    "heading": "Feuille de route",
+    "lede": "Ce qui est jouable aujourd’hui et ce qui reste à venir. Pas encore de dates.",
+    "done": "Fait",
+    "wip": "En cours",
+    "planned": "Prévu",
+    "statusLegend": "État",
+    "groups": {
+      "now": "Déjà dans le jeu",
+      "next": "À venir"
+    },
+    "items": {
+      "farming": "Cultures et arbres fruitiers",
+      "home": "Clôtures et meubles",
+      "combat": "Épées et esquive",
+      "world": "Un nouveau monde à chaque graine",
+      "trade": "Étals de marché et tableaux d’affichage",
+      "seasons": "Jour et nuit, météo, quatre saisons",
+      "coop": "Coopération en ligne de 1 à 4 joueurs",
+      "controls": "Clavier, souris, manette et tactile",
+      "languages": "10 langues",
+      "raids": "Raids nocturnes de gobelins contre votre foyer",
+      "magic": "Des arcs, et une magie qui s’éveille quand l’air se met à luire",
+      "story": "L’histoire : le journal, les quêtes et ce qui se trouve au-delà de la nuit"
+    }
+  },
+  "cta": {
+    "heading": "Essayez la version anticipée",
+    "text": "La version de test est gratuite. Essayez-la et dites-nous ce qui casse.",
+    "button": "Télécharger sur itch.io",
+    "note": "Pour Windows, macOS, Linux et Android."
+  },
+  "links": {
+    "heading": "Suivez-nous",
+    "lede": "Nouvelles du développement et extraits.",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "E-mail"
+  },
+  "footer": {
+    "tagline": "Votre famille vous a légué plus qu’une ferme.",
+    "madeBy": "Un jeu Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "Graphismes : Tiny Farm RPG d’EmanuelleDev, monstres de pixelechoes, Tiny Tileset et Larchrow. Icônes de commandes de Kenney.",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Cette page existe aussi en {language}.",
+    "switch": "Passer en {language}",
+    "dismiss": "Ignorer"
+  }
+}

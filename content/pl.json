@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — Rodzina zostawiła ci coś więcej niż gospodarstwo",
+    "description": "Przytulne fantasy RPG akcji 2D z uprawą, budowaniem i nocną obroną, solo lub w kooperacji dla 1–4 graczy. Wczesna faza rozwoju; darmowa wersja testowa na itch.io.",
+    "ogAlt": "Zimowy targ pełen straganów w The Ashgrove Debt"
+  },
+  "langName": "Polski",
+  "nav": {
+    "game": "Gra",
+    "features": "Funkcje",
+    "screenshots": "Zrzuty ekranu",
+    "development": "Plany",
+    "links": "Linki",
+    "menu": "Menu",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "language": "Język",
+    "chooseLanguage": "Wybierz język",
+    "home": "Strona główna The Ashgrove Debt",
+    "skip": "Przejdź do treści"
+  },
+  "hero": {
+    "tagline": "Rodzina zostawiła ci coś więcej niż gospodarstwo.",
+    "lede": "Od 250 lat gobliny co noc wychodzą z ciemności i nikt nie wie dlaczego. Jesteś rolnikiem, który znajduje dziennik prapradziadka, niegdyś potężnego czarownika. Za dnia uprawiaj i buduj, nocą broń murów i odkryj, czego dziennik ci nie mówi.",
+    "download": "Pobierz",
+    "downloadBuild": "Pobierz darmową wersję testową",
+    "wishlist": "Dodaj do listy życzeń Steam",
+    "status": "Wczesna faza rozwoju. Wersje testowe na Windows, macOS, Linux i Androida. Brakuje jeszcze wielu rzeczy i bywa szorstko."
+  },
+  "features": {
+    "heading": "Już w grze",
+    "farm": {
+      "title": "Uprawiaj",
+      "text": "Orz, sadź, podlewaj i zbieraj plony z pól i drzew owocowych.",
+      "imageAlt": "Sad i ogrodzone podwórze w świetle ognisk nocą"
+    },
+    "home": {
+      "title": "Urządź dom",
+      "text": "Ogrodź gospodarstwo i umebluj dom, sprzęt po sprzęcie.",
+      "imageAlt": "Wnętrze wiejskiego domu z łóżkami, regałami i kominkiem"
+    },
+    "fight": {
+      "title": "Walcz",
+      "text": "Walcz mieczem i rób szybkie uniki, gdy coś wyjdzie z ciemności.",
+      "imageAlt": "Rolnik otoczony przez gobliny w deszczową noc"
+    },
+    "world": {
+      "title": "Odkrywaj",
+      "text": "Każde ziarno to nowy świat z dzikimi krainami i tętniącymi życiem miasteczkami. Dzień i noc, pogoda i cztery pory roku.",
+      "imageAlt": "Rolnik jadący konno przez jesienny krajobraz"
+    },
+    "town": {
+      "title": "Zajrzyj do miasta",
+      "text": "Handluj na straganach i czytaj tablice ogłoszeń.",
+      "imageAlt": "Ośnieżony rynek ze straganami i mieszkańcami"
+    },
+    "together": {
+      "title": "Graj po swojemu",
+      "text": "Solo lub w kooperacji online dla 1–4 graczy, z jednym graczem jako hostem. Klawiatura i mysz, touchpad, gamepad albo ekran dotykowy. 10 języków: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
+    }
+  },
+  "screenshots": {
+    "heading": "Zrzuty ekranu",
+    "lede": "Wszystkie obrazy pochodzą z gry.",
+    "captions": {
+      "town-market": "Zimowy dzień targowy",
+      "night-orchard": "Gospodarstwo nocą: sad i zagroda",
+      "autumn-ride": "Jesienna przejażdżka",
+      "coast-ship": "Statek zacumowany przy plaży",
+      "mine-entrance": "Wejście do kopalni pod okiem wilków",
+      "mine-tunnels": "Światło latarni w kopalni",
+      "home-interior": "W domu przy ogniu",
+      "meadow-fight": "Potyczka na wiosennej łące",
+      "shore-fishing": "Łowienie z brzegu",
+      "fishmonger": "Zakupy u handlarza ryb",
+      "night-goblins": "Gobliny w deszczu",
+      "workbench": "Przepisy na stole warsztatowym",
+      "journal": "Słownik w twoim notatniku"
+    }
+  },
+  "lightbox": {
+    "open": "Powiększ zrzut ekranu",
+    "close": "Zamknij",
+    "prev": "Poprzedni zrzut",
+    "next": "Następny zrzut",
+    "counter": "Zrzut {current} z {total}",
+    "label": "Przeglądarka zrzutów ekranu"
+  },
+  "media": {
+    "heading": "Filmy",
+    "lede": "Zobacz The Ashgrove Debt w ruchu.",
+    "trailerTitle": "The Ashgrove Debt — pierwszy zwiastun",
+    "play": "Odtwórz film",
+    "playLabel": "Odtwórz: {title}",
+    "thumbAlt": "Miniatura filmu {title}"
+  },
+  "roadmap": {
+    "heading": "Plany",
+    "lede": "W co można zagrać już dziś i co dopiero przed nami. Dat na razie nie ma.",
+    "done": "Gotowe",
+    "wip": "W trakcie",
+    "planned": "Planowane",
+    "statusLegend": "Stan",
+    "groups": {
+      "now": "Już w grze",
+      "next": "Jeszcze przed nami"
+    },
+    "items": {
+      "farming": "Uprawy i drzewa owocowe",
+      "home": "Płoty i meble",
+      "combat": "Miecze i uniki",
+      "world": "Nowy świat z każdego ziarna",
+      "trade": "Stragany i tablice ogłoszeń",
+      "seasons": "Dzień i noc, pogoda, cztery pory roku",
+      "coop": "Kooperacja online dla 1–4 graczy",
+      "controls": "Klawiatura, mysz, gamepad i dotyk",
+      "languages": "10 języków",
+      "raids": "Nocne najazdy goblinów na twój dom",
+      "magic": "Łuki i magia, która budzi się, gdy powietrze zaczyna lśnić",
+      "story": "Fabuła: dziennik, zadania i to, co leży poza nocą"
+    }
+  },
+  "cta": {
+    "heading": "Zagraj we wczesną wersję",
+    "text": "Wersja testowa jest darmowa. Sprawdź ją i daj znać, co się psuje.",
+    "button": "Pobierz z itch.io",
+    "note": "Na Windows, macOS, Linux i Androida."
+  },
+  "links": {
+    "heading": "Bądź na bieżąco",
+    "lede": "Wieści z prac nad grą i krótkie filmy.",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "E-mail"
+  },
+  "footer": {
+    "tagline": "Rodzina zostawiła ci coś więcej niż gospodarstwo.",
+    "madeBy": "Gra studia Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "Grafika: Tiny Farm RPG autorstwa EmanuelleDev, potwory: pixelechoes, Tiny Tileset i Larchrow. Ikony sterowania: Kenney.",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Ta strona jest też dostępna w języku: {language}.",
+    "switch": "Przełącz na {language}",
+    "dismiss": "Zamknij"
+  }
+}

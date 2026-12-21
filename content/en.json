@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — Your family left you more than a farm",
+    "description": "A 2D cozy-fantasy action RPG with farming, building and night defense, solo or in 1–4 player co-op. In early development; free test build on itch.io.",
+    "ogAlt": "A winter market full of stalls in The Ashgrove Debt"
+  },
+  "langName": "English",
+  "nav": {
+    "game": "Game",
+    "features": "Features",
+    "screenshots": "Screenshots",
+    "development": "Roadmap",
+    "links": "Links",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "chooseLanguage": "Choose a language",
+    "home": "The Ashgrove Debt home",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "tagline": "Your family left you more than a farm.",
+    "lede": "For 250 years goblins have come out of the dark every night, and nobody knows why. You are a farmer who finds the diary of a great-great-grandfather who was once a powerful sorcerer. Farm and build by day, hold your walls by night, and find out what the diary is not telling you.",
+    "download": "Download",
+    "downloadBuild": "Download the free test build",
+    "wishlist": "Wishlist on Steam",
+    "status": "In early development. Test builds for Windows, macOS, Linux and Android. Expect missing pieces and rough edges."
+  },
+  "features": {
+    "heading": "In the game now",
+    "farm": {
+      "title": "Farm",
+      "text": "Till, plant, water and harvest crops and fruit trees.",
+      "imageAlt": "An orchard and a fenced farmyard lit by campfires at night"
+    },
+    "home": {
+      "title": "Make it home",
+      "text": "Fence your farm and furnish your home, piece by piece.",
+      "imageAlt": "A farmhouse interior with beds, bookshelves and a fireplace"
+    },
+    "fight": {
+      "title": "Fight",
+      "text": "Fight with swords and a quick dodge when something comes out of the dark.",
+      "imageAlt": "The farmer surrounded by goblins on a rainy night"
+    },
+    "world": {
+      "title": "Explore",
+      "text": "A new world from every seed, with wild lands and lived-in towns. Day and night, weather and four seasons.",
+      "imageAlt": "The farmer riding a horse through an autumn landscape"
+    },
+    "town": {
+      "title": "Go to town",
+      "text": "Trade at market stalls and read the notice boards.",
+      "imageAlt": "A snowy town square with market stalls and townsfolk"
+    },
+    "together": {
+      "title": "Play your way",
+      "text": "Solo, or 1–4 player online co-op with one player hosting. Keyboard and mouse, touchpad, gamepad or touch screen. 10 languages: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
+    }
+  },
+  "screenshots": {
+    "heading": "Screenshots",
+    "lede": "Every image below is captured in the game.",
+    "captions": {
+      "town-market": "Market day in winter",
+      "night-orchard": "The farm at night, orchard and animal pen",
+      "autumn-ride": "Riding out in autumn",
+      "coast-ship": "A ship moored off the beach",
+      "mine-entrance": "The mine entrance, watched by wolves",
+      "mine-tunnels": "Lantern light down in the mine",
+      "home-interior": "At home by the fire",
+      "meadow-fight": "A scuffle in a spring meadow",
+      "shore-fishing": "Fishing from the shore",
+      "fishmonger": "Buying from the fishmonger",
+      "night-goblins": "Goblins in the rain",
+      "workbench": "Recipes at the workbench",
+      "journal": "The glossary in your journal"
+    }
+  },
+  "lightbox": {
+    "open": "Enlarge screenshot",
+    "close": "Close",
+    "prev": "Previous screenshot",
+    "next": "Next screenshot",
+    "counter": "Screenshot {current} of {total}",
+    "label": "Screenshot viewer"
+  },
+  "media": {
+    "heading": "Media",
+    "lede": "See The Ashgrove Debt in motion.",
+    "trailerTitle": "The Ashgrove Debt — first trailer",
+    "play": "Play video",
+    "playLabel": "Play {title}",
+    "thumbAlt": "Video thumbnail for {title}"
+  },
+  "roadmap": {
+    "heading": "Roadmap",
+    "lede": "What you can play today, and what is still to come. No dates yet.",
+    "done": "Done",
+    "wip": "In progress",
+    "planned": "Planned",
+    "statusLegend": "Status",
+    "groups": {
+      "now": "In the game now",
+      "next": "Still to come"
+    },
+    "items": {
+      "farming": "Crops and fruit trees",
+      "home": "Fences and furniture",
+      "combat": "Swords and dodging",
+      "world": "A new world from every seed",
+      "trade": "Market stalls and notice boards",
+      "seasons": "Day and night, weather, four seasons",
+      "coop": "1–4 player online co-op",
+      "controls": "Keyboard, mouse, gamepad and touch",
+      "languages": "10 languages",
+      "raids": "Nightly goblin raids on your home",
+      "magic": "Bows, and magic that wakes when the air starts to glow",
+      "story": "The story: the diary, quests, and what lies beyond the night"
+    }
+  },
+  "cta": {
+    "heading": "Play the early build",
+    "text": "The test build is free. Try it and tell us what breaks.",
+    "button": "Download from itch.io",
+    "note": "For Windows, macOS, Linux and Android."
+  },
+  "links": {
+    "heading": "Follow along",
+    "lede": "Development updates and clips.",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "Email"
+  },
+  "footer": {
+    "tagline": "Your family left you more than a farm.",
+    "madeBy": "Made by Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "Art: Tiny Farm RPG by EmanuelleDev, with monsters by pixelechoes, Tiny Tileset and Larchrow. Input icons by Kenney.",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "This page is also available in {language}.",
+    "switch": "Switch to {language}",
+    "dismiss": "Dismiss"
+  }
+}

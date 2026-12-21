@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — Perheesi jätti sinulle enemmän kuin maatilan",
+    "description": "Kodikas 2D-fantasiaroolipeli, jossa viljellään, rakennetaan ja puolustaudutaan öisin, yksin tai 1–4 pelaajan yhteistyössä. Varhaisessa kehityksessä; ilmainen testiversio itch.iossa.",
+    "ogAlt": "Talvinen tori täynnä kojuja pelissä The Ashgrove Debt"
+  },
+  "langName": "Suomi",
+  "nav": {
+    "game": "Peli",
+    "features": "Ominaisuudet",
+    "screenshots": "Kuvakaappaukset",
+    "development": "Tiekartta",
+    "links": "Linkit",
+    "menu": "Valikko",
+    "openMenu": "Avaa valikko",
+    "closeMenu": "Sulje valikko",
+    "language": "Kieli",
+    "chooseLanguage": "Valitse kieli",
+    "home": "The Ashgrove Debt, etusivulle",
+    "skip": "Siirry sisältöön"
+  },
+  "hero": {
+    "tagline": "Perheesi jätti sinulle enemmän kuin maatilan.",
+    "lede": "250 vuoden ajan peikkoja on tullut pimeydestä joka yö, eikä kukaan tiedä miksi. Olet maanviljelijä, joka löytää isoisoisoisänsä päiväkirjan. Hän oli aikoinaan mahtava velho. Viljele ja rakenna päivisin, puolusta muurejasi öisin ja selvitä, mitä päiväkirja jättää kertomatta.",
+    "download": "Lataa",
+    "downloadBuild": "Lataa ilmainen testiversio",
+    "wishlist": "Lisää Steam-toivelistalle",
+    "status": "Varhaisessa kehityksessä. Testiversiot Windowsille, macOS:lle, Linuxille ja Androidille. Osia puuttuu vielä, ja särmiä löytyy."
+  },
+  "features": {
+    "heading": "Pelissä nyt",
+    "farm": {
+      "title": "Viljele",
+      "text": "Muokkaa maata, istuta, kastele ja korjaa satoa viljelyksiltä ja hedelmäpuista.",
+      "imageAlt": "Hedelmätarha ja aidattu piha nuotioiden valossa yöllä"
+    },
+    "home": {
+      "title": "Tee siitä koti",
+      "text": "Aitaa maatilasi ja sisusta kotisi esine kerrallaan.",
+      "imageAlt": "Maalaistalon sisätila: sänkyjä, kirjahyllyjä ja takka"
+    },
+    "fight": {
+      "title": "Taistele",
+      "text": "Taistele miekalla ja väistä nopeasti, kun pimeydestä tulee jotakin.",
+      "imageAlt": "Maanviljelijä peikkojen keskellä sateisena yönä"
+    },
+    "world": {
+      "title": "Tutki",
+      "text": "Jokainen siemenluku luo uuden maailman, jossa on erämaita ja eläviä kaupunkeja. Päivä ja yö, sää ja neljä vuodenaikaa.",
+      "imageAlt": "Maanviljelijä ratsastaa syksyisessä maisemassa"
+    },
+    "town": {
+      "title": "Käy kaupungissa",
+      "text": "Käy kauppaa torikojuilla ja lue ilmoitustauluja.",
+      "imageAlt": "Luminen tori kojuineen ja kaupunkilaisineen"
+    },
+    "together": {
+      "title": "Pelaa omalla tavallasi",
+      "text": "Yksin tai 1–4 pelaajan verkkoyhteistyössä, jossa yksi pelaajista toimii isäntänä. Näppäimistö ja hiiri, kosketuslevy, peliohjain tai kosketusnäyttö. 10 kieltä: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
+    }
+  },
+  "screenshots": {
+    "heading": "Kuvakaappaukset",
+    "lede": "Kaikki kuvat on otettu pelistä.",
+    "captions": {
+      "town-market": "Talvinen toripäivä",
+      "night-orchard": "Maatila yöllä: tarha ja eläinaitaus",
+      "autumn-ride": "Syksyinen ratsastus",
+      "coast-ship": "Laiva ankkurissa rannan edustalla",
+      "mine-entrance": "Kaivoksen suu susien vartioimana",
+      "mine-tunnels": "Lyhdyn valo kaivoksessa",
+      "home-interior": "Kotona takan ääressä",
+      "meadow-fight": "Kahakka keväisellä niityllä",
+      "shore-fishing": "Kalastusta rannalta",
+      "fishmonger": "Ostoksilla kalakauppiaalla",
+      "night-goblins": "Peikkoja sateessa",
+      "workbench": "Reseptit työpöydällä",
+      "journal": "Muistikirjan sanasto"
+    }
+  },
+  "lightbox": {
+    "open": "Suurenna kuvakaappaus",
+    "close": "Sulje",
+    "prev": "Edellinen kuvakaappaus",
+    "next": "Seuraava kuvakaappaus",
+    "counter": "Kuvakaappaus {current}/{total}",
+    "label": "Kuvakaappausten katselin"
+  },
+  "media": {
+    "heading": "Videot",
+    "lede": "The Ashgrove Debt liikkeessä.",
+    "trailerTitle": "The Ashgrove Debt — ensimmäinen traileri",
+    "play": "Toista video",
+    "playLabel": "Toista: {title}",
+    "thumbAlt": "Videon esikatselukuva: {title}"
+  },
+  "roadmap": {
+    "heading": "Tiekartta",
+    "lede": "Mitä voi pelata jo nyt ja mitä on vielä tulossa. Päivämääriä ei vielä ole.",
+    "done": "Valmis",
+    "wip": "Työn alla",
+    "planned": "Suunnitteilla",
+    "statusLegend": "Tila",
+    "groups": {
+      "now": "Pelissä nyt",
+      "next": "Vielä tulossa"
+    },
+    "items": {
+      "farming": "Viljelykasvit ja hedelmäpuut",
+      "home": "Aidat ja huonekalut",
+      "combat": "Miekat ja väistö",
+      "world": "Uusi maailma jokaisesta siemenluvusta",
+      "trade": "Torikojut ja ilmoitustaulut",
+      "seasons": "Päivä ja yö, sää, neljä vuodenaikaa",
+      "coop": "1–4 pelaajan verkkoyhteistyö",
+      "controls": "Näppäimistö, hiiri, peliohjain ja kosketus",
+      "languages": "10 kieltä",
+      "raids": "Peikkojen öiset hyökkäykset kotiisi",
+      "magic": "Jouset ja taikuus, joka herää, kun ilma alkaa hehkua",
+      "story": "Tarina: päiväkirja, tehtävät ja se, mitä yön takana on"
+    }
+  },
+  "cta": {
+    "heading": "Kokeile varhaista versiota",
+    "text": "Testiversio on ilmainen. Kokeile ja kerro, mikä hajoaa.",
+    "button": "Lataa itch.iosta",
+    "note": "Windowsille, macOS:lle, Linuxille ja Androidille."
+  },
+  "links": {
+    "heading": "Pysy mukana",
+    "lede": "Kehitysuutisia ja videopätkiä.",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "Sähköposti"
+  },
+  "footer": {
+    "tagline": "Perheesi jätti sinulle enemmän kuin maatilan.",
+    "madeBy": "Tekijä: Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "Grafiikka: Tiny Farm RPG (EmanuelleDev), hirviöt pixelechoes, Tiny Tileset ja Larchrow. Ohjainkuvakkeet Kenney.",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Sivu on saatavilla myös kielellä {language}.",
+    "switch": "Vaihda kieleen {language}",
+    "dismiss": "Sulje"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — 家族が遺したのは、農場だけではなかった",
+    "description": "農業、建築、夜の防衛を楽しむ、ほのぼのファンタジー2DアクションRPG。一人でも、1〜4人の協力プレイでも。早期開発中。itch.ioで無料テスト版を配布しています。",
+    "ogAlt": "The Ashgrove Debtの露店が並ぶ冬の市場"
+  },
+  "langName": "日本語",
+  "nav": {
+    "game": "ゲーム",
+    "features": "特徴",
+    "screenshots": "スクリーンショット",
+    "development": "ロードマップ",
+    "links": "リンク",
+    "menu": "メニュー",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "language": "言語",
+    "chooseLanguage": "言語を選ぶ",
+    "home": "The Ashgrove Debt ホーム",
+    "skip": "本文へ移動"
+  },
+  "hero": {
+    "tagline": "家族が遺したのは、農場だけではなかった。",
+    "lede": "250年もの間、ゴブリンは毎晩闇の中から現れてきた。その理由は誰も知らない。あなたは農夫。かつて強大な魔術師だった高祖父の日記を見つける。昼は畑を耕して家を建て、夜は壁を守り抜き、日記が語らない秘密を突き止めよう。",
+    "download": "ダウンロード",
+    "downloadBuild": "無料テスト版をダウンロード",
+    "wishlist": "Steamでウィッシュリストに追加",
+    "status": "早期開発中です。Windows、macOS、Linux、Android向けのテスト版があります。未実装の要素や粗い部分があります。"
+  },
+  "features": {
+    "heading": "現在遊べること",
+    "farm": {
+      "title": "農業",
+      "text": "畑を耕し、植えて、水をやり、作物や果樹を収穫しよう。",
+      "imageAlt": "夜、焚き火に照らされた果樹園と柵で囲まれた庭"
+    },
+    "home": {
+      "title": "わが家をつくる",
+      "text": "農場を柵で囲い、家具をひとつずつ揃えて家を整えよう。",
+      "imageAlt": "ベッド、本棚、暖炉のある農家の室内"
+    },
+    "fight": {
+      "title": "戦い",
+      "text": "闇から何かが現れたら、剣と素早い回避で立ち向かおう。",
+      "imageAlt": "雨の夜、ゴブリンに囲まれる農夫"
+    },
+    "world": {
+      "title": "探索",
+      "text": "シードごとに新しい世界が生まれ、荒野や人々の暮らす町が広がる。昼夜、天候、四季も。",
+      "imageAlt": "秋の野を馬で駆ける農夫"
+    },
+    "town": {
+      "title": "町へ出かける",
+      "text": "市場の露店で取引し、掲示板を読もう。",
+      "imageAlt": "露店と町の人々が集う雪の広場"
+    },
+    "together": {
+      "title": "好きなスタイルで",
+      "text": "一人でも、一人がホストになる1〜4人のオンライン協力プレイでも。キーボードとマウス、タッチパッド、ゲームパッド、タッチ画面に対応。10言語：English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano。"
+    }
+  },
+  "screenshots": {
+    "heading": "スクリーンショット",
+    "lede": "すべてゲーム内で撮影した画像です。",
+    "captions": {
+      "town-market": "冬の市場の日",
+      "night-orchard": "夜の農場：果樹園と家畜の囲い",
+      "autumn-ride": "秋の遠乗り",
+      "coast-ship": "浜辺の沖に停泊する船",
+      "mine-entrance": "狼が見張る坑道の入口",
+      "mine-tunnels": "坑道を照らすランタン",
+      "home-interior": "暖炉のそばのわが家",
+      "meadow-fight": "春の草原での小競り合い",
+      "shore-fishing": "岸辺で釣り",
+      "fishmonger": "魚屋で買い物",
+      "night-goblins": "雨の中のゴブリン",
+      "workbench": "作業台のレシピ",
+      "journal": "手帳の用語集"
+    }
+  },
+  "lightbox": {
+    "open": "スクリーンショットを拡大",
+    "close": "閉じる",
+    "prev": "前の画像",
+    "next": "次の画像",
+    "counter": "{total}枚中{current}枚目",
+    "label": "スクリーンショットビューア"
+  },
+  "media": {
+    "heading": "動画",
+    "lede": "動くThe Ashgrove Debtをご覧ください。",
+    "trailerTitle": "The Ashgrove Debt — 第1弾トレーラー",
+    "play": "動画を再生",
+    "playLabel": "{title}を再生",
+    "thumbAlt": "{title}のサムネイル"
+  },
+  "roadmap": {
+    "heading": "ロードマップ",
+    "lede": "今遊べることと、これから追加すること。時期は未定です。",
+    "done": "実装済み",
+    "wip": "開発中",
+    "planned": "予定",
+    "statusLegend": "状況",
+    "groups": {
+      "now": "現在遊べること",
+      "next": "今後の予定"
+    },
+    "items": {
+      "farming": "作物と果樹",
+      "home": "柵と家具",
+      "combat": "剣と回避",
+      "world": "シードごとに新しい世界",
+      "trade": "市場の露店と掲示板",
+      "seasons": "昼夜、天候、四季",
+      "coop": "1〜4人のオンライン協力プレイ",
+      "controls": "キーボード、マウス、ゲームパッド、タッチ",
+      "languages": "10言語",
+      "raids": "夜ごとのゴブリンの襲撃",
+      "magic": "弓と、空気が輝き始めると目覚める魔法",
+      "story": "物語：日記、クエスト、そして夜の向こうにあるもの"
+    }
+  },
+  "cta": {
+    "heading": "早期版を遊んでみよう",
+    "text": "テスト版は無料です。遊んで、不具合を教えてください。",
+    "button": "itch.ioからダウンロード",
+    "note": "Windows、macOS、Linux、Android対応。"
+  },
+  "links": {
+    "heading": "最新情報",
+    "lede": "開発の様子や短い動画をお届けします。",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "メール"
+  },
+  "footer": {
+    "tagline": "家族が遺したのは、農場だけではなかった。",
+    "madeBy": "制作：Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "アート：EmanuelleDevのTiny Farm RPG、モンスターはpixelechoes、Tiny Tileset、Larchrow。入力アイコンはKenney。",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "このページは{language}でもご覧いただけます。",
+    "switch": "{language}に切り替える",
+    "dismiss": "閉じる"
+  }
+}

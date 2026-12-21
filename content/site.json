@@ -1,0 +1,76 @@
+{
+  "_comment": "Language-independent configuration. Translated copy lives in content/<lang>.json. Any link with an empty url is omitted from the generated pages, along with any section left with nothing to show. Fill these in and re-run: node tools/gen.mjs  NOTE: steamUrl stays empty until the game has a Steam store page; setting it shows the Steam buttons.",
+  "origin": "https://ashgrove.peikkolabs.com",
+  "defaultLang": "en",
+  "languages": [
+    { "code": "en", "path": "/", "name": "English" },
+    { "code": "ru", "path": "/ru/", "name": "Русский" },
+    { "code": "fi", "path": "/fi/", "name": "Suomi" },
+    { "code": "es", "path": "/es/", "name": "Español" },
+    { "code": "de", "path": "/de/", "name": "Deutsch" },
+    { "code": "ja", "path": "/ja/", "name": "日本語" },
+    { "code": "fr", "path": "/fr/", "name": "Français" },
+    { "code": "pt-BR", "path": "/pt-BR/", "name": "Português (Brasil)" },
+    { "code": "pl", "path": "/pl/", "name": "Polski" },
+    { "code": "it", "path": "/it/", "name": "Italiano" }
+  ],
+  "steamUrl": "",
+  "itchUrl": "https://peikko-labs.itch.io/the-ashgrove-debt",
+  "trailerId": "QQRgQyikdvk",
+  "videos": [],
+  "links": [
+    { "id": "itch", "url": "https://peikko-labs.itch.io/the-ashgrove-debt" },
+    { "id": "youtube", "url": "https://www.youtube.com/@PeikkoLabs" },
+    { "id": "tiktok", "url": "https://www.tiktok.com/@peikko.labs" },
+    { "id": "instagram", "url": "https://www.instagram.com/peikko.labs/" },
+    { "id": "discord", "url": "" },
+    { "id": "email", "url": "mailto:peikko.labs@gmail.com" }
+  ],
+  "gallery": [
+    { "id": "town-market", "w": 1470, "h": 923 },
+    { "id": "night-orchard", "w": 1470, "h": 923 },
+    { "id": "autumn-ride", "w": 1470, "h": 923 },
+    { "id": "coast-ship", "w": 1470, "h": 923 },
+    { "id": "mine-entrance", "w": 1470, "h": 923 },
+    { "id": "mine-tunnels", "w": 1470, "h": 923 },
+    { "id": "home-interior", "w": 1470, "h": 923 },
+    { "id": "meadow-fight", "w": 1470, "h": 923 },
+    { "id": "shore-fishing", "w": 1470, "h": 923 },
+    { "id": "fishmonger", "w": 1470, "h": 923 },
+    { "id": "night-goblins", "w": 1470, "h": 923 },
+    { "id": "workbench", "w": 1470, "h": 923 },
+    { "id": "journal", "w": 1470, "h": 923 }
+  ],
+  "features": [
+    { "id": "farm", "image": "night-orchard" },
+    { "id": "home", "image": "home-interior" },
+    { "id": "fight", "image": "night-goblins" },
+    { "id": "world", "image": "autumn-ride" },
+    { "id": "town", "image": "town-market" },
+    { "id": "together" }
+  ],
+  "roadmap": [
+    {
+      "id": "now",
+      "items": [
+        { "id": "farming", "status": "done" },
+        { "id": "home", "status": "done" },
+        { "id": "combat", "status": "done" },
+        { "id": "world", "status": "done" },
+        { "id": "trade", "status": "done" },
+        { "id": "seasons", "status": "done" },
+        { "id": "coop", "status": "done" },
+        { "id": "controls", "status": "done" },
+        { "id": "languages", "status": "done" }
+      ]
+    },
+    {
+      "id": "next",
+      "items": [
+        { "id": "raids", "status": "planned" },
+        { "id": "magic", "status": "planned" },
+        { "id": "story", "status": "planned" }
+      ]
+    }
+  ]
+}

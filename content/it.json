@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "The Ashgrove Debt — La tua famiglia ti ha lasciato più di una fattoria",
+    "description": "Un action RPG 2D fantasy e rilassante con agricoltura, costruzione e difesa notturna, da soli o in cooperativa da 1 a 4 giocatori. In sviluppo iniziale; versione di prova gratuita su itch.io.",
+    "ogAlt": "Un mercato d’inverno pieno di bancarelle in The Ashgrove Debt"
+  },
+  "langName": "Italiano",
+  "nav": {
+    "game": "Gioco",
+    "features": "Caratteristiche",
+    "screenshots": "Schermate",
+    "development": "Roadmap",
+    "links": "Link",
+    "menu": "Menu",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "language": "Lingua",
+    "chooseLanguage": "Scegli una lingua",
+    "home": "Home di The Ashgrove Debt",
+    "skip": "Vai al contenuto"
+  },
+  "hero": {
+    "tagline": "La tua famiglia ti ha lasciato più di una fattoria.",
+    "lede": "Da 250 anni i goblin escono dall’oscurità ogni notte, e nessuno sa perché. Sei un contadino che trova il diario di un trisavolo che un tempo fu un potente stregone. Coltiva e costruisci di giorno, difendi le tue mura di notte e scopri ciò che il diario non ti sta dicendo.",
+    "download": "Scarica",
+    "downloadBuild": "Scarica la versione di prova gratuita",
+    "wishlist": "Aggiungi alla lista dei desideri di Steam",
+    "status": "In sviluppo iniziale. Versioni di prova per Windows, macOS, Linux e Android. Mancano ancora dei pezzi e c’è qualche spigolo da smussare."
+  },
+  "features": {
+    "heading": "Già nel gioco",
+    "farm": {
+      "title": "Coltiva",
+      "text": "Ara, pianta, annaffia e raccogli colture e alberi da frutto.",
+      "imageAlt": "Un frutteto e un cortile recintato illuminati dai falò di notte"
+    },
+    "home": {
+      "title": "Fanne la tua casa",
+      "text": "Recinta la fattoria e arreda la casa, un pezzo alla volta.",
+      "imageAlt": "L’interno di una casa colonica con letti, librerie e camino"
+    },
+    "fight": {
+      "title": "Combatti",
+      "text": "Combatti con la spada e schiva in fretta quando qualcosa esce dal buio.",
+      "imageAlt": "Il contadino circondato dai goblin in una notte di pioggia"
+    },
+    "world": {
+      "title": "Esplora",
+      "text": "Un mondo nuovo da ogni seme, con terre selvagge e città vive. Giorno e notte, meteo e quattro stagioni.",
+      "imageAlt": "Il contadino a cavallo in un paesaggio autunnale"
+    },
+    "town": {
+      "title": "Vai in città",
+      "text": "Commercia alle bancarelle del mercato e leggi le bacheche.",
+      "imageAlt": "Una piazza innevata con bancarelle e abitanti"
+    },
+    "together": {
+      "title": "Gioca a modo tuo",
+      "text": "Da soli o in cooperativa online da 1 a 4 giocatori, con uno che fa da host. Tastiera e mouse, touchpad, gamepad o schermo touch. 10 lingue: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
+    }
+  },
+  "screenshots": {
+    "heading": "Schermate",
+    "lede": "Tutte le immagini sono catturate nel gioco.",
+    "captions": {
+      "town-market": "Giorno di mercato in inverno",
+      "night-orchard": "La fattoria di notte: frutteto e recinto",
+      "autumn-ride": "A cavallo in autunno",
+      "coast-ship": "Una nave ormeggiata al largo della spiaggia",
+      "mine-entrance": "L’ingresso della miniera, sorvegliato dai lupi",
+      "mine-tunnels": "Luce di lanterna nella miniera",
+      "home-interior": "A casa, accanto al fuoco",
+      "meadow-fight": "Una zuffa in un prato di primavera",
+      "shore-fishing": "A pesca dalla riva",
+      "fishmonger": "Acquisti dal pescivendolo",
+      "night-goblins": "Goblin sotto la pioggia",
+      "workbench": "Le ricette al banco da lavoro",
+      "journal": "Il glossario nel tuo taccuino"
+    }
+  },
+  "lightbox": {
+    "open": "Ingrandisci la schermata",
+    "close": "Chiudi",
+    "prev": "Schermata precedente",
+    "next": "Schermata successiva",
+    "counter": "Schermata {current} di {total}",
+    "label": "Visualizzatore di schermate"
+  },
+  "media": {
+    "heading": "Video",
+    "lede": "Guarda The Ashgrove Debt in movimento.",
+    "trailerTitle": "The Ashgrove Debt — primo trailer",
+    "play": "Riproduci il video",
+    "playLabel": "Riproduci {title}",
+    "thumbAlt": "Anteprima del video {title}"
+  },
+  "roadmap": {
+    "heading": "Roadmap",
+    "lede": "Cosa puoi giocare oggi e cosa deve ancora arrivare. Per ora niente date.",
+    "done": "Fatto",
+    "wip": "In corso",
+    "planned": "Previsto",
+    "statusLegend": "Stato",
+    "groups": {
+      "now": "Già nel gioco",
+      "next": "In arrivo"
+    },
+    "items": {
+      "farming": "Colture e alberi da frutto",
+      "home": "Recinzioni e mobili",
+      "combat": "Spade e schivate",
+      "world": "Un mondo nuovo da ogni seme",
+      "trade": "Bancarelle del mercato e bacheche",
+      "seasons": "Giorno e notte, meteo, quattro stagioni",
+      "coop": "Cooperativa online da 1 a 4 giocatori",
+      "controls": "Tastiera, mouse, gamepad e touch",
+      "languages": "10 lingue",
+      "raids": "Incursioni notturne dei goblin contro casa tua",
+      "magic": "Archi e una magia che si risveglia quando l’aria inizia a brillare",
+      "story": "La storia: il diario, le missioni e ciò che si trova oltre la notte"
+    }
+  },
+  "cta": {
+    "heading": "Prova la versione anticipata",
+    "text": "La versione di prova è gratuita. Provala e dicci cosa si rompe.",
+    "button": "Scarica da itch.io",
+    "note": "Per Windows, macOS, Linux e Android."
+  },
+  "links": {
+    "heading": "Seguici",
+    "lede": "Aggiornamenti sullo sviluppo e brevi video.",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "email": "E-mail"
+  },
+  "footer": {
+    "tagline": "La tua famiglia ti ha lasciato più di una fattoria.",
+    "madeBy": "Un gioco di Peikko Labs",
+    "studioAlt": "Peikko Labs",
+    "attribution": "Grafica: Tiny Farm RPG di EmanuelleDev, mostri di pixelechoes, Tiny Tileset e Larchrow. Icone dei comandi di Kenney.",
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Questa pagina è disponibile anche in {language}.",
+    "switch": "Passa a {language}",
+    "dismiss": "Ignora"
+  }
+}

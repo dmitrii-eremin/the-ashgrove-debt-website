@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Large source assets. Only the optimized derivatives in static/img/ are committed;
+# regenerate them with tools/optimize-images.py after changing anything here.
+/static/screenshots/
+/static/*.png
+/static/fonts/*.ttf
+/static/fonts/fusion-pixel-source.woff2
