@@ -1,0 +1,1318 @@
+[
+	{
+		"id": "item:book_leather",
+		"title": "Thistlebrook Stones",
+		"byline": "A village history by Master Orrin Fell, schoolmaster, for the two-hundredth feast.",
+		"pages": [
+			{
+				"text": "Thistlebrook began as three farms by a brook where thistles grew thick. The first wall was timber and burned in the second year. The second was stone, raised by every household's labour, and it stands today. Each family's mark is cut on a stone."
+			},
+			{
+				"text": "The Dawn Bell chapel was built beside the wall in the seventh year, and its bell has been recast twice. Hesta Moss keeps the hut at the village edge, as the hedge-witch before her did, and has outlived two reeves, she says, on spite alone."
+			},
+			{
+				"text": "Captain Bram Holloway keeps the watch now. Before him it was Captain Dyer, and before Dyer, whoever was awake. The watch-house has a board with every name that ever stood a night. It is longer than our graveyard, and shorter than it should be."
+			},
+			{
+				"text": "Edwin Ashgrove's name is on the board too, under the newest. He stood a good many nights. The farm on the south road is the oldest in the valley. My grandmother said the Ashgroves were there before the walls, and would be there after."
+			}
+		]
+	},
+	{
+		"id": "item:book_dagger",
+		"title": "The Watchman's Handbook",
+		"byline": "For the volunteers of the Night Watch, by Captain Edda Dyer, late of Thistlebrook.",
+		"pages": [
+			{
+				"text": "The roster. Never fewer than four on a wall: two to watch, one to carry word, one to sleep. Swap by the hour. A tired watcher sees goblins in every shadow. A rested one sees the shadow."
+			},
+			{
+				"text": "Light. A lamp shows them where you are, and shows you where they are. Choose which matters tonight. Keep one lamp lit at the gate and a second you do not show. The hidden lamp is for when the first goes out."
+			},
+			{
+				"text": "The bell. Ring once for a stray, twice for a pack, and three times means ring and run to the chapel. Do not be proud. A watch that rings early lives to be laughed at in the morning, and that is a good price."
+			},
+			{
+				"text": "The dawn. Count heads, not goblins. Write every name on the board, even those who only brought the tea. A watch is the people who stood it. Go home, wash, and sleep. The wall will be there at dusk."
+			}
+		]
+	},
+	{
+		"id": "item:book_white_cross",
+		"title": "Hours of the Dawn Bell",
+		"byline": "Prayers for dusk and dawn, gathered by the Order of the Dawn Bell.",
+		"pages": [
+			{
+				"text": "At the evening bell. The day is done and the doors are barred. Let the lamp burn low and steady. Let the walls be kind, the watch be wakeful, and the dark be only dark. We are small, and we are together."
+			},
+			{
+				"text": "For the watch. Bless the ones who are awake while we sleep. Warm their hands and keep their lanterns lit. Give them tea, and a story to tell. Bring them home at the morning bell with their names still on the board."
+			},
+			{
+				"text": "For the taken. We do not know where you went, and we say your names in the dark so that you are not alone in it. If you can hear a bell, walk toward it. If you cannot, we will ring again tomorrow."
+			},
+			{
+				"text": "At the morning bell. The night is over and we are here. Open the shutters. Count the hens. Mend what is broken and thank whoever stood the wall. The day is a gift, and the bell will ring again at dusk."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_ribbon",
+		"title": "On Honest Doubt",
+		"byline": "A pamphlet by a ringer of the third year, who signs only: a ringer who still rings.",
+		"pages": [
+			{
+				"text": "I love the Order. I want to say so first. I have rung the dusk bell nine hundred times, and I would ring it nine hundred more. Nothing in these pages is meant against the bell, or against the ones who keep it."
+			},
+			{
+				"text": "But we teach that the nights are a trial. A trial has a purpose, and a purpose has someone who set it. Who? And why does it grow worse? To answer, it is not for us to know, is to answer a different question from the one I asked."
+			},
+			{
+				"text": "I do not ask to leave the walls. I ask to wonder in the chapel, aloud, with the candles lit. Asking is not doubting. A lamp does not fear a question. It is the thing that lets us see one."
+			},
+			{
+				"text": "If the Bellwarden reads this: please, only one shelf. One shelf of the old books, open, with a lamp. I will sweep it myself. I will read nothing aloud that the Order would not read aloud. Signed, a ringer who still rings."
+			}
+		]
+	},
+	{
+		"id": "item:book_black",
+		"title": "The Crane Letters",
+		"byline": "Letters of Valen Crane, Archmagister, to an old friend. The seal is broken. The friend is not named.",
+		"pages": [
+			{
+				"text": "My dear friend. The Collegium is well. The lamps are bright, the term is full, and I sleep in my own bed. I write mostly to say that I write. You asked once if I trusted my own apprentices. I find I do not wish to answer in ink."
+			},
+			{
+				"text": "Later. A pupil of unusual brilliance comes to my study at night and asks questions that no first-year should know to ask. He is courteous. I have begun to lock the cabinet. I tell myself it is the damp."
+			},
+			{
+				"text": "I have kept silent, and I will say why only once, and only here. A man who accuses his best student of a thing he cannot prove has done the first half of the student's work for him. I would rather be thought a coward than useful."
+			},
+			{
+				"text": "Burn this letter. You will not. Neither would I. If the stars go strange, you will know I was right and a coward both, and I would ask you to be kinder than I was. Look after the bells. They are better at it than we are."
+			}
+		]
+	},
+	{
+		"id": "item:book_crimson_crest",
+		"title": "Walls and Shutters",
+		"byline": "A builder's guide by Joss Tarrow, wallwright and shutter-maker of Gullhaven.",
+		"pages": [
+			{
+				"text": "A good wall is as high as two men and as thick as one. Leave the top rough, never smooth. A wall that cannot be gripped does not need to be guarded as hard. Smooth is for the vain. Rough is for the living."
+			},
+			{
+				"text": "Shutters. Oak, barred on the inside, with a slot the width of two fingers for a lamp to show a little. No glass on the ground floor. Glass shows light and breaks. Shutters show nothing and mend."
+			},
+			{
+				"text": "The door. Sink it a hand into the sill and hang it to open inward. Goblins push. Let them push the way the door already wants. Keep an iron bar behind it, and a smaller bar behind that, for the nights the first fails."
+			},
+			{
+				"text": "Paint the shutters any colour you like. A village that paints its shutters is a village that expects to see the morning. I have painted blue, red and one very bad green. They were all there at dawn."
+			}
+		]
+	},
+	{
+		"id": "item:book_horned",
+		"title": "Bestiary of the Night",
+		"byline": "A field guide by Ansel Dunmore, naturalist, to what crosses at dusk and what does not.",
+		"pages": [
+			{
+				"text": "Sprout slime. Small, green, a leaf growing from its head. Neutral. It will not trouble you if you do not trouble it. If you strike it, it bites back, and the bite is more surprised than angry."
+			},
+			{
+				"text": "Sporeling and myconid. Capped, mushroom-kin, crossing at dusk in the Old Woods. The sporeling is the size of a cat and curious. The myconid carries a hatchet and has opinions. Neither is a goblin. Neither is quite an animal."
+			},
+			{
+				"text": "Gloam Hen. Red-eyed, bad-tempered, a fowl that crosses where the Veil is thin. Lays red eggs. Leaves by morning unless penned. A penned Gloam Hen will lay for years and bite for all of them. Wear gloves."
+			},
+			{
+				"text": "What I cannot tell you is why they come. I note only that none of these things is cruel. They are lost, or curious, or cross, as things are. The goblins are another matter, and another book, and I will not be the one to write it."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered",
+		"title": "Counting the Morning",
+		"byline": "From the morning book of Reeve Hobb Quillan, written after each night.",
+		"pages": [
+			{
+				"text": "Three hens gone. One carrot bed trampled. The west gate scored by claws, not deep. Fence mended by noon. Nobody lost. I write it so, first and plainly, because the next line is always the one I dread."
+			},
+			{
+				"text": "Dawn-strays. Two found. One in the mill cellar, one in the hay. Both small and shaking. The watch fetched them. I gave the first a blanket before I remembered the rule. I set it down here so no one need ask me twice."
+			},
+			{
+				"text": "Lost. Wat Hollin, aged thirty-one, last seen on the east wall. No body, no blood. I write taken, and I write his name, and I walk to his wife before the bell does. That is part of the work too. The board is longer."
+			},
+			{
+				"text": "Spent. Tea for the watch. Bread for the strays. Oil for the lamps. Thread for the net. I add it up every morning, and it is never as much as the night. That, I have decided, is the only sum worth keeping."
+			}
+		]
+	},
+	{
+		"id": "item:book_sun",
+		"title": "Long Dark Sermons",
+		"byline": "Preached in the winter nights by Brother Anselm Rowe of the Order of the Dawn Bell.",
+		"pages": [
+			{
+				"text": "On the longest night. Friends, the dark is long, and I will not tell you it is short. Winter is the season when the walls are tested, and so it is the season when we learn who stands beside us. Look to your left. Look to your right."
+			},
+			{
+				"text": "On Highshine. When the sky shimmers and the nights are worst, some say the world is angry. I say the world is simply loud. We do not need to understand a storm to shut the door against it. Shut the door, and sit close."
+			},
+			{
+				"text": "On the taken. I will not tell you they are lost. I will not tell you they are found. I will tell you they were loved, and that love does not need an answer in order to keep. Say their names at the morning bell."
+			},
+			{
+				"text": "On the dawn. It always comes. I have stood thirty winters in this chapel, and the dawn has not once been late. Whatever else we do not know, we know this. Go home, eat something hot, and sleep. Amen, and good morning."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_gem",
+		"title": "Mage-Lord Marvels",
+		"byline": "A popular book of wonders by the chronicler Odo Brandish, written at the height of sorcery.",
+		"pages": [
+			{
+				"text": "I have seen a bridge raised across the Greyfang gorge in a single afternoon. The mage-lord stood on the near bank, hummed, and the stones climbed into place like cats onto a fence. Then he asked what was for supper."
+			},
+			{
+				"text": "In the high season of the Collegium the lamps burned without oil, the wells were kept sweet by a word, and a student with a cold could be cured by lunch. Children were born with the gift as often as with freckles."
+			},
+			{
+				"text": "I will say one thing against my own book. It is that wonders grow dull. By the third summer the guests no longer looked up at the floating lanterns. I wrote that down, thinking it a joke. It is the saddest line here."
+			},
+			{
+				"text": "But still. A mage-lord lifted a sleeping child from a burning house on a breath of wind, set her on the grass and went back for the dog. I will take my wonders where I find them, and I found those."
+			}
+		]
+	},
+	{
+		"id": "item:book_blue_gem",
+		"title": "The Sallow Coast",
+		"byline": "Set down by Captain Ferrin Salt, harbour-master of Gullhaven.",
+		"pages": [
+			{
+				"text": "Gullhaven stands on stilts because the tide is a better neighbour than a goblin. At dusk the ladders are drawn up and the planks pulled in, and the whole town becomes an island. The old folk say goblins will not wade past the knee."
+			},
+			{
+				"text": "We fish by day and mend nets by night, indoors, by lamplight. Herring in spring, eel in autumn. The tide caves to the north are rich in crab and poor in luck. Stranded goblins hide there when the dawn catches them."
+			},
+			{
+				"text": "A harbour-master's work is a list. Lamps lit on every mast at dusk. Ladders drawn. Boats moored to the stilts and not to the shore. The sea has taken fewer of us than the nights have, and we still call it the more honest neighbour."
+			},
+			{
+				"text": "Ships come from the Ostmark with strange cargo: boxes with glass faces, cupboards that hum. We buy them out of courtesy and put them in the loft. Nobody has made one work, and the traders do not seem to mind."
+			}
+		]
+	},
+	{
+		"id": "item:book_flame",
+		"title": "The Burning Year",
+		"byline": "As told by Tam Orrel, a copyist, who was twenty when it happened.",
+		"pages": [
+			{
+				"text": "I was copying a ledger when the shouting reached our street. The preachers had said for two years that the mages brought the goblins. That night people stopped listening to anyone else and walked to Starfall Tor with torches."
+			},
+			{
+				"text": "I went with them. I tell you so because I am ashamed. I thought we would only shout at the gates. A masters' library does not burn like a barn. It burns slowly, for hours, and it makes a sound I will not describe."
+			},
+			{
+				"text": "Some masters ran. Some stood in the yard and did not run. A woman in a grey gown carried an armful of books to a cart and was struck down for it. I did not move. I have not forgiven myself the not moving."
+			},
+			{
+				"text": "At dawn I walked home through the ash. At dusk the goblins came, as they always had. We had burned the only people who might have known why. I have copied many books since. I never copy a page without thinking of that yard."
+			}
+		]
+	},
+	{
+		"id": "item:book_gilded_red",
+		"title": "A Reckoning of Years",
+		"byline": "Set down for the Crown by Aldous Penn, Keeper of Dates at Highcrown.",
+		"pages": [
+			{
+				"text": "Year 0: the First Night, which scholars call the Rending, though none can say what was rent. We count our years from it. Year 1: the goblins return, and the walls and the bells begin."
+			},
+			{
+				"text": "Year 3: the Collegium burned. Year 10, or near it: the grey stone found at Grimdelve. Year 40, or near it: the Night Watch Charter, and the Nightwardens raised. Where the records disagree, I give both and say so."
+			},
+			{
+				"text": "Year 60: the last scholar trained at the Collegium is said to have died. Year 100: hedge-witches, who can do no more than light a candle, are all that remains of the gift. Year 150: Lantern Night is kept in every village."
+			},
+			{
+				"text": "Year 200: scholars at Highcrown begin to wonder aloud whether the nights began with the old mages. The Bellwarden asked them to wonder quietly. Year 251: the nights worsen. This book ends here, though the tale does not."
+			}
+		]
+	},
+	{
+		"id": "item:book_star",
+		"title": "Motes for Beginners",
+		"byline": "A primer for first-year pupils of the Astral Collegium, by Master Ilbert Quane.",
+		"pages": [
+			{
+				"text": "Lesson one. A mote is the smallest part of the world's own power, too small to see by day. At night, where the air is clean, you may see a few glimmer. Look, and do not reach. A mote that is reached for does not come."
+			},
+			{
+				"text": "Lesson two. Motes gather where there is stillness: in stones, in old trees, in the ring of a standing circle. A gifted child feels them as warmth. An ungifted child feels cold. Neither is better. Both are teachers."
+			},
+			{
+				"text": "Lesson three. Motes breathe in and out with the world, gently, like a sleeper. A first-year who forgets this will treat them as a well to be drained. Remember the sleeper. One does not shake a sleeper awake and ask for a favour."
+			},
+			{
+				"text": "Lesson four, the last of the term. Why do we learn this? So that you will be kind to a thing you cannot see. Ask the Master for tea. Write your name on your slate. The rest of the course begins when you have learned to wait."
+			}
+		]
+	},
+	{
+		"id": "item:book_locked",
+		"title": "The Sealed Shelf",
+		"byline": "A catalogue by Hobb Lantry, junior clerk of the Archive of the Dawn Bell.",
+		"pages": [
+			{
+				"text": "The Archive's sealed shelf, as it stands this year. Entries go by number, not title, by the Bellwarden's order. Where a title would be, I have written the width of the spine, so that I may know the book again."
+			},
+			{
+				"text": "No. 1: a register of the Collegium's masters, burned at the edges. No. 2: letters, tied with a grey ribbon, twenty-one in number. No. 3: three volumes in one hand, on the Veil. All reading is by the Bellwarden's leave."
+			},
+			{
+				"text": "No. 4: an untitled book that is warm to the touch in winter. No. 5: drawings, folded small, much handled. No. 6: a locked case, key lost. No. 7: nothing. The slot is empty. It was not empty last year."
+			},
+			{
+				"text": "A clerk is not to guess, and I do not guess. I note only that the dust on the shelf is disturbed in the shape of a hand that is not mine. I told the Bellwarden. The Bellwarden thanked me, and the shelf was locked."
+			}
+		]
+	},
+	{
+		"id": "item:book_skull",
+		"title": "Delver's Last Pages",
+		"byline": "Found beside a delver who did not come back up. The ink has run in two places that are not rain.",
+		"pages": [
+			{
+				"text": "Third floor. Good seam, copper and a little tin. The roof here sings when the wind changes. I think there is a vent somewhere. I marked three cracks and did not mark the fourth. That is the mistake. Write that down."
+			},
+			{
+				"text": "Later. Roof came down behind me. Lamp is good. Air is good. Water, a day. I can hear the others digging, I think, though they may be the echo of me. Shouting is a waste. I will save my breath for the stone and my hands for the rope."
+			},
+			{
+				"text": "Lamp dim now. I have been talking to the dark. It is kinder than I expected. If you read this, you are a delver too, so listen: mark every crack. Go with two. Tell someone the day you will be back. These are not rules. They are people."
+			}
+		]
+	},
+	{
+		"id": "item:book_chained",
+		"title": "Across the Veil",
+		"byline": "A treatise of uncertain authorship, found chained to a shelf in the Collegium. Whoever chained it was afraid of the book, or for it.",
+		"pages": [
+			{
+				"text": "I. It is supposed that the Veil is a wall. I submit that it is a skin, and that there is a thing beneath that is warm and not unkind and does not know it is touching us. This is the most hopeful sentence in the treatise."
+			},
+			{
+				"text": "II. The nights are not an attack. The Gloaming, so called, is what warm things do on contact with a cold hand. We are the cold hand. I have written this sentence eleven times and do not like any of the versions."
+			},
+			{
+				"text": "III. I have set down no method. There is none to set down, and any who claim one are selling it. The Veil is touched only by being left alone. Close this book. Go and feed something. That is the whole of the art."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_wing",
+		"title": "The First Ringers",
+		"byline": "Short lives of the first bell-ringers, by Sister Odile Marrow of the Order of the Dawn Bell.",
+		"pages": [
+			{
+				"text": "Old Ysolt rang the first dusk bell in Thistlebrook, in the first winter. She had no bell, so she beat a ploughshare with a spoon. Everyone heard. Everyone came inside. She said afterwards it was not holy. It was loud."
+			},
+			{
+				"text": "Brother Tolliver rang at Grimdelve for forty years and went deaf in the last ten. He kept ringing on the count, by his pulse. The miners say the bell was never once late. They say he never heard it, and that this is why."
+			},
+			{
+				"text": "Sister Perpetua rang the Dawn Bell at Gullhaven through the great storm. The tower swayed and the rope burned her hands. She rang until sunrise. The fishing fleet, lost in the dark, came home by the sound."
+			},
+			{
+				"text": "A bell is only a pot with a tongue. But I have known people who could not sleep until they heard one. That is what the ringers gave us: a sound to be sure of. May they be remembered, and may they be fed."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_letter",
+		"title": "Highcrown on Foot",
+		"byline": "A walker's guide by Ilsa Brandt, who has walked every street of it twice.",
+		"pages": [
+			{
+				"text": "Enter by the south gate at noon, when the guards are bored. Ahead rises the Grand Bell-Tower, whose bell is heard in every ward. Stand beneath it at dusk once, if your ears can bear it. Then never again."
+			},
+			{
+				"text": "The keep stands on the hill, where Queen Isolde lives and is rarely seen. Her Nightwardens are seen everywhere, in grey cloaks, and are polite if you are. Do not ask them the way to the keep. They will assume the worst."
+			},
+			{
+				"text": "Behind the Bell-Tower is the Archive of the Dawn Bell. A visitor may see the front hall and the clerks' tea room. The shelves beyond are by leave of the Bellwarden, and the leave is seldom given. I have asked."
+			},
+			{
+				"text": "Eat in the market square, where the pies are good. Sleep inside the walls, behind a shutter, before dusk. And mind the old quarter's rooftops: the lamp-trimmers carry long poles, and short tempers."
+			}
+		]
+	},
+	{
+		"id": "item:book_first_volume",
+		"title": "The Bell Primer",
+		"byline": "For the youngest children of the Bell Schools: counting, first letters and school rules.",
+		"pages": [
+			{
+				"text": "One bell wakes the morning. Two hens scratch the yard. Three lamps light the window. Four hands hold the cart. Five loaves cool on the shelf. Six sheep come down from the hill."
+			},
+			{
+				"text": "Seven shutters closing. Eight stars over the wall. Nine candles for the hearth. Ten for the watch, standing tall. Count them twice and count them slow, and never count the dark."
+			},
+			{
+				"text": "First letters. Draw a line for the wall, a hump for the hill, a loop for the bell and a dot for the lamp. That is how a child learns to write: from the things a child can see from the window."
+			},
+			{
+				"text": "Rules of the school. Wash your hands. Hang your coat. Do not run in the yard after the dusk bell. Ask the teacher what, and how, and when. Why is for later, when you are old, and the teacher will tell you then."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_eye",
+		"title": "Forty Words of Goblin",
+		"byline": "Collected over twelve years of trading by Josep Ketch, who admits to understanding about half.",
+		"pages": [
+			{
+				"text": "First, the word they use for themselves: ruun. I am told it means the people, or us, or possibly the ones who sing. A goblin who says ruun while pointing at his chest is not threatening you. He is introducing himself."
+			},
+			{
+				"text": "Ruunhal. The place. Their home, though the word is also used when they point at the sky, at a hearth and, once, at a very good soup. I have not worked out what the three have in common. I have a theory about the soup."
+			},
+			{
+				"text": "Sa means yes, and thu means no, and a goblin who says both together is being polite about something. Lai is light, or a lamp, or hope, depending on how it is hummed. They hum more than they speak. I have only the speaking."
+			},
+			{
+				"text": "The rest of my forty I will not set down here, because half of them I would have to guess at, and a wrong word spoken to the wrong person at dusk is worse than silence. Learn ruun, and sa, and lai. Say them kindly."
+			}
+		]
+	},
+	{
+		"id": "item:book_ember_script",
+		"title": "Candle Without Flint",
+		"byline": "A leaflet for the curious by Bryony Tull, hedge-witch of the Highmoors, who says it is mostly about patience.",
+		"pages": [
+			{
+				"text": "People ask me to teach them. I say: I can teach you to sit. After that it is you and the candle. I have never lit one the same way twice, and I have lit a good many."
+			},
+			{
+				"text": "What I can tell you: be warm. Be fed. Do not try. The harder a person reaches, the less comes. A candle lit by a frightened witch is a candle lit by a match. I keep matches, for the frightened days. No shame in it."
+			},
+			{
+				"text": "Some nights, near the stones on the moor, the candle lights before I have finished sitting. I do not take credit. The air was kind that night. On such nights I say thank you out loud, to nobody, and make the tea."
+			},
+			{
+				"text": "That is all I know, and I will not pretend otherwise for a bigger book. If you light a candle, tell me. If you light two, tell me how, and then I will tell you I do not know either. Come for tea. Bring bread."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_ring",
+		"title": "A Cousin's Letters",
+		"byline": "Letters from a cousin on the far side of the family, to whoever keeps the farm now.",
+		"pages": [
+			{
+				"text": "We married out three generations back, so I am an Ashgrove only by my chin. My grandmother said the family has always had a knack with plants. I said she must mean cabbages. She said she did not."
+			},
+			{
+				"text": "Our own garden does oddly well. The beans climb before I plant the poles. I thought it was the soil. My husband says it is flattery. I have been thanking the beans, quietly, in case."
+			},
+			{
+				"text": "Do not think I want the farm. I want a Sunday visit, a chair in the kitchen and one of Elsbeth's pies, if the recipe is still in the family. They say it was a fine house in the old days. They say a great many things."
+			},
+			{
+				"text": "There is a story among us that one of the family did something dreadful once, and that is why we scattered. I do not believe it. Families scatter because beds are small and roads are long. Write back. I keep my letters."
+			}
+		]
+	},
+	{
+		"id": "item:book_rune",
+		"title": "Fragments from Starfall",
+		"byline": "Field notebook of Sable Wynn, relic hunter. Pages stained with tea and something greener.",
+		"pages": [
+			{
+				"text": "Day three at the Tor. The ground is glassy in a ring, forty paces across. Whatever fell here fell slowly, or the ground would be a crater. Found: a shard, warm as bread. Pocketed it. Tell nobody."
+			},
+			{
+				"text": "Day five. Marked on the old map by an earlier hunter: eleven falls in the years before the Rending. I count three at hand. The others are marsh, or lake, or someone's fortune. The shards hum when the moon is up."
+			},
+			{
+				"text": "Day six. A thought I do not like. Eleven falls, and then the sky opened. I have been told the two are not related. I have also been told much by people who sold me maps. Shards are on my table. I am not sleeping well."
+			}
+		]
+	},
+	{
+		"id": "item:book_crystal",
+		"title": "The Standing Stones",
+		"byline": "A catalogue of the standing circles of Ardenmere, by an antiquarian who trusts a measuring tape.",
+		"pages": [
+			{
+				"text": "Ardenmere has at least forty circles. They are older than the charter, older than the Order, and older, I believe, than whoever the builders were. The stones are not worked. They are chosen. A hand can tell the difference."
+			},
+			{
+				"text": "My instruments say nothing. My hand, on the stone at dusk, says warmth. The Collegium taught that circles gather motes. They are not wrong, but I think they are only describing the shape of a bowl and not the soup."
+			},
+			{
+				"text": "At the largest circle on the Highmoor, the grass inside is a different green. No sheep graze it. Nothing is fenced. The sheep simply decline. I have taken this for the best argument I know for letting a place be."
+			},
+			{
+				"text": "I will end with a plain instruction. Walk round a circle once, sunwise, with your hand on each stone. Say nothing. Take nothing. You will know before you finish whether you are welcome. I have been, mostly. Once I was not, and I went home."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_sigil",
+		"title": "The Collegium Register",
+		"byline": "The Register of the Masters of the Astral Collegium, kept by the Keeper of Names.",
+		"pages": [
+			{
+				"text": "First rank, by seniority: Ilbert Quane, Master of Beginnings. Orsolya Marle, Master of Wells. Lucan Thorne, Master of Doubt. Each admitted by vote, each taught three years, each entered here in the Keeper's own hand."
+			},
+			{
+				"text": "Second rank: Wilmot Greve, Master of Lamps. Dorothea Pask, Master of Weather. Bertrand Sill, Master of Stones. Archmagister Valen Crane, who sits above the ranks and signs for all of them, his hand firm and even."
+			},
+			{
+				"text": "Third rank. The last entry of the third rank is a name struck through so firmly that the pen has torn the page. Beneath it, in the Keeper's neat hand: Not to be spoken in this house. The reason is not recorded."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered_skull",
+		"title": "The Stray-Hunter's Notes",
+		"byline": "The private notebook of Garrick Voss, who hunted dawn-strays for the reeve of a hill village.",
+		"pages": [
+			{
+				"text": "First season. Four taken in the quarry, two in a barn. All small, all weak by day. Pay is three crowns a head. The reeve says it is honest work and I believe him. I sleep well. I note it only for later."
+			},
+			{
+				"text": "Third season. One of them sang. Not a cry. A tune, low, the same four notes. It sang while I tied its hands. I thought: they have no words, so they sing. Then I thought: that is a strange thing to think."
+			},
+			{
+				"text": "Fifth season. A cellar by the old ford. A small one, a child perhaps, with a bandaged paw where it had cut itself on glass. Someone had bandaged it. Not one of us. I put away the rope. I told the reeve the cellar was empty."
+			},
+			{
+				"text": "Seventh season. I have stopped. I keep goats now. The reeve found another man, who is cheaper and sleeps well. I still hear the four notes some evenings, from the hill. I do not know what they mean. I know they are not for me."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_star",
+		"title": "Why the Gift Fades",
+		"byline": "A lecture by Professor Lucan Thorne of the Highcrown Academy, written down by his students.",
+		"pages": [
+			{
+				"text": "There are three theories. First, that the gift is a seed, and seeds weaken when you plant them in the same field for centuries. The blood tires. Second, that it is a debt and has been called in. Third, mine, which is the dull one."
+			},
+			{
+				"text": "Mine is this. The gift is a candle, and the nights are a wind. A candle in a still room burns for an age. A candle in a draught gutters, and its children gutter, and so on, until the room is dark. I cannot show you the draught."
+			},
+			{
+				"text": "A student asks: if the nights are the wind, who opened the window? I say: that is the question the Order asked me to stop asking. I stop asking it in the lecture hall. I do not claim to stop wondering in bed."
+			},
+			{
+				"text": "Is the gift gone? No. Hesta of the Highmoors lights a candle with a thought, and I have seen it. One wick, in a dry room, on a still day. It is not a wonder. It is a small, brave fact. Write that down."
+			}
+		]
+	},
+	{
+		"id": "item:book_green",
+		"title": "Wildlife of Ardenmere",
+		"byline": "A naturalist's field guide, written by daylight, with gaps where the author hid behind a tree.",
+		"pages": [
+			{
+				"text": "The red fox is clever and keeps its distance. The stag, in autumn, is neither. Hares box in spring. Hedgehogs hum in the leaves. The kingfisher is the only creature I have ever seen look embarrassed to be caught beautiful."
+			},
+			{
+				"text": "Frogs sing at the ponds on warm evenings, so loudly that one forgets how little a frog is. Moths come to the lamps. Fireflies come in summer and are the only light I have ever been grateful to find in a hedge."
+			},
+			{
+				"text": "Some creatures I have not included. The ones that move on the far side of dusk have no place in a field guide by daylight. A naturalist should know the edge of his page. I have seen the edge. I am staying on this side."
+			},
+			{
+				"text": "A last note on method. To know an animal, sit still for an hour and then another. Most of what is worth seeing in Ardenmere comes in the second hour, after you have stopped hoping for it."
+			}
+		]
+	},
+	{
+		"id": "item:book_night_eye",
+		"title": "The Cellar Song",
+		"byline": "Set down by Maribel Corrow, who keeps the Hob and Hearth inn, on the night of the first frost.",
+		"pages": [
+			{
+				"text": "I heard it first through the cellar door, after the bell, when the house was shuttered. Not scratching. Not a growl. A hum, thin and steady, like a kettle thinking about boiling. I sat on the stairs with a poker."
+			},
+			{
+				"text": "It went on until midnight. A tune with an end, and then it began again. I had never heard a thing so patient. When I finally opened the door, the cellar was empty but for a hen's egg that had been warmed by a hand."
+			},
+			{
+				"text": "I told no one, not even the watch. The next night I left the cellar door unbarred and a bowl of porridge on the third stair. In the morning the bowl was clean and washed, and set neatly on the stair beside it."
+			},
+			{
+				"text": "I do not know what sang in my cellar. I know that whoever it was said thank you, in the only way a dishcloth could not. If the cellar hums again this winter, I will leave the door open. I will not tell the captain. I will tell you."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_script",
+		"title": "A Valcrest Traveller",
+		"byline": "Notes of a traveller from beyond the mountains, who came to see the famous nights and stayed for the soup.",
+		"pages": [
+			{
+				"text": "In Valcrest we have the same nights, but we bear them with more taste. Ardenmere bears them with a lantern and a stew and a total lack of drama, which I find astonishing. They fear the dark and put the kettle on. We fear it and write poems."
+			},
+			{
+				"text": "Their customs are quaint. They talk to their apple trees. They say good night to hens. They treat a gnarled little fellow with a lantern as though he were a minister of state. I took notes. I will use them in my memoir, with the names changed."
+			},
+			{
+				"text": "I confess I was wrong about one thing. On my third night, a raid reached the inn. The innkeeper put a spoon in my hand and said, Hold the door. I held it. I have never been so frightened or so useful. Please do not tell Valcrest."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_flower",
+		"title": "Herbal of the Hedge",
+		"byline": "By Aldith Fenn, who has been wrong about mushrooms twice and wiser for it.",
+		"pages": [
+			{
+				"text": "Milfoil stops a bleed. Plantain eases a sting. Comfrey knits what is broken, but slowly, and not near a wound that is still dirty. The stinging weed is soup, thread and tonic, and the only plant that insists on being respected."
+			},
+			{
+				"text": "Learn the poisons first. Foxglove looks like a friend and behaves like a thief. Hemlock looks like a carrot's cousin. If you are not sure, you do not know. If you do not know, you do not eat. The hedge is generous but not forgiving."
+			},
+			{
+				"text": "Gather in the morning, after the dew and before the heat. Take a third, leave two. Thank the plant, aloud if you like, silently if you must. It is not superstition. It is how you make sure there is a hedge next year."
+			},
+			{
+				"text": "Last, a small thing. When a person is ill, the herb is a third of the cure. The kettle, the blanket and someone sitting nearby are the other two thirds. I have never found a hedge that grows those."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_tree",
+		"title": "Walking the Old Woods",
+		"byline": "A rambler's notes, with a bad sense of direction and a good sense of silence.",
+		"pages": [
+			{
+				"text": "The old woods are old in the way a grandmother is. They are not frightening. They are simply certain. The oaks stand a long arm apart, and between them the light comes down green and slow. Walk gently. You are a guest."
+			},
+			{
+				"text": "I found a path that was not on any map, and followed it to a clearing where a ring of mushrooms grew around a flat stone. I did not step inside. I had been raised well. I sat outside and ate my bread and the stone seemed pleased."
+			},
+			{
+				"text": "The woods are not safe after dusk. I do not say this to frighten. I say it because the trees keep their own hours and the creatures who walk beneath them keep others. Be at the edge of the wood before the light goes yellow."
+			},
+			{
+				"text": "On the way back a fox walked a few paces ahead of me and looked over its shoulder every so often, as though to check I was coming. It saw me to the gate. I have never been so politely escorted. I left an apple on the post."
+			}
+		]
+	},
+	{
+		"id": "item:book_staring",
+		"title": "Notes on the Hungering",
+		"byline": "Case notes by Dr. Imre Halloran, physician at the infirmary of Highcrown.",
+		"pages": [
+			{
+				"text": "Case one. A goblin brought in with a broken arm at dawn. By day, calm and shaking. By dusk, wild. It tore the bandage and bit the orderly. By midnight it was not a patient at all. I mark this: the change came with the dark, not with the pain."
+			},
+			{
+				"text": "Case four. The same, but it was held that night in the old stone cellar under the chapel. It stayed quiet. It slept. I have asked the masons what stone the cellar is. They do not know. It is cold and wet to the hand."
+			},
+			{
+				"text": "Case nine. Taken on a Highshine night to the standing stones on the moor, where the air glittered. The patient, a frenzied one, grew calm among the stones and wept. I record the weeping without a theory for it."
+			},
+			{
+				"text": "I name the condition the Hungering, for lack of better. It is not malice. If I must say what it resembles, I would say a man who has been long without bread. I have shown this to no one, and the Order would call it sentiment."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_blade",
+		"title": "Nightwarden's Letters",
+		"byline": "Letters home from Pell Aldwin, newly sworn Nightwarden, to his mother in Thistlebrook.",
+		"pages": [
+			{
+				"text": "Dear Ma, they gave me a grey cloak and a spear and told me not to be brave. I thought I had misheard. They said brave is how a man gets onto the board. I am to be careful, and boring, and home by dawn."
+			},
+			{
+				"text": "The sergeant says: be boring. A boring night is a good night. I have been very boring for a month and the sergeant says I am coming along beautifully. I am also learning to make tea for twelve in one pot."
+			},
+			{
+				"text": "There was a raid on the fifth night of the month. We held. I did not run. I was afraid the whole time and nobody said a word about it, which I understood was the kindness. Afterwards my hands shook over the tea."
+			},
+			{
+				"text": "Send socks. Tell Da the wall at home is thicker than it looks, and he should stop worrying about the roof. Tell the hens I said hello. I know you will not, but I like to think of you saying it. Your son, Pell."
+			}
+		]
+	},
+	{
+		"id": "item:book_clasped",
+		"title": "The Grey Stone",
+		"byline": "Told to the Miners' Guild of Grimdelve by old foreman Dunmar Kell.",
+		"pages": [
+			{
+				"text": "We were cutting a new drift when the pick hit a seam of grey stone, cool as a well. The lamps burned lower near it. My grandfather said the stone was drinking the light. That is the first thing anyone knew about dampstone."
+			},
+			{
+				"text": "A stray goblin taught us the rest. Dawn caught it in our shaft, and it crept toward the seam and stopped a yard short. It would not come nearer. It shook like a thing facing a cold wind. Then it fled up the drift."
+			},
+			{
+				"text": "That winter we raised a wall of the stone round the camp. No goblin crossed it. No one can say why. The Order calls it mercy. The miners say the stone is simply a thing goblins dislike, as a cat dislikes water."
+			},
+			{
+				"text": "A word from an old foreman. The stone is heavy, wet-cold to the hand, and a poor roof. Use it for walls and hearths. Do not carve a bed from it, whatever the tinkers tell you. Ask me how I know."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_pink",
+		"title": "Old Wick's Night",
+		"byline": "A bedtime tale for Lantern Night. Read it slowly, and stop when the child is asleep.",
+		"pages": [
+			{
+				"text": "On the longest night of the year, when the dark is thickest and the stars are small, an old man in a red coat walks from village to village with a pair of silver scissors and a pocket full of matches."
+			},
+			{
+				"text": "He is called Old Wick, and he trims every lamp in the world, one by one, so that the light burns clean and the people can sleep. He does not wake the dogs. He does not wake the babies. He wakes only the lamps, and they are glad."
+			},
+			{
+				"text": "Once a boy stayed awake to see him. Old Wick came in through the keyhole, as thin as a wish, trimmed the lamp and smiled. The boy said, But you are not real. Old Wick said, No. But the lamp is, and so is the night, and so are you."
+			},
+			{
+				"text": "And in the morning the last wick on the street was a little long, and the boy knew. He never told anyone. He grew up, and trimmed lamps himself, and left one wick a little long for the children. That is how the tale is kept. Good night."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_orange",
+		"title": "The Hearth Cook",
+		"byline": "By Bess Quillfeather of the Thistlebrook Inn. Cooking for six, for twelve, or for whoever knocks.",
+		"pages": [
+			{
+				"text": "A hearth is a conversation too. Build the fire low and slow, with oak for heat and apple for sweetness. A pot that simmers all day is worth three that boil for an hour. Salt early, season late, taste often."
+			},
+			{
+				"text": "Stew: whatever the cellar has, onions first, a bone for the bottom, a spoon of vinegar to wake it up. Bread: see Elsbeth, she is better. Cheese: patience. Soup in a raid: thick, hot, in cups, so hands stay free."
+			},
+			{
+				"text": "A cook learns two things. People remember being fed more than they remember what was said. And no one has ever regretted staying for one more bowl. Set an extra place. There is always someone who needs it."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_gem",
+		"title": "Ostmark Curios",
+		"byline": "A dealer's catalogue of oddities from the Free Cities. Nothing listed has been made to work. Everything listed is charming.",
+		"pages": [
+			{
+				"text": "Lot one: a box with a glass face, humming faintly. In the Ostmark, I am told, a picture appears in the glass. Here it shows only the owner, looking puzzled. Excellent for the mantel. Lot two: a chair on wheels, which rolls but, alas, does not go anywhere."
+			},
+			{
+				"text": "Lot three: a white porcelain fitting with a chain, very handsome, of unknown purpose. I have placed it in the garden and the roses are doing well. Lot four: a humming cupboard. It is cold inside. We have kept the cheese in it and the cheese is, I admit, perfectly content."
+			},
+			{
+				"text": "A note to the buyer. Nobody in Ardenmere can make any of these work, and I suspect nobody in the Ostmark can either. They are sold on trust and on beauty and on the pleasure of owning a mystery. I have never had a complaint. I have had many invitations to tea."
+			}
+		]
+	},
+	{
+		"id": "item:book_watching",
+		"title": "The Lanternhold Rumour",
+		"byline": "As told at the Salt Rail inn by Nan Thessaly, deckhand, who swears it is true and has sworn so for years.",
+		"pages": [
+			{
+				"text": "We were blown north in the autumn gale, past the last charted rock, and the sea went black and flat as slate. No stars. Then, ahead, a light. A lantern, then three, then a hundred, strung along a shore like beads."
+			},
+			{
+				"text": "There were people on the quay. They waved us in, calling in a tongue like ours with the corners worn off. Some had pointed ears. One old woman gave me tea in a cup with a hen painted on it. It was good tea."
+			},
+			{
+				"text": "They would not say where they were. They said only that they were Lanternhold, and that they kept the lights lit for whoever might need them, on either side. I thought it a strange way to say it. I thought a lot of things."
+			},
+			{
+				"text": "At dawn the ship was in the open sea, a day south of where I swore I had been. The crew say I dreamed it. The cup is in my sea chest. The hen is a little worn. I drink from it every Lantern Night."
+			}
+		]
+	},
+	{
+		"id": "item:book_crown",
+		"title": "The Charter Years",
+		"byline": "A report to the Crown by Marta Pellam, first clerk of the Nightwardens.",
+		"pages": [
+			{
+				"text": "Before the Charter each village kept its own watch, or did not. Some walls were stone and some were hedges. A village with a good wall lost nothing. A village without one lost its children. The Crown could not bear it."
+			},
+			{
+				"text": "The Charter made three rules. Every village keeps a watch. Every watch keeps a lamp, a bell and a roster. Every town pays a standing guard, the Nightwardens, who answer to the Crown and not to the mayor."
+			},
+			{
+				"text": "The Nightwardens were hated at first. They took grain for lamp oil and men for the walls. Then the first winter came, and the villages that had paid were still standing. After that they were thanked, a little, and mostly in private."
+			},
+			{
+				"text": "A watch is not a bold thing. It is a roster, a flask of tea and someone awake when you cannot be. That is what the Charter built. It is why the villages still stand, and why I keep the roster in order."
+			}
+		]
+	},
+	{
+		"id": "item:book_pale_mark",
+		"title": "The Names on the Wall",
+		"byline": "A register copied by Ede Marrin, clerk of Thistlebrook, from the names cut on the chapel wall.",
+		"pages": [
+			{
+				"text": "Why a wall. A book can be lost, and a board can burn. Stone is slow. We cut each name where the whole village passes on the way to the bell, so that no one can say they did not know who was taken."
+			},
+			{
+				"text": "The old names are worn. Orlan Ash, a ploughman, in the first winter. The Garrow sisters, who went to fetch water. A baby with no name, cut only as the Hale child, because the family did not stay to give one."
+			},
+			{
+				"text": "The newer names are sharp. Wat Hollin, thirty-one. Dory Pike, nine. Bett Corley, who walked out to find her husband and was found by no one. Many of these were not seen to go. They were simply not at breakfast."
+			},
+			{
+				"text": "There is space left on the wall. I do not like that I know it. Every year the mason asks if we should leave room, and every year the Reeve says, yes, a little. I add a line at the bottom of this register: may the space stay empty."
+			}
+		]
+	},
+	{
+		"id": "item:book_heart",
+		"title": "Letters Between Bells",
+		"byline": "Letters between two ringers of the Dawn Bell, kept by one of them in a ribbon.",
+		"pages": [
+			{
+				"text": "First letter. The east tower is cold. Your hands would be warmer on the rope than mine, but I am learning. I counted the strokes this morning and lost count at thirty, thinking of you. The bell did not mind. The bell is generous."
+			},
+			{
+				"text": "Reply. The west tower is colder, if you can believe it. A pigeon has made a nest in the louvre and I have not the heart to move it. I ring around her. She seems to approve. The Bellwarden says that is not in the rules. I say there is room."
+			},
+			{
+				"text": "Later. A hard frost. A night raid, three streets over. We rang the long peal, and I thought of every hand on every rope in Ardenmere, all of us pulling toward the same morning. You were one of them. That is a great comfort in the dark."
+			},
+			{
+				"text": "Last letter. Spring is coming. Meet me at the base of the east tower on the first clear dawn, and we will ring together, the two of us, as loudly as the rope allows. Bring bread. I will bring the pigeon's apologies."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_eye",
+		"title": "The Scar-Glass Warning",
+		"byline": "Written by a survivor and pinned at every crossing of the Scarlands. Read it before you go.",
+		"pages": [
+			{
+				"text": "The glass is old and sharp and warm to the touch. It holds motes even in daylight. That means the things that walk at night, the bones especially, walk there at noon. Do not trust the sun in the Scarlands. It is only decorating."
+			},
+			{
+				"text": "Go by the dead tree line, never the glittering. Carry water. Carry salt. Step where others have stepped. Do not pick up the pretty shards, they hum and they bite. Do not sleep. If you hear your name, it is not a friend."
+			},
+			{
+				"text": "I went in with four. Two came out. The third sits in the wall of the crossing and I do not look at it. The fourth I carried and I did not carry well enough. I tell you this so that you will believe the rest."
+			},
+			{
+				"text": "If you must cross, cross at the grey hour before dawn, when the glass is coldest. Cross fast and in silence. And when you reach the far side, turn round and say thank you to the ground. It did not take you. That is a favour."
+			}
+		]
+	},
+	{
+		"id": "item:book_long_watch",
+		"title": "The Long Watch",
+		"byline": "A history of Ardenmere for the Bell Schools, set down by Sister Wenna Hale of the Order of the Dawn Bell.",
+		"pages": [
+			{
+				"text": "Long ago, in the Age of Motes, magic was as common as bread. One child in twenty was born with the gift. Sorcerers raised walls with a word and healed a broken leg overnight. Their great school stood at Starfall Tor: the Astral Collegium."
+			},
+			{
+				"text": "The old roads, bridges and watchtowers that stand in ruins today were built by the mage-lords. But each generation of sorcerers was a little weaker than the last. The wise called it a lean time and waited for it to pass. It did not pass."
+			},
+			{
+				"text": "Then came the First Night. On a night in late autumn, goblins came out of the dark all across the kingdom. Thousands were lost, and many were taken and never found. At dawn the goblins were gone. At dusk they came back."
+			},
+			{
+				"text": "The next year the Crown ordered every village to build a wall and to ring a bell at dusk and at dawn. So our Order was born. In the third year, frightened people blamed the mages and burned the Collegium. It was a cruel deed, and its books are lost."
+			},
+			{
+				"text": "Some years later the miners of Grimdelve found dampstone, the grey stone that goblins shun. Our hearths are built of it to this day. Then the Night Watch Charter gave every village its watch, and the Crown raised the Nightwardens to guard the towns."
+			},
+			{
+				"text": "Why do the nights come? Some blame the moon, and some, in whispers, the old mages. The Order teaches that the nights are a trial, and that it is not for us to know more. What we do know is this: every night ends, and the bell rings at dawn."
+			},
+			{
+				"text": "So keep your lantern trimmed and your shutters barred. Watch the sky at Highshine, when the nights are worst. Light every window on Lantern Night, and keep watch together. Be home before the evening bell. Sow by sun, sleep by bell."
+			},
+			{
+				"text": "Inside the back cover, in a child's large letters: Edwin Ashgrove, his book. When I am big I will be a Nightwarden."
+			}
+		]
+	},
+	{
+		"id": "item:book_lantern_keeper",
+		"title": "The Lantern-Keeper",
+		"byline": "A handbook for those who tend street lamps, by Wilmot Cray, Lamplighter of Highcrown.",
+		"pages": [
+			{
+				"text": "Trim the wick every evening, short and square. A long wick smokes, and a smoking lamp is a lamp that dies at three in the morning when you are asleep. Wipe the glass with a dry rag. Never a wet one."
+			},
+			{
+				"text": "Oil. Rapeseed in summer, fish oil in the coast towns, and never the cheap stuff on Highshine. On the nights when the sky shimmers every lamp burns hungrier. Fill them to the neck and carry a flask."
+			},
+			{
+				"text": "Lantern Night. Every window is lit, and so every street lamp matters less, but light the one at the corner last. That way the street is never dark between one house and the next, even for a moment."
+			},
+			{
+				"text": "The children say Old Wick trims the lamps on Lantern Night, in a red coat. I let them say it. I leave the wick a little long on the last lamp, so that in the morning the story is true. It costs me nothing."
+			}
+		]
+	},
+	{
+		"id": "item:book_mortar_dampstone",
+		"title": "Mortar and Dampstone",
+		"byline": "Rules for laying dampstone, by Mistress Brenna Flint, master wallwright of Grimdelve.",
+		"pages": [
+			{
+				"text": "Lay a course of grey stone at the foot and another at the cap, with common stone between. Two courses hold the wall's chill. A third is for the very frightened, and it is no shame to be that."
+			},
+			{
+				"text": "Mix your mortar with grit from the stone itself. Mortar from elsewhere crumbles in the damp, and the first hard frost opens the seams. Grey grit, lime, and water from a deep well. No stream water. Ever."
+			},
+			{
+				"text": "Leave no gap, however small. Goblins find a seam the way water does. If you must leave an opening, make it a door, hang a door in it, and bar the door. An honest gap is better than a hidden one."
+			},
+			{
+				"text": "Hearthstones are dampstone, and that is why a lived-in house keeps its threshold. If you can lay one good hearth, you can lay a wall. The rest is patience and bad knees. Mine are very bad. The walls are very good."
+			}
+		]
+	},
+	{
+		"id": "item:book_watch_songs",
+		"title": "Songs the Watch Sings",
+		"byline": "Gathered by Dabney Farrow, who stood watch badly and sang it well.",
+		"pages": [
+			{
+				"text": "The Lantern Round. Walk the wall and sing it slow. One lamp lit and one lamp low. Count the stones and count the stars. Nothing's here that's not ours. Round and round till morning comes, round and round till the sun."
+			},
+			{
+				"text": "Tea at Three. Oh, the kettle's on at three, and the wall's still standing. Who brought the biscuits? Not me. Not me. Oh, the kettle's on at three, and nobody's asleep, and if anybody is, well, we won't tell the captain."
+			},
+			{
+				"text": "Hold the Wall. Hold the wall, hold the wall, one hand then another. Hold the wall, hold the wall, I will hold my brother. When the dark comes over the hill, we will hold it still, we will hold it still."
+			},
+			{
+				"text": "Lullaby for a New Watcher. Hush now, small one, the wall is high. The lamp is lit and the stars are nigh. If you are frightened, that's all right. We were all frightened our first night. Sleep a little. We'll wake you at three."
+			}
+		]
+	},
+	{
+		"id": "item:book_ashgrove_ledger",
+		"title": "The Ashgrove Ledger",
+		"byline": "Kept by Edwin Ashgrove, farmer, in a plain hand and a plainer mood.",
+		"pages": [
+			{
+				"text": "Spring. Seed barley, two sacks. Lamp oil, six flasks, dearer than last year. Mended the north fence, again. Paid the Dawn Bell its tithe in eggs, which the Bellwarden says is not how it works."
+			},
+			{
+				"text": "Summer. Sold forty eggs, a ram, and a bad cart. Bought a good cart. Hens laying well. Cow out of sorts. Note: the new grey ewe will not stay in the paddock and has opinions about gates."
+			},
+			{
+				"text": "Autumn. Harvest fair. Hired two hands for the week. Raids: three, all light, all after supper. Spent more on shutters than on seed. The Nightwarden says that is how a farm stays a farm."
+			},
+			{
+				"text": "Winter. Roof held. Bills paid, barely. At the foot of this page Elsbeth has written, in pencil: And the apple trees? I have not entered them. They do not cost anything. I will keep it that way."
+			}
+		]
+	},
+	{
+		"id": "item:book_elsbeth_receipts",
+		"title": "Elsbeth's Receipts",
+		"byline": "Elsbeth Ashgrove, farm cook. For whoever stands at this stove next.",
+		"pages": [
+			{
+				"text": "Oat bread. Four cups oats, one of flour, water until it feels like a good argument, a pinch of salt. Bake until the crust rings when tapped. Eat warm. A loaf stales by the third day, so eat it before then."
+			},
+			{
+				"text": "Egg and leek pie. Six eggs, three leeks, a little cream, crust on the bottom only. Do not ask why. Edwin liked the crust on top, I liked it on the bottom, and the pie liked both of us when it stayed quiet."
+			},
+			{
+				"text": "Apple butter. Windfalls, peeled, with cider and cloves, an afternoon on the lowest heat. Stir while thinking of something else. A pot that is watched too hard will scorch. A pot that is talked to, gently, will not."
+			},
+			{
+				"text": "Last page. Some nights I make soup for no reason and leave it on the sill. In the morning the bowl is empty. I do not ask. I wash the bowl. If you find this, you may, and keep the kettle warm."
+			}
+		]
+	},
+	{
+		"id": "item:book_edwin_almanac",
+		"title": "Edwin's Almanac",
+		"byline": "Edwin Ashgrove's almanac for the farm: sayings, dates and what the weather did last year.",
+		"pages": [
+			{
+				"text": "Sow barley when the blackthorn blooms, not before. Frost on the thorn means frost on the seedling. If the hens sit down early at dusk, bring the washing in. If they do not sit down at all, bring everything in."
+			},
+			{
+				"text": "Rain before seven, fine by eleven. A red dawn is a poor omen for the washing and a good one for the night, since the goblins like grey weather better. A long dry spell wants a prayer and a bucket, in that order."
+			},
+			{
+				"text": "Note for the heir, if there is one: the apple trees by the south wall bloom ten days late and bear the best fruit. Talk to them. Do not tell anyone I told you. It is not magic. It is manners."
+			},
+			{
+				"text": "The year turns on the first frost and the first hard night. I have written them down for eleven years and they never fall on the same day. That is the lesson of an almanac: it teaches you to look out of the window."
+			},
+			{
+				"text": "A plan for one short bed, west of the door: carrots, cabbages, cucumbers, green beans, beetroot, and a pumpkin at the end for company. Not the best soil. It has the evening light. I do my thinking there."
+			},
+			{
+				"text": "Soup, sill, bell. In that order. Everything else in this book can wait until morning."
+			}
+		]
+	},
+	{
+		"id": "item:book_seedsmans_year",
+		"title": "The Seedsman's Year",
+		"byline": "By Hobb Bentwhistle, seedsman of three market towns, for those who plant for a living or for love.",
+		"pages": [
+			{
+				"text": "Spring. Sow what the soil can bear, not what the heart wants. Carrots like loose ground, cabbages like firm. Keep seed dry and dark and never in a barn where mice hold meetings."
+			},
+			{
+				"text": "Summer. Water at dusk, not noon, and never so late that the leaves sleep wet. Pull weeds young, they come out like loose teeth. Let one bean, one squash, one sunflower go to seed for next year, however hungry you are."
+			},
+			{
+				"text": "Autumn. Gather seed on a dry afternoon and label it before you think you will remember. You will not. Winter. Mend tools, mend plans, and read this book again. Every year it says something different. It is the reader who changes."
+			}
+		]
+	},
+	{
+		"id": "item:book_kind_to_hens",
+		"title": "Kind to Hens",
+		"byline": "By Marta Pennywhistle, who has kept hens for forty years and been pecked by most of them.",
+		"pages": [
+			{
+				"text": "A hen wants four things: dry straw, a high perch, a dust bath and to be left alone. Give her these and she will give you an egg a day and the occasional opinion. Never chase a hen. She will remember."
+			},
+			{
+				"text": "Shut them in at dusk, always, and count them twice. In a hard season fed hens lay better than frightened ones. Hens that sing on the roost are content. Hens that go silent at once are telling you something with their whole bodies."
+			},
+			{
+				"text": "Now, the red-eyed hen that wanders in from the dusk. Do not shoo her. She is not a hen as we mean it. Pen her, wear gloves, feed her grain, and she will lay red eggs and be rude to you for years. I consider this a fair bargain."
+			},
+			{
+				"text": "Last advice. Talk to your hens. Not for them, for you. A farm is a lonely business and hens are the only colleagues who will not argue about the price. Now go. It is nearly dusk and somebody has not been counted."
+			}
+		]
+	},
+	{
+		"id": "item:book_herd_paddock",
+		"title": "Herd and Paddock",
+		"byline": "Notes of a herdsman who never learned to hurry. For those who keep a cow, a goat, a few sheep, a pig and a horse.",
+		"pages": [
+			{
+				"text": "The cow wants routine more than grass. Milk her at the same hour and she will give. The goat wants a fence taller than she thinks. Sheep want company. A lone sheep is a sad sheep and a sad sheep is a lost sheep."
+			},
+			{
+				"text": "The pig is cleverer than he looks and he looks clever. Never keep a pig in a pen he can open, and never name him if you mean to be sensible. The horse remembers every kindness and every carrot. Give both generously."
+			},
+			{
+				"text": "A farm's wealth is its herd, and a herd's wealth is your attention. At dusk bring them in, count them, and say good night aloud. The herd that is spoken to sleeps better, and so, I find, does the herdsman."
+			}
+		]
+	},
+	{
+		"id": "item:book_skep_keeper",
+		"title": "The Skep-Keeper",
+		"byline": "By Old Hale of the clover meadow, who lets the bees do most of the talking.",
+		"pages": [
+			{
+				"text": "A skep is a woven basket, a hive is a home. Put it in sun, out of wind, with the door facing away from the path. Bees do not like to be looked at. Approach slowly, from the side, with warm hands and no hurry."
+			},
+			{
+				"text": "Spring: feed them if the cold has been long. Summer: give them room, or they swarm. If a swarm hangs from a branch, do not curse it, it is a gift looking for an address. Autumn: take only what they can spare."
+			},
+			{
+				"text": "Bees keep to the day. At dusk they come home, close ranks and hum low through the night. I have sat by the skeps in a raid and heard nothing worse than that hum. I do not say it protects us. I say it keeps me company."
+			},
+			{
+				"text": "If you must remember one thing: honey is not made for us. It is made for winter and we are allowed a share. Say thank you at the hive and mean it. They know. Do not ask me how. I have given up asking."
+			}
+		]
+	},
+	{
+		"id": "item:book_orchard_year",
+		"title": "The Orchard Year",
+		"byline": "By Tamsin Orrel, orchardist, who has waited a good many years for a good many apples.",
+		"pages": [
+			{
+				"text": "Winter: prune on a dry day, cutting to let the light in and the wind through. A tree is a conversation in slow motion. Cut too much and it sulks for a year. Cut too little and it argues for two."
+			},
+			{
+				"text": "Spring: blossom, and hold your breath. A late frost can take the year in one night. Burn nothing, wish nothing, and bring the bees. Summer: thin the fruit. It hurts. A tree that bears everything bears nothing well."
+			},
+			{
+				"text": "Autumn: pick when the fruit comes away with a twist, not a pull. Store in straw, apart, in the cool. Windfalls for the pig and the cider-barrel. A bruised apple is not a failure. It is simply the next recipe."
+			},
+			{
+				"text": "I have an old tree that gave nothing for nine years and then, one spring, more than I could carry. I did nothing different. Someone once told me that a tree gives when it has decided you are staying. I stayed."
+			}
+		]
+	},
+	{
+		"id": "item:book_fishers_tides",
+		"title": "The Fisher's Tides",
+		"byline": "By Jonas Saltmarsh of Gullhaven, with corrections from his wife in a different ink.",
+		"pages": [
+			{
+				"text": "The tide comes in twice a day and is late by about an hour each time. Remember this and you will never drown at a quay. Spring tides after the new and full moon, neaps between. Plan your day by the water, not the clock."
+			},
+			{
+				"text": "Herring in spring, drawn in close at dawn, salted and barrelled the same day. Eel in autumn, taken in traps by lamplight. Mend nets indoors and mend them well. A hole is a promise you have made to the sea, and it keeps those."
+			},
+			{
+				"text": "At dusk the ladders come up. Do not argue with the dusk. Stranded things in the tide caves are not our business, and a lamp is not a bait. The old folk say goblins will not wade past the knee. I have tested it once. Once."
+			},
+			{
+				"text": "Written in pencil in another hand: He did not test it once. He tested it three times and I carried him home twice. Come to supper. There is eel. Come before the tide turns, the planks are drawn at dusk."
+			}
+		]
+	},
+	{
+		"id": "item:book_metals_forge",
+		"title": "Metals and the Forge",
+		"byline": "By a smith of the Thistlebrook forge, who learned from a smith who learned from a smith.",
+		"pages": [
+			{
+				"text": "Copper is soft and kind and bends to a bad idea. Iron is honest and holds an edge if you hold it to the fire patiently. Bronze, copper and tin, is for those who value a bell's ring. Steel is iron that has been told what to be."
+			},
+			{
+				"text": "Heat to the colour of a ripe apricot, never to white. Hammer steadily, turning, and quench in oil, not water, unless you mean to crack it. A blade is quenched once. A mistake in that moment lives forever on the wall."
+			},
+			{
+				"text": "Tools outlast swords. A good hoe is worth more than a sword, because it feeds a house for forty years. Make the handle fit the hand that will hold it. A tool that fits is not noticed. That is the whole art."
+			},
+			{
+				"text": "Last. Dampstone takes a good edge and a bad temper and I have not mastered either. Wear a leather apron and keep a bucket by the door. Smiths do not die of old age. They die of an apron left on a hook."
+			}
+		]
+	},
+	{
+		"id": "item:book_tide_caves",
+		"title": "Tide Caves",
+		"byline": "Lessons from the Gullhaven fishing fleet, learned the cold way, for anyone who thinks a cave is just a cave.",
+		"pages": [
+			{
+				"text": "The caves north of the harbour are rich in crab and poor in luck. They fill from the back, not the front, so the water that traps you comes from behind. Go in on the ebb. Leave by the half. Carry a rope and a friend."
+			},
+			{
+				"text": "In the dry back chambers you may find things the sea has been keeping. Ropes, planks, a lamp, a boot. Leave the boot. In the pools there are glowing weeds that are pretty and very bad for the stomach."
+			},
+			{
+				"text": "At dusk the caves belong to what the dawn left behind. Stranded goblins crowd in there, wet, sulky and not as dangerous as they look, but I would not bet a finger on it. If the light goes orange, you are late."
+			},
+			{
+				"text": "My grandfather lived to ninety in this trade by keeping three rules. Know the tide. Know the way out. And never go to a cave because someone else came back from it with a story. He is the only man I know who never told one."
+			}
+		]
+	},
+	{
+		"id": "item:book_capybara_tale",
+		"title": "The Capybara Tale",
+		"byline": "A tale for the smallest listeners, about a capybara, a goblin and a very warm pond.",
+		"pages": [
+			{
+				"text": "Once there was a capybara who lived in the farm pond and had never hurried in her life. Frogs hurried. Ducks hurried. The farmer hurried most of all. The capybara sat in the water with her eyes half shut and thought, Why?"
+			},
+			{
+				"text": "One dusk a small goblin crept out of the reeds. He was wet and cross and very hungry. The frogs fled. The ducks fled. The capybara did not flee. She only moved over a little, to make room."
+			},
+			{
+				"text": "The goblin sat in the warm water. He had never been warm before. He forgot to be angry. He forgot to be hungry. He closed his eyes. And by the time the sky went pink, the capybara had not once been bitten."
+			},
+			{
+				"text": "At dawn the goblin was gone, but a little way off on the bank there lay one smooth, grey stone, left like a thank-you. The capybara pushed it into the pond. She is still there. So is the stone. Do not hurry. Not for anything."
+			}
+		]
+	},
+	{
+		"id": "item:book_gloam_hen_fable",
+		"title": "The Gloam Hen Fable",
+		"byline": "A fable told on the Highmoor, usually when someone is being greedy.",
+		"pages": [
+			{
+				"text": "A farmer found a red-eyed hen at his gate one dusk and brought her in. In the morning she laid a red egg, and it was very fine. The farmer said, Lay two. The hen said nothing. She only looked at him with one red eye."
+			},
+			{
+				"text": "The next day she laid two. The farmer said, Lay four. The next day she laid four, and the barn grew cold. The farmer said, Lay ten. The hen laid ten and they began to hum, all ten, a low, low sound, like something far away being woken."
+			},
+			{
+				"text": "That night the farmer's lantern went out by itself. Something was standing in the barn door, tall, thin and very patient. The hen sat on her perch and looked at the farmer. Then she looked at the door. She said, I only lay what I am asked."
+			},
+			{
+				"text": "They say the farmer was never found. They say the hen walked out at dawn, red eyes shut, and the barn was empty and clean. The moral, children, is: ask for an egg a day and say thank you. The hen has heard it already."
+			}
+		]
+	},
+	{
+		"id": "item:book_inn_tales",
+		"title": "Inn Tales and Rumours",
+		"byline": "Gathered from many taprooms by a patient listener. The author vouches for none of it.",
+		"pages": [
+			{
+				"text": "They say a man in Thistlebrook sold the baker a haunted loaf and the baker ate it anyway. They say the loaf was the best he ever made. They say the baker now hears it humming from the pantry, and that he finds this restful."
+			},
+			{
+				"text": "They say the Night Watch has a ghost on its payroll. They say a nightwarden in Highcrown has not slept since the Rending and has a very good beard. They say the traders wink at each other in the square when they think no one sees, and I believe that one."
+			},
+			{
+				"text": "They say there is a hole in the world north of the Greyfang where the goblins go to count the stars. They say a woman rode in on a goat, ordered stew and left without paying, and that the innkeeper says it was the best evening of the year."
+			},
+			{
+				"text": "That is all I heard. If you can disprove any of it, buy the table a round and say how. If you cannot, buy it anyway. Taprooms are the oldest library we have and the only one that serves ale."
+			}
+		]
+	},
+	{
+		"id": "item:book_hedge_robber_ballads",
+		"title": "Hedge-Robber Ballads",
+		"byline": "Songs of the road, as sung by carters and never by the Crown. Sing loudly and keep your purse close.",
+		"pages": [
+			{
+				"text": "Oh, Hobby of the Hawthorn, he robbed with a bow, and he asked, Might I borrow your coin? And he took just a half, and he left you the rest, and a pie for the road, if you'd join."
+			},
+			{
+				"text": "Then the Nightwarden came, with a lantern and a frown, and he said, You are Hobby, I think. Said Hobby, I am, and so are you, if you like, for we both walk the road when it's dark."
+			},
+			{
+				"text": "And ever since that night, they say, on the road where the thorn bush grows, there's a lantern left burning, a purse left behind, and a pie, though nobody knows who bakes it. Sing hey, sing ho, for the hedge."
+			}
+		]
+	},
+	{
+		"id": "item:book_riddles",
+		"title": "Riddles for the Long Dark",
+		"byline": "Riddles collected by the Bell Schools for children who cannot sleep. Answers are printed upside down on the last page.",
+		"pages": [
+			{
+				"text": "One: I am lit at dusk and trimmed in the night, and I keep no secrets but I keep the light. Two: I have no mouth, yet I ring. I have no hands, yet I call. I have no feet, yet at dawn everyone comes."
+			},
+			{
+				"text": "Three: I am white in the cellar, green in the field, and I am what you are fed on when winter is steeled. Four: Seven shutters, one by one, closing out the setting sun. Count me, and I am not here. Count me twice and I appear."
+			},
+			{
+				"text": "Five: What walks at night and shuns the stone, and is afraid of being alone? Answers, upside down: a candle. A bell. A potato. The dark you counted twice. Nobody knows the last one, and that is why it is a riddle. Sleep now."
+			}
+		]
+	},
+	{
+		"id": "item:book_corwin_diary",
+		"title": "Corwin's Diary",
+		"byline": "C. Ashgrove, his book. Private, unless you are family.",
+		"pages": [
+			{
+				"text": "If you have found this, you are either family or a mouse. If you are a mouse, the later chapters are better. If you are family: I am Corwin Ashgrove, I talk to trees, and I am told that I am late for supper.",
+				"kind": "plain"
+			},
+			{
+				"text": "Autumn. Elsbeth laughed at me today for talking to the apple trees. I told her I was listening to them. She said that was worse. Our first harvest together, and the cellar is full. I have never been so content, and I have never been so afraid of losing something.",
+				"kind": "plain"
+			},
+			{
+				"text": "I was nine when they sent me up to the Collegium, with one clean shirt and a cheese. The masters asked what I could do. I lit every candle in the hall, and then the tablecloth. They kept me for the candles.",
+				"kind": "plain"
+			},
+			{
+				"text": "Once it was everyone's, and I have read that people were happy. Now it belongs to a few hundred of us in a tower, and we are proud of it. I am ashamed of that.",
+				"kind": "plain"
+			},
+			{
+				"text": "Elsbeth has no gift and will not be pitied for it. I sent the lantern floating to her across the yard. She caught it, hung it on its nail, and said that the nail does the same work and never needs its supper.",
+				"kind": "plain"
+			},
+			{
+				"text": "Winter. Everything is mended, and I am not allowed near the fence again. I read to her instead. Snow on the roof, two cups, the fire. If anybody asked me what magic is for, I would show them this room.",
+				"kind": "plain"
+			},
+			{
+				"text": "Spring. I have planted apples by the south wall, and now the barley there comes up ten days late. Elsbeth blames my trees. I say the barley is thinking. We have agreed that one of us is right.",
+				"kind": "plain"
+			},
+			{
+				"text": "A boy walked two days to our gate to ask if he had the gift. I held his hands for a long time. There was nothing. He thanked me and walked home. I mean to give it back, all of it, to everyone. I do not yet know how.",
+				"kind": "plain"
+			},
+			{
+				"text": "Another child tested today, with no trace of the gift. The fourth this year. The council says it is a lean decade. It is not a lean decade. It is a sunset. If the light is going out on this side, I will find where the light comes from.",
+				"kind": "night"
+			},
+			{
+				"text": "I do not sleep. I count. Elsbeth leaves the lamp lit for me and does not ask. I write this in an ink that only our kind can see, and only in the dark. It is not that I do not trust her. It is that she would be right.",
+				"kind": "night"
+			},
+			{
+				"text": "Twelve children this year, in four villages. I held their hands, and smiled, and let nobody see me write the number down. One of them asked if she had done something wrong. I said no. I have been thinking about it since.",
+				"kind": "night"
+			},
+			{
+				"text": "I have torn eight leaves out of this book, along a ruler, to be neat about it. They should not be in a house with a child in it. I have put them where I was happy. It is a poor way to hide a thing.",
+				"kind": "night"
+			},
+			{
+				"text": "(a drawing: a ring of stones, and copper wound between them) It does not make motes. Nobody can. It draws them, as a pump draws water. Which leaves the question of the well.",
+				"kind": "found"
+			},
+			{
+				"text": "(the same ring, larger, with a door-sized gap in the middle) I have been a fool. I looked for the source under the ground, and then in the sky. It is neither. It is next door.",
+				"kind": "found"
+			},
+			{
+				"text": "(the ring, finished; the gap is left white) Tonight it held for the length of a breath, and I saw through. So that is where magic comes from. The Other Side is bright, and I think it is empty.",
+				"kind": "found"
+			},
+			{
+				"text": "(a map, drawn small: a road with no name, and a cross where it ends) The council has forbidden it. So I shall go where there is no council, no village, and nobody to wake. If I am wrong, I will be wrong alone.",
+				"kind": "found"
+			},
+			{
+				"text": "They asked me to put it in writing, so I have: the light can be fetched. Nine masters read it, and nine masters forbade it. Not one of them said that I was mistaken.",
+				"kind": "found"
+			},
+			{
+				"text": "I asked what we were to tell the children. Nobody answered. Then somebody remarked that it was nearly time for supper. I have packed my tools.",
+				"kind": "found"
+			},
+			{
+				"text": "(the last drawing of the machine: a glass eye, and lines running into it from every side) No line runs back out. I saw that today. It is a small matter and will keep for another draft.",
+				"kind": "found"
+			},
+			{
+				"text": "I hear singing in the apparatus. Four notes, then a pause, as if someone waits to be answered. Elsbeth says she hears nothing. I shut the door and listened until the lamp burned out.",
+				"kind": "found"
+			},
+			{
+				"text": "I have told myself that it is the wind. No window is open. I have written wind in the margin three times, in a firm hand, so that tomorrow I may believe the man who wrote it.",
+				"kind": "found"
+			},
+			{
+				"text": "Tomorrow. Crane has forbidden it twice and believes me. I told Elsbeth it is only a long evening's work. I have checked every figure. Tobias would not sleep, so I sang to him. If it holds, every window in Ardenmere will have light. I cannot think what I have missed.",
+				"kind": "found"
+			},
+			{
+				"text": "It worked. For one hour, it worked. Every lamp in the house was lit and I had touched none of them. Elsbeth was laughing.\n\nThen something fell out of the sky and onto our wall, and it was a child. It was not one of ours. It was very much somebody's.",
+				"kind": "found"
+			},
+			{
+				"text": "There are people there. There were always people there. I heard them singing in the apparatus, and I told myself that it was the wind.\n\nI have done something that cannot be undone. No. I must not write that. It must be undone, and it must be by me, or by mine.",
+				"kind": "found"
+			},
+			{
+				"text": "Elsbeth, forgive me. Hide this. Let them forget my name until someone of my blood is strong enough to need it.",
+				"kind": "found"
+			},
+			{
+				"text": "Whoever reads this: here is my half, and I am sure of it.\nWhat was one breath, I made a wound.\nWhat was a gift, I took.\nI open my hand.\n\nIt needs another voice. I think it would go...",
+				"kind": "found"
+			},
+			{
+				"text": "I have made them a verse. It says the Ash-Hand did this, and it gives my whole name and my father’s. They should not have to soften it when they sing. Let it be heavy. It is the only thing of mine that weighs what it ought.",
+				"kind": "found"
+			}
+		]
+	}
+]

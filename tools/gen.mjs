@@ -6,12 +6,13 @@
  * This is a local authoring tool, NOT a deploy step. Its output (index.html, the
  * per-language directories, sitemap.xml and robots.txt) is committed, and GitHub Pages
  * serves that output verbatim. Never hand-edit a generated file: edit content/*.json or
- * tools/template.html and re-run.
+ * tools/template.html and re-run. The wiki (wiki/) is built by tools/gen-wiki.mjs, called from here.
  */
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildWiki } from "./gen-wiki.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => readFileSync(join(ROOT, p), "utf8");
@@ -244,6 +245,8 @@ for (const lang of langs) {
   write(outPath, render(template, buildContext(lang)));
 }
 
+const wikiUrls = buildWiki({ root: ROOT, site, render, write });
+
 write(
   "sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>
@@ -257,11 +260,12 @@ ${langs.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.code}" href="$
   </url>`,
   )
   .join("\n")}
+${wikiUrls.map((url) => `  <url>\n    <loc>${url}</loc>\n  </url>`).join("\n")}
 </urlset>
 `,
 );
 
 write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${site.origin}/sitemap.xml\n`);
 
-for (const p of written) console.log("wrote", p);
+for (const p of written.filter((p) => !p.startsWith("wiki/"))) console.log("wrote", p);
 console.log(`\n${written.length} files`);

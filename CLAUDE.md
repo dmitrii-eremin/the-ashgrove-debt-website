@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **The Ashgrove Debt** game site, served by GitHub Pages from the repository root of the
 default branch. [CNAME](CNAME) points it at `ashgrove.peikkolabs.com`.
 
-It is a ten-language marketing page whose primary conversion is a download of the free test
+It is a ten-language marketing page, plus an English game wiki under `wiki/`. The marketing page's primary conversion is a download of the free test
 build from itch.io. The studio's own site (`peikkolabs.com`) lives in a separate repository,
 `peikko-labs-website`; the footer's "Made by Peikko Labs" block links to the studio page in
 the same language. The game itself is in a private repository.
@@ -21,7 +21,7 @@ python3 -m http.server 8000
 
 ## Generated pages — do not hand-edit
 
-`index.html`, `<lang>/index.html`, `sitemap.xml` and `robots.txt` are **generated**. Edit the
+`index.html`, `<lang>/index.html`, `wiki/`, `sitemap.xml` and `robots.txt` are **generated**. Edit the
 source, re-run and commit the output:
 
 ```
@@ -39,6 +39,38 @@ All ten `content/<lang>.json` files must carry an identical key structure; `en` 
 reference. Any link in `site.json` with an empty `url` is omitted, as are sections left with
 nothing to show. `steamUrl` is empty until there is a store page; setting it adds the Steam
 button.
+
+## Wiki
+
+A read-only, English-only wiki under `wiki/`, built by [tools/gen-wiki.mjs](tools/gen-wiki.mjs),
+which `tools/gen.mjs` calls. It empties and rewrites `wiki/` on every run.
+
+```
+# in the game repository, after items, creatures, quests, books or lore change
+godot --headless --path . -s tools/export_website_wiki.gd -- ../the-ashgrove-debt-website/content/wiki/data
+# here
+node tools/gen.mjs
+node tools/check-wiki.mjs   # must end with OK
+```
+
+| Edit this | To change |
+|---|---|
+| `content/wiki/data/*.json` | Nothing by hand: exported from the game |
+| `content/wiki/articles/*.md` | Written articles (front matter, then `##` sections, `[[Page name\|text]]` links) |
+| `content/wiki/quests/<id>.md` | A quest's summary, story and tips; every exported quest needs one |
+| `content/wiki/wiki.json` | Interface text, categories, menus, front page, spoiler ids and guard words |
+| [tools/wiki-page.html](tools/wiki-page.html), [static/wiki.css](static/wiki.css), [static/wiki.js](static/wiki.js) | Page structure, look and behaviour |
+
+Page rules:
+
+- State only what the lore, the exported data or the game code supports. No development notes,
+  file names, or mention of AI; never call the game free in the wiki.
+- **Spoilers.** Four secrets: who the goblins are, who caused the nights, that Edwin lives and how
+  it ends. An article that tells one has `spoiler: page` in its front matter; a part of an open
+  article goes between `:::spoiler` and `:::`; exported ids that give something away are listed in
+  `spoilerIds`. The build fails when a word from `guardWords` shows on an open page, which catches
+  names only: reread new open text for the meaning too.
+- Pictures come only from `static/img/`; emblems are inline SVG.
 
 ## Assets
 
@@ -69,8 +101,9 @@ text uses system faces. Licences are in `static/fonts/`.
 canonical URLs, `hreflang` and Open Graph tags use the absolute origin from `site.json`. Keep
 the site buildless — no framework or bundler unless the user asks.
 
-The story has spoilers that must not appear here: never say who the goblins are or who caused
-the nights. Only list as playable what is playable.
+The marketing pages stay spoiler-free: never say there who the goblins are or who caused the
+nights. The wiki may tell the story, but only behind its spoiler warnings (see "Wiki"). Only list
+as playable what is playable.
 
 ## Before committing a change to the page
 

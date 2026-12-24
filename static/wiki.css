@@ -1,0 +1,763 @@
+/* The Ashgrove Debt wiki. Loaded after site.css, which gives it the colours, type, header
+   and footer. */
+
+.wikiframe {
+  max-width: 76rem;
+  margin: 0 auto;
+  background: var(--panel);
+}
+
+/* ---------- band and bar ---------- */
+
+.wikiband {
+  display: flex;
+  align-items: flex-end;
+  padding: 0.5rem clamp(1rem, 3vw, 2rem);
+  background: linear-gradient(to bottom, rgba(19, 18, 38, 0.15), rgba(19, 18, 38, 0.9)),
+    url("img/night-orchard.webp") center 45% / cover;
+}
+/* A slim picture band on every page; the front page keeps the tall one. */
+.wikiband__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1rem;
+}
+.wiki--front .wikiband {
+  min-height: 9rem;
+  padding-block: 1rem;
+}
+.wiki--front .wikiband__title {
+  display: block;
+}
+.wikiband p {
+  margin: 0;
+}
+.wikiband__name {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1.2;
+}
+.wikiband__name a {
+  color: var(--gold);
+  text-decoration: none;
+  text-shadow: 0 2px 0 var(--page);
+}
+.wikiband__count {
+  color: var(--text);
+  font-size: 0.9rem;
+  text-shadow: 0 1px 2px var(--page);
+}
+@media (min-width: 48em) {
+  .wikiband {
+    min-height: 6rem;
+  }
+  .wiki--front .wikiband {
+    min-height: 12rem;
+  }
+  .wikiband__name {
+    font-size: 36px;
+  }
+}
+
+.wikibar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.5rem clamp(1rem, 3vw, 2rem);
+  background: var(--sub);
+  border-bottom: 3px solid var(--rust);
+}
+.menu > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu__drop {
+  position: relative;
+}
+.menu__drop summary {
+  min-height: 40px;
+  padding: 0.5rem 0.6rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 0.95rem;
+  list-style: none;
+  cursor: pointer;
+}
+.menu__drop summary::-webkit-details-marker {
+  display: none;
+}
+.menu__drop summary::after {
+  content: " \25BE";
+  color: var(--gold);
+}
+.menu__drop summary:hover,
+.menu__drop[open] summary {
+  background: var(--panel);
+}
+.menu__drop ul {
+  position: absolute;
+  z-index: 40;
+  top: 100%;
+  left: 0;
+  min-width: 13rem;
+  max-height: 22rem;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.35rem 0;
+  list-style: none;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lift);
+}
+.menu__drop li a {
+  display: block;
+  padding: 0.45rem 0.9rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.menu__drop li a:hover {
+  background: var(--sub);
+  color: var(--gold);
+}
+@media (max-width: 47.99em) {
+  /* Menus drop across the whole bar, so none runs off a narrow screen. */
+  .wikibar {
+    position: relative;
+  }
+  .menu__drop {
+    position: static;
+  }
+  .menu__drop ul {
+    left: 1rem;
+    right: 1rem;
+  }
+}
+
+.wikitools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+@media (min-width: 62.5em) {
+  .wikibar {
+    flex-wrap: nowrap;
+  }
+  .menu {
+    flex: none;
+  }
+  .menu > ul {
+    flex-wrap: nowrap;
+  }
+  .wikitools {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    min-width: 0;
+  }
+  .wikitools .search {
+    flex: 0 1 18rem;
+    min-width: 8rem;
+  }
+  .switch {
+    white-space: nowrap;
+  }
+}
+
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.switch input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--rust-light);
+}
+html:not(.js) .switch,
+html:not(.js) .search {
+  display: none;
+}
+.search {
+  position: relative;
+  flex: 1 1 14rem;
+}
+.search input {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.4rem 0.7rem;
+  background: var(--page);
+  color: var(--text);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  font: inherit;
+  font-size: 1rem;
+}
+.search__results {
+  position: absolute;
+  z-index: 45;
+  top: calc(100% + 4px);
+  right: 0;
+  width: min(24rem, calc(100vw - 2rem));
+  max-height: 24rem;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: none;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lift);
+}
+.search__results a {
+  display: block;
+  padding: 0.4rem 0.8rem;
+  color: var(--text);
+  text-decoration: none;
+  line-height: 1.35;
+}
+.search__results small {
+  display: block;
+  color: var(--text-soft);
+  font-size: 0.8rem;
+}
+.search__results a:hover,
+.search__results [aria-selected="true"] a {
+  background: var(--sub);
+  color: var(--gold);
+}
+.search__note {
+  padding: 0.4rem 0.8rem;
+  color: var(--text-soft);
+  font-size: 0.85rem;
+}
+
+/* On a phone the menus take two tight rows and the switch and search share one. */
+@media (max-width: 34em) {
+  .wikibar {
+    gap: 0.25rem;
+    padding-block: 0.35rem;
+  }
+  .menu > ul {
+    gap: 0;
+  }
+  .menu__drop summary {
+    min-height: 36px;
+    padding: 0.4rem 0.35rem;
+    font-size: 0.85rem;
+  }
+  .wikitools {
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    gap: 0.6rem;
+  }
+  .wikitools .switch {
+    flex: none;
+    font-size: 0.85rem;
+  }
+  .wikitools .search {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+/* ---------- layout ---------- */
+
+main.wikimain {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  margin: 0;
+  padding: 1.25rem clamp(1rem, 3vw, 2rem) 3rem;
+}
+@media (min-width: 68.75em) {
+  main.wikimain {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+  }
+}
+.wikimain__content {
+  min-width: 0;
+}
+.rail {
+  min-width: 0;
+  font-size: 0.93rem;
+}
+.railbox {
+  margin-bottom: 1rem;
+  padding: 0.8rem 1rem;
+  background: var(--sub);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+.railbox h2 {
+  font-size: 24px;
+}
+.railbox ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+.railbox p {
+  margin: 0;
+}
+
+/* ---------- article ---------- */
+
+.page {
+  display: flow-root;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.page h1 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  font-size: 36px;
+  border-bottom: 2px solid var(--line);
+}
+.page h2 {
+  display: flow-root;
+  margin: 1.6em 0 0.6em;
+  padding-bottom: 0.25rem;
+  font-size: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.page h3 {
+  display: flow-root;
+  margin: 1.3em 0 0.4em;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.page p {
+  max-width: 75ch;
+}
+.page ul,
+.page ol {
+  padding-left: 1.3rem;
+}
+.cats {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.cats a {
+  color: var(--text-soft);
+}
+.count {
+  color: var(--text-soft);
+}
+.lead {
+  font-size: 1.05rem;
+}
+
+blockquote {
+  display: flow-root;
+  margin: 0 0 1.2rem;
+  padding: 0.6rem 1rem;
+  background: rgba(19, 18, 38, 0.45);
+  border-left: 4px solid var(--rust-light);
+  font-style: italic;
+}
+blockquote p {
+  margin: 0;
+}
+blockquote footer {
+  margin-top: 0.3rem;
+  color: var(--text-soft);
+  font-size: 0.8rem;
+  font-style: normal;
+}
+
+/* ---------- infobox ---------- */
+
+.infobox {
+  margin: 0 0 1.25rem;
+  background: var(--sub);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+@media (min-width: 48em) {
+  .infobox {
+    float: right;
+    width: 18rem;
+    margin-left: 1.5rem;
+  }
+}
+.page .infobox__title {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  background: var(--rust);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1.2;
+  text-align: center;
+}
+.infobox__shot {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+}
+.infobox__emblem {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  color: var(--gold);
+  background: var(--page);
+}
+.infobox__emblem .emblem {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+.infobox dl {
+  margin: 0;
+}
+.infobox dl > div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 0.6rem;
+  padding: 0.45rem 0.8rem;
+  border-top: 1px solid var(--line);
+}
+.infobox dt {
+  color: var(--gold);
+  font-weight: 700;
+}
+.infobox dd {
+  margin: 0;
+}
+.page .infobox ul {
+  margin: 0;
+}
+
+ul.plain {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.page ul.plain {
+  padding: 0;
+}
+ul.columns {
+  columns: 13rem;
+  column-gap: 2rem;
+}
+ul.columns li {
+  break-inside: avoid;
+}
+
+/* ---------- contents, folds ---------- */
+
+.toc {
+  display: table;
+  margin: 0 0 1.25rem;
+  padding: 0.6rem 1.2rem 0.6rem 1rem;
+  background: rgba(19, 18, 38, 0.45);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+}
+.toc summary,
+.more summary,
+.navbox summary,
+.spoiler > summary,
+.spoiler-body > summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+.page .toc ol {
+  margin: 0.4rem 0 0;
+}
+.toc__l3 {
+  margin-left: 1rem;
+}
+.more {
+  margin: 0 0 0.75rem;
+}
+
+.spoilerbanner {
+  margin-bottom: 0.75rem;
+  padding: 0.7rem 1rem;
+  background: var(--rust);
+  color: #fff;
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+.spoiler,
+.spoiler-body {
+  margin: 0 0 1.25rem;
+}
+.spoiler > summary,
+.spoiler-body > summary {
+  padding: 0.6rem 1rem;
+  border: 2px dashed var(--rust-light);
+  border-radius: var(--radius);
+}
+.spoiler > .spoiler__body {
+  padding: 0.5rem 0 0.5rem 1rem;
+  border-left: 3px solid var(--rust-light);
+}
+.spoiler-body > summary {
+  margin-bottom: 1rem;
+}
+.spoiler > summary {
+  margin-bottom: 0.5rem;
+}
+
+/* Names that would spoil: shown with the switch on, or inside something the reader opened. */
+.sp-name {
+  display: none;
+}
+html.show-spoilers .sp-name,
+details.spoiler[open] .sp-name,
+details.spoiler-body[open] .sp-name,
+.page--spoiler:has(> .spoiler-body[open]) h1 .sp-name {
+  display: inline;
+}
+html.show-spoilers .sp-hidden,
+details.spoiler[open] .sp-hidden,
+details.spoiler-body[open] .sp-hidden,
+.page--spoiler:has(> .spoiler-body[open]) h1 .sp-hidden {
+  display: none;
+}
+.navbox li.sp-only {
+  display: none;
+}
+html.show-spoilers .navbox li.sp-only {
+  display: list-item;
+}
+a.spoiler-link .sp-hidden {
+  font-style: italic;
+  border-bottom: 1px dashed currentColor;
+}
+
+/* ---------- tables ---------- */
+
+.tablebox {
+  display: flow-root;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 0 0 1.25rem;
+}
+.wtable {
+  border-collapse: collapse;
+  min-width: min(100%, 24rem);
+  font-size: 0.93rem;
+  line-height: 1.45;
+}
+.wtable th,
+.wtable td {
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.wtable thead th {
+  background: var(--sub);
+  color: var(--gold);
+  white-space: nowrap;
+}
+.wtable thead button {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.wtable thead button::after {
+  content: " \2195";
+  opacity: 0.6;
+}
+.wtable [aria-sort="ascending"] button::after {
+  content: " \2191";
+  opacity: 1;
+}
+.wtable [aria-sort="descending"] button::after {
+  content: " \2193";
+  opacity: 1;
+}
+.wtable tbody tr:nth-child(even) {
+  background: rgba(19, 18, 38, 0.3);
+}
+.wtable tr:target {
+  outline: 3px solid var(--gold);
+  outline-offset: -3px;
+}
+.wtable td ul {
+  margin: 0;
+}
+
+.bookpage {
+  padding: 0.4rem 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+/* ---------- family tree ---------- */
+
+.page .tree,
+.page .tree ul {
+  list-style: none;
+  padding-left: 0;
+}
+.page .tree ul {
+  margin-left: 0.6rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--line);
+}
+.tree__person {
+  display: inline-block;
+  margin: 0.3rem 0;
+  padding: 0.25rem 0.7rem;
+  background: var(--sub);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.tree__person small {
+  display: block;
+  color: var(--text-soft);
+}
+
+/* ---------- foot of the page ---------- */
+
+.chapters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+}
+.navbox {
+  clear: both;
+  margin-top: 2rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+}
+.navbox summary {
+  color: var(--gold);
+  text-align: center;
+}
+.page .navbox ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.catbar {
+  clear: both;
+  margin-top: 1rem;
+  padding: 0.5rem 0.8rem;
+  background: var(--sub);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+}
+
+/* ---------- lists of pages ---------- */
+
+.letters {
+  columns: 14rem;
+  column-gap: 2rem;
+}
+.letters section {
+  margin-bottom: 1rem;
+}
+.letters h2 {
+  margin-top: 0;
+  break-after: avoid;
+}
+.page .letters ul {
+  margin: 0;
+}
+.hiddenpages {
+  clear: both;
+}
+
+/* ---------- front page ---------- */
+
+.page .tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 1rem 0.5rem;
+  background: var(--sub);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.tile:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+.tile .emblem {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.4rem;
+}
+.tile__name {
+  font-weight: 700;
+}
+.tile__count {
+  color: var(--text-soft);
+  font-size: 0.8rem;
+}
+.boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+}
+.box {
+  min-width: 0;
+  padding: 0 1rem 0.5rem;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+.box h2 {
+  margin-top: 0.8rem;
+}
+.box img {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+}
+.box--warning {
+  border-color: var(--rust-light);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    transition: none;
+  }
+  .tile:hover {
+    transform: none;
+  }
+}

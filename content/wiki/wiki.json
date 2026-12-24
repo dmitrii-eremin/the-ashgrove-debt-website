@@ -1,0 +1,879 @@
+{
+ "name": "The Ashgrove Debt Wiki",
+ "ui": {
+  "wiki": "Wiki",
+  "allPages": "All pages",
+  "allPagesDescription": "Every page of The Ashgrove Debt Wiki, in alphabetical order.",
+  "wikiMenu": "Wiki sections",
+  "search": "Search the wiki",
+  "noResults": "No page found.",
+  "hiddenResults": "Spoiler pages are left out while spoilers are off.",
+  "showSpoilers": "Show spoilers",
+  "spoiler": "Spoiler",
+  "spoilerPage": "Spoiler page",
+  "spoilerSection": "Spoiler: later story",
+  "showPage": "Show this page",
+  "spoilerBanner": "This page tells parts of the later story.",
+  "spoilerDescription": "A spoiler page of The Ashgrove Debt Wiki. It tells parts of the later story.",
+  "spoilerPages": "Spoiler pages",
+  "spoilerListNote": "These pages tell parts of the later story. Their names show when spoilers are switched on.",
+  "showAll": "Show all {count}",
+  "journalSource": "From the in-game journal",
+  "contents": "Contents",
+  "seeAlso": "See also",
+  "infobox": "Quick facts",
+  "didYouKnow": "Did you know",
+  "relatedPages": "Related pages",
+  "explore": "Explore",
+  "randomPage": "Random page",
+  "categories": "Categories",
+  "categoryKind": "Category",
+  "subcategories": "Subcategories",
+  "pageCount": "{count} pages",
+  "startHere": "Start here",
+  "featured": "Featured article",
+  "creatures": "Creatures",
+  "spellsBox": "Spells",
+  "storyWarning": "The story",
+  "quests": "Quests",
+  "quest": "Quest",
+  "variants": "Kinds",
+  "name": "Name",
+  "note": "Journal",
+  "plainVariant": "plain",
+  "groupLead": "{count} {noun} share this page.",
+  "bookLead": "is a book that can be read in The Ashgrove Debt.",
+  "bookText": "Text",
+  "diary": {
+   "plain": "The plain pages",
+   "night": "The pages that show at night",
+   "found": "Pages found later"
+  },
+  "questType": "Type",
+  "mainQuest": "Main quest",
+  "sideQuest": "Side quest",
+  "chapter": "Chapter",
+  "act": "Act",
+  "number": "No.",
+  "givenBy": "Given by",
+  "also": "Also involves",
+  "startsWith": "Starts with",
+  "requires": "After",
+  "someone": "Somebody",
+  "aChild": "A child",
+  "objectives": "Objectives",
+  "endings": "Endings",
+  "rewards": "Rewards",
+  "coins": "{count} crowns",
+  "xp": "{count} experience",
+  "previous": "Previous",
+  "next": "Next",
+  "spell": "Spell",
+  "effect": "Journal",
+  "creaturesHere": "Creatures found here",
+  "plantsHere": "Plants found here",
+  "itemsHere": "Items found here",
+  "wanted": "Wanted",
+  "amount": "Amount",
+  "level": "From level",
+  "pay": "Pay in crowns",
+  "seasons": "Seasons",
+  "allYear": "All year",
+  "jobTitles": "Posted as",
+  "related": "Related"
+ },
+ "categories": {
+  "Story": {
+   "text": "The main story, its acts and the family at its centre."
+  },
+  "World": {
+   "text": "The kingdom of Ardenmere, its places, its calendar and its nights."
+  },
+  "Characters": {
+   "text": "The people met in the game, and some known only from the family's history."
+  },
+  "Creatures": {
+   "text": "Everything that walks, flies or crawls: farm animals, wildlife and what comes out at night."
+  },
+  "Farm animals": {
+   "text": "Animals kept on farms.",
+   "parent": "Creatures"
+  },
+  "Wild animals": {
+   "text": "Animals of the wilds.",
+   "parent": "Creatures"
+  },
+  "Night creatures": {
+   "text": "What the night brings out.",
+   "parent": "Creatures"
+  },
+  "Insects": {
+   "text": "Butterflies, moths and other small things for a bug net.",
+   "parent": "Creatures"
+  },
+  "Pets": {
+   "text": "Strays that can be given a home.",
+   "parent": "Creatures"
+  },
+  "Plants": {
+   "text": "Crops, fruit trees and wild plants."
+  },
+  "Crops": {
+   "text": "Plants sown in hoed soil.",
+   "parent": "Plants"
+  },
+  "Fruit trees": {
+   "text": "Trees planted from saplings that bear fruit again and again.",
+   "parent": "Plants"
+  },
+  "Wild plants": {
+   "text": "Mushrooms, flowers and water plants that grow on their own.",
+   "parent": "Plants"
+  },
+  "Items": {
+   "text": "Everything that can be carried, worn, placed, eaten or sold."
+  },
+  "Weapons": {
+   "text": "Swords, bows and arrows.",
+   "parent": "Items"
+  },
+  "Tools": {
+   "text": "Tools of the farm and the mine.",
+   "parent": "Items"
+  },
+  "Armour": {
+   "text": "Armour to wear.",
+   "parent": "Items"
+  },
+  "Accessories": {
+   "text": "Rings, amulets and other small things to wear.",
+   "parent": "Items"
+  },
+  "Potions": {
+   "text": "Bottles for health, stamina and mana, and poisons.",
+   "parent": "Items"
+  },
+  "Food": {
+   "text": "Things to eat and cook.",
+   "parent": "Items"
+  },
+  "Materials": {
+   "text": "What other things are made from.",
+   "parent": "Items"
+  },
+  "Seeds and saplings": {
+   "text": "What the farm is planted with.",
+   "parent": "Items"
+  },
+  "Animals and eggs": {
+   "text": "Animals that can be carried, their eggs and their milk.",
+   "parent": "Items"
+  },
+  "Furniture": {
+   "text": "Pieces to stand in a room.",
+   "parent": "Items"
+  },
+  "Decorations": {
+   "text": "Small things that make a place your own.",
+   "parent": "Items"
+  },
+  "Wall pieces": {
+   "text": "Things to hang on a wall.",
+   "parent": "Items"
+  },
+  "Rugs": {
+   "text": "Things to lay on a floor.",
+   "parent": "Items"
+  },
+  "Festive things": {
+   "text": "Decorations for feast days.",
+   "parent": "Items"
+  },
+  "Toys": {
+   "text": "Toys.",
+   "parent": "Items"
+  },
+  "Curios": {
+   "text": "Oddities nobody quite understands.",
+   "parent": "Items"
+  },
+  "Odds and ends": {
+   "text": "Everything that fits nowhere else.",
+   "parent": "Items"
+  },
+  "Building pieces": {
+   "text": "Fences, gates, rails and other pieces to build with.",
+   "parent": "Items"
+  },
+  "Magic": {
+   "text": "Motes, the gift and what can be done with it."
+  },
+  "Spells": {
+   "text": "The spells a woken gift can cast.",
+   "parent": "Magic"
+  },
+  "Quests": {
+   "text": "The thirty chapters of the story and the forty side quests."
+  },
+  "Main quests": {
+   "text": "The chapters of the story, in order.",
+   "parent": "Quests"
+  },
+  "Side quests": {
+   "text": "Smaller stories that never block the main one.",
+   "parent": "Quests"
+  },
+  "Books": {
+   "text": "The books that can be read in the game."
+  },
+  "Guides": {
+   "text": "How to do things: farming, fighting, trading and the rest."
+  }
+ },
+ "sectionCategories": {
+  "items/furniture": "Furniture",
+  "items/food": "Food",
+  "items/decoration": "Decorations",
+  "items/curio": "Curios",
+  "items/wall": "Wall pieces",
+  "items/misc": "Odds and ends",
+  "items/animal": "Animals and eggs",
+  "items/tool": "Tools",
+  "items/material": "Materials",
+  "items/festive": "Festive things",
+  "items/rug": "Rugs",
+  "items/armour": "Armour",
+  "items/seed": "Seeds and saplings",
+  "items/potion": "Potions",
+  "items/weapon": "Weapons",
+  "items/accessory": "Accessories",
+  "items/toy": "Toys",
+  "items/building": "Building pieces",
+  "people/story": "Characters",
+  "people/trader": "Characters",
+  "people/townsfolk": "Characters",
+  "people/family": "Characters",
+  "creatures/insect": "Insects",
+  "creatures/night": "Night creatures",
+  "creatures/farm": "Farm animals",
+  "creatures/wild": "Wild animals",
+  "creatures/pet": "Pets",
+  "plants/crop": "Crops",
+  "plants/wild_plant": "Wild plants",
+  "plants/fruit_tree": "Fruit trees",
+  "magic/taught": "Spells",
+  "magic/found": "Spells",
+  "topics/work": "Guides",
+  "topics/danger": "Guides",
+  "topics/survival": "Guides",
+  "topics/money": "Guides",
+  "topics/magic": "Guides",
+  "topics/farming": "Guides",
+  "topics/coop": "Guides"
+ },
+ "nouns": {
+  "items/furniture": [
+   "a piece of furniture",
+   "pieces of furniture"
+  ],
+  "items/food": [
+   "a food",
+   "foods"
+  ],
+  "items/decoration": [
+   "a decoration",
+   "decorations"
+  ],
+  "items/curio": [
+   "a curio",
+   "curios"
+  ],
+  "items/wall": [
+   "a wall piece",
+   "wall pieces"
+  ],
+  "items/misc": [
+   "an item",
+   "items"
+  ],
+  "items/animal": [
+   "an animal item",
+   "animals and eggs"
+  ],
+  "items/tool": [
+   "a tool",
+   "tools"
+  ],
+  "items/material": [
+   "a material",
+   "materials"
+  ],
+  "items/festive": [
+   "a festive decoration",
+   "festive decorations"
+  ],
+  "items/rug": [
+   "a rug",
+   "rugs"
+  ],
+  "items/armour": [
+   "a piece of armour",
+   "pieces of armour"
+  ],
+  "items/seed": [
+   "a kind of seed or sapling",
+   "seeds and saplings"
+  ],
+  "items/potion": [
+   "a potion",
+   "potions"
+  ],
+  "items/weapon": [
+   "a weapon",
+   "weapons"
+  ],
+  "items/accessory": [
+   "an accessory",
+   "accessories"
+  ],
+  "items/toy": [
+   "a toy",
+   "toys"
+  ],
+  "items/building": [
+   "a building piece",
+   "building pieces"
+  ],
+  "people/story": [
+   "a character",
+   "characters"
+  ],
+  "people/trader": [
+   "a trader",
+   "traders"
+  ],
+  "people/townsfolk": [
+   "one of the townsfolk",
+   "townsfolk"
+  ],
+  "people/family": [
+   "one of the family",
+   "family members"
+  ],
+  "creatures/insect": [
+   "an insect",
+   "insects"
+  ],
+  "creatures/night": [
+   "a night creature",
+   "night creatures"
+  ],
+  "creatures/farm": [
+   "a farm animal",
+   "farm animals"
+  ],
+  "creatures/wild": [
+   "a wild animal",
+   "wild animals"
+  ],
+  "creatures/pet": [
+   "a pet",
+   "pets"
+  ],
+  "plants/crop": [
+   "a crop",
+   "crops"
+  ],
+  "plants/wild_plant": [
+   "a wild plant",
+   "wild plants"
+  ],
+  "plants/fruit_tree": [
+   "a fruit tree",
+   "fruit trees"
+  ],
+  "magic/taught": [
+   "a spell taught at the bell schools",
+   "spells"
+  ],
+  "magic/found": [
+   "a spell learned from a torn diary page",
+   "spells"
+  ],
+  "topics/work": [
+   "a topic of the journal",
+   "topics"
+  ],
+  "topics/danger": [
+   "a topic of the journal",
+   "topics"
+  ],
+  "topics/survival": [
+   "a topic of the journal",
+   "topics"
+  ],
+  "topics/money": [
+   "a topic of the journal",
+   "topics"
+  ],
+  "topics/magic": [
+   "a topic of the journal",
+   "topics"
+  ],
+  "topics/farming": [
+   "a topic of the journal",
+   "topics"
+  ],
+  "topics/coop": [
+   "a topic of the journal",
+   "topics"
+  ]
+ },
+ "suffixes": {
+  "items/furniture": "piece of furniture",
+  "items/food": "food",
+  "items/decoration": "decoration",
+  "items/curio": "curio",
+  "items/wall": "wall piece",
+  "items/misc": "item",
+  "items/animal": "item",
+  "items/tool": "tool",
+  "items/material": "material",
+  "items/festive": "festive decoration",
+  "items/rug": "rug",
+  "items/armour": "piece of armour",
+  "items/seed": "kind of seed or sapling",
+  "items/potion": "potion",
+  "items/weapon": "weapon",
+  "items/accessory": "accessory",
+  "items/toy": "toy",
+  "items/building": "building piece",
+  "people/story": "character",
+  "people/trader": "trader",
+  "people/townsfolk": "of the townsfolk",
+  "people/family": "of the family",
+  "creatures/insect": "insect",
+  "creatures/night": "creature",
+  "creatures/farm": "animal",
+  "creatures/wild": "animal",
+  "creatures/pet": "pet",
+  "plants/crop": "crop",
+  "plants/wild_plant": "wild plant",
+  "plants/fruit_tree": "fruit tree",
+  "magic/taught": "spell taught at the bell schools",
+  "magic/found": "spell learned from a torn diary page",
+  "topics/work": "topic of the journal",
+  "topics/danger": "topic of the journal",
+  "topics/survival": "topic of the journal",
+  "topics/money": "topic of the journal",
+  "topics/magic": "topic of the journal",
+  "topics/farming": "topic of the journal",
+  "topics/coop": "topic of the journal"
+ },
+ "spoilerIds": [
+  "mq14_falling",
+  "mq15_bright_country",
+  "mq16_other_farm",
+  "mq17_lanternhold",
+  "mq18_ash_hand",
+  "mq19_two_worlds",
+  "mq20_sealed_shelf",
+  "mq21_graths_war",
+  "mq22_last_entry",
+  "mq23_what_you_tell",
+  "mq24_faded_page",
+  "mq25_colour_ends",
+  "mq26_house_in_grey",
+  "mq27_grandad",
+  "mq28_one_who_held",
+  "mq29_choice",
+  "mq30_reading",
+  "s23_moth_herding",
+  "s24_turnip_diplomacy",
+  "s25_ropes",
+  "s26_true_name",
+  "s27_heavy_song",
+  "s28_stones_remember",
+  "s29_upside_down_ship",
+  "s30_what_grath_kept",
+  "people:ruun",
+  "people:ruun_curious",
+  "people:ruun_elder",
+  "people:ruun_pedlar",
+  "people:cellar_ruun",
+  "people:skrit_known",
+  "people:skrit_father",
+  "people:skrit_mother",
+  "people:tolly",
+  "people:lantern_nan",
+  "people:lantern_boy",
+  "people:lantern_wick",
+  "people:maren",
+  "people:hollow_keeper",
+  "people:ruuk",
+  "people:downs_keeper",
+  "people:grath",
+  "people:corwin_echo",
+  "people:edwin",
+  "people:izzik",
+  "creature:warband",
+  "creature:ruun_forager",
+  "creature:grey_husk",
+  "item:ruun_lamp",
+  "item:ruun_horn",
+  "item:stone_chime",
+  "item:gloam_pot",
+  "item:teacup_hen",
+  "item:book_chained",
+  "item:book_green_eye",
+  "item:book_watching"
+ ],
+ "guardWords": [
+  "Izzik",
+  "Ruun",
+  "Ruunhal",
+  "Wellspring",
+  "Ash-Hand",
+  "Skrit",
+  "Tolly",
+  "Lanternhold",
+  "Gloaming",
+  "Hollowroot",
+  "Lumen Fens",
+  "Echoing Downs",
+  "Underdeep",
+  "Drowned Shore",
+  "Maren",
+  "Ruuk",
+  "Grath",
+  "Gnasher",
+  "Great Falling",
+  "Glowing Fens",
+  "Glowing Woods",
+  "Goblin Village",
+  "Grey Land",
+  "the Engine",
+  "Edwin lives",
+  "Edwin is alive",
+  "The Engine",
+  "fell in the autumn"
+ ],
+ "aliases": {},
+ "valueLinks": {
+  "Towers": "Towers",
+  "Mines": "Mining",
+  "The keeper's chest": "Towers",
+  "The farmhouse attic": "The Ashgrove farm",
+  "Felling trees": "",
+  "Somebody's trouble": "Quests",
+  "A notice board": "Notice board jobs"
+ },
+ "groupTitles": {
+  "item:sword_wood": "Swords",
+  "item:bow_wood": "Bows",
+  "item:arrow_wood": "Arrows",
+  "item:helmet_leather": "Helmets",
+  "item:chestplate_leather": "Chestplates",
+  "item:leggings_leather": "Leggings",
+  "item:boots_leather": "Boots",
+  "item:gloves_leather": "Gloves",
+  "item:amulet_wood": "Amulets",
+  "item:ring_wood": "Rings",
+  "item:hoe_wood": "Hoes",
+  "item:axe_wood": "Axes",
+  "item:pickaxe_wood": "Pickaxes",
+  "item:shovel_wood": "Shovels",
+  "item:sickle_wood": "Sickles",
+  "item:watering_can_wood": "Watering cans",
+  "item:fishing_rod_shadow": "Fishing rods",
+  "item:asparagus_seeds": "Crop seeds",
+  "item:apple_sapling": "Fruit saplings",
+  "creature:highland_cow": "Highland cattle",
+  "creature:goat": "Goats",
+  "creature:sheep": "Sheep",
+  "creature:deer": "Deer",
+  "creature:skeleton": "Skeletons"
+ },
+ "jobKinds": {
+  "bake": "Baking",
+  "bring": "Materials to bring",
+  "camp": "Clearing a camp",
+  "catch": "Catching",
+  "deliver": "Delivering a parcel",
+  "harvest": "Harvest orders",
+  "hunt": "Hunting",
+  "look": "Searching old places",
+  "mend": "Mending supplies",
+  "watch": "Standing watch"
+ },
+ "acts": [
+  "Act I: Sow by Sun",
+  "Act II: The Diary",
+  "Act III: Beyond the Night",
+  "Act IV: The Debt"
+ ],
+ "outcomes": {
+  "mq07_stray": {
+   "fed": "If you fed it",
+   "left": "If you let it be",
+   "driven": "If you drove it out"
+  },
+  "mq29_choice": {
+   "mend": "Mend",
+   "seal": "Seal"
+  },
+  "s02_mayors_hat": {
+   "returned": "The hat goes back",
+   "kept": "The hat stays"
+  },
+  "s09_wrens_sword": {
+   "sword": "Sword",
+   "lamp": "Lamp"
+  },
+  "s13_haunted_cart": {
+   "silent": "With a stone",
+   "voice": "Left bare"
+  },
+  "s15_goat_hunter": {
+   "told": "Voss is told",
+   "spared": "Voss is spared"
+  },
+  "s17_boy_glows": {
+   "sleeps": "He sleeps",
+   "glows": "He likes it"
+  },
+  "s18_old_wick": {
+   "told": "Hartley is told",
+   "kept": "The secret is kept"
+  },
+  "s22_late_bell": {
+   "told": "Ivo is told",
+   "kept": "The secret is kept"
+  },
+  "s27_heavy_song": {
+   "kept": "The verse stays",
+   "dropped": "The verse is dropped"
+  },
+  "s31_name_cow": {
+   "buttercup": "Buttercup",
+   "duchess": "Duchess",
+   "cow": "The Cow"
+  },
+  "s32_under_bed": {
+   "glove": "A glove",
+   "nest": "A nest"
+  },
+  "s34_ladder": {
+   "back": "The ladder comes back",
+   "lent": "The ladder stays"
+  },
+  "s35_free_pig": {
+   "home": "The pig goes home",
+   "free": "The pig stays free"
+  },
+  "s39_moon_moved": {
+   "told": "The truth",
+   "kept": "The official story"
+  },
+  "s40_biscuit": {
+   "hollin": "Hollin",
+   "watch": "The Night Watch"
+  }
+ },
+ "familyTree": {
+  "name": "Corwin Ashgrove",
+  "note": "Magician. Married Elsbeth Marlowe.",
+  "children": [
+   {
+    "name": "[[Tobias Ashgrove|Tobias]]",
+    "note": "Raised as a farmer.",
+    "children": [
+     {
+      "name": "[[Mara Ashgrove|Mara]]",
+      "children": [
+       {
+        "name": "[[Edwin Ashgrove]]",
+        "note": "Married Elsbeth the younger.",
+        "children": [
+         {
+          "name": "[[Linnet Ashgrove|Linnet]]",
+          "note": "Left for Corraway.",
+          "children": [
+           {
+            "name": "[[The siblings]]",
+            "note": "The heirs, played by you and your friends."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "menu": [
+  {
+   "label": "Story",
+   "items": [
+    "The story",
+    "Act I: Sow by Sun",
+    "Act II: The Diary",
+    "The Ashgrove family",
+    "The siblings",
+    "Timeline",
+    "Story"
+   ]
+  },
+  {
+   "label": "World",
+   "items": [
+    "Ardenmere",
+    "Thistlebrook",
+    "The nights",
+    "Calendar and seasons",
+    "Motes",
+    "The Veil",
+    "World"
+   ]
+  },
+  {
+   "label": "Characters",
+   "items": [
+    "Corwin Ashgrove",
+    "Hesta Moss",
+    "Captain Bram Holloway",
+    "Sable Wynn",
+    "Characters"
+   ]
+  },
+  {
+   "label": "Creatures",
+   "items": [
+    "Farm animals",
+    "Wild animals",
+    "Night creatures",
+    "Insects",
+    "Pets"
+   ]
+  },
+  {
+   "label": "Items",
+   "items": [
+    "Weapons",
+    "Tools",
+    "Armour",
+    "Potions",
+    "Food",
+    "Materials",
+    "Furniture",
+    "Items"
+   ]
+  },
+  {
+   "label": "Magic",
+   "items": [
+    "Magic",
+    "Spells",
+    "Motes"
+   ]
+  },
+  {
+   "label": "Quests",
+   "items": [
+    "Quests",
+    "Main quests",
+    "Side quests",
+    "Notice board jobs"
+   ]
+  },
+  {
+   "label": "Guides",
+   "items": [
+    "Getting started",
+    "Your first night",
+    "Farming",
+    "Fighting",
+    "Trading",
+    "Co-op",
+    "Controls",
+    "Guides"
+   ]
+  }
+ ],
+ "front": {
+  "title": "Welcome to The Ashgrove Debt Wiki",
+  "description": "A guide to The Ashgrove Debt, a 2D cozy-fantasy action RPG: its story, people, creatures, items, spells and quests.",
+  "welcome": [
+   "*The Ashgrove Debt* is a 2D top-down action RPG of farming, building and dangerous nights. You and your siblings inherit your grandfather's farm in [[Ardenmere]], where goblins come out of the dark every night and nobody thinks it strange.",
+   "This wiki gathers what is known about the game: the [[The story|story]], the [[Characters|people]], the creatures, every item in the journal, the [[Spells|spells]] and the [[Quests|quests]]. It is read-only and written by the makers of the game."
+  ],
+  "tiles": [
+   {
+    "category": "Story"
+   },
+   {
+    "category": "World"
+   },
+   {
+    "category": "Characters"
+   },
+   {
+    "category": "Creatures"
+   },
+   {
+    "category": "Plants"
+   },
+   {
+    "category": "Items"
+   },
+   {
+    "category": "Magic"
+   },
+   {
+    "category": "Quests"
+   },
+   {
+    "category": "Books"
+   },
+   {
+    "category": "Guides"
+   }
+  ],
+  "startHere": [
+   "Getting started",
+   "Your first night",
+   "Farming",
+   "Fighting",
+   "Magic",
+   "Co-op"
+  ],
+  "featured": "Thistlebrook",
+  "creatures": [
+   "Farm animals",
+   "Wild animals",
+   "Night creatures",
+   "Insects",
+   "Pets"
+  ],
+  "storyWarning": "The pages about the story begin gently and go a long way. What gives the story away is folded and hidden until you switch spoilers on. Start with [[The story]] and [[The Ashgrove family]].",
+  "spoilerStory": [
+   "Act III: Beyond the Night",
+   "Act IV: The Debt",
+   "The two endings"
+  ]
+ },
+ "didYouKnow": [
+  "Edwin's almanac has one line about the evening: soup, sill, bell. In that order.",
+  "A [[The black cat|black cat]] and level 5 are what wake the gift.",
+  "Nobody cuts the ancient trees or breaks a standing stone: tools do not bite.",
+  "Mana comes back only at night, and faster where the motes are thick.",
+  "A hearthstone is [[Dampstone|dampstone]], so goblins do not cross a lived-in threshold.",
+  "The heirs grew up in [[Corraway]], six weeks by ship from Ardenmere, where the nights are only dark.",
+  "Homes can be bought: stand at the door and ask.",
+  "Rain waters your crops for you, and wears you out if you walk in it without an umbrella.",
+  "Townsfolk say: sow by sun, sleep by bell.",
+  "Wild honey can be taken from the old skeps, and by day the bees defend it a little."
+ ]
+}
