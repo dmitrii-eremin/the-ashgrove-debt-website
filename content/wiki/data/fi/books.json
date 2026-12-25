@@ -1,0 +1,1318 @@
+[
+	{
+		"id": "item:book_leather",
+		"title": "Ohdakepuron kivet",
+		"byline": "Kyläkronikka, kirjoittanut koulumestari Orrin Fell kaksisadannen juhlan kunniaksi.",
+		"pages": [
+			{
+				"text": "Ohdakepuro alkoi kolmena tilana puron varrella, jossa ohdakkeet kasvoivat tiheässä. Ensimmäinen muuri oli puuta ja paloi toisena vuonna. Toinen oli kiveä, jokaisen talon työllä nostettu, ja se seisoo yhä. Jokaisen suvun merkki on hakattu kiveen."
+			},
+			{
+				"text": "Aamukellon kappeli rakennettiin muurin viereen seitsemäntenä vuonna, ja sen kello on valettu uudelleen kahdesti. Hesta Moss pitää majaa kylän laidalla, kuten pensasnoita ennen häntä, ja on kuulemma elänyt kaksi kylänvanhinta pelkällä uhmalla."
+			},
+			{
+				"text": "Kapteeni Bram Holloway johtaa nyt vartiota. Ennen häntä se oli kapteeni Dyer, ja ennen Dyeria se, joka oli hereillä. Vartiotalossa on taulu, jossa on jokainen nimi, joka on koskaan seissyt yön. Se on pidempi kuin hautausmaamme ja lyhyempi kuin sen pitäisi olla."
+			},
+			{
+				"text": "Edwin Ashgroven nimi on myös taulussa, uusimman alla. Hän seisoi monta yötä. Eteläisen tien tila on laakson vanhin. Isoäitini sanoi, että Ashgrovet olivat siellä ennen muureja ja olisivat vielä niiden jälkeenkin."
+			}
+		]
+	},
+	{
+		"id": "item:book_dagger",
+		"title": "Vartijan käsikirja",
+		"byline": "Yövartion vapaaehtoisille, kirjoittanut kapteeni Edda Dyer, entinen Ohdakepurosta.",
+		"pages": [
+			{
+				"text": "Vuorolista. Muurilla ei koskaan alle neljää: kaksi vartioi, yksi kuljettaa sanaa, yksi nukkuu. Vaihtakaa tunnin välein. Väsynyt vartija näkee peikkoja joka varjossa. Levännyt näkee varjon."
+			},
+			{
+				"text": "Valo. Lamppu näyttää heille, missä olet, ja sinulle, missä he ovat. Valitse, kumpi tänä yönä merkitsee. Pidä yksi lamppu palamassa portilla ja toinen, jota et näytä. Piilotettu lamppu on sitä varten, kun ensimmäinen sammuu."
+			},
+			{
+				"text": "Kello. Kerran yhdelle eksyneelle, kahdesti laumalle, ja kolme tarkoittaa soita ja juokse kappeliin. Älä ole ylpeä. Vartio, joka soittaa ajoissa, elää tullakseen aamulla naurunalaiseksi, ja se on hyvä hinta."
+			},
+			{
+				"text": "Aamunkoite. Laske päät, älä peikkoja. Kirjoita jokainen nimi tauluun, myös niiden, jotka vain toivat teetä. Vartio on ne ihmiset, jotka sen seisoivat. Mene kotiin, pese itsesi ja nuku. Muuri on siellä hämärässä."
+			}
+		]
+	},
+	{
+		"id": "item:book_white_cross",
+		"title": "Aamukellon hetket",
+		"byline": "Hämärän ja aamunkoiton rukouksia, koonnut Aamukellon veljeskunta.",
+		"pages": [
+			{
+				"text": "Iltakellon aikaan. Päivä on tehty ja ovet salvattu. Palakoon lamppu matalana ja vakaana. Olkoot muurit ystävällisiä, vartio valpas ja pimeä vain pimeää. Me olemme pieniä, ja me olemme yhdessä."
+			},
+			{
+				"text": "Vartion puolesta. Siunaa ne, jotka valvovat meidän nukkuessamme. Lämmitä heidän kätensä ja pidä lyhtyjen liekki elossa. Anna heille teetä ja tarina kerrottavaksi. Tuo heidät kotiin aamukellon aikaan nimet yhä taulussa."
+			},
+			{
+				"text": "Viedyille. Emme tiedä, minne menitte, ja sanomme nimenne pimeässä, ettette olisi siinä yksin. Jos kuulette kellon, kävelkää sitä kohti. Jos ette, soitamme taas huomenna."
+			},
+			{
+				"text": "Aamukellon aikaan. Yö on ohi ja me olemme täällä. Avatkaa luukut. Laskekaa kanat. Korjatkaa, mikä on rikki, ja kiittäkää sitä, joka seisoi muurilla. Päivä on lahja, ja kello soi taas hämärässä."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_ribbon",
+		"title": "Rehellisestä epäilystä",
+		"byline": "Kolmannen vuoden soittajan lentolehtinen, joka allekirjoittaa vain: soittaja, joka yhä soittaa.",
+		"pages": [
+			{
+				"text": "Rakastan veljeskuntaa. Haluan sanoa sen ensin. Olen soittanut iltakelloa yhdeksänsataa kertaa, ja soittaisin sitä yhdeksänsataa kertaa lisää. Mikään näillä sivuilla ei ole kelloa eikä sen vaalijoita vastaan."
+			},
+			{
+				"text": "Mutta me opetamme, että yöt ovat koettelemus. Koettelemuksella on tarkoitus, ja tarkoituksella on joku, joka sen asetti. Kuka? Ja miksi se pahenee? Vastata, ettei meidän kuulu tietää, on vastata toiseen kysymykseen kuin siihen, jonka esitin."
+			},
+			{
+				"text": "En pyydä lähteä muurien ulkopuolelle. Pyydän saada ihmetellä kappelissa ääneen, kynttilät sytytettyinä. Kysyminen ei ole epäilemistä. Lamppu ei pelkää kysymystä. Se on se, minkä avulla näemme sellaisen."
+			},
+			{
+				"text": "Jos Kellonvartija lukee tämän: pyydän, vain yhden hyllyn. Yhden hyllyn vanhoja kirjoja, avoimena, lampun kera. Lakaisen sen itse. En lue ääneen mitään, mitä veljeskunta ei lukisi ääneen. Allekirjoittanut, soittaja, joka yhä soittaa."
+			}
+		]
+	},
+	{
+		"id": "item:book_black",
+		"title": "Cranen kirjeet",
+		"byline": "Arkkimestari Valen Cranen kirjeitä vanhalle ystävälle. Sinetti on rikki. Ystävää ei mainita nimeltä.",
+		"pages": [
+			{
+				"text": "Rakas ystäväni. Kollegiolla menee hyvin. Lamput loistavat, lukukausi on täysi ja nukun omassa sängyssäni. Kirjoitan lähinnä sanoakseni, että kirjoitan. Kysyit kerran, luotanko omiin oppilaisiini. Huomaan, etten halua vastata musteella."
+			},
+			{
+				"text": "Myöhemmin. Poikkeuksellisen loistava oppilas tulee työhuoneeseeni öisin ja kysyy kysymyksiä, joita ensimmäisen vuoden oppilaan ei pitäisi osata esittää. Hän on kohtelias. Olen alkanut lukita kaapin. Kerron itselleni, että syy on kosteus."
+			},
+			{
+				"text": "Olen vaiennut, ja kerron syyn vain kerran ja vain tässä. Mies, joka syyttää parasta oppilastaan asiasta, jota ei voi todistaa, on tehnyt oppilaan työn ensimmäisen puolikkaan tämän puolesta. Mieluummin minua pidetään pelkurina kuin hyödyllisenä."
+			},
+			{
+				"text": "Polta tämä kirje. Et polta. En minäkään. Jos tähdet muuttuvat oudoiksi, tiedät minun olleen oikeassa ja pelkuri yhtä aikaa, ja pyydän sinua olemaan ystävällisempi kuin minä olin. Pidä huoli kelloista. Ne osaavat sen paremmin kuin me."
+			}
+		]
+	},
+	{
+		"id": "item:book_crimson_crest",
+		"title": "Muurit ja luukut",
+		"byline": "Rakentajan opas, kirjoittanut Joss Tarrow, Gullhavenin muurari ja luukkuseppä.",
+		"pages": [
+			{
+				"text": "Hyvä muuri on kahden miehen korkuinen ja yhden miehen paksuinen. Jätä harja karkeaksi, älä koskaan sileäksi. Muuria, jota ei voi tarttua, ei tarvitse vartioida yhtä tiukasti. Sileä on turhamaisille. Karkea on elävien."
+			},
+			{
+				"text": "Luukut. Tammea, salvattu sisältä, kahden sormen levyinen rako, josta lamppu voi näkyä vähän. Ei lasia alakertaan. Lasi näyttää valon ja särkyy. Luukut eivät näytä mitään ja ne voi korjata."
+			},
+			{
+				"text": "Ovi. Upota se kämmenen verran kynnykseen ja ripusta se aukeamaan sisäänpäin. Peikot työntävät. Anna niiden työntää sinne, minne ovi jo haluaa. Pidä rautatanko sen takana ja pienempi sen takana, niitä öitä varten, kun ensimmäinen pettää."
+			},
+			{
+				"text": "Maalaa luukut millä värillä haluat. Kylä, joka maalaa luukkunsa, on kylä, joka odottaa näkevänsä aamun. Olen maalannut sinisiä, punaisia ja yhden hyvin huonon vihreän. Ne kaikki olivat paikallaan aamunkoitteessa."
+			}
+		]
+	},
+	{
+		"id": "item:book_horned",
+		"title": "Yön eläinkirja",
+		"byline": "Maastokäsikirja, kirjoittanut luonnontutkija Ansel Dunmore, siitä mikä saapuu hämärässä ja mikä ei.",
+		"pages": [
+			{
+				"text": "Verson lima. Pieni, vihreä, päästä kasvaa lehti. Puolueeton. Se ei häiritse sinua, jos et häiritse sitä. Jos lyöt sitä, se puree takaisin, ja purema on enemmän hämmästynyt kuin vihainen."
+			},
+			{
+				"text": "Itiöinen ja myconidi. Hattupäisiä, sienten sukulaisia, saapuvat hämärässä Vanhoissa metsissä. Itiöinen on kissan kokoinen ja utelias. Myconidilla on kirves ja mielipiteitä. Kumpikaan ei ole peikko. Kumpikaan ei ole aivan eläin."
+			},
+			{
+				"text": "Hämäräkana. Punasilmäinen, äkäinen lintu, joka saapuu siellä, missä Harso on ohut. Munii punaisia munia. Lähtee aamuun mennessä, ellei sitä suljeta. Suljettu hämäräkana munii vuosia ja nokkii kaikki ne vuodet. Käytä käsineitä."
+			},
+			{
+				"text": "Mitä en voi kertoa, on miksi ne tulevat. Merkitsen vain, ettei mikään näistä ole julma. Ne ovat eksyksissä tai uteliaita tai äreitä, kuten olennot ovat. Peikot ovat eri asia ja eri kirja, enkä minä sitä kirjoita."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered",
+		"title": "Aamun laskeminen",
+		"byline": "Kylänvanhin Hobb Quillanin aamukirjasta, kirjoitettu jokaisen yön jälkeen.",
+		"pages": [
+			{
+				"text": "Kolme kanaa poissa. Yksi porkkanapenkki tallattu. Länsiportti kynsien raapima, ei syvältä. Aita korjattu puoleenpäivään mennessä. Ketään ei menetetty. Kirjoitan sen näin, ensin ja yksinkertaisesti, koska seuraava rivi on aina se, jota pelkään."
+			},
+			{
+				"text": "Aamunkoiton eksyneet. Kaksi löydetty. Toinen myllyn kellarista, toinen heinistä. Molemmat pieniä ja vapisevia. Vartio haki heidät. Annoin ensimmäiselle huovan ennen kuin muistin säännön. Kirjaan sen tähän, ettei kenenkään tarvitse kysyä minulta kahdesti."
+			},
+			{
+				"text": "Menetetty. Wat Hollin, kolmekymmentäyksi vuotta, nähty viimeksi itämuurilla. Ei ruumista, ei verta. Kirjoitan viedyksi, ja kirjoitan hänen nimensä, ja käyn hänen vaimonsa luona ennen kuin kello ehtii. Sekin kuuluu työhön. Taulu on pidempi."
+			},
+			{
+				"text": "Menot. Teetä vartiolle. Leipää eksyneille. Öljyä lampuille. Lankaa verkkoon. Laskin sen yhteen joka aamu, eikä se ole koskaan niin paljon kuin yö. Se, olen päättänyt, on ainoa summa, jota kannattaa pitää."
+			}
+		]
+	},
+	{
+		"id": "item:book_sun",
+		"title": "Pitkän pimeän saarnat",
+		"byline": "Saarnattu talviöinä, veli Anselm Rowe Aamukellon veljeskunnasta.",
+		"pages": [
+			{
+				"text": "Pisimmästä yöstä. Ystävät, pimeä on pitkä, enkä sano sen olevan lyhyt. Talvi on vuodenaika, jolloin muurit koetellaan, ja siksi se on vuodenaika, jolloin opimme, kuka seisoo vieressämme. Katsokaa vasemmalle. Katsokaa oikealle."
+			},
+			{
+				"text": "Suurhohteesta. Kun taivas kimmeltää ja yöt ovat pahimmillaan, jotkut sanovat maailman olevan vihainen. Minä sanon maailman olevan vain äänekäs. Myrskyä ei tarvitse ymmärtää voidakseen sulkea oven sitä vastaan. Sulkekaa ovi ja istukaa lähelle."
+			},
+			{
+				"text": "Viedyistä. En sano heidän olevan kadonneita. En sano heidän olevan löydettyjä. Sanon, että heitä rakastettiin, eikä rakkaus tarvitse vastausta säilyäkseen. Sanokaa heidän nimensä aamukellon aikaan."
+			},
+			{
+				"text": "Aamunkoitteesta. Se tulee aina. Olen seissyt tässä kappelissa kolmekymmentä talvea, eikä aamunkoite ole kertaakaan myöhästynyt. Mitä muuta emme tiedäkään, tämän tiedämme. Menkää kotiin, syökää jotain lämmintä ja nukkukaa. Aamen, ja hyvää huomenta."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_gem",
+		"title": "Velholordien ihmeitä",
+		"byline": "Kansantajuinen ihmeiden kirja, kirjoittanut kronikoitsija Odo Brandish velhouden huippuaikana.",
+		"pages": [
+			{
+				"text": "Olen nähnyt sillan nousevan Harmaahampaan rotkon yli yhden iltapäivän aikana. Velholordi seisoi lähellä rantaa, hyräili, ja kivet kiipesivät paikoilleen kuin kissat aidalle. Sitten hän kysyi, mitä oli päivälliseksi."
+			},
+			{
+				"text": "Kollegion kukoistuksen aikana lamput paloivat ilman öljyä, kaivot pidettiin makeina yhdellä sanalla, ja nuhainen oppilas parani lounaaseen mennessä. Lapsia syntyi lahjan kanssa yhtä usein kuin pisamien kanssa."
+			},
+			{
+				"text": "Sanon yhden asian oman kirjani vastaisesti. Ihmeet käyvät tylsiksi. Kolmantena kesänä vieraat eivät enää katsoneet ylös leijuviin lyhtyihin. Kirjoitin sen muistiin luullen sitä vitsiksi. Se on tämän kirjan surullisin rivi."
+			},
+			{
+				"text": "Mutta silti. Velholordi nosti nukkuvan lapsen palavasta talosta tuulenhengen varassa, laski hänet ruohikolle ja palasi hakemaan koiraa. Otan ihmeeni sieltä, mistä ne löydän, ja nämä löysin."
+			}
+		]
+	},
+	{
+		"id": "item:book_blue_gem",
+		"title": "Sallow-rannikko",
+		"byline": "Kirjannut kapteeni Ferrin Salt, Gullhavenin satamamestari.",
+		"pages": [
+			{
+				"text": "Gullhaven seisoo paalujen päällä, koska vuorovesi on parempi naapuri kuin peikko. Hämärässä tikkaat vedetään ylös ja laudat sisään, ja koko kaupunki muuttuu saareksi. Vanhat sanovat, etteivät peikot kahlaa polvea syvemmälle."
+			},
+			{
+				"text": "Kalastamme päivällä ja paikkaamme verkkoja yöllä sisällä lampun valossa. Silakkaa keväällä, ankeriasta syksyllä. Pohjoisen vuorovesiluolat ovat rapuja täynnä ja onnea vailla. Jälkeen jääneet peikot piileskelevät siellä, kun aamunkoite yllättää heidät."
+			},
+			{
+				"text": "Satamamestarin työ on lista. Lamput sytytetty jokaiseen mastoon hämärässä. Tikkaat ylhäällä. Veneet kiinnitetty paaluihin eikä rantaan. Meri on vienyt meistä vähemmän kuin yöt, ja silti kutsumme sitä rehellisemmäksi naapuriksi."
+			},
+			{
+				"text": "Ostmarkista saapuu laivoja outoine lasteineen: laatikoita, joilla on lasikasvot, kaappeja, jotka hurisevat. Ostamme ne kohteliaisuudesta ja panemme ullakolle. Kukaan ei ole saanut yhtään toimimaan, eikä kauppiaita näytä haittaavan."
+			}
+		]
+	},
+	{
+		"id": "item:book_flame",
+		"title": "Palon vuosi",
+		"byline": "Kertonut Tam Orrel, jäljentäjä, joka oli kaksikymmentävuotias, kun se tapahtui.",
+		"pages": [
+			{
+				"text": "Jäljensin kirjanpitokirjaa, kun huuto saapui kadullemme. Saarnaajat olivat kaksi vuotta sanoneet, että velhot toivat peikot. Sinä yönä ihmiset lakkasivat kuuntelemasta ketään muuta ja marssivat soihtujen kanssa Tähdenlennonkalliolle."
+			},
+			{
+				"text": "Menin heidän mukanaan. Kerron sen, koska häpeän. Luulin, että vain huutaisimme porttien edessä. Mestarien kirjasto ei pala kuin lato. Se palaa hitaasti, tuntikausia, ja siitä lähtee ääni, jota en kuvaile."
+			},
+			{
+				"text": "Jotkut mestarit juoksivat. Jotkut seisoivat pihalla eivätkä juosseet. Harmaaseen kaapuun pukeutunut nainen kantoi sylillisen kirjoja kärryille ja kaadettiin siitä. Minä en liikkunut. En ole antanut itselleni anteeksi sitä, etten liikkunut."
+			},
+			{
+				"text": "Aamunkoitteessa kävelin kotiin tuhkan läpi. Hämärässä peikot tulivat, kuten aina. Olimme polttaneet ainoat ihmiset, jotka olisivat voineet tietää, miksi. Olen sen jälkeen jäljentänyt monta kirjaa. En jäljennä sivuakaan ajattelematta sitä pihaa."
+			}
+		]
+	},
+	{
+		"id": "item:book_gilded_red",
+		"title": "Vuosien laskenta",
+		"byline": "Kruunulle kirjannut Aldous Penn, Highcrownin päiväysten vartija.",
+		"pages": [
+			{
+				"text": "Vuosi 0: Ensimmäinen yö, jota oppineet kutsuvat Repeämäksi, vaikka kukaan ei osaa sanoa, mikä repesi. Siitä lasketaan vuotemme. Vuosi 1: peikot palaavat, ja muurit ja kellot alkavat."
+			},
+			{
+				"text": "Vuosi 3: kollegio paloi. Vuosi 10 tai sen tienoilla: harmaa kivi löytyi Grimdelvestä. Vuosi 40 tai sen tienoilla: Yövartion peruskirja, ja Yövartijat perustettiin. Missä muistiinpanot ovat ristiriidassa, kerron molemmat ja sanon sen."
+			},
+			{
+				"text": "Vuosi 60: viimeisen kollegiossa koulutetun oppineen kerrotaan kuolleen. Vuosi 100: pensasnoidat, jotka osaavat vain sytyttää kynttilän, ovat kaikki, mitä lahjasta on jäljellä. Vuosi 150: Lyhtyyötä vietetään joka kylässä."
+			},
+			{
+				"text": "Vuosi 200: Highcrownin oppineet alkavat ääneen miettiä, alkoivatko yöt vanhoista velhoista. Kellonvartija pyysi heitä miettimään hiljaa. Vuosi 251: yöt pahenevat. Tämä kirja päättyy tähän, vaikka tarina ei."
+			}
+		]
+	},
+	{
+		"id": "item:book_star",
+		"title": "Hiukkaset aloittelijoille",
+		"byline": "Aapinen Tähtikollegion ensimmäisen vuoden oppilaille, kirjoittanut mestari Ilbert Quane.",
+		"pages": [
+			{
+				"text": "Oppitunti yksi. Hiukkanen on maailman oman voiman pienin osa, liian pieni nähtäväksi päivällä. Yöllä, missä ilma on puhdasta, voit nähdä muutaman kimmeltävän. Katso äläkä kurota. Hiukkanen, jota tavoitellaan, ei tule."
+			},
+			{
+				"text": "Oppitunti kaksi. Hiukkaset kokoontuvat sinne, missä on hiljaisuutta: kiviin, vanhoihin puihin, pystykivien kehään. Lahjakas lapsi tuntee ne lämpönä. Lahjaton lapsi tuntee kylmän. Kumpikaan ei ole parempi. Molemmat ovat opettajia."
+			},
+			{
+				"text": "Oppitunti kolme. Hiukkaset hengittävät maailman mukana sisään ja ulos, hellästi kuin nukkuja. Ensimmäisen vuoden oppilas, joka unohtaa tämän, kohtelee niitä tyhjennettävänä kaivona. Muista nukkuja. Nukkujaa ei ravistella hereille ja pyydetä palvelusta."
+			},
+			{
+				"text": "Oppitunti neljä, lukukauden viimeinen. Miksi opimme tämän? Jotta olisit ystävällinen asialle, jota et voi nähdä. Pyydä mestarilta teetä. Kirjoita nimesi liuskatauluusi. Loppukurssi alkaa, kun olet oppinut odottamaan."
+			}
+		]
+	},
+	{
+		"id": "item:book_locked",
+		"title": "Sinetöity hylly",
+		"byline": "Luettelo, laatinut Hobb Lantry, Aamukellon arkiston nuorempi kirjuri.",
+		"pages": [
+			{
+				"text": "Arkiston sinetöity hylly sellaisena kuin se tänä vuonna on. Merkinnät ovat numeroina, eivät nimikkeinä, Kellonvartijan määräyksestä. Missä nimike olisi, olen kirjoittanut selän leveyden, jotta tunnen kirjan jälleen."
+			},
+			{
+				"text": "Nro 1: kollegion mestarien luettelo, reunoilta palanut. Nro 2: kirjeitä, sidottu harmaalla nauhalla, kaksikymmentäyksi kappaletta. Nro 3: kolme nidettä yhdellä kädellä, Harsosta. Kaikki lukeminen on Kellonvartijan luvalla."
+			},
+			{
+				"text": "Nro 4: nimetön kirja, joka on talvella lämmin kosketella. Nro 5: piirroksia, taitettu pieneksi, paljon käsitelty. Nro 6: lukittu kotelo, avain kadonnut. Nro 7: ei mitään. Paikka on tyhjä. Viime vuonna se ei ollut tyhjä."
+			},
+			{
+				"text": "Kirjurin ei pidä arvailla, enkä arvaile. Merkitsen vain, että hyllyn pöly on häiriintynyt sellaisen käden muotoon, joka ei ole minun. Kerroin Kellonvartijalle. Kellonvartija kiitti, ja hylly lukittiin."
+			}
+		]
+	},
+	{
+		"id": "item:book_skull",
+		"title": "Kaivajan viimeiset sivut",
+		"byline": "Löydetty sellaisen kaivajan vierestä, joka ei noussut takaisin. Muste on levinnyt kahdesta kohdasta, jotka eivät ole sadetta.",
+		"pages": [
+			{
+				"text": "Kolmas kerros. Hyvä suoni, kuparia ja vähän tinaa. Katto laulaa täällä, kun tuuli kääntyy. Luulen, että jossain on ilmakanava. Merkitsin kolme halkeamaa enkä neljättä. Se on virhe. Kirjoita se muistiin."
+			},
+			{
+				"text": "Myöhemmin. Katto romahti takanani. Lamppu on hyvä. Ilma on hyvä. Vettä päiväksi. Kuulen muiden kaivavan, luulen, vaikka se voi olla oma kaikuni. Huutaminen on hukkaa. Säästän hengitykseni kivelle ja käteni köydelle."
+			},
+			{
+				"text": "Lamppu himmenee. Olen puhunut pimeälle. Se on ystävällisempi kuin odotin. Jos luet tämän, olet myös kaivaja, joten kuuntele: merkitse jokainen halkeama. Mene kahdestaan. Kerro jollekulle päivä, jona palaat. Nämä eivät ole sääntöjä. Ne ovat ihmisiä."
+			}
+		]
+	},
+	{
+		"id": "item:book_chained",
+		"title": "Harson tuolla puolen",
+		"byline": "Epävarman tekijän tutkielma, löydetty kollegiosta hyllyyn kahlittuna. Joka sen kahlitsi, pelkäsi kirjaa tai kirjan puolesta.",
+		"pages": [
+			{
+				"text": "I. Oletetaan, että Harso on muuri. Esitän, että se on iho ja että sen alla on jotakin lämmintä ja ei-pahaa, joka ei tiedä koskettavansa meitä. Tämä on tutkielman toiveikkain lause."
+			},
+			{
+				"text": "II. Yöt eivät ole hyökkäys. Hämärä, niin sanottu, on se, mitä lämpimät asiat tekevät kylmän käden kosketuksesta. Me olemme se kylmä käsi. Olen kirjoittanut tämän lauseen yksitoista kertaa enkä pidä yhdestäkään versiosta."
+			},
+			{
+				"text": "III. En ole kirjannut mitään menetelmää. Sellaista ei ole, ja ne, jotka väittävät omistavansa sellaisen, myyvät sitä. Harsoa kosketetaan vain jättämällä se rauhaan. Sulje tämä kirja. Mene ja ruoki jotakin. Siinä on koko taito."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_wing",
+		"title": "Ensimmäiset soittajat",
+		"byline": "Lyhyitä elämäkertoja ensimmäisistä kellonsoittajista, sisar Odile Marrow Aamukellon veljeskunnasta.",
+		"pages": [
+			{
+				"text": "Vanha Ysolt soitti Ohdakepurossa ensimmäisen iltakellon ensimmäisenä talvena. Hänellä ei ollut kelloa, joten hän löi auranterää lusikalla. Kaikki kuulivat. Kaikki tulivat sisään. Hän sanoi jälkeenpäin, ettei se ollut pyhää. Se oli kovaäänistä."
+			},
+			{
+				"text": "Veli Tolliver soitti Grimdelvessä neljäkymmentä vuotta ja kuuroutui viimeisinä kymmenenä. Hän soitti edelleen laskemalla, pulssinsa mukaan. Kaivajat sanovat, ettei kello ollut kertaakaan myöhässä. He sanovat, ettei hän koskaan kuullut sitä, ja siksi."
+			},
+			{
+				"text": "Sisar Perpetua soitti Aamukelloa Gullhavenissa suuren myrskyn läpi. Torni heilui ja köysi poltti hänen käsiään. Hän soitti, kunnes aurinko nousi. Pimeässä eksynyt kalastajalaivasto tuli kotiin äänen ohjaamana."
+			},
+			{
+				"text": "Kello on vain pata, jolla on kieli. Mutta olen tuntenut ihmisiä, jotka eivät voineet nukkua ennen kuin kuulivat sellaisen. Sen soittajat meille antoivat: äänen, johon voi luottaa. Muistettakoon heitä, ja saakoot he ruokaa."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_letter",
+		"title": "Highcrown jalkaisin",
+		"byline": "Kävelijän opas, kirjoittanut Ilsa Brandt, joka on kulkenut jokaisen kadun kahdesti.",
+		"pages": [
+			{
+				"text": "Tule eteläportista keskipäivällä, kun vartijoita ei huvita. Edessä kohoaa Suuri kellotorni, jonka kello kuuluu joka kaupunginosassa. Seiso sen alla kerran hämärässä, jos korvasi kestävät. Sitten älä enää koskaan."
+			},
+			{
+				"text": "Linna seisoo kukkulalla, jossa kuningatar Isolde asuu ja jota harvoin nähdään. Hänen Yövartijansa nähdään kaikkialla harmaissa viitoissaan, ja he ovat kohteliaita, jos sinäkin olet. Älä kysy heiltä tietä linnaan. He olettavat pahinta."
+			},
+			{
+				"text": "Kellotornin takana on Aamukellon arkisto. Vierailija saa nähdä eteisen ja kirjurien teehuoneen. Hyllyt sen takana vaativat Kellonvartijan luvan, ja lupa annetaan harvoin. Olen kysynyt."
+			},
+			{
+				"text": "Syö tori aukiolla, missä piiraat ovat hyviä. Nuku muurien sisällä, ikkunaluukun takana, ennen hämärää. Ja varo vanhankaupungin kattoja: lampunhoitajilla on pitkät sauvat ja lyhyt pinna."
+			}
+		]
+	},
+	{
+		"id": "item:book_first_volume",
+		"title": "Kelloaapinen",
+		"byline": "Kellokoulujen pienimmille lapsille: laskemista, ensimmäisiä kirjaimia ja koulun sääntöjä.",
+		"pages": [
+			{
+				"text": "Yksi kello herättää aamun. Kaksi kanaa rapsuttaa pihaa. Kolme lamppua valaisee ikkunan. Neljä kättä pitää kärryä. Viisi leipää jäähtyy hyllyllä. Kuusi lammasta tulee alas kukkulalta."
+			},
+			{
+				"text": "Seitsemän luukkua sulkeutuu. Kahdeksan tähteä muurin yllä. Yhdeksän kynttilää takalle. Kymmenen vartiolle, seisomaan suorana. Laske ne kahdesti ja laske hitaasti, äläkä koskaan laske pimeää."
+			},
+			{
+				"text": "Ensimmäiset kirjaimet. Piirrä viiva muurille, kyhmy kukkulalle, silmukka kellolle ja piste lampulle. Näin lapsi oppii kirjoittamaan: asioista, jotka hän näkee ikkunasta."
+			},
+			{
+				"text": "Koulun säännöt. Pese kätesi. Ripusta takkisi. Älä juokse pihalla iltakellon jälkeen. Kysy opettajalta mitä, miten ja milloin. Miksi on myöhempää varten, kun olet vanha, ja silloin opettaja kertoo sen."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_eye",
+		"title": "Neljäkymmentä peikonsanaa",
+		"byline": "Koonnut kahdentoista kauppavuoden aikana Josep Ketch, joka myöntää ymmärtävänsä noin puolet.",
+		"pages": [
+			{
+				"text": "Ensin sana, jota he käyttävät itsestään: ruun. Minulle kerrotaan, että se tarkoittaa ihmisiä tai meitä tai ehkä niitä, jotka laulavat. Peikko, joka sanoo ruun osoittaen rintaansa, ei uhkaa sinua. Hän esittäytyy."
+			},
+			{
+				"text": "Ruunhal. Paikka. Heidän kotinsa, vaikka sanaa käytetään myös, kun he osoittavat taivasta, takkaa ja kerran erittäin hyvää keittoa. En ole selvittänyt, mikä näillä kolmella on yhteistä. Minulla on teoria keitosta."
+			},
+			{
+				"text": "Sa tarkoittaa kyllä, thu ei, ja peikko, joka sanoo molemmat yhtä aikaa, on kohtelias jostakin asiasta. Lai on valo tai lamppu tai toivo sen mukaan, miten se hyräillään. He hyräilevät enemmän kuin puhuvat. Minulla on vain puhe."
+			},
+			{
+				"text": "Muita neljääkymmentäni en kirjaa tähän, koska puolet joutuisin arvaamaan, ja väärä sana väärälle henkilölle hämärässä on pahempi kuin hiljaisuus. Opettele ruun ja sa ja lai. Sano ne ystävällisesti."
+			}
+		]
+	},
+	{
+		"id": "item:book_ember_script",
+		"title": "Kynttilä ilman piitä",
+		"byline": "Lehtinen uteliaille, kirjoittanut Bryony Tull, Ylänummien pensasnoita, joka sanoo sen koskevan lähinnä kärsivällisyyttä.",
+		"pages": [
+			{
+				"text": "Ihmiset pyytävät minua opettamaan. Sanon: voin opettaa sinut istumaan. Sen jälkeen olette sinä ja kynttilä. En ole koskaan sytyttänyt yhtäkään kahdesti samalla tavalla, ja olen sytyttänyt aika monta."
+			},
+			{
+				"text": "Mitä voin sanoa: ole lämmin. Ole ravittu. Älä yritä. Mitä kovemmin ihminen kurottaa, sitä vähemmän tulee. Pelokkaan noidan sytyttämä kynttilä on tulitikulla sytytetty kynttilä. Pidän tulitikkuja pelokkaita päiviä varten. Siinä ei ole häpeää."
+			},
+			{
+				"text": "Joinakin öinä nummen kivien lähellä kynttilä syttyy ennen kuin olen ehtinyt istua loppuun. En ota kunniaa. Ilma oli sinä yönä ystävällinen. Sellaisina öinä sanon kiitos ääneen, ei kenellekään, ja keitän teetä."
+			},
+			{
+				"text": "Siinä kaikki, mitä tiedän, enkä teeskentele muuta paksumman kirjan vuoksi. Jos sytytät kynttilän, kerro minulle. Jos sytytät kaksi, kerro miten, ja sitten kerron, etten minäkään tiedä. Tule teelle. Tuo leipää."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_ring",
+		"title": "Serkun kirjeitä",
+		"byline": "Kirjeitä serkulta suvun toiselta puolelta sille, joka nyt pitää maatilaa.",
+		"pages": [
+			{
+				"text": "Meni naimisiin suvun ulkopuolelle kolme sukupolvea sitten, joten olen Ashgrove vain leuastani. Isoäitini sanoi, että suvulla on aina ollut taito kasvien kanssa. Sanoin, että hän tarkoittaa kaalia. Hän sanoi, ettei."
+			},
+			{
+				"text": "Oma puutarhamme menestyy oudosti. Pavut kiipeävät ennen kuin ehdin pystyttää seipäät. Luulin sitä mullaksi. Mieheni sanoo sitä mielistelyksi. Olen kiittänyt papuja hiljaa, varmuuden vuoksi."
+			},
+			{
+				"text": "Älä luule, että haluan maatilan. Haluan sunnuntaikäynnin, tuolin keittiöön ja yhden Elsbethin piirakoista, jos resepti on vielä suvussa. Sanotaan, että talo oli vanhaan hieno. Sanotaan paljon."
+			},
+			{
+				"text": "Meillä kerrotaan, että joku suvusta teki kerran jotain kauheaa ja siksi hajaannuimme. En usko sitä. Suvut hajaantuvat, koska sängyt ovat pieniä ja tiet pitkiä. Kirjoita takaisin. Säilytän kirjeeni."
+			}
+		]
+	},
+	{
+		"id": "item:book_rune",
+		"title": "Tähdenlennon sirpaleita",
+		"byline": "Pyhäinjäänteiden metsästäjän Sable Wynnin kenttämuistikirja. Sivut tahriintuneet teestä ja jostakin vihreämmästä.",
+		"pages": [
+			{
+				"text": "Kolmas päivä kalliolla. Maa on lasimaista kehänä, neljäkymmentä askelta leveänä. Mikä tähän putosi, putosi hitaasti, tai maa olisi kraateri. Löytö: sirpale, leivän lämpöinen. Taskuun. Älä kerro kenellekään."
+			},
+			{
+				"text": "Viides päivä. Vanhaan karttaan merkitty edellisen metsästäjän toimesta: yksitoista putoamista ennen Repeämää. Lasken kolme käden ulottuvilla. Muut ovat suota tai järveä tai jonkun omaisuutta. Sirpaleet humisevat kuun noustessa."
+			},
+			{
+				"text": "Kuudes päivä. Ajatus, josta en pidä. Yksitoista putoamista, ja sitten taivas repesi. Minulle on sanottu, etteivät nämä liity toisiinsa. Minulle on sanottu paljon muutakin ihmisten toimesta, jotka myivät minulle karttoja. Pöydälläni on sirpaleita. En nuku hyvin."
+			}
+		]
+	},
+	{
+		"id": "item:book_crystal",
+		"title": "Pystykivet",
+		"byline": "Ardenmeren kivikehien luettelo, kirjoittanut antikvaari, joka luottaa mittanauhaan.",
+		"pages": [
+			{
+				"text": "Ardenmeressa on vähintään neljäkymmentä kehää. Ne ovat vanhempia kuin peruskirja, vanhempia kuin veljeskunta ja uskoakseni vanhempia kuin rakentajat, keitä he sitten olivatkaan. Kiviä ei ole muokattu. Ne on valittu. Käsi tuntee eron."
+			},
+			{
+				"text": "Instrumenttini eivät sano mitään. Käteni kivellä hämärässä sanoo lämpöä. Kollegio opetti, että kehät kokoavat hiukkasia. Eivät he väärässä ole, mutta mielestäni he kuvaavat vain kulhon muotoa eivätkä keittoa."
+			},
+			{
+				"text": "Ylängön suurimmalla kehällä sisällä oleva ruoho on eri vihreää. Mikään lammas ei laidunna sitä. Mitään ei ole aidattu. Lampaat vain kieltäytyvät. Pidän tätä parhaana tuntemanani perusteluna sille, että paikka jätetään rauhaan."
+			},
+			{
+				"text": "Päätän yksinkertaiseen ohjeeseen. Kierrä kehä kerran myötäpäivään käsi jokaisella kivellä. Älä sano mitään. Älä ota mitään. Tiedät ennen kuin lopetat, olenko tervetullut. Minä olin, enimmäkseen. Kerran en ollut, ja menin kotiin."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_sigil",
+		"title": "Kollegion luettelo",
+		"byline": "Tähtikollegion mestarien luettelo, Nimien Vartijan ylläpitämä.",
+		"pages": [
+			{
+				"text": "Ensimmäinen aste, virkaiän mukaan: Ilbert Quane, Alkujen mestari. Orsolya Marle, Kaivojen mestari. Lucan Thorne, Epäilyn mestari. Jokainen äänestyksellä hyväksytty, jokainen kolme vuotta opetettu, jokainen merkitty tähän Vartijan omalla kädellä."
+			},
+			{
+				"text": "Toinen aste: Wilmot Greve, Lamppujen mestari. Dorothea Pask, Sään mestari. Bertrand Sill, Kivien mestari. Arkkimestari Valen Crane, joka istuu asteiden yläpuolella ja allekirjoittaa kaikkien puolesta, hänen kätensä vakaa ja tasainen."
+			},
+			{
+				"text": "Kolmas aste. Kolmannen asteen viimeinen merkintä on nimi, joka on yliviivattu niin lujaa, että kynä on repinyt sivun. Sen alla Vartijan siistillä käsialalla: Ei lausuttava tässä talossa. Syytä ei ole kirjattu."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered_skull",
+		"title": "Eksyneiden metsästäjän muistiinpanot",
+		"byline": "Garrick Vossin yksityinen muistikirja; hän metsästi aamunkoiton eksyneitä kukkulakylän kylänvanhimmalle.",
+		"pages": [
+			{
+				"text": "Ensimmäinen kausi. Neljä saatu kiviolta, kaksi navetasta. Kaikki pieniä, kaikki heikkoja päivällä. Palkka on kolme kruunua päältä. Kylänvanhin sanoo sen olevan kunniallista työtä ja uskon häntä. Nukun hyvin. Merkitsen sen vain myöhempää varten."
+			},
+			{
+				"text": "Kolmas kausi. Yksi heistä lauloi. Ei huuto. Sävel, matala, samat neljä nuottia. Se lauloi, kun sidoin sen kädet. Ajattelin: heillä ei ole sanoja, joten he laulavat. Sitten ajattelin: outo ajatus."
+			},
+			{
+				"text": "Viides kausi. Kellari vanhan kahlaamon vieressä. Pieni, ehkä lapsi, tassu sidottuna kohdasta, johon se oli viiltänyt itsensä lasiin. Joku oli sitonut sen. Ei kukaan meistä. Panin köyden pois. Sanoin kylänvanhimmalle, että kellari oli tyhjä."
+			},
+			{
+				"text": "Seitsemäs kausi. Olen lopettanut. Pidän nyt vuohia. Kylänvanhin löysi toisen miehen, halvemman, joka nukkuu hyvin. Kuulen yhä joinakin iltoina ne neljä nuottia kukkulalta. En tiedä, mitä ne tarkoittavat. Tiedän, etteivät ne ole minua varten."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_star",
+		"title": "Miksi lahja hiipuu",
+		"byline": "Luento, jonka piti professori Lucan Thorne Highcrownin akatemiasta, oppilaiden muistiinpanemana.",
+		"pages": [
+			{
+				"text": "Teorioita on kolme. Ensinnäkin lahja on siemen, ja siemenet heikkenevät, kun niitä istutetaan vuosisatoja samalle pellolle. Veri väsyy. Toiseksi se on velka, joka on peritty. Kolmas on minun, ja se on tylsä."
+			},
+			{
+				"text": "Minun on tämä. Lahja on kynttilä ja yöt ovat tuuli. Kynttilä tyynessä huoneessa palaa ikäkauden. Kynttilä vedossa lepattaa, ja sen lapset lepattavat, ja niin edelleen, kunnes huone on pimeä. En voi näyttää teille vetoa."
+			},
+			{
+				"text": "Oppilas kysyy: jos yöt ovat tuuli, kuka avasi ikkunan? Sanon: se on kysymys, jonka veljeskunta pyysi minua lopettamaan. Lopetan sen luentosalissa. En väitä lopettavani ihmettelyä sängyssä."
+			},
+			{
+				"text": "Onko lahja poissa? Ei. Ylänummien Hesta sytyttää kynttilän ajatuksella, ja olen nähnyt sen. Yksi sydän, kuivassa huoneessa, tyynenä päivänä. Se ei ole ihme. Se on pieni, rohkea tosiasia. Kirjoittakaa se muistiin."
+			}
+		]
+	},
+	{
+		"id": "item:book_green",
+		"title": "Ardenmeren eläimistö",
+		"byline": "Luonnontutkijan maasto-opas, kirjoitettu päivänvalossa, aukkoineen siellä, missä kirjoittaja piiloutui puun taakse.",
+		"pages": [
+			{
+				"text": "Kettu on viisas ja pitää etäisyyttä. Hirvi syksyllä ei ole kumpaakaan. Jänikset nyrkkeilevät keväällä. Siilit hyräilevät lehdissä. Kuningaskalastaja on ainoa olento, jonka olen nähnyt häpeävän sitä, että sen on saatu kiinni kauniina."
+			},
+			{
+				"text": "Sammakot laulavat lammilla lämpiminä iltoina niin kovaa, että unohtuu, kuinka pieni sammakko on. Koit tulevat lamppujen luo. Kiiltomadot tulevat kesällä ja ovat ainoa valo, jonka olen ollut kiitollinen löytäessäni pensasaidasta."
+			},
+			{
+				"text": "Joitakin olentoja en ole ottanut mukaan. Ne, jotka liikkuvat hämärän tuolla puolen, eivät kuulu päivänvalossa kirjoitettuun maasto-oppaaseen. Luonnontutkijan tulee tuntea sivunsa reuna. Olen nähnyt reunan. Pysyn tällä puolella."
+			},
+			{
+				"text": "Viimeinen huomautus menetelmästä. Tuntaaksesi eläimen istu hiljaa tunti ja sitten toinen. Suurin osa Ardenmeren nähtävästä tulee toisena tuntina, kun olet lakannut sitä toivomasta."
+			}
+		]
+	},
+	{
+		"id": "item:book_night_eye",
+		"title": "Kellarilaulu",
+		"byline": "Kirjannut Maribel Corrow, Hob ja Takka -majatalon emäntä, ensimmäisen hallan yönä.",
+		"pages": [
+			{
+				"text": "Kuulin sen ensin kellarin oven läpi kellon jälkeen, kun talo oli suljettu. Ei raapimista. Ei murinaa. Hyminää, ohutta ja tasaista, kuin kattila, joka miettii kiehumista. Istuin portaille hiilihanko kädessä."
+			},
+			{
+				"text": "Se jatkui keskiyöhön. Sävel, jolla oli loppu, ja sitten se alkoi alusta. En ollut koskaan kuullut mitään niin kärsivällistä. Kun lopulta avasin oven, kellari oli tyhjä, paitsi kananmuna, jota käsi oli lämmittänyt."
+			},
+			{
+				"text": "En kertonut kenellekään, en edes vartiolle. Seuraavana yönä jätin kellarin oven salpaamatta ja kulhollisen puuroa kolmannelle askelmalle. Aamulla kulho oli tyhjä, pesty ja asetettu siististi askelman viereen."
+			},
+			{
+				"text": "En tiedä, mikä lauloi kellarissani. Tiedän, että kuka tahansa se olikin, sanoi kiitos, ainoalla tavalla, jolla tiskirätti ei voisi. Jos kellari hyrisee tänä talvena uudelleen, jätän oven auki. En kerro kapteenille. Kerron sinulle."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_script",
+		"title": "Valcrestin matkaaja",
+		"byline": "Vuorten takaa tulleen matkaajan muistiinpanoja, joka tuli katsomaan kuuluisia öitä ja jäi keiton vuoksi.",
+		"pages": [
+			{
+				"text": "Valcrestissa meillä on samat yöt, mutta kestämme ne hienostuneemmin. Ardenmere kestää ne lyhdyllä ja pataruoalla ja täydellisellä draaman puutteella, mikä hämmästyttää minua. He pelkäävät pimeää ja panevat vedenkeittimen tulelle. Me pelkäämme sitä ja kirjoitamme runoja."
+			},
+			{
+				"text": "Heidän tapansa ovat hupaisia. He puhuvat omenapuilleen. He toivottavat kanoille hyvää yötä. He kohtelevat känkkäistä pientä miestä lyhtyineen kuin valtionministeriä. Tein muistiinpanoja. Käytän niitä muistelmissani, nimet muutettuina."
+			},
+			{
+				"text": "Tunnustan erehtyneeni yhdessä asiassa. Kolmantena yönäni hyökkäys ulottui majataloon. Emäntä painoi lusikan käteeni ja sanoi: Pitäkää ovea. Pidin. En ole koskaan ollut niin peloissani enkä niin hyödyllinen. Älkää kertoko Valcrestille."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_flower",
+		"title": "Pensasaidan yrttikirja",
+		"byline": "Aldith Fenn, joka on erehtynyt sienistä kahdesti ja viisastunut siitä.",
+		"pages": [
+			{
+				"text": "Siankärsämö tyrehdyttää verenvuodon. Piharatamo lievittää pistoa. Rohtorikko yhdistää rikkoutuneen, mutta hitaasti, eikä vielä likaisen haavan lähellä. Nokkonen on keittoa, lankaa ja vahvistetta, ja ainoa kasvi, joka vaatii kunnioitusta."
+			},
+			{
+				"text": "Opettele myrkyt ensin. Sormustinkukka näyttää ystävältä ja käyttäytyy kuin varas. Katkero näyttää porkkanan serkulta. Jos et ole varma, et tiedä. Jos et tiedä, et syö. Pensasaita on antelias mutta ei anteeksiantava."
+			},
+			{
+				"text": "Kerää aamulla, kasteen jälkeen ja ennen helteitä. Ota kolmannes, jätä kaksi. Kiitä kasvia, ääneen, jos haluat, hiljaa, jos on pakko. Se ei ole taikauskoa. Näin varmistat, että pensasaita on olemassa ensi vuonnakin."
+			},
+			{
+				"text": "Viimeiseksi pieni asia. Kun ihminen on sairas, yrtti on kolmannes parannuksesta. Vedenkeitin, huopa ja joku vieressä istumassa ovat kaksi muuta kolmannesta. En ole koskaan löytänyt pensasaitaa, jossa ne kasvavat."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_tree",
+		"title": "Vanhoissa metsissä kävellen",
+		"byline": "Vaeltajan muistiinpanoja, huono suuntavaisto ja hyvä hiljaisuuden taju.",
+		"pages": [
+			{
+				"text": "Vanhat metsät ovat vanhoja niin kuin isoäiti on. Ne eivät ole pelottavia. Ne ovat vain varmoja. Tammet seisovat pitkän käsivarren päässä toisistaan, ja niiden välissä valo laskeutuu vihreänä ja hitaana. Kävele hellästi. Olet vieras."
+			},
+			{
+				"text": "Löysin polun, jota ei ollut missään kartassa, ja seurasin sitä aukiolle, jossa sienirengas kasvoi litteän kiven ympärillä. En astunut sisään. Minut oli kasvatettu hyvin. Istuin ulkopuolelle ja söin leipäni, ja kivi vaikutti tyytyväiseltä."
+			},
+			{
+				"text": "Metsät eivät ole turvallisia hämärän jälkeen. En sano tätä pelotellakseni. Sanon sen, koska puilla on omat tuntinsa ja niiden alla kulkevilla olennoilla toiset. Ole metsän reunalla ennen kuin valo muuttuu keltaiseksi."
+			},
+			{
+				"text": "Paluumatkalla kettu käveli muutaman askeleen edelläni ja vilkaisi olkansa yli silloin tällöin, ikään kuin tarkistaakseen, että tulin. Se saattoi minut portille. En ole koskaan ollut niin kohteliaasti saatettu. Jätin omenan pylvääseen."
+			}
+		]
+	},
+	{
+		"id": "item:book_staring",
+		"title": "Muistiinpanoja Nälästä",
+		"byline": "Potilasmuistiinpanoja, tohtori Imre Halloran, Highcrownin sairastuvan lääkäri.",
+		"pages": [
+			{
+				"text": "Tapaus yksi. Peikko tuotiin aamunkoitteessa, käsivarsi murtuneena. Päivällä rauhallinen ja vapiseva. Hämärässä villi. Se repi siteen ja puri hoitajaa. Keskiyöllä se ei ollut enää potilas lainkaan. Huomautan: muutos tuli pimeän mukana, ei kivun."
+			},
+			{
+				"text": "Tapaus neljä. Sama, mutta sitä pidettiin sinä yönä vanhassa kivikellarissa kappelin alla. Se pysyi rauhallisena. Se nukkui. Olen kysynyt muurareilta, mitä kiveä kellari on. He eivät tiedä. Se on kylmää ja märkää käteen."
+			},
+			{
+				"text": "Tapaus yhdeksän. Vietiin Suurhohteen yönä nummen pystykivien luo, missä ilma kimalteli. Potilas, raivostunut, rauhoittui kivien keskellä ja itki. Kirjaan itkun ilman teoriaa."
+			},
+			{
+				"text": "Nimitän tilaa Näläksi, kun parempaa ei ole. Se ei ole pahuutta. Jos sanoa täytyy, mitä se muistuttaa, sanoisin miestä, joka on ollut pitkään ilman leipää. En ole näyttänyt tätä kenellekään, ja veljeskunta kutsuisi sitä tunteilluksi."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_blade",
+		"title": "Yövartijan kirjeet",
+		"byline": "Kirjeitä kotiin, Pell Aldwin, vastavannoutunut Yövartija, äidilleen Ohdakepuroon.",
+		"pages": [
+			{
+				"text": "Rakas äiti, he antoivat minulle harmaan viitan ja keihään ja sanoivat, ettei saa olla rohkea. Luulin kuulleeni väärin. He sanoivat, että rohkeana mies päätyy tauluun. Minun on määrä olla varovainen ja tylsä ja kotona aamunkoittoon mennessä."
+			},
+			{
+				"text": "Kersantti sanoo: ole tylsä. Tylsä yö on hyvä yö. Olen ollut hyvin tylsä kuukauden ja kersantti sanoo, että edistyn kauniisti. Opettelen myös keittämään teetä kahdelletoista yhdessä padassa."
+			},
+			{
+				"text": "Kuun viidentenä yönä oli hyökkäys. Pidimme pintamme. En juossut karkuun. Pelkäsin koko ajan, eikä kukaan sanonut siitä sanaakaan, minkä ymmärsin olevan ystävällisyyttä. Jälkeenpäin käteni tärisivät teen yllä."
+			},
+			{
+				"text": "Lähetä sukkia. Sano isälle, että kotimuuri on paksumpi kuin miltä näyttää ja ettei hänen tarvitse huolehtia katosta. Sano kanoille terveisiä. Tiedän, ettet sano, mutta pidän siitä, että kuvittelen sinun sanovan. Poikasi Pell."
+			}
+		]
+	},
+	{
+		"id": "item:book_clasped",
+		"title": "Harmaa kivi",
+		"byline": "Kertonut Grimdelven kaivajakillalle vanha työnjohtaja Dunmar Kell.",
+		"pages": [
+			{
+				"text": "Louhimme uutta tunnelia, kun hakku osui harmaan kiven suoneen, viileään kuin kaivo. Lamput paloivat sen lähellä himmeämmin. Isoisäni sanoi, että kivi joi valoa. Se oli ensimmäinen asia, mitä Dampstonesta tiedettiin."
+			},
+			{
+				"text": "Loput meille opetti eksynyt peikko. Aamunkoite yllätti sen kuilustamme, ja se hiipi kohti suonta ja pysähtyi askeleen päähän. Se ei tullut lähemmäs. Se vapisi kuin kylmää tuulta vastaan. Sitten se pakeni tunnelia ylös."
+			},
+			{
+				"text": "Sinä talvena nostimme kivestä muurin leirin ympärille. Yksikään peikko ei ylittänyt sitä. Kukaan ei osaa sanoa miksi. Veljeskunta kutsuu sitä armoksi. Kaivajat sanovat, että kivi on vain jotain, mistä peikot eivät pidä, kuten kissa ei pidä vedestä."
+			},
+			{
+				"text": "Sananen vanhalta työnjohtajalta. Kivi on raskasta, märän kylmää käteen ja huono katto. Käytä sitä muureihin ja takkoihin. Älä veistä siitä vuodetta, mitä kulkukauppiaat sanovatkaan. Kysy minulta, mistä tiedän."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_pink",
+		"title": "Sydänlankavaarin yö",
+		"byline": "Iltasatu Lyhtyjen yölle. Lue hitaasti ja lopeta, kun lapsi nukkuu.",
+		"pages": [
+			{
+				"text": "Vuoden pisimpänä yönä, kun pimeys on sakeinta ja tähdet pieniä, punatakkinen vanha mies kulkee kylästä kylään hopeisten saksien ja tulitikkuja täynnä olevan taskun kanssa."
+			},
+			{
+				"text": "Hänen nimensä on Sydänlankavaari, ja hän leikkaa jokaisen maailman lampun sydämen, yksi kerrallaan, jotta valo palaa puhtaana ja ihmiset voivat nukkua. Hän ei herätä koiria. Hän ei herätä vauvoja. Hän herättää vain lamput, ja ne ovat iloisia."
+			},
+			{
+				"text": "Kerran poika valvoi nähdäkseen hänet. Sydänlankavaari tuli sisään avaimenreiästä, ohuena kuin toive, leikkasi lampun ja hymyili. Poika sanoi: Mutta sinä et ole oikea. Sydänlankavaari sanoi: Ei. Mutta lamppu on, ja yö on, ja sinä olet."
+			},
+			{
+				"text": "Ja aamulla kadun viimeinen sydänlanka oli hieman pitkä, ja poika tiesi. Hän ei koskaan kertonut kenellekään. Hän kasvoi, leikkasi itse lamppuja ja jätti yhden sydänlangan hieman pitkäksi lapsille. Näin tarina säilyy. Hyvää yötä."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_orange",
+		"title": "Liedenkeittäjä",
+		"byline": "Bess Quillfeather Ohdakepuron majatalosta. Ruokaa kuudelle, kahdelletoista tai jokaiselle, joka koputtaa.",
+		"pages": [
+			{
+				"text": "Takkakin on keskustelua. Rakenna tuli matalaksi ja hitaaksi, tammella lämmölle ja omenapuulla makeudelle. Pata, joka hautuu koko päivän, vastaa kolmea, jotka kiehuvat tunnin. Suola aikaisin, mausteet myöhään, maista usein."
+			},
+			{
+				"text": "Pata: mitä kellarissa on, sipulit ensin, luu pohjalle, ruokalusikallinen etikkaa herättämään. Leipä: katso Elsbeth, hän on parempi. Juusto: kärsivällisyys. Keitto hyökkäyksen aikana: paksua, kuumaa, mukeissa, jotta kädet jäävät vapaiksi."
+			},
+			{
+				"text": "Kokki oppii kaksi asiaa. Ihmiset muistavat tulleensa ruokituiksi paremmin kuin sen, mitä sanottiin. Eikä kukaan ole koskaan katunut jäämistä vielä yhdelle kulholliselle. Kata yksi paikka lisää. Aina on joku, joka sitä tarvitsee."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_gem",
+		"title": "Itämarkin kummallisuuksia",
+		"byline": "Kauppiaan luettelo Vapaiden kaupunkien kummallisuuksista. Mitään luetellusta ei ole saatu toimimaan. Kaikki luetellut ovat viehättäviä.",
+		"pages": [
+			{
+				"text": "Erä yksi: laatikko, jossa on lasinen etuseinä ja joka humisee heikosti. Itämarkissa, kuulemma, lasiin ilmestyy kuva. Täällä se näyttää vain omistajan hämmentyneenä. Erinomainen takanreunalle. Erä kaksi: pyörillä varustettu tuoli, joka vierii mutta valitettavasti ei mene mihinkään."
+			},
+			{
+				"text": "Erä kolme: valkoinen posliiniosa ketjulla, hyvin kaunis, käyttötarkoitus tuntematon. Olen asettanut sen puutarhaan ja ruusut voivat hyvin. Erä neljä: humiseva kaappi. Sisällä on kylmä. Olemme pitäneet siinä juustoa, ja juusto on, myönnän, täysin tyytyväinen."
+			},
+			{
+				"text": "Huomautus ostajalle. Kukaan Ardenmeressa ei saa mitään näistä toimimaan, ja epäilen, ettei kukaan Itämarkissakaan. Ne myydään luottamuksella ja kauneudella ja arvoituksen omistamisen ilolla. Minulla ei ole ollut valituksia. Minulla on ollut monta kutsua teelle."
+			}
+		]
+	},
+	{
+		"id": "item:book_watching",
+		"title": "Lanternholdin huhu",
+		"byline": "Kertonut Suolakaide-majatalossa Nan Thessaly, kansimies, joka vannoo sen olevan totta ja on vannonut vuosia.",
+		"pages": [
+			{
+				"text": "Syysmyrsky puhalsi meidät pohjoiseen, viimeisen kartoitetun kallion ohi, ja meri muuttui mustaksi ja tasaiseksi kuin liuske. Ei tähtiä. Sitten edessä valo. Yksi lyhty, sitten kolme, sitten sata, ripustettuna rannalle kuin helmet."
+			},
+			{
+				"text": "Laiturilla oli ihmisiä. He viittoivat meidät sisään huutaen kielellä, joka oli kuin meidän, kulmat hioutuneina. Joillakin oli teräväkärkiset korvat. Eräs vanha nainen antoi minulle teetä kupista, johon oli maalattu kana. Se oli hyvää teetä."
+			},
+			{
+				"text": "He eivät sanoneet, missä olivat. He sanoivat vain olevansa Lanternhold ja pitävänsä valot palamassa jokaiselle, joka niitä tarvitsisi, kummalla puolella tahansa. Pidin sitä oudonlaisena sanontatapana. Ajattelin monta asiaa."
+			},
+			{
+				"text": "Aamunkoitteessa laiva oli aavalla merellä, päivän matkan päässä etelässä paikasta, jossa olisin vannonut olleeni. Miehistö sanoo, että näin unta. Kuppi on merimiehen arkussani. Kana on hieman kulunut. Juon siitä jokaisena Lyhtyyönä."
+			}
+		]
+	},
+	{
+		"id": "item:book_crown",
+		"title": "Peruskirjan vuodet",
+		"byline": "Raportti Kruunulle, kirjoittanut Marta Pellam, Yövartijoiden ensimmäinen kirjuri.",
+		"pages": [
+			{
+				"text": "Ennen peruskirjaa jokaisella kylällä oli oma vartionsa tai ei ollut. Jotkin muurit olivat kiveä, jotkin pensasaitoja. Kylä, jolla oli hyvä muuri, ei menettänyt mitään. Kylä ilman muuria menetti lapsensa. Kruunu ei voinut sietää sitä."
+			},
+			{
+				"text": "Peruskirja asetti kolme sääntöä. Jokainen kylä pitää vartiota. Jokaisella vartiolla on lamppu, kello ja vuorolista. Jokainen kaupunki maksaa vakituisen vartioston, Yövartijat, jotka vastaavat Kruunulle eivätkä pormestarille."
+			},
+			{
+				"text": "Yövartijoita vihattiin aluksi. He veivät viljaa lampun öljyksi ja miehiä muureille. Sitten tuli ensimmäinen talvi, ja kylät, jotka olivat maksaneet, seisoivat yhä. Sen jälkeen heitä kiitettiin hieman, ja useimmiten kahden kesken."
+			},
+			{
+				"text": "Vartio ei ole rohkea asia. Se on vuorolista, kannu teetä ja joku hereillä silloin, kun sinä et jaksa. Sen peruskirja rakensi. Siksi kylät yhä seisovat, ja siksi pidän vuorolistan kunnossa."
+			}
+		]
+	},
+	{
+		"id": "item:book_pale_mark",
+		"title": "Nimet seinällä",
+		"byline": "Luettelo, jäljentänyt Ede Marrin, Ohdakepuron kirjuri, kappelin seinään hakatuista nimistä.",
+		"pages": [
+			{
+				"text": "Miksi seinä. Kirja voi kadota ja taulu voi palaa. Kivi on hidas. Hakkaamme jokaisen nimen paikkaan, josta koko kylä kulkee matkallaan kellolle, ettei kukaan voi sanoa, ettei tiennyt, kuka vietiin."
+			},
+			{
+				"text": "Vanhat nimet ovat kuluneet. Orlan Ash, kyntäjä, ensimmäisenä talvena. Garrowin sisarukset, jotka menivät hakemaan vettä. Vauva ilman nimeä, hakattu vain Halen lapseksi, koska perhe ei jäänyt antamaan sellaista."
+			},
+			{
+				"text": "Uudemmat nimet ovat teräviä. Wat Hollin, kolmekymmentäyksi. Dory Pike, yhdeksän. Bett Corley, joka lähti etsimään miestään eikä kukaan löytänyt häntä. Monen lähtöä ei nähty. He eivät vain olleet aamiaisella."
+			},
+			{
+				"text": "Seinällä on tilaa jäljellä. En pidä siitä, että tiedän sen. Joka vuosi kivenhakkaaja kysyy, pitäisikö jättää tilaa, ja joka vuosi kylänvanhin sanoo: kyllä, vähän. Lisään tämän luettelon loppuun rivin: pysyköön tila tyhjänä."
+			}
+		]
+	},
+	{
+		"id": "item:book_heart",
+		"title": "Kirjeitä kellojen välillä",
+		"byline": "Kirjeitä kahden Aamukellon soittajan välillä, toisen nauhaan sidottuina.",
+		"pages": [
+			{
+				"text": "Ensimmäinen kirje. Itätorni on kylmä. Sinun kätesi olisivat köydellä lämpimämmät kuin minun, mutta opettelen. Laskin tänä aamuna iskut ja menetin laskun kolmenkymmenen kohdalla ajatellessani sinua. Kello ei pahastunut. Kello on antelias."
+			},
+			{
+				"text": "Vastaus. Länsitorni on kylmempi, jos voit uskoa. Kyyhky on tehnyt pesän äänirakoon enkä raaski siirtää sitä. Soitan sen ympäri. Se näyttää hyväksyvän. Kellonvartija sanoo, ettei se ole säännöissä. Minä sanon, että tilaa on."
+			},
+			{
+				"text": "Myöhemmin. Kova pakkanen. Yöllinen hyökkäys kolmen kadun päässä. Soitimme pitkän soiton, ja ajattelin jokaista kättä jokaisella köydellä Ardenmeressa, kaikkia meitä vetämässä kohti samaa aamua. Sinä olit yksi heistä. Se on suuri lohtu pimeässä."
+			},
+			{
+				"text": "Viimeinen kirje. Kevät on tulossa. Tapaa minut itätornin juurella ensimmäisenä kirkkaana aamunkoittona, ja soitamme yhdessä, me kaksi, niin kovaa kuin köysi sallii. Tuo leipää. Minä tuon kyyhkyn pahoittelut."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_eye",
+		"title": "Arpilasin varoitus",
+		"byline": "Selviytyjän kirjoittama ja kiinnitetty jokaiseen Arpimaiden risteykseen. Lue ennen kuin lähdet.",
+		"pages": [
+			{
+				"text": "Lasi on vanhaa, terävää ja lämmintä kosketettaessa. Se pitää hiukkasia päivälläkin. Se tarkoittaa, että yöllä kulkevat asiat, erityisesti luut, kulkevat siellä keskipäivällä. Älä luota aurinkoon Arpimailla. Se vain koristelee."
+			},
+			{
+				"text": "Kulje kuolleiden puiden linjaa, älä koskaan kimaltavaa. Ota vettä. Ota suolaa. Astu sinne, minne muut ovat astuneet. Älä poimi kauniita sirpaleita, ne humisevat ja puraisevat. Älä nuku. Jos kuulet nimesi, se ei ole ystävä."
+			},
+			{
+				"text": "Menin sisään neljän kanssa. Kaksi tuli ulos. Kolmas istuu risteyksen seinässä enkä katso häntä. Neljännen kannoin enkä kantanut tarpeeksi hyvin. Kerron tämän, jotta uskoisit loput."
+			},
+			{
+				"text": "Jos sinun täytyy ylittää, ylitä harmaana tuntina ennen aamunkoittoa, kun lasi on kylmintä. Ylitä nopeasti ja äänettömästi. Ja kun saavutat toisen puolen, käänny ja kiitä maata. Se ei ottanut sinua. Se on palvelus."
+			}
+		]
+	},
+	{
+		"id": "item:book_long_watch",
+		"title": "Pitkä vartio",
+		"byline": "Ardenmeren historia kellokouluille, kirjoittanut sisar Wenna Hale Aamukellon veljeskunnasta.",
+		"pages": [
+			{
+				"text": "Kauan sitten, Hiukkasten aikana, taika oli yhtä tavallista kuin leipä. Yksi lapsi kahdestakymmenestä syntyi lahjan kanssa. Velhot nostivat muureja yhdellä sanalla ja paransivat murtuneen jalan yhdessä yössä. Heidän suuri koulunsa seisoi Tähdenlennonkalliolla: Tähtikollegio."
+			},
+			{
+				"text": "Vanhat tiet, sillat ja vartiotornit, jotka nykyään lahoavat raunioina, rakensivat velhoruhtinaat. Mutta jokainen velhosukupolvi oli edellistä hiukan heikompi. Viisaat sanoivat sitä laihaksi ajaksi ja odottivat sen menevän ohi. Se ei mennyt ohi."
+			},
+			{
+				"text": "Sitten koitti Ensimmäinen yö. Eräänä myöhäissyksyn yönä peikot nousivat pimeästä kaikkialla kuningaskunnassa. Tuhansia menehtyi, ja monet raahattiin pois eikä heitä koskaan löydetty. Aamunkoitteessa peikot olivat poissa. Hämärässä ne palasivat."
+			},
+			{
+				"text": "Seuraavana vuonna Kruunu käski jokaisen kylän rakentaa muurin ja soittaa kelloa hämärässä ja aamunkoitteessa. Niin syntyi veljeskuntamme. Kolmantena vuonna pelästyneet ihmiset syyttivät velhoja ja polttivat kollegion. Se oli julma teko, ja sen kirjat ovat menetetty."
+			},
+			{
+				"text": "Joitakin vuosia myöhemmin Grimdelven kaivajat löysivät Dampstonea, harmaata kiveä, jota peikot karttavat. Takkamme tehdään siitä vielä tänäkin päivänä. Sitten Yövartion peruskirja antoi jokaiselle kylälle oman vartionsa, ja Kruunu perusti Yövartijat suojelemaan kaupunkeja."
+			},
+			{
+				"text": "Miksi yöt tulevat? Jotkut syyttävät kuuta, jotkut kuiskaten vanhoja velhoja. Veljeskunta opettaa, että yöt ovat koettelemus, eikä meidän kuulu tietää enempää. Yksi asia kuitenkin tiedetään: jokainen yö päättyy, ja aamunkoitteessa kello soi."
+			},
+			{
+				"text": "Pidä siis lyhtysi hyvässä kunnossa ja ikkunaluukkusi salpattuina. Tarkkaile taivasta Suurhohteen aikaan, kun yöt ovat pahimmillaan. Sytytä jokainen ikkuna Lyhtyyönä ja pitäkää vartiota yhdessä. Ole kotona ennen iltakellon soittoa. Kylvä auringon mukaan, nuku kellon mukaan."
+			},
+			{
+				"text": "Takakannen sisäpuolella, lapsen isoilla kirjaimilla: Edwin Ashgrove, hänen kirjansa. Kun olen iso, minusta tulee Yövartija."
+			}
+		]
+	},
+	{
+		"id": "item:book_lantern_keeper",
+		"title": "Lyhdynvartija",
+		"byline": "Käsikirja katulamppujen hoitajille, kirjoittanut Wilmot Cray, Highcrownin lampunsytyttäjä.",
+		"pages": [
+			{
+				"text": "Leikkaa sydän joka ilta lyhyeksi ja suoraksi. Pitkä sydän savuaa, ja savuava lamppu on lamppu, joka sammuu kolmelta aamuyöllä, kun nukut. Pyyhi lasi kuivalla rievulla. Ei koskaan märällä."
+			},
+			{
+				"text": "Öljy. Rypsiä kesällä, kalaöljyä rannikon kaupungeissa, eikä koskaan halpaa Suurhohteen aikaan. Öinä, kun taivas kimmeltää, jokainen lamppu palaa ahnaammin. Täytä ne kaulaan asti ja kanna pulloa mukanasi."
+			},
+			{
+				"text": "Lyhtyyö. Joka ikkuna on valaistu, ja siksi jokainen katulamppu merkitsee vähemmän, mutta sytytä kulman lamppu viimeisenä. Näin katu ei ole koskaan pimeä talosta toiseen, ei hetkeäkään."
+			},
+			{
+				"text": "Lapset sanovat, että Sydänlankavaari leikkaa lamppujen sydämiä Lyhtyyönä punaisessa takissa. Annan heidän sanoa. Jätän viimeisen lampun sydämen vähän pitkäksi, jotta aamulla tarina on tosi. Se ei maksa minulle mitään."
+			}
+		]
+	},
+	{
+		"id": "item:book_mortar_dampstone",
+		"title": "Laasti ja Dampstone",
+		"byline": "Dampstonen muuraamisen säännöt, kirjoittanut mestari Brenna Flint, Grimdelven muurimestari.",
+		"pages": [
+			{
+				"text": "Muuraa yksi kerros harmaata kiveä juureen ja toinen harjalle, välissä tavallista kiveä. Kaksi kerrosta pitää muurin kylmyyden. Kolmas on hyvin pelokkaille, eikä sellainen ole häpeä."
+			},
+			{
+				"text": "Sekoita laasti kiven omalla sorasta. Muualta tuotu laasti murenee kosteudessa, ja ensimmäinen kova pakkanen availee saumat. Harmaata soraa, kalkkia ja vettä syvästä kaivosta. Ei puronvettä. Ei koskaan."
+			},
+			{
+				"text": "Älä jätä rakoa, olipa se kuinka pieni tahansa. Peikot löytävät sauman niin kuin vesi sen löytää. Jos aukko on pakko jättää, tee siitä ovi, ripusta siihen ovi ja salpaa ovi. Rehellinen aukko on parempi kuin piilotettu."
+			},
+			{
+				"text": "Takkakivet ovat Dampstonea, ja siksi asuttu talo säilyttää kynnyksensä. Jos osaat muurata yhden hyvän takan, osaat muurata muurin. Loput on kärsivällisyyttä ja huonoja polvia. Minun ovat hyvin huonot. Muurit ovat hyvin hyviä."
+			}
+		]
+	},
+	{
+		"id": "item:book_watch_songs",
+		"title": "Vartion laulut",
+		"byline": "Koonnut Dabney Farrow, joka vartioi huonosti ja lauloi hyvin.",
+		"pages": [
+			{
+				"text": "Lyhtykierros. Kävele muuria ja laula hitaasti. Yksi lamppu loistaa, toinen on matalalla. Laske kivet, laske tähdet. Täällä ei ole mitään, mikä ei olisi meidän. Ympäri ja ympäri kunnes aamu koittaa, ympäri ja ympäri aurinkoon asti."
+			},
+			{
+				"text": "Tee kolmelta. Voi, kattila on tulella kolmelta, ja muuri vielä seisoo. Kuka toi keksit? En minä. En minä. Voi, kattila on tulella kolmelta, eikä kukaan nuku, ja jos joku nukkuu, no, emme kerro kapteenille."
+			},
+			{
+				"text": "Pitäkää muuria. Pitäkää muuria, pitäkää muuria, yksi käsi ja sitten toinen. Pitäkää muuria, pitäkää muuria, minä pidän veljeäni. Kun pimeä tulee kukkulan yli, me pidämme sen aloillaan, me pidämme sen aloillaan."
+			},
+			{
+				"text": "Kehtolaulu uudelle vartijalle. Hys nyt, pieni, muuri on korkea. Lamppu palaa ja tähdet ovat lähellä. Jos pelottaa, se on sallittua. Meitä kaikkia pelotti ensimmäisenä yönä. Nuku vähän. Herätämme sinut kolmelta."
+			}
+		]
+	},
+	{
+		"id": "item:book_ashgrove_ledger",
+		"title": "Ashgroven kirjanpito",
+		"byline": "Pitänyt Edwin Ashgrove, maanviljelijä, selkeällä käsialalla ja vielä selkeämmällä mielellä.",
+		"pages": [
+			{
+				"text": "Kevät. Siemenohraa, kaksi säkkiä. Lamppuöljyä kuusi pulloa, kalliimpaa kuin viime vuonna. Korjasin pohjoisaidan, taas. Maksoin Aamukellolle kymmenyksen munina, mikä ei Kellonvartijan mukaan käy näin."
+			},
+			{
+				"text": "Kesä. Myin neljäkymmentä munaa, pässin ja huonon kärryn. Ostin hyvän kärryn. Kanat munivat hyvin. Lehmä pahalla tuulella. Huom: uusi harmaa uuhi ei pysy tarhassa ja sillä on mielipiteitä porteista."
+			},
+			{
+				"text": "Syksy. Sadonkorjuumarkkinat. Palkkasin kaksi apulaista viikoksi. Hyökkäyksiä kolme, kaikki kevyitä, kaikki illallisen jälkeen. Käytin enemmän ikkunaluukkuihin kuin siemeniin. Yövartija sanoo, että näin maatila pysyy maatilana."
+			},
+			{
+				"text": "Talvi. Katto kesti. Laskut maksettu, niukin naukin. Tämän sivun alareunaan Elsbeth on kirjoittanut lyijykynällä: Entä omenapuut? En ole kirjannut niitä. Ne eivät maksa mitään. Pidän sen niin."
+			}
+		]
+	},
+	{
+		"id": "item:book_elsbeth_receipts",
+		"title": "Elsbethin reseptit",
+		"byline": "Elsbeth Ashgrove, maatilan kokki. Sille, joka seuraavaksi seisoo tämän liedellä.",
+		"pages": [
+			{
+				"text": "Kaurainen leipä. Neljä kuppia kauraa, yksi jauhoja, vettä, kunnes taikina tuntuu hyvältä väittelyltä, ripaus suolaa. Paista, kunnes kuori kumisee naputettaessa. Syö lämpimänä. Leipä vanhenee kolmantena päivänä, joten syö se ennen sitä."
+			},
+			{
+				"text": "Muna-purjopiirakka. Kuusi munaa, kolme purjoa, vähän kermaa, kuori vain pohjalle. Älä kysy miksi. Edwin piti kuoresta päällä, minä alla, ja piirakka piti meistä molemmista, kun pysyi hiljaa."
+			},
+			{
+				"text": "Omenavoi. Pudonneet omenat kuorittuina, siideriä ja neilikkaa, iltapäivä hiljaisimmalla lämmöllä. Sekoita ajatellen jotain muuta. Liian tiukasti vahdittu pata palaa pohjaan. Pata, jolle puhutaan lempeästi, ei pala."
+			},
+			{
+				"text": "Viimeinen sivu. Joinakin öinä keitän keittoa ilman syytä ja jätän sen ikkunalaudalle. Aamulla kulho on tyhjä. En kysy. Pesen kulhon. Jos löydät tämän, voit tehdä samoin, ja pidä vedenkeitin lämpimänä."
+			}
+		]
+	},
+	{
+		"id": "item:book_edwin_almanac",
+		"title": "Edwinin almanakka",
+		"byline": "Edwin Ashgroven maatilan almanakka: sanontoja, päiviä ja mitä sää teki viime vuonna.",
+		"pages": [
+			{
+				"text": "Kylvä ohra, kun oratuomi kukkii, ei aiemmin. Halla piikissä on halla taimessa. Jos kanat istuvat aikaisin hämärässä, korjaa pyykki sisään. Jos ne eivät istu lainkaan, korjaa kaikki sisään."
+			},
+			{
+				"text": "Sade ennen seitsemää, selkeää yhdentoista aikaan. Punainen aamu on huono merkki pyykille ja hyvä yölle, sillä peikot pitävät harmaasta säästä enemmän. Pitkä kuivuus kaipaa rukousta ja sangon, tässä järjestyksessä."
+			},
+			{
+				"text": "Muistiinpano perilliselle, jos sellainen on: eteläseinän omenapuut kukkivat kymmenen päivää myöhässä ja kantavat parasta hedelmää. Puhu niille. Älä kerro kenellekään, että minä sanoin. Se ei ole taikaa. Se on hyviä tapoja."
+			},
+			{
+				"text": "Vuosi kääntyy ensimmäisestä hallasta ja ensimmäisestä kovasta yöstä. Olen kirjannut ne yksitoista vuotta, eivätkä ne koskaan osu samalle päivälle. Se on almanakan opetus: se opettaa katsomaan ulos ikkunasta."
+			},
+			{
+				"text": "Suunnitelma yhdelle lyhyelle penkille oven länsipuolelle: porkkanoita, kaaleja, kurkkuja, vihreitä papuja, punajuurta ja päähän kurpitsa seuraksi. Ei parasta multaa. Siinä on iltavalo. Siellä minä mietin."
+			},
+			{
+				"text": "Keitto, ikkunalauta, kello. Siinä järjestyksessä. Kaikki muu tässä kirjassa voi odottaa aamuun."
+			}
+		]
+	},
+	{
+		"id": "item:book_seedsmans_year",
+		"title": "Siemenkauppiaan vuosi",
+		"byline": "Hobb Bentwhistle, kolmen kauppalan siemenkauppias, niille jotka kylvävät leipänsä tai rakkautensa vuoksi.",
+		"pages": [
+			{
+				"text": "Kevät. Kylvä, mitä maa kestää, älä mitä sydän haluaa. Porkkanat pitävät löyhästä maasta, kaalit tiiviistä. Säilytä siemen kuivana ja pimeässä, älä koskaan aitassa, jossa hiiret pitävät kokouksia."
+			},
+			{
+				"text": "Kesä. Kastele hämärässä, ei keskipäivällä, äläkä niin myöhään, että lehdet nukkuvat märkinä. Nyhdä rikat nuorina, ne lähtevät kuin heiluvat hampaat. Anna yhden pavun, yhden kurpitsan ja yhden auringonkukan siementyä ensi vuodeksi, vaikka olisit kuinka nälkäinen."
+			},
+			{
+				"text": "Syksy. Kerää siemenet kuivana iltapäivänä ja merkitse ne ennen kuin luulet muistavasi. Et muista. Talvi. Korjaa työkalut, korjaa suunnitelmat ja lue tämä kirja uudelleen. Joka vuosi se sanoo jotain muuta. Lukija on se, joka muuttuu."
+			}
+		]
+	},
+	{
+		"id": "item:book_kind_to_hens",
+		"title": "Kiltti kanoille",
+		"byline": "Marta Pennywhistle, joka on pitänyt kanoja neljäkymmentä vuotta ja jota useimmat niistä ovat nokkineet.",
+		"pages": [
+			{
+				"text": "Kana haluaa neljää asiaa: kuivaa olkea, korkean orren, pölykylvyn ja rauhan. Anna nämä, niin se antaa munan päivässä ja satunnaisen mielipiteen. Älä koskaan jahtaa kanaa. Se muistaa."
+			},
+			{
+				"text": "Sulje ne sisään hämärässä, aina, ja laske kahdesti. Kovalla kaudella ruokitut kanat munivat paremmin kuin pelästyneet. Orrella laulavat kanat ovat tyytyväisiä. Kanat, jotka vaikenevat yhtäkkiä, kertovat sinulle jotain koko ruumiillaan."
+			},
+			{
+				"text": "Sitten punasilmäinen kana, joka harhailee hämärästä. Älä hätistele sitä. Se ei ole kana siinä mielessä kuin tarkoitamme. Aitaa se, käytä käsineitä, syötä sille viljaa, niin se munii punaisia munia ja on sinulle epäkohtelias vuosia. Pidän sitä reiluna kauppana."
+			},
+			{
+				"text": "Viimeinen neuvo. Puhu kanoillesi. Ei niiden vuoksi vaan sinun. Maatila on yksinäinen ammatti, ja kanat ovat ainoat työtoverit, jotka eivät kiistele hinnasta. Mene nyt. On melkein hämärä, ja joku on laskematta."
+			}
+		]
+	},
+	{
+		"id": "item:book_herd_paddock",
+		"title": "Lauma ja tarha",
+		"byline": "Paimenen muistiinpanoja, joka ei koskaan oppinut kiirehtimään. Niille, jotka pitävät lehmää, vuohta, muutamaa lammasta, sikaa ja hevosta.",
+		"pages": [
+			{
+				"text": "Lehmä haluaa rutiinia enemmän kuin ruohoa. Lypsä se samaan aikaan, niin se antaa. Vuohi haluaa aidan, joka on korkeampi kuin se luulee. Lampaat haluavat seuraa. Yksinäinen lammas on surullinen lammas, ja surullinen lammas on kadonnut lammas."
+			},
+			{
+				"text": "Sika on viisaampi kuin näyttää, ja näyttää viisaalta. Älä koskaan pidä sikaa karsinassa, jonka se osaa avata, äläkä nimeä sitä, jos aiot olla järkevä. Hevonen muistaa jokaisen ystävällisyyden ja jokaisen porkkanan. Anna molempia runsaasti."
+			},
+			{
+				"text": "Maatilan rikkaus on sen karja, ja karjan rikkaus on sinun huomiosi. Tuo ne sisään hämärässä, laske ne ja sano hyvää yötä ääneen. Karja, jolle puhutaan, nukkuu paremmin, ja niin, olen huomannut, paimenkin."
+			}
+		]
+	},
+	{
+		"id": "item:book_skep_keeper",
+		"title": "Mehiläiskorin hoitaja",
+		"byline": "Apilaniityn vanha Hale, joka antaa mehiläisten puhua suurimman osan.",
+		"pages": [
+			{
+				"text": "Korit ovat punottuja koreja, pesä on koti. Aseta se aurinkoon, tuulelta suojaan, lentoaukko polusta poispäin. Mehiläiset eivät halua olla katseltavina. Lähesty hitaasti, sivulta, lämpimin käsin ja kiirehtimättä."
+			},
+			{
+				"text": "Kevät: ruoki niitä, jos kylmää on kestänyt kauan. Kesä: anna niille tilaa, tai ne parveilevat. Jos parvi roikkuu oksalla, älä kiroa, se on lahja, joka etsii osoitetta. Syksy: ota vain se, minkä ne voivat luovuttaa."
+			},
+			{
+				"text": "Mehiläiset pitäytyvät päivässä. Hämärässä ne tulevat kotiin, tiivistävät rivinsä ja humisevat hiljaa läpi yön. Olen istunut korien äärellä hyökkäyksen aikana enkä kuullut sitä humua pahempaa. En sano sen suojelevan meitä. Sanon sen pitävän minulle seuraa."
+			},
+			{
+				"text": "Jos muistat vain yhden asian: hunajaa ei tehdä meille. Se tehdään talvea varten, ja meille sallitaan osuus. Sano pesällä kiitos ja tarkoita sitä. Ne tietävät. Älä kysy miten. Olen lopettanut kysymisen."
+			}
+		]
+	},
+	{
+		"id": "item:book_orchard_year",
+		"title": "Hedelmätarhan vuosi",
+		"byline": "Tamsin Orrel, hedelmänviljelijä, joka on odottanut monta vuotta monia omenia.",
+		"pages": [
+			{
+				"text": "Talvi: karsi kuivana päivänä, leikaten niin että valo pääsee sisään ja tuuli läpi. Puu on keskustelua hidastettuna. Jos leikkaat liikaa, se murjottaa vuoden. Jos liian vähän, se kiistelee kaksi."
+			},
+			{
+				"text": "Kevät: kukinta, ja pidätä henkeäsi. Myöhäinen halla voi viedä vuoden yhdessä yössä. Älä polta mitään, älä toivo mitään, ja tuo mehiläiset. Kesä: harvenna hedelmät. Se sattuu. Puu, joka kantaa kaiken, ei kanna mitään hyvin."
+			},
+			{
+				"text": "Syksy: poimi, kun hedelmä irtoaa käännöllä, ei vedolla. Säilytä oljissa, erillään, viileässä. Pudonneet sialle ja siiderivuoraan. Mustelma omena ei ole epäonnistuminen. Se on vain seuraava resepti."
+			},
+			{
+				"text": "Minulla on vanha puu, joka ei antanut mitään yhdeksään vuoteen ja sitten, eräänä keväänä, enemmän kuin jaksoin kantaa. En tehnyt mitään toisin. Joku sanoi kerran, että puu antaa, kun se on päättänyt sinun jäävän. Jäin."
+			}
+		]
+	},
+	{
+		"id": "item:book_fishers_tides",
+		"title": "Kalastajan vuorovedet",
+		"byline": "Jonas Saltmarsh Gullhavenista, vaimon korjauksin toisella musteella.",
+		"pages": [
+			{
+				"text": "Vuorovesi tulee kahdesti päivässä ja myöhästyy joka kerta noin tunnin. Muista tämä, niin et koskaan hukku laiturille. Syysvuorovedet uuden ja täyden kuun jälkeen, kuolleet välillä. Suunnittele päiväsi veden mukaan, älä kellon."
+			},
+			{
+				"text": "Silakkaa keväällä, vedettynä lähelle aamunkoitteessa, suolattuna ja tynnyröitynä samana päivänä. Ankerias syksyllä, pyydettynä loukuilla lampun valossa. Paikkaa verkot sisällä ja paikkaa ne hyvin. Reikä on lupaus, jonka olet antanut merelle, ja meri pitää ne."
+			},
+			{
+				"text": "Hämärässä tikkaat vedetään ylös. Älä riitele hämärän kanssa. Vuorovesiluolien jäännökset eivät ole meidän asiamme, eikä lamppu ole syötti. Vanhat sanovat, etteivät peikot kahlaa polvea syvemmälle. Olen testannut sen kerran. Kerran."
+			},
+			{
+				"text": "Lyijykynällä toisella käsialalla: Hän ei testannut sitä kerran. Hän testasi kolmesti, ja minä kannoin hänet kotiin kahdesti. Tule päivälliselle. On ankeriasta. Tule ennen kuin vuorovesi kääntyy, lankut vedetään pois hämärässä."
+			}
+		]
+	},
+	{
+		"id": "item:book_metals_forge",
+		"title": "Metallit ja paja",
+		"byline": "Ohdakepuron pajan seppä, joka oppi sepältä, joka oppi sepältä.",
+		"pages": [
+			{
+				"text": "Kupari on pehmeää ja ystävällistä ja taipuu huonoon ideaan. Rauta on rehellistä ja pitää terän, jos pidät sitä kärsivällisesti tulessa. Pronssi, kuparia ja tinaa, on niille, jotka arvostavat kellon kilinää. Teräs on rautaa, jolle on kerrottu, mitä sen tulee olla."
+			},
+			{
+				"text": "Kuumenna kypsän aprikoosin väriseksi, älä koskaan valkoiseksi. Vasaroi tasaisesti kääntäen ja karkaise öljyssä, älä vedessä, ellet halua murtaa sitä. Terä karkaistaan kerran. Virhe sillä hetkellä jää seinälle ikuisesti."
+			},
+			{
+				"text": "Työkalut kestävät miekkoja pidempään. Hyvä kuokka on arvokkaampi kuin miekka, koska se ruokkii talon neljäkymmentä vuotta. Tee varsi sille kädelle, joka sitä pitää. Sopivaa työkalua ei huomaa. Siinä on koko taito."
+			},
+			{
+				"text": "Viimeiseksi. Dampstone ottaa hyvän terän ja huonon luonteen, enkä ole oppinut hallitsemaan kumpaakaan. Käytä nahkaessua ja pidä sanko oven vieressä. Sepät eivät kuole vanhuuteen. He kuolevat esiliinaan, joka jäi koukkuun."
+			}
+		]
+	},
+	{
+		"id": "item:book_tide_caves",
+		"title": "Vuorovesiluolat",
+		"byline": "Gullhavenin kalastajalaivaston opetuksia, kylmällä tavalla opittuja, kaikille, jotka luulevat luolan olevan vain luola.",
+		"pages": [
+			{
+				"text": "Sataman pohjoispuolen luolat ovat rapuja täynnä ja onnea vailla. Ne täyttyvät takaa, eivät edestä, joten sinut vangitseva vesi tulee takaapäin. Mene sisään laskuvedellä. Lähde puolivälissä. Ota köysi ja ystävä."
+			},
+			{
+				"text": "Kuivissa takakammioissa voit löytää asioita, joita meri on säilyttänyt. Köysiä, lankkuja, lampun, saappaan. Jätä saapas. Altaissa on hohtavaa levää, joka on kaunista ja erittäin huonoa vatsalle."
+			},
+			{
+				"text": "Hämärässä luolat kuuluvat sille, mitä aamunkoitto jätti jälkeensä. Rantautuneet peikot ahtautuvat sinne, märkinä, mutaisina eivätkä niin vaarallisina kuin näyttävät, mutta en löisi vetoa sormella. Jos valo muuttuu oranssiksi, olet myöhässä."
+			},
+			{
+				"text": "Isoisäni eli yhdeksänkymmenvuotiaaksi tässä ammatissa kolmella säännöllä. Tunne vuorovesi. Tunne ulospääsy. Äläkä koskaan mene luolaan sen vuoksi, että joku toinen palasi sieltä tarinan kanssa. Hän on ainoa tuntemani mies, joka ei koskaan kertonut yhtäkään."
+			}
+		]
+	},
+	{
+		"id": "item:book_capybara_tale",
+		"title": "Kapybarasatu",
+		"byline": "Satu pienimmille kuulijoille kapybarasta, peikosta ja hyvin lämpimästä lammesta.",
+		"pages": [
+			{
+				"text": "Olipa kerran kapybara, joka asui maatilan lammessa eikä ollut koskaan elämässään kiirehtinyt. Sammakot kiirehtivät. Ankat kiirehtivät. Maanviljelijä kiirehti eniten. Kapybara istui vedessä silmät puoliummessa ja ajatteli: Miksi?"
+			},
+			{
+				"text": "Eräänä hämärässä pieni peikko ryömi esiin kaislikosta. Hän oli märkä, äreä ja hyvin nälkäinen. Sammakot pakenivat. Ankat pakenivat. Kapybara ei paennut. Se vain siirtyi hiukan tehdäkseen tilaa."
+			},
+			{
+				"text": "Peikko istui lämpimään veteen. Hän ei ollut koskaan ollut lämmin. Hän unohti olla vihainen. Hän unohti olla nälkäinen. Hän sulki silmänsä. Ja kun taivas värjäytyi vaaleanpunaiseksi, kapybaraa ei ollut kertaakaan purtu."
+			},
+			{
+				"text": "Aamunkoitteessa peikko oli poissa, mutta vähän matkan päässä rannalla oli yksi sileä harmaa kivi, jätetty kiitokseksi. Kapybara työnsi sen lampeen. Se on yhä siellä. Kivikin on. Älä kiirehdi. Et minkään vuoksi."
+			}
+		]
+	},
+	{
+		"id": "item:book_gloam_hen_fable",
+		"title": "Hämäräkanan taru",
+		"byline": "Ylängöllä kerrottu taru, yleensä kun joku on ahne.",
+		"pages": [
+			{
+				"text": "Maanviljelijä löysi punasilmäisen kanan portiltaan eräänä hämäränä ja toi sen sisään. Aamulla se muni punaisen munan, ja se oli hyvin hieno. Maanviljelijä sanoi: Muni kaksi. Kana ei sanonut mitään. Se vain katsoi häntä yhdellä punaisella silmällä."
+			},
+			{
+				"text": "Seuraavana päivänä se muni kaksi. Maanviljelijä sanoi: Muni neljä. Seuraavana päivänä se muni neljä, ja lato kylmeni. Maanviljelijä sanoi: Muni kymmenen. Kana muni kymmenen, ja ne alkoivat humista, kaikki kymmenen, matala, matala ääni, kuin jotain kaukaista herätettäisiin."
+			},
+			{
+				"text": "Sinä yönä maanviljelijän lyhty sammui itsestään. Jokin seisoi lavan ovella, pitkä, ohut ja hyvin kärsivällinen. Kana istui orrellaan ja katsoi maanviljelijää. Sitten se katsoi ovea. Se sanoi: Munin vain sen, mitä pyydetään."
+			},
+			{
+				"text": "Sanotaan, ettei maanviljelijää koskaan löydetty. Sanotaan, että kana käveli ulos aamunkoitteessa punaiset silmät ummessa, ja lato oli tyhjä ja siisti. Opetus, lapset, on: pyydä yksi muna päivässä ja sano kiitos. Kana on jo kuullut sen."
+			}
+		]
+	},
+	{
+		"id": "item:book_inn_tales",
+		"title": "Majatalotarinoita ja huhuja",
+		"byline": "Kerännyt monista kapakoista kärsivällinen kuuntelija. Kirjoittaja ei takaa mitään.",
+		"pages": [
+			{
+				"text": "Sanotaan, että mies Ohdakepuroon myi leipurille kummittelevan leivän ja leipuri söi sen silti. Sanotaan, että leipä oli paras, minkä hän oli koskaan leiponut. Sanotaan, että leipuri kuulee nyt sen humisevan ruokakomerosta ja pitää sitä rauhoittavana."
+			},
+			{
+				"text": "Sanotaan, että Yövartiolla on haamu palkkalistoillaan. Sanotaan, että yövartija Highcrownissa ei ole nukkunut Repeämän jälkeen ja hänellä on erittäin hyvä parta. Sanotaan, että kauppiaat iskevät toisilleen silmää torilla, kun luulevat ettei kukaan näe, ja sen uskon."
+			},
+			{
+				"text": "Sanotaan, että Harmaahampaan pohjoispuolella on maailmassa reikä, jonne peikot menevät laskemaan tähtiä. Sanotaan, että nainen ratsasti sisään vuohella, tilasi pataa ja lähti maksamatta, ja että emäntä sanoo sen olleen vuoden paras ilta."
+			},
+			{
+				"text": "Siinä kaikki, mitä kuulin. Jos voit kumota jotain, tarjoa pöydälle kierros ja kerro miten. Jos et voi, tarjoa silti. Kapakat ovat vanhin kirjastomme ja ainoa, jossa tarjoillaan olutta."
+			}
+		]
+	},
+	{
+		"id": "item:book_hedge_robber_ballads",
+		"title": "Pensasrosvon balladit",
+		"byline": "Tien lauluja, kuten kuljettajat ne laulavat eikä kruunu koskaan. Laula kovaa ja pidä kukkaro lähellä.",
+		"pages": [
+			{
+				"text": "Oi, Orapihlajan Hobby, hän ryösti kumartaen ja kysyi: Voinko lainata rahaanne? Hän otti vain puolet, jätti teille loput ja piirakan matkalle, jos tulette mukaan."
+			},
+			{
+				"text": "Sitten tuli Yövartija lyhty kädessä ja otsa rypyssä ja sanoi: Sinä olet Hobby, luulen. Sanoi Hobby: Olen, ja niin olette te, jos haluatte, sillä kumpikin kuljemme tietä pimeän tullen."
+			},
+			{
+				"text": "Ja siitä yöstä lähtien, sanotaan, tiellä, jossa orapihlaja kasvaa, palaa lyhty, on kukkaro jäänyt ja piirakka, vaikka kukaan ei tiedä, kuka sen leipoo. Laula hei, laula ho, pensasaidan puolesta."
+			}
+		]
+	},
+	{
+		"id": "item:book_riddles",
+		"title": "Arvoituksia pitkään pimeään",
+		"byline": "Kellokoulujen keräämiä arvoituksia lapsille, jotka eivät saa unta. Vastaukset on painettu ylösalaisin viimeiselle sivulle.",
+		"pages": [
+			{
+				"text": "Yksi: Minut sytytetään hämärässä ja leikataan yöllä, en pidä salaisuuksia mutta pidän valon. Kaksi: Minulla ei ole suuta, ja silti soin. Minulla ei ole käsiä, ja silti kutsun. Minulla ei ole jalkoja, ja silti aamunkoitteessa kaikki tulevat."
+			},
+			{
+				"text": "Kolme: Kellarissa olen valkoinen, pellolla vihreä, ja minusta ravitaan, kun talvi kovettuu. Neljä: Seitsemän ikkunaluukkua, yksi kerrallaan, sulkee laskevan auringon pois. Laske minut, enkä ole täällä. Laske kahdesti, ja ilmestyn."
+			},
+			{
+				"text": "Viisi: Mikä kulkee yöllä, karttaa kiveä ja pelkää yksin olemista? Vastaukset, ylösalaisin: kynttilä. Kello. Peruna. Pimeys, jonka laskit kahdesti. Kukaan ei tiedä viimeistä, ja siksi se on arvoitus. Nuku nyt."
+			}
+		]
+	},
+	{
+		"id": "item:book_corwin_diary",
+		"title": "Corwinin päiväkirja",
+		"byline": "C. Ashgroven kirja. Yksityinen, paitsi suvulle.",
+		"pages": [
+			{
+				"text": "Jos löysit tämän, olet joko sukua tai hiiri. Jos olet hiiri, loppupään luvut ovat parempia. Jos olet sukua: olen Corwin Ashgrove, puhun puille, ja minulle kerrotaan juuri, että olen myöhässä illalliselta.",
+				"kind": "plain"
+			},
+			{
+				"text": "Syksy. Elsbeth nauroi minulle tänään, kun puhuin omenapuille. Sanoin kuuntelevani niitä. Hänen mielestään se oli pahempaa. Ensimmäinen yhteinen satomme, ja kellari on täynnä. En ole koskaan ollut näin tyytyväinen, enkä koskaan näin peloissani, että menetän jotakin.",
+				"kind": "plain"
+			},
+			{
+				"text": "Olin yhdeksän, kun minut lähetettiin Collegiumiin mukanani yksi puhdas paita ja juusto. Mestarit kysyivät, mitä osaan. Sytytin salin jokaisen kynttilän ja sitten pöytäliinan. Kynttilöiden vuoksi he pitivät minut.",
+				"kind": "plain"
+			},
+			{
+				"text": "Ennen se kuului kaikille, ja olen lukenut, että ihmiset olivat onnellisia. Nyt se kuuluu muutamalle sadalle meistä tornissa, ja olemme siitä ylpeitä. Minä häpeän sitä.",
+				"kind": "plain"
+			},
+			{
+				"text": "Elsbethillä ei ole lahjaa, eikä hän huoli sääliä. Lähetin lyhdyn leijumaan hänelle pihan yli. Hän nappasi sen, ripusti naulaansa ja sanoi, että naula tekee saman työn eikä koskaan kaipaa illallista.",
+				"kind": "plain"
+			},
+			{
+				"text": "Talvi. Kaikki on korjattu, eikä minua enää päästetä aidan lähelle. Luen hänelle sen sijaan. Lunta katolla, kaksi kuppia, takkatuli. Jos joku kysyisi, mitä varten taikuus on, näyttäisin hänelle tämän huoneen.",
+				"kind": "plain"
+			},
+			{
+				"text": "Kevät. Istutin omenapuita etelämuurin viereen, ja nyt ohra nousee siellä kymmenen päivää myöhässä. Elsbeth syyttää puitani. Minä sanon, että ohra miettii. Olemme sopineet, että toinen meistä on oikeassa.",
+				"kind": "plain"
+			},
+			{
+				"text": "Eräs poika käveli kaksi päivää portillemme kysyäkseen, onko hänellä lahja. Pidin hänen käsiään pitkään. Niissä ei ollut mitään. Hän kiitti ja käveli kotiin. Aion antaa sen takaisin, kaiken, kaikille. En vielä tiedä miten.",
+				"kind": "plain"
+			},
+			{
+				"text": "Tänään tutkittiin taas lapsi, eikä lahjasta jälkeäkään. Neljäs tänä vuonna. Neuvosto puhuu laihasta vuosikymmenestä. Tämä ei ole laiha vuosikymmen. Tämä on auringonlasku. Jos valo sammuu tällä puolella, minä selvitän, mistä valo tulee.",
+				"kind": "night"
+			},
+			{
+				"text": "En nuku. Lasken. Elsbeth jättää lampun minulle palamaan eikä kysy mitään. Kirjoitan tämän musteella, jonka näkevät vain kaltaisemme, ja vain pimeässä. Kyse ei ole siitä, etten luottaisi häneen. Kyse on siitä, että hän olisi oikeassa.",
+				"kind": "night"
+			},
+			{
+				"text": "Kaksitoista lasta tänä vuonna, neljässä kylässä. Pidin heitä käsistä, hymyilin enkä antanut kenenkään nähdä, kun kirjasin luvun ylös. Yksi heistä kysyi, oliko hän tehnyt jotain väärää. Sanoin, että ei. Olen ajatellut sitä siitä asti.",
+				"kind": "night"
+			},
+			{
+				"text": "Olen repinyt tästä kirjasta kahdeksan lehteä viivainta pitkin, jotta jälki olisi siisti. Ne eivät kuulu taloon, jossa on lapsi. Olen vienyt ne sinne, missä olin onnellinen. Huono tapa piilottaa mitään.",
+				"kind": "night"
+			},
+			{
+				"text": "(piirros: kivikehä, jonka kivien väliin on kierretty kuparia) Se ei tee hiukkasia. Kukaan ei pysty siihen. Se nostaa niitä, niin kuin pumppu nostaa vettä. Jää kysymys kaivosta.",
+				"kind": "found"
+			},
+			{
+				"text": "(sama kehä, suurempana, keskellä oven kokoinen aukko) Olen ollut hölmö. Etsin lähdettä maan alta ja sitten taivaalta. Se ei ole kummassakaan. Se on naapurissa.",
+				"kind": "found"
+			},
+			{
+				"text": "(kehä valmiina; aukko on jätetty valkoiseksi) Tänä yönä se kesti yhden henkäyksen ajan, ja näin läpi. Sieltä taikuus siis tulee. Toinen puoli on kirkas, ja luulen, että se on tyhjä.",
+				"kind": "found"
+			},
+			{
+				"text": "(pieneksi piirretty kartta: nimetön tie ja risti sen päässä) Neuvosto on kieltänyt sen. Menen siis sinne, missä ei ole neuvostoa, ei kylää eikä ketään herätettävää. Jos erehdyn, erehdyn yksin.",
+				"kind": "found"
+			},
+			{
+				"text": "Minua pyydettiin panemaan se paperille, ja niin tein: valon voi noutaa. Yhdeksän mestaria luki sen, ja yhdeksän mestaria kielsi sen. Yksikään ei sanonut, että olisin väärässä.",
+				"kind": "found"
+			},
+			{
+				"text": "Kysyin, mitä meidän pitäisi kertoa lapsille. Kukaan ei vastannut. Sitten joku huomautti, että kohta on illallisaika. Olen pakannut työkaluni.",
+				"kind": "found"
+			},
+			{
+				"text": "(viimeinen piirros koneesta: lasisilmä, johon juoksee viivoja joka suunnalta) Yksikään viiva ei juokse takaisin ulos. Huomasin sen tänään. Pikkuseikka, joka voi odottaa seuraavaa luonnosta.",
+				"kind": "found"
+			},
+			{
+				"text": "Kuulen laulua laitteesta. Neljä säveltä, sitten tauko, kuin joku odottaisi vastausta. Elsbeth sanoo, ettei kuule mitään. Suljin oven ja kuuntelin, kunnes lamppu sammui.",
+				"kind": "found"
+			},
+			{
+				"text": "Olen sanonut itselleni, että se on tuuli. Yksikään ikkuna ei ole auki. Kirjoitin marginaaliin tuuli kolmesti, vakaalla kädellä, jotta huomenna uskoisin miestä, joka sen kirjoitti.",
+				"kind": "found"
+			},
+			{
+				"text": "Huomenna. Crane on kieltänyt sen kahdesti ja uskoo minua. Sanoin Elsbethille, että edessä on vain pitkä työilta. Tarkistin jokaisen luvun. Tobias ei nukahtanut, joten lauloin hänelle. Jos se kestää, joka ikkunassa Ardenmeressa on valoa. En keksi, mitä olisi jäänyt huomaamatta.",
+				"kind": "found"
+			},
+			{
+				"text": "Se toimi. Tunnin ajan se toimi. Talon jokainen lamppu paloi, enkä ollut koskenut yhteenkään. Elsbeth nauroi.\n\nSitten taivaalta putosi jotain muurillemme, ja se oli lapsi. Ei meidän lapsiamme. Mutta aivan varmasti jonkun lapsi.",
+				"kind": "found"
+			},
+			{
+				"text": "Siellä on ihmisiä. Siellä on aina ollut. Kuulin heidän laulavan laitteessa ja sanoin itselleni, että se on tuuli.\n\nOlen tehnyt jotain, mitä ei voi perua. Ei. Sitä en saa kirjoittaa. Se on peruttava, ja sen on tehtävä minä tai minun väkeni.",
+				"kind": "found"
+			},
+			{
+				"text": "Elsbeth, anna anteeksi. Kätke tämä. Unohtakoot nimeni, kunnes joku vereäni on kyllin vahva tarvitsemaan sitä.",
+				"kind": "found"
+			},
+			{
+				"text": "Kuka tämän lukeekin: tässä on puoliskoni, ja olen siitä varma.\nMikä oli yksi hengitys, siitä tein haavan.\nMikä oli lahja, sen minä otin.\nAvaan käteni.\n\nSe tarvitsee toisen äänen. Luulen, että se sanoisi...",
+				"kind": "found"
+			},
+			{
+				"text": "Tein heille säkeistön. Siinä sanotaan, että Tuhkakäsi teki tämän, ja mainitaan koko nimeni ja isäni nimi. Älkööt joutuko lieventämään sitä laulaessaan. Olkoon se raskas. Se on ainoa omani, joka painaa niin kuin pitää.",
+				"kind": "found"
+			}
+		]
+	}
+]

@@ -42,24 +42,40 @@ button.
 
 ## Wiki
 
-A read-only, English-only wiki under `wiki/`, built by [tools/gen-wiki.mjs](tools/gen-wiki.mjs),
-which `tools/gen.mjs` calls. It empties and rewrites `wiki/` on every run.
+A read-only wiki in all ten languages (English under `wiki/`, the others under `<lang>/wiki/`), built by [tools/gen-wiki.mjs](tools/gen-wiki.mjs),
+which `tools/gen.mjs` calls. It empties and rewrites those folders on every run.
 
 ```
 # in the game repository, after items, creatures, quests, books or lore change
 godot --headless --path . -s tools/export_website_wiki.gd -- ../the-ashgrove-debt-website/content/wiki/data
 # here
+node tools/check-translations.mjs   # after translating; see "Translations" below
 node tools/gen.mjs
-node tools/check-wiki.mjs   # must end with OK
+node tools/check-wiki.mjs           # must end with OK
 ```
 
 | Edit this | To change |
 |---|---|
-| `content/wiki/data/*.json` | Nothing by hand: exported from the game |
+| `content/wiki/data/` | Nothing by hand: exported from the game (English, and a folder per language) |
+| `content/wiki/i18n/<lang>/` | Translations of the articles, quest pages and `wiki.json` |
 | `content/wiki/articles/*.md` | Written articles (front matter, then `##` sections, `[[Page name\|text]]` links) |
 | `content/wiki/quests/<id>.md` | A quest's summary, story and tips; every exported quest needs one |
 | `content/wiki/wiki.json` | Interface text, categories, menus, front page, spoiler ids and guard words |
 | [tools/wiki-page.html](tools/wiki-page.html), [static/wiki.css](static/wiki.css), [static/wiki.js](static/wiki.js) | Page structure, look and behaviour |
+
+**Translations.** Every change to an article, a quest page or a string in `wiki.json` is translated
+into the nine other languages in the same change.
+
+- A translation keeps the English page's structure: front matter keys, headings, list items, table
+  rows, spoiler blocks, directives and link targets. Links stay `[[English target|translated text]]`.
+- Use the game's own names (its `i18n/*.po`). Titles, summaries, infoboxes, aliases and body are
+  translated; categories, claims, images and `spoiler` are read from the English file.
+- After translating, `node tools/check-translations.mjs --stamp <lang> ...` records which English was
+  translated. Without `--stamp` it reports missing, stale or misshapen files. Stamp only files
+  you have brought up to date: it marks every file of the language.
+- `i18n/<lang>/wiki.json` `guardWords` are that language's spoiler word stems. A new spoiler name needs
+  one in every language (end a stem with `$` to match it only as a whole word).
+- Slugs and section anchors are English in every language.
 
 Page rules:
 

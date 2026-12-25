@@ -148,17 +148,15 @@
   gap: 0.5rem 1rem;
 }
 @media (min-width: 62.5em) {
-  .wikibar {
-    flex-wrap: nowrap;
-  }
   .menu {
     flex: none;
   }
   .menu > ul {
     flex-wrap: nowrap;
   }
+  /* Longer languages put the tools on a second line rather than over the menu. */
   .wikitools {
-    flex: 1 1 auto;
+    flex: 1 1 26rem;
     flex-wrap: nowrap;
     justify-content: flex-end;
     min-width: 0;
@@ -761,3 +759,14 @@ a.spoiler-link .sp-hidden {
     transform: none;
   }
 }
+
+/* ---------- language switcher ---------- */
+
+.wikilang { position: relative; }
+.wikilang summary { cursor: pointer; list-style: none; padding: 0.4rem 0.6rem; border: 1px solid currentColor; border-radius: 4px; white-space: nowrap; }
+.wikilang summary::-webkit-details-marker { display: none; }
+.wikilang summary::after { content: " \25be"; }
+.wikilang ul { position: absolute; right: 0; top: calc(100% + 4px); z-index: 30; margin: 0; padding: 0.4rem 0; list-style: none; background: #131226; border: 1px solid #4a4870; border-radius: 4px; min-width: 12rem; }
+.wikilang a { display: block; padding: 0.35rem 0.9rem; color: #f4efe0; text-decoration: none; }
+.wikilang a:hover, .wikilang a:focus-visible, .wikilang a[aria-current] { background: #2a2848; }
+@media (max-width: 860px) { .wikilang ul { right: auto; left: 0; } }

@@ -1,0 +1,1318 @@
+[
+	{
+		"id": "item:book_leather",
+		"title": "Die Steine von Distelbach",
+		"byline": "Eine Dorfgeschichte von Meister Orrin Fell, Schulmeister, zum zweihundertsten Fest.",
+		"pages": [
+			{
+				"text": "Distelbach begann als drei Höfe an einem Bach, an dem Disteln dicht wuchsen. Die erste Mauer war aus Holz und brannte im zweiten Jahr nieder. Die zweite war aus Stein, von der Arbeit jedes Haushalts errichtet, und sie steht noch heute. Das Zeichen jeder Familie ist in einen Stein geschlagen."
+			},
+			{
+				"text": "Die Kapelle der Morgenglocke wurde im siebten Jahr neben der Mauer erbaut, und ihre Glocke wurde zweimal umgegossen. Hesta Moss hütet die Hütte am Dorfrand, wie die Heckenhexe vor ihr, und hat nach eigener Aussage zwei Schultheißen allein aus Trotz überlebt."
+			},
+			{
+				"text": "Hauptmann Bram Holloway führt jetzt die Wache. Vor ihm war es Hauptmann Dyer, und vor Dyer, wer eben wach war. Im Wachhaus hängt eine Tafel mit jedem Namen, der je eine Nacht gestanden hat. Sie ist länger als unser Friedhof und kürzer, als sie sein sollte."
+			},
+			{
+				"text": "Edwin Ashgroves Name steht auch auf der Tafel, unter dem neuesten. Er hat viele Nächte gestanden. Der Hof an der Südstraße ist der älteste im Tal. Meine Großmutter sagte, die Ashgroves seien vor den Mauern da gewesen und würden auch danach da sein."
+			}
+		]
+	},
+	{
+		"id": "item:book_dagger",
+		"title": "Das Handbuch des Nachtwächters",
+		"byline": "Für die Freiwilligen der Nachtwache, von Hauptmann Edda Dyer, früher in Distelbach.",
+		"pages": [
+			{
+				"text": "Der Dienstplan. Nie weniger als vier an einer Mauer: zwei zum Wachen, einer zum Botengang, einer zum Schlafen. Wechselt stündlich. Ein müder Wächter sieht Goblins in jedem Schatten. Ein ausgeruhter sieht den Schatten."
+			},
+			{
+				"text": "Licht. Eine Lampe zeigt ihnen, wo du bist, und zeigt dir, wo sie sind. Wähle, was heute Nacht zählt. Halte eine Lampe am Tor an und eine zweite, die du nicht zeigst. Die verborgene Lampe ist für den Fall, dass die erste erlischt."
+			},
+			{
+				"text": "Die Glocke. Einmal läuten für einen Streuner, zweimal für ein Rudel, dreimal heißt läuten und zur Kapelle rennen. Sei nicht stolz. Eine Wache, die früh läutet, lebt, um am Morgen ausgelacht zu werden, und das ist ein guter Preis."
+			},
+			{
+				"text": "Der Morgen. Zähl Köpfe, nicht Goblins. Schreib jeden Namen an die Tafel, auch die, die nur den Tee brachten. Eine Wache sind die Menschen, die sie gestanden haben. Geh heim, wasch dich und schlaf. Die Mauer ist in der Dämmerung noch da."
+			}
+		]
+	},
+	{
+		"id": "item:book_white_cross",
+		"title": "Stunden der Morgenglocke",
+		"byline": "Gebete für Dämmerung und Morgengrauen, gesammelt vom Orden der Morgenglocke.",
+		"pages": [
+			{
+				"text": "Beim Abendläuten. Der Tag ist getan, die Türen sind verriegelt. Lass die Lampe niedrig und ruhig brennen. Lass die Mauern gütig sein, die Wache wach, und die Dunkelheit nur Dunkelheit. Wir sind klein, und wir sind beisammen."
+			},
+			{
+				"text": "Für die Wache. Segne die, die wach sind, während wir schlafen. Wärme ihre Hände und halte ihre Laternen am Brennen. Gib ihnen Tee und eine Geschichte zu erzählen. Bring sie beim Morgenläuten heim, ihre Namen noch auf der Tafel."
+			},
+			{
+				"text": "Für die Verschleppten. Wir wissen nicht, wohin ihr gegangen seid, und wir sagen eure Namen im Dunkeln, damit ihr nicht allein darin seid. Wenn ihr eine Glocke hören könnt, geht auf sie zu. Wenn nicht, läuten wir morgen wieder."
+			},
+			{
+				"text": "Beim Morgenläuten. Die Nacht ist vorbei, und wir sind hier. Öffnet die Fensterläden. Zählt die Hühner. Flickt, was zerbrochen ist, und dankt dem, der an der Mauer stand. Der Tag ist ein Geschenk, und die Glocke wird in der Dämmerung wieder läuten."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_ribbon",
+		"title": "Über ehrlichen Zweifel",
+		"byline": "Eine Flugschrift eines Läuters im dritten Jahr, der nur unterzeichnet: ein Läuter, der noch läutet.",
+		"pages": [
+			{
+				"text": "Ich liebe den Orden. Das will ich zuerst sagen. Ich habe die Abendglocke neunhundertmal geläutet und würde sie noch neunhundertmal läuten. Nichts auf diesen Seiten richtet sich gegen die Glocke oder gegen die, die sie hüten."
+			},
+			{
+				"text": "Aber wir lehren, die Nächte seien eine Prüfung. Eine Prüfung hat einen Zweck, und ein Zweck hat jemanden, der ihn setzt. Wen? Und warum wird sie schlimmer? Zu antworten, es sei nicht an uns, es zu wissen, heißt, eine andere Frage zu beantworten als die, die ich gestellt habe."
+			},
+			{
+				"text": "Ich verlange nicht, die Mauern zu verlassen. Ich verlange, in der Kapelle laut fragen zu dürfen, bei brennenden Kerzen. Fragen ist nicht Zweifeln. Eine Lampe fürchtet keine Frage. Sie ist das, was uns eine sehen lässt."
+			},
+			{
+				"text": "Falls der Glockenwart dies liest: bitte, nur ein Regal. Ein Regal der alten Bücher, offen, mit einer Lampe. Ich fege es selbst. Ich lese nichts laut vor, was der Orden nicht auch laut vorläse. Gezeichnet, ein Läuter, der noch läutet."
+			}
+		]
+	},
+	{
+		"id": "item:book_black",
+		"title": "Die Kranich-Briefe",
+		"byline": "Briefe Valen Cranes, Erzmagister, an einen alten Freund. Das Siegel ist gebrochen. Der Freund wird nicht genannt.",
+		"pages": [
+			{
+				"text": "Mein lieber Freund. Dem Kolleg geht es gut. Die Lampen brennen hell, das Semester ist voll, und ich schlafe in meinem eigenen Bett. Ich schreibe vor allem, um zu sagen, dass ich schreibe. Du fragtest einst, ob ich meinen Schülern traue. Ich möchte nicht in Tinte antworten."
+			},
+			{
+				"text": "Später. Ein Schüler von ungewöhnlicher Brillanz kommt nachts in mein Studierzimmer und stellt Fragen, die kein Erstjahresschüler zu stellen wissen sollte. Er ist höflich. Ich habe begonnen, den Schrank abzuschließen. Ich rede mir ein, es liege an der Feuchtigkeit."
+			},
+			{
+				"text": "Ich habe geschwiegen, und ich sage nur einmal, warum, und nur hier. Wer seinen besten Schüler einer Sache beschuldigt, die er nicht beweisen kann, hat die erste Hälfte von dessen Werk für ihn getan. Lieber gelte ich als Feigling denn als nützlich."
+			},
+			{
+				"text": "Verbrenne diesen Brief. Du wirst es nicht tun. Ich auch nicht. Wenn die Sterne seltsam werden, wirst du wissen, dass ich recht hatte und ein Feigling zugleich war, und ich bitte dich, freundlicher zu sein, als ich war. Gib auf die Glocken acht. Sie können es besser als wir."
+			}
+		]
+	},
+	{
+		"id": "item:book_crimson_crest",
+		"title": "Mauern und Läden",
+		"byline": "Ein Baumeisterführer von Joss Tarrow, Mauerbauer und Ladenmacher aus Gullhaven.",
+		"pages": [
+			{
+				"text": "Eine gute Mauer ist so hoch wie zwei Männer und so dick wie einer. Lass die Krone rau, niemals glatt. Eine Mauer, die sich nicht greifen lässt, muss nicht so streng bewacht werden. Glatt ist für die Eitlen. Rau ist für die Lebenden."
+			},
+			{
+				"text": "Läden. Eiche, innen verriegelt, mit einem fingerbreiten Schlitz, durch den eine Lampe ein wenig scheinen darf. Kein Glas im Erdgeschoss. Glas zeigt Licht und zerbricht. Läden zeigen nichts und lassen sich flicken."
+			},
+			{
+				"text": "Die Tür. Setz sie eine Handbreit in die Schwelle und häng sie so, dass sie nach innen aufgeht. Goblins drücken. Lass sie in die Richtung drücken, in die die Tür schon will. Halt eine Eisenstange dahinter und eine kleinere dahinter, für die Nächte, in denen die erste versagt."
+			},
+			{
+				"text": "Streicht die Läden in jeder Farbe, die euch gefällt. Ein Dorf, das seine Läden streicht, ist ein Dorf, das den Morgen zu sehen erwartet. Ich habe blau, rot und ein sehr schlechtes Grün gestrichen. Sie waren alle im Morgengrauen noch da."
+			}
+		]
+	},
+	{
+		"id": "item:book_horned",
+		"title": "Bestiarium der Nacht",
+		"byline": "Ein Feldführer von Ansel Dunmore, Naturforscher, zu dem, was in der Dämmerung kommt, und dem, was nicht kommt.",
+		"pages": [
+			{
+				"text": "Sprossenschleim. Klein, grün, ein Blatt wächst aus dem Kopf. Neutral. Er stört dich nicht, wenn du ihn nicht störst. Schlägst du ihn, beißt er zurück, und der Biss ist eher überrascht als zornig."
+			},
+			{
+				"text": "Sporling und Myconid. Gehütet, pilzverwandt, kommen in der Dämmerung in den Alten Wäldern. Der Sporling ist so groß wie eine Katze und neugierig. Der Myconid trägt ein Beil und hat Ansichten. Keiner ist ein Goblin. Keiner ist ganz ein Tier."
+			},
+			{
+				"text": "Dämmerhuhn. Rotäugig, übellaunig, ein Federvieh, das kommt, wo der Schleier dünn ist. Legt rote Eier. Verschwindet bis zum Morgen, wenn es nicht eingesperrt ist. Ein eingesperrtes Dämmerhuhn legt jahrelang und beißt für alle diese Jahre. Trag Handschuhe."
+			},
+			{
+				"text": "Was ich nicht sagen kann, ist, warum sie kommen. Ich vermerke nur, dass keines dieser Wesen grausam ist. Sie sind verirrt oder neugierig oder verärgert, wie Wesen eben sind. Die Goblins sind eine andere Sache und ein anderes Buch, und ich werde es nicht schreiben."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered",
+		"title": "Den Morgen zählen",
+		"byline": "Aus dem Morgenbuch des Schultheißen Hobb Quillan, nach jeder Nacht geschrieben.",
+		"pages": [
+			{
+				"text": "Drei Hühner weg. Ein Möhrenbeet zertrampelt. Das Westtor von Klauen zerkratzt, nicht tief. Zaun bis Mittag geflickt. Niemand verloren. Ich schreibe es so, zuerst und schlicht, denn die nächste Zeile ist immer die, vor der mir graut."
+			},
+			{
+				"text": "Morgen-Streuner. Zwei gefunden. Einer im Mühlenkeller, einer im Heu. Beide klein und zitternd. Die Wache holte sie. Dem ersten gab ich eine Decke, bevor mir die Regel einfiel. Ich schreibe es hier nieder, damit mich keiner zweimal fragen muss."
+			},
+			{
+				"text": "Verloren. Wat Hollin, einunddreißig Jahre, zuletzt auf der Ostmauer gesehen. Keine Leiche, kein Blut. Ich schreibe verschleppt, und ich schreibe seinen Namen, und ich gehe zu seiner Frau, ehe die Glocke es tut. Auch das gehört zur Arbeit. Die Tafel ist länger."
+			},
+			{
+				"text": "Ausgaben. Tee für die Wache. Brot für die Streuner. Öl für die Lampen. Garn für das Netz. Ich zähle es jeden Morgen zusammen, und es ist nie so viel wie die Nacht. Das, habe ich beschlossen, ist die einzige Rechnung, die sich zu führen lohnt."
+			}
+		]
+	},
+	{
+		"id": "item:book_sun",
+		"title": "Predigten der Langen Dunkelheit",
+		"byline": "Gepredigt in den Winternächten von Bruder Anselm Rowe vom Orden der Morgenglocke.",
+		"pages": [
+			{
+				"text": "Über die längste Nacht. Freunde, die Dunkelheit ist lang, und ich werde euch nicht sagen, sie sei kurz. Der Winter ist die Zeit, in der die Mauern geprüft werden, und so ist er die Zeit, in der wir lernen, wer neben uns steht. Seht nach links. Seht nach rechts."
+			},
+			{
+				"text": "Über das Hochschein. Wenn der Himmel schimmert und die Nächte am schlimmsten sind, sagen manche, die Welt sei zornig. Ich sage, die Welt ist einfach laut. Wir müssen einen Sturm nicht verstehen, um die Tür vor ihm zu schließen. Schließt die Tür und rückt zusammen."
+			},
+			{
+				"text": "Über die Verschleppten. Ich werde euch nicht sagen, sie seien verloren. Ich werde euch nicht sagen, sie seien gefunden. Ich sage euch, sie wurden geliebt, und Liebe braucht keine Antwort, um zu bleiben. Sagt ihre Namen beim Morgenläuten."
+			},
+			{
+				"text": "Über den Morgen. Er kommt immer. Ich stehe seit dreißig Wintern in dieser Kapelle, und der Morgen war noch nie zu spät. Was wir sonst auch nicht wissen, das wissen wir. Geht heim, esst etwas Warmes und schlaft. Amen, und guten Morgen."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_gem",
+		"title": "Wunder der Magierfürsten",
+		"byline": "Ein Volksbuch der Wunder vom Chronisten Odo Brandish, geschrieben auf dem Höhepunkt der Zauberei.",
+		"pages": [
+			{
+				"text": "Ich habe gesehen, wie an einem einzigen Nachmittag eine Brücke über die Graufang-Schlucht errichtet wurde. Der Magierfürst stand am nahen Ufer, summte, und die Steine kletterten an ihren Platz wie Katzen auf einen Zaun. Dann fragte er, was es zum Abendessen gebe."
+			},
+			{
+				"text": "In der Hochzeit des Kollegs brannten die Lampen ohne Öl, die Brunnen wurden mit einem Wort süß gehalten, und ein Student mit Schnupfen war bis zum Mittagessen kuriert. Kinder kamen mit der Gabe zur Welt, so oft wie mit Sommersprossen."
+			},
+			{
+				"text": "Ein Wort gegen mein eigenes Buch. Wunder werden langweilig. Im dritten Sommer sahen die Gäste nicht mehr zu den schwebenden Laternen auf. Das schrieb ich auf, in der Annahme, es sei ein Scherz. Es ist die traurigste Zeile hier."
+			},
+			{
+				"text": "Aber dennoch. Ein Magierfürst hob ein schlafendes Kind auf einem Windhauch aus einem brennenden Haus, setzte es ins Gras und ging zurück nach dem Hund. Ich nehme meine Wunder, wo ich sie finde, und diese habe ich gefunden."
+			}
+		]
+	},
+	{
+		"id": "item:book_blue_gem",
+		"title": "Die Sallow-Küste",
+		"byline": "Aufgeschrieben von Kapitän Ferrin Salt, Hafenmeister von Gullhaven.",
+		"pages": [
+			{
+				"text": "Gullhaven steht auf Stelzen, weil die Flut ein besserer Nachbar ist als ein Goblin. In der Dämmerung werden die Leitern hochgezogen und die Planken eingeholt, und die ganze Stadt wird zur Insel. Die Alten sagen, Goblins wateten nicht tiefer als bis zum Knie."
+			},
+			{
+				"text": "Wir fischen bei Tag und flicken Netze bei Nacht, drinnen, bei Lampenlicht. Hering im Frühling, Aal im Herbst. Die Gezeitenhöhlen im Norden sind reich an Krabben und arm an Glück. Gestrandete Goblins verstecken sich dort, wenn der Morgen sie erwischt."
+			},
+			{
+				"text": "Die Arbeit eines Hafenmeisters ist eine Liste. Lampen auf jedem Mast in der Dämmerung. Leitern hochgezogen. Boote an den Stelzen vertäut, nicht am Ufer. Das Meer hat weniger von uns genommen als die Nächte, und wir nennen es immer noch den ehrlicheren Nachbarn."
+			},
+			{
+				"text": "Aus der Ostmark kommen Schiffe mit seltsamer Fracht: Kisten mit Glasgesichtern, Schränke, die summen. Wir kaufen sie aus Höflichkeit und stellen sie auf den Dachboden. Niemand hat je eines zum Laufen gebracht, und den Händlern scheint es nichts auszumachen."
+			}
+		]
+	},
+	{
+		"id": "item:book_flame",
+		"title": "Das Jahr des Brandes",
+		"byline": "Erzählt von Tam Orrel, einem Schreiber, der damals zwanzig war.",
+		"pages": [
+			{
+				"text": "Ich kopierte gerade ein Hauptbuch, als das Geschrei unsere Straße erreichte. Zwei Jahre lang hatten die Prediger gesagt, die Magier hätten die Goblins gebracht. In jener Nacht hörten die Leute auf niemand anderen mehr und zogen mit Fackeln zum Sternenfallfels."
+			},
+			{
+				"text": "Ich ging mit ihnen. Ich sage es, weil ich mich schäme. Ich dachte, wir würden nur an den Toren schreien. Die Bibliothek der Meister brennt nicht wie eine Scheune. Sie brennt langsam, stundenlang, und sie macht ein Geräusch, das ich nicht beschreiben will."
+			},
+			{
+				"text": "Einige Meister flohen. Einige standen im Hof und flohen nicht. Eine Frau im grauen Gewand trug einen Arm voll Bücher zu einem Karren und wurde dafür niedergeschlagen. Ich rührte mich nicht. Dieses Nichtrühren habe ich mir nie verziehen."
+			},
+			{
+				"text": "Im Morgengrauen ging ich durch die Asche nach Hause. In der Dämmerung kamen die Goblins, wie immer. Wir hatten die einzigen Menschen verbrannt, die vielleicht gewusst hätten, warum. Seitdem habe ich viele Bücher kopiert. Nie kopiere ich eine Seite, ohne an jenen Hof zu denken."
+			}
+		]
+	},
+	{
+		"id": "item:book_gilded_red",
+		"title": "Eine Zählung der Jahre",
+		"byline": "Für die Krone aufgezeichnet von Aldous Penn, Hüter der Daten in Highcrown.",
+		"pages": [
+			{
+				"text": "Jahr 0: die Erste Nacht, die Gelehrte die Zerreißung nennen, obwohl keiner sagen kann, was zerrissen wurde. Von ihr an zählen wir die Jahre. Jahr 1: die Goblins kehren wieder, und die Mauern und die Glocken beginnen."
+			},
+			{
+				"text": "Jahr 3: das Kolleg brannte. Jahr 10 oder um die Zeit: der graue Stein bei Grimdelve gefunden. Jahr 40 oder um die Zeit: die Nachtwache-Charta, und die Nachtwächter aufgestellt. Wo die Aufzeichnungen sich widersprechen, nenne ich beide und sage es."
+			},
+			{
+				"text": "Jahr 60: der letzte am Kolleg ausgebildete Gelehrte soll gestorben sein. Jahr 100: Heckenhexen, die nicht mehr können, als eine Kerze zu entzünden, sind alles, was von der Gabe bleibt. Jahr 150: Die Laternennacht wird in jedem Dorf begangen."
+			},
+			{
+				"text": "Jahr 200: Gelehrte in Highcrown beginnen laut zu fragen, ob die Nächte mit den alten Magiern begannen. Der Glockenwart bat sie, leise zu fragen. Jahr 251: die Nächte werden schlimmer. Dieses Buch endet hier, die Geschichte nicht."
+			}
+		]
+	},
+	{
+		"id": "item:book_star",
+		"title": "Motes für Anfänger",
+		"byline": "Eine Fibel für Erstjahresschüler des Astralkollegs, von Meister Ilbert Quane.",
+		"pages": [
+			{
+				"text": "Lektion eins. Ein Mote ist der kleinste Teil der Eigenkraft der Welt, bei Tag zu klein, um gesehen zu werden. Nachts, wo die Luft rein ist, kannst du einige schimmern sehen. Schau, und greif nicht. Ein Mote, nach dem man greift, kommt nicht."
+			},
+			{
+				"text": "Lektion zwei. Motes sammeln sich, wo Stille ist: in Steinen, in alten Bäumen, im Kreis eines Steinrings. Ein begabtes Kind spürt sie als Wärme. Ein unbegabtes Kind spürt Kälte. Keines ist besser. Beide sind Lehrer."
+			},
+			{
+				"text": "Lektion drei. Motes atmen mit der Welt ein und aus, sanft, wie ein Schlafender. Ein Erstjahresschüler, der das vergisst, behandelt sie wie einen Brunnen, den man leert. Denk an den Schlafenden. Man rüttelt einen Schlafenden nicht wach und bittet ihn um einen Gefallen."
+			},
+			{
+				"text": "Lektion vier, die letzte des Semesters. Warum lernen wir das? Damit du freundlich zu einem Ding bist, das du nicht sehen kannst. Bitte den Meister um Tee. Schreib deinen Namen auf deine Tafel. Der Rest des Kurses beginnt, wenn du warten gelernt hast."
+			}
+		]
+	},
+	{
+		"id": "item:book_locked",
+		"title": "Das versiegelte Regal",
+		"byline": "Ein Verzeichnis von Hobb Lantry, Hilfsschreiber des Archivs der Morgenglocke.",
+		"pages": [
+			{
+				"text": "Das versiegelte Regal des Archivs, wie es in diesem Jahr steht. Die Einträge gehen nach Nummer, nicht nach Titel, auf Anweisung des Glockenwarts. Wo ein Titel stünde, habe ich die Breite des Rückens notiert, damit ich das Buch wiedererkenne."
+			},
+			{
+				"text": "Nr. 1: ein Verzeichnis der Meister des Kollegs, an den Rändern verbrannt. Nr. 2: Briefe, mit grauem Band verschnürt, einundzwanzig an der Zahl. Nr. 3: drei Bände in einer Handschrift, über den Schleier. Jedes Lesen nur mit Erlaubnis des Glockenwarts."
+			},
+			{
+				"text": "Nr. 4: ein Buch ohne Titel, das im Winter warm anzufassen ist. Nr. 5: Zeichnungen, klein gefaltet, viel angefasst. Nr. 6: ein verschlossener Kasten, Schlüssel verloren. Nr. 7: nichts. Der Platz ist leer. Letztes Jahr war er nicht leer."
+			},
+			{
+				"text": "Ein Schreiber soll nicht raten, und ich rate nicht. Ich vermerke nur, dass der Staub auf dem Regal in der Form einer Hand gestört ist, die nicht meine ist. Ich sagte es dem Glockenwart. Der Glockenwart dankte mir, und das Regal wurde verschlossen."
+			}
+		]
+	},
+	{
+		"id": "item:book_skull",
+		"title": "Die letzten Seiten des Gräbers",
+		"byline": "Neben einem Gräber gefunden, der nicht wieder hinaufkam. Die Tinte ist an zwei Stellen verlaufen, die nicht vom Regen sind.",
+		"pages": [
+			{
+				"text": "Dritte Sohle. Gute Ader, Kupfer und ein wenig Zinn. Das Dach hier singt, wenn der Wind dreht. Ich glaube, irgendwo ist ein Schacht. Ich markierte drei Risse und den vierten nicht. Das ist der Fehler. Schreib das auf."
+			},
+			{
+				"text": "Später. Hinter mir ist die Decke eingestürzt. Die Lampe ist gut. Die Luft ist gut. Wasser für einen Tag. Ich höre die anderen graben, glaube ich, obwohl es mein Echo sein mag. Schreien ist Verschwendung. Ich spare den Atem für den Stein und die Hände für das Seil."
+			},
+			{
+				"text": "Die Lampe ist jetzt schwach. Ich habe mit der Dunkelheit gesprochen. Sie ist freundlicher als erwartet. Wenn du das liest, bist du auch ein Gräber, also hör zu: Markiere jeden Riss. Geh zu zweit. Sag jemandem, an welchem Tag du zurück bist. Das sind keine Regeln. Das sind Menschen."
+			}
+		]
+	},
+	{
+		"id": "item:book_chained",
+		"title": "Jenseits des Schleiers",
+		"byline": "Eine Abhandlung unsicherer Urheberschaft, an ein Regal im Kolleg gekettet gefunden. Wer sie anketten ließ, fürchtete das Buch oder um das Buch.",
+		"pages": [
+			{
+				"text": "I. Man nimmt an, der Schleier sei eine Mauer. Ich behaupte, er sei eine Haut, und darunter sei etwas, das warm ist und nicht unfreundlich und nicht weiß, dass es uns berührt. Dies ist der hoffnungsvollste Satz der Abhandlung."
+			},
+			{
+				"text": "II. Die Nächte sind kein Angriff. Das Zwielicht, wie man es nennt, ist, was warme Dinge bei Berührung mit einer kalten Hand tun. Wir sind die kalte Hand. Ich habe diesen Satz elfmal geschrieben und mag keine der Fassungen."
+			},
+			{
+				"text": "III. Ich habe keine Methode niedergeschrieben. Es gibt keine, und wer behauptet, eine zu haben, verkauft sie. Der Schleier wird nur berührt, indem man ihn in Ruhe lässt. Schließe dieses Buch. Geh und füttere etwas. Das ist die ganze Kunst."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_wing",
+		"title": "Die ersten Läuter",
+		"byline": "Kurze Lebensbilder der ersten Glöckner, von Schwester Odile Marrow vom Orden der Morgenglocke.",
+		"pages": [
+			{
+				"text": "Die alte Ysolt läutete im ersten Winter die erste Abendglocke in Distelbach. Sie hatte keine Glocke, also schlug sie mit einem Löffel auf eine Pflugschar. Alle hörten es. Alle kamen hinein. Sie sagte später, es sei nicht heilig gewesen. Es war laut."
+			},
+			{
+				"text": "Bruder Tolliver läutete vierzig Jahre in Grimdelve und wurde in den letzten zehn taub. Er läutete weiter nach dem Zählen, nach seinem Puls. Die Bergleute sagen, die Glocke sei nie einmal zu spät gewesen. Sie sagen, er habe sie nie gehört, und das sei der Grund."
+			},
+			{
+				"text": "Schwester Perpetua läutete in Gullhaven die Morgenglocke durch den großen Sturm. Der Turm schwankte, und das Seil verbrannte ihr die Hände. Sie läutete, bis die Sonne aufging. Die Fischereiflotte, im Dunkeln verirrt, fand heim nach dem Klang."
+			},
+			{
+				"text": "Eine Glocke ist nur ein Topf mit Zunge. Aber ich habe Menschen gekannt, die nicht schlafen konnten, bevor sie eine hörten. Das haben die Läuter uns gegeben: einen Klang, auf den man sich verlassen kann. Möge man sich ihrer erinnern, und mögen sie satt werden."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_letter",
+		"title": "Highcrown zu Fuß",
+		"byline": "Ein Wanderführer von Ilsa Brandt, die jede seiner Straßen zweimal abgelaufen ist.",
+		"pages": [
+			{
+				"text": "Betritt die Stadt mittags durch das Südtor, wenn die Wachen sich langweilen. Voraus ragt der Große Glockenturm, dessen Glocke in jedem Viertel zu hören ist. Stell dich einmal in der Dämmerung darunter, wenn deine Ohren es ertragen. Dann nie wieder."
+			},
+			{
+				"text": "Die Burg steht auf dem Hügel, wo Königin Isolde lebt und selten gesehen wird. Ihre Nachtwächter sieht man überall, in grauen Umhängen, und sie sind höflich, wenn du es bist. Frag sie nicht nach dem Weg zur Burg. Sie werden das Schlimmste annehmen."
+			},
+			{
+				"text": "Hinter dem Glockenturm liegt das Archiv der Morgenglocke. Ein Besucher darf die Eingangshalle und den Teeraum der Schreiber sehen. Die Regale dahinter gibt es nur mit Erlaubnis des Glockenwarts, und die wird selten erteilt. Ich habe gefragt."
+			},
+			{
+				"text": "Iss auf dem Marktplatz, wo die Pasteten gut sind. Schlaf innerhalb der Mauern, hinter einem Fensterladen, vor der Dämmerung. Und hüte dich auf den Dächern des Altstadtviertels: Die Lampenputzer tragen lange Stangen und kurze Geduld."
+			}
+		]
+	},
+	{
+		"id": "item:book_first_volume",
+		"title": "Die Glockenfibel",
+		"byline": "Für die jüngsten Kinder der Glockenschulen: Zählen, erste Buchstaben und Schulregeln.",
+		"pages": [
+			{
+				"text": "Eine Glocke weckt den Morgen. Zwei Hühner scharren im Hof. Drei Lampen erhellen das Fenster. Vier Hände halten den Karren. Fünf Brote kühlen im Regal. Sechs Schafe kommen vom Hügel herab."
+			},
+			{
+				"text": "Sieben Läden, die sich schließen. Acht Sterne über der Mauer. Neun Kerzen für den Herd. Zehn für die Wache, aufrecht und stolz. Zähl sie zweimal und zähl sie langsam, und zähl niemals die Dunkelheit."
+			},
+			{
+				"text": "Erste Buchstaben. Zieh eine Linie für die Mauer, einen Buckel für den Hügel, eine Schleife für die Glocke und einen Punkt für die Lampe. So lernt ein Kind schreiben: aus den Dingen, die ein Kind vom Fenster aus sieht."
+			},
+			{
+				"text": "Regeln der Schule. Wasch dir die Hände. Häng deinen Mantel auf. Renn nach dem Abendläuten nicht über den Hof. Frag den Lehrer, was und wie und wann. Das Warum ist für später, wenn du alt bist, und dann sagt es dir der Lehrer."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_eye",
+		"title": "Vierzig Wörter Goblinisch",
+		"byline": "In zwölf Handelsjahren gesammelt von Josep Ketch, der zugibt, etwa die Hälfte zu verstehen.",
+		"pages": [
+			{
+				"text": "Zuerst das Wort, das sie für sich selbst benutzen: ruun. Man sagt mir, es bedeutet die Leute oder wir oder vielleicht die, die singen. Ein Goblin, der ruun sagt und dabei auf seine Brust zeigt, bedroht dich nicht. Er stellt sich vor."
+			},
+			{
+				"text": "Ruunhal. Der Ort. Ihre Heimat, obwohl das Wort auch benutzt wird, wenn sie zum Himmel zeigen, auf einen Herd und einmal auf eine sehr gute Suppe. Ich habe nicht herausgefunden, was die drei gemeinsam haben. Ich habe eine Theorie über die Suppe."
+			},
+			{
+				"text": "Sa heißt ja, thu heißt nein, und ein Goblin, der beides zugleich sagt, ist höflich in einer Sache. Lai ist Licht oder eine Lampe oder Hoffnung, je nachdem, wie man es summt. Sie summen mehr, als sie sprechen. Ich habe nur das Sprechen."
+			},
+			{
+				"text": "Die übrigen meiner vierzig schreibe ich hier nicht nieder, denn bei der Hälfte müsste ich raten, und ein falsches Wort zur falschen Person in der Dämmerung ist schlimmer als Schweigen. Lerne ruun und sa und lai. Sprich sie freundlich."
+			}
+		]
+	},
+	{
+		"id": "item:book_ember_script",
+		"title": "Kerze ohne Feuerstein",
+		"byline": "Ein Faltblatt für Neugierige von Bryony Tull, Heckenhexe der Hochmoore, die sagt, es gehe hauptsächlich um Geduld.",
+		"pages": [
+			{
+				"text": "Die Leute bitten mich, es ihnen beizubringen. Ich sage: Ich kann dir das Sitzen beibringen. Danach seid ihr du und die Kerze. Ich habe nie eine zweimal auf dieselbe Weise entzündet, und ich habe eine ganze Menge entzündet."
+			},
+			{
+				"text": "Was ich dir sagen kann: Sei warm. Sei satt. Versuch es nicht. Je härter ein Mensch greift, desto weniger kommt. Eine Kerze, von einer verängstigten Hexe entzündet, ist eine Kerze, die mit einem Streichholz entzündet wurde. Ich halte Streichhölzer für die ängstlichen Tage. Keine Schande dabei."
+			},
+			{
+				"text": "In manchen Nächten, nahe den Steinen auf dem Moor, entzündet sich die Kerze, ehe ich mit dem Sitzen fertig bin. Ich nehme kein Verdienst in Anspruch. Die Luft war in jener Nacht freundlich. In solchen Nächten sage ich laut danke, zu niemandem, und koche den Tee."
+			},
+			{
+				"text": "Das ist alles, was ich weiß, und ich werde für ein dickeres Buch nichts anderes vorgeben. Wenn du eine Kerze entzündest, sag es mir. Wenn du zwei entzündest, sag mir, wie, und dann sage ich dir, dass ich es auch nicht weiß. Komm zum Tee. Bring Brot mit."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_ring",
+		"title": "Briefe einer Cousine",
+		"byline": "Briefe einer Cousine von der anderen Seite der Familie, an wen auch immer jetzt den Hof führt.",
+		"pages": [
+			{
+				"text": "Wir haben vor drei Generationen hinausgeheiratet, ich bin also nur am Kinn eine Ashgrove. Meine Großmutter sagte, die Familie habe schon immer ein Händchen für Pflanzen gehabt. Ich sagte, sie meine wohl Kohl. Sie sagte, nein."
+			},
+			{
+				"text": "Unser eigener Garten gedeiht seltsam gut. Die Bohnen klettern, ehe ich die Stangen setze. Ich dachte, es liege am Boden. Mein Mann sagt, es sei Schmeichelei. Ich habe den Bohnen leise gedankt, für alle Fälle."
+			},
+			{
+				"text": "Denk nicht, ich wolle den Hof. Ich will einen Sonntagsbesuch, einen Stuhl in der Küche und eine von Elsbeths Pasteten, falls das Rezept noch in der Familie ist. Man sagt, es sei in alten Tagen ein feines Haus gewesen. Man sagt vieles."
+			},
+			{
+				"text": "Bei uns erzählt man, einer aus der Familie habe einmal etwas Schreckliches getan, und deshalb hätten wir uns zerstreut. Ich glaube es nicht. Familien zerstreuen sich, weil Betten klein sind und Wege lang. Schreib zurück. Ich hebe meine Briefe auf."
+			}
+		]
+	},
+	{
+		"id": "item:book_rune",
+		"title": "Bruchstücke vom Sternenfall",
+		"byline": "Feldbuch von Sable Wynn, Reliktjägerin. Seiten mit Tee und etwas Grünerem befleckt.",
+		"pages": [
+			{
+				"text": "Tag drei am Fels. Der Boden ist in einem Ring glasig, vierzig Schritte breit. Was hier fiel, fiel langsam, sonst wäre der Boden ein Krater. Gefunden: eine Scherbe, warm wie Brot. Eingesteckt. Sag es niemandem."
+			},
+			{
+				"text": "Tag fünf. Auf der alten Karte von einem früheren Jäger vermerkt: elf Einschläge in den Jahren vor der Zerreißung. Ich zähle drei in Reichweite. Die anderen sind Sumpf oder See oder jemandes Vermögen. Die Scherben summen, wenn der Mond aufgeht."
+			},
+			{
+				"text": "Tag sechs. Ein Gedanke, der mir nicht gefällt. Elf Einschläge, und dann riss der Himmel auf. Man hat mir gesagt, beides habe nichts miteinander zu tun. Man hat mir auch viel von Leuten erzählt, die mir Karten verkauft haben. Auf meinem Tisch liegen Scherben. Ich schlafe schlecht."
+			}
+		]
+	},
+	{
+		"id": "item:book_crystal",
+		"title": "Die Standsteine",
+		"byline": "Ein Verzeichnis der Steinkreise von Ardenmere, von einem Altertumsforscher, der einem Maßband traut.",
+		"pages": [
+			{
+				"text": "Ardenmere hat mindestens vierzig Kreise. Sie sind älter als die Charta, älter als der Orden und, glaube ich, älter als die Erbauer, wer auch immer sie waren. Die Steine sind nicht bearbeitet. Sie sind ausgewählt. Eine Hand spürt den Unterschied."
+			},
+			{
+				"text": "Meine Instrumente sagen nichts. Meine Hand, am Stein in der Dämmerung, sagt Wärme. Das Kolleg lehrte, dass Kreise Motes sammeln. Sie irren nicht, aber ich glaube, sie beschreiben nur die Form einer Schüssel und nicht die Suppe."
+			},
+			{
+				"text": "Im größten Kreis auf dem Hochmoor ist das Gras innen von anderem Grün. Kein Schaf weidet es ab. Nichts ist eingezäunt. Die Schafe lehnen einfach ab. Ich halte das für das beste Argument, das ich kenne, einen Ort in Ruhe zu lassen."
+			},
+			{
+				"text": "Ich schließe mit einer einfachen Anweisung. Geh einmal sonnenwärts um einen Kreis, die Hand auf jedem Stein. Sag nichts. Nimm nichts. Du weißt, ehe du fertig bist, ob du willkommen bist. Ich war es meistens. Einmal nicht, und ich ging heim."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_sigil",
+		"title": "Das Kollegregister",
+		"byline": "Das Register der Meister des Astralkollegs, geführt vom Hüter der Namen.",
+		"pages": [
+			{
+				"text": "Erster Rang, nach Dienstalter: Ilbert Quane, Meister der Anfänge. Orsolya Marle, Meisterin der Brunnen. Lucan Thorne, Meister des Zweifels. Jeder per Abstimmung aufgenommen, jeder drei Jahre unterrichtet, jeder hier in der Hand des Hüters eingetragen."
+			},
+			{
+				"text": "Zweiter Rang: Wilmot Greve, Meister der Lampen. Dorothea Pask, Meisterin des Wetters. Bertrand Sill, Meister der Steine. Erzmagister Valen Crane, der über den Rängen sitzt und für alle unterzeichnet, seine Hand fest und gleichmäßig."
+			},
+			{
+				"text": "Dritter Rang. Der letzte Eintrag des dritten Rangs ist ein Name, so fest durchgestrichen, dass die Feder die Seite zerrissen hat. Darunter, in der sauberen Hand des Hüters: In diesem Haus nicht auszusprechen. Der Grund ist nicht verzeichnet."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered_skull",
+		"title": "Die Notizen des Streunerjägers",
+		"byline": "Das private Notizbuch von Garrick Voss, der für den Schultheißen eines Bergdorfs Morgen-Streuner jagte.",
+		"pages": [
+			{
+				"text": "Erste Saison. Vier im Steinbruch erwischt, zwei in einer Scheune. Alle klein, alle schwach bei Tag. Lohn: drei Kronen pro Kopf. Der Schultheiß sagt, es sei ehrliche Arbeit, und ich glaube ihm. Ich schlafe gut. Ich vermerke es nur für später."
+			},
+			{
+				"text": "Dritte Saison. Einer von ihnen sang. Kein Schrei. Eine Melodie, leise, immer dieselben vier Töne. Er sang, während ich ihm die Hände band. Ich dachte: Sie haben keine Worte, also singen sie. Dann dachte ich: Das ist ein seltsamer Gedanke."
+			},
+			{
+				"text": "Fünfte Saison. Ein Keller am alten Furt. Ein kleiner, vielleicht ein Kind, mit verbundener Pfote, wo es sich an Glas geschnitten hatte. Jemand hatte es verbunden. Keiner von uns. Ich legte das Seil weg. Ich sagte dem Schultheißen, der Keller sei leer."
+			},
+			{
+				"text": "Siebte Saison. Ich habe aufgehört. Ich halte jetzt Ziegen. Der Schultheiß hat einen anderen gefunden, der billiger ist und gut schläft. Manchmal abends höre ich die vier Töne noch, vom Hügel her. Ich weiß nicht, was sie bedeuten. Ich weiß, dass sie nicht für mich sind."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_star",
+		"title": "Warum die Gabe schwindet",
+		"byline": "Eine Vorlesung von Professor Lucan Thorne von der Akademie Highcrown, von seinen Studenten aufgezeichnet.",
+		"pages": [
+			{
+				"text": "Es gibt drei Theorien. Erstens: Die Gabe ist ein Same, und Samen werden schwächer, wenn man sie jahrhundertelang auf dasselbe Feld sät. Das Blut ermüdet. Zweitens: Sie ist eine Schuld und wurde eingefordert. Drittens, meine, die langweilige."
+			},
+			{
+				"text": "Meine lautet so. Die Gabe ist eine Kerze, und die Nächte sind ein Wind. Eine Kerze in einem stillen Raum brennt ein Zeitalter lang. Eine Kerze im Luftzug flackert, und ihre Kinder flackern, und so weiter, bis der Raum dunkel ist. Ich kann euch den Luftzug nicht zeigen."
+			},
+			{
+				"text": "Ein Student fragt: Wenn die Nächte der Wind sind, wer hat das Fenster geöffnet? Ich sage: Das ist die Frage, die der Orden mich zu stellen gebeten hat zu unterlassen. Im Hörsaal unterlasse ich sie. Im Bett unterlasse ich das Grübeln nicht."
+			},
+			{
+				"text": "Ist die Gabe fort? Nein. Hesta von den Hochmooren entzündet mit einem Gedanken eine Kerze, und ich habe es gesehen. Ein Docht, in einem trockenen Raum, an einem stillen Tag. Es ist kein Wunder. Es ist eine kleine, tapfere Tatsache. Schreibt das auf."
+			}
+		]
+	},
+	{
+		"id": "item:book_green",
+		"title": "Tierwelt von Ardenmere",
+		"byline": "Ein Feldführer eines Naturforschers, bei Tageslicht geschrieben, mit Lücken, wo sich der Verfasser hinter einem Baum versteckte.",
+		"pages": [
+			{
+				"text": "Der Rotfuchs ist klug und hält Abstand. Der Hirsch im Herbst tut weder das eine noch das andere. Hasen boxen im Frühling. Igel summen im Laub. Der Eisvogel ist das einzige Tier, das ich je verlegen gesehen habe, weil es schön ertappt wurde."
+			},
+			{
+				"text": "Frösche singen an warmen Abenden an den Teichen, so laut, dass man vergisst, wie klein ein Frosch ist. Motten kommen zu den Lampen. Glühwürmchen kommen im Sommer und sind das einzige Licht, das ich je dankbar in einer Hecke fand."
+			},
+			{
+				"text": "Manche Tiere habe ich nicht aufgenommen. Die, die sich jenseits der Dämmerung bewegen, haben in einem Feldführer bei Tageslicht keinen Platz. Ein Naturforscher sollte den Rand seiner Seite kennen. Ich habe den Rand gesehen. Ich bleibe auf dieser Seite."
+			},
+			{
+				"text": "Eine letzte Anmerkung zur Methode. Um ein Tier zu kennen, sitze eine Stunde still und dann noch eine. Das meiste, was in Ardenmere sehenswert ist, kommt in der zweiten Stunde, nachdem du aufgehört hast, darauf zu hoffen."
+			}
+		]
+	},
+	{
+		"id": "item:book_night_eye",
+		"title": "Das Kellerlied",
+		"byline": "Aufgeschrieben von Maribel Corrow, Wirtin des Gasthauses Hob und Herd, in der Nacht des ersten Frosts.",
+		"pages": [
+			{
+				"text": "Ich hörte es zuerst durch die Kellertür, nach der Glocke, als das Haus verriegelt war. Kein Kratzen. Kein Knurren. Ein Summen, dünn und gleichmäßig, wie ein Kessel, der übers Kochen nachdenkt. Ich setzte mich mit dem Schürhaken auf die Treppe."
+			},
+			{
+				"text": "Es dauerte bis Mitternacht. Eine Melodie mit einem Ende, und dann fing sie wieder an. Nie hatte ich etwas so Geduldiges gehört. Als ich schließlich die Tür öffnete, war der Keller leer bis auf ein Hühnerei, das von einer Hand gewärmt worden war."
+			},
+			{
+				"text": "Ich erzählte es niemandem, nicht einmal der Wache. In der nächsten Nacht ließ ich die Kellertür unverriegelt und eine Schüssel Haferbrei auf der dritten Stufe. Am Morgen war die Schüssel leer, abgewaschen und ordentlich neben die Stufe gestellt."
+			},
+			{
+				"text": "Ich weiß nicht, was in meinem Keller sang. Ich weiß, dass wer immer es war, danke gesagt hat, auf die einzige Weise, die ein Geschirrtuch nicht kann. Wenn der Keller diesen Winter wieder summt, lasse ich die Tür offen. Ich werde es dem Hauptmann nicht sagen. Ich sage es dir."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_script",
+		"title": "Ein Reisender aus Valcrest",
+		"byline": "Notizen eines Reisenden von jenseits der Berge, der kam, um die berühmten Nächte zu sehen, und der Suppe wegen blieb.",
+		"pages": [
+			{
+				"text": "In Valcrest haben wir dieselben Nächte, aber wir ertragen sie mit mehr Geschmack. Ardenmere erträgt sie mit einer Laterne, einem Eintopf und gänzlicher Dramenlosigkeit, was ich erstaunlich finde. Sie fürchten die Dunkelheit und setzen den Kessel auf. Wir fürchten sie und schreiben Gedichte."
+			},
+			{
+				"text": "Ihre Bräuche sind putzig. Sie sprechen mit ihren Apfelbäumen. Sie sagen Hühnern gute Nacht. Einen knorrigen kleinen Burschen mit Laterne behandeln sie, als wäre er ein Staatsminister. Ich habe mir Notizen gemacht. Ich werde sie in meinen Memoiren verwenden, mit geänderten Namen."
+			},
+			{
+				"text": "Ich gestehe, in einem Punkt habe ich mich geirrt. In meiner dritten Nacht erreichte ein Überfall das Gasthaus. Die Wirtin drückte mir einen Löffel in die Hand und sagte: Halten Sie die Tür. Ich hielt sie. Nie war ich so verängstigt und so nützlich. Bitte erzählen Sie es Valcrest nicht."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_flower",
+		"title": "Kräuterbuch der Hecke",
+		"byline": "Von Aldith Fenn, die sich bei Pilzen zweimal geirrt hat und klüger davon wurde.",
+		"pages": [
+			{
+				"text": "Schafgarbe stillt eine Blutung. Spitzwegerich lindert einen Stich. Beinwell fügt Gebrochenes, aber langsam und nicht an einer noch schmutzigen Wunde. Brennnessel ist Suppe, Faden und Stärkung, und die einzige Pflanze, die auf Respekt besteht."
+			},
+			{
+				"text": "Lerne zuerst die Gifte. Fingerhut sieht aus wie ein Freund und benimmt sich wie ein Dieb. Schierling sieht aus wie ein Vetter der Möhre. Wenn du nicht sicher bist, weißt du es nicht. Wenn du es nicht weißt, isst du nicht. Die Hecke ist großzügig, aber nicht nachsichtig."
+			},
+			{
+				"text": "Sammle am Morgen, nach dem Tau und vor der Hitze. Nimm ein Drittel, lass zwei. Danke der Pflanze, laut, wenn du magst, still, wenn du musst. Es ist kein Aberglaube. So sorgst du dafür, dass es nächstes Jahr eine Hecke gibt."
+			},
+			{
+				"text": "Zuletzt eine Kleinigkeit. Wenn jemand krank ist, ist das Kraut ein Drittel der Heilung. Der Kessel, die Decke und jemand, der daneben sitzt, sind die anderen zwei Drittel. Ich habe nie eine Hecke gefunden, in der die wachsen."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_tree",
+		"title": "Wanderung durch die alten Wälder",
+		"byline": "Notizen eines Wanderers mit schlechtem Orientierungssinn und gutem Sinn für Stille.",
+		"pages": [
+			{
+				"text": "Die alten Wälder sind alt wie eine Großmutter. Sie sind nicht furchteinflößend. Sie sind einfach sicher. Die Eichen stehen eine lange Armlänge auseinander, und dazwischen fällt das Licht grün und langsam. Geh sanft. Du bist Gast."
+			},
+			{
+				"text": "Ich fand einen Pfad, der auf keiner Karte stand, und folgte ihm zu einer Lichtung, wo ein Ring aus Pilzen um einen flachen Stein wuchs. Ich trat nicht hinein. Ich war gut erzogen worden. Ich setzte mich davor und aß mein Brot, und der Stein schien erfreut."
+			},
+			{
+				"text": "Die Wälder sind nach der Dämmerung nicht sicher. Ich sage das nicht, um zu erschrecken. Ich sage es, weil die Bäume ihre eigenen Stunden haben und die Wesen, die darunter wandeln, andere. Sei am Waldrand, ehe das Licht gelb wird."
+			},
+			{
+				"text": "Auf dem Rückweg ging ein Fuchs ein paar Schritte vor mir und sah sich gelegentlich um, als wolle er prüfen, ob ich käme. Er brachte mich bis zum Tor. Nie bin ich höflicher geleitet worden. Ich ließ einen Apfel auf dem Pfosten liegen."
+			}
+		]
+	},
+	{
+		"id": "item:book_staring",
+		"title": "Notizen zum Hungern",
+		"byline": "Fallnotizen von Dr. Imre Halloran, Arzt im Hospital von Highcrown.",
+		"pages": [
+			{
+				"text": "Fall eins. Ein Goblin, mit gebrochenem Arm im Morgengrauen gebracht. Tagsüber ruhig und zitternd. In der Dämmerung wild. Er zerriss den Verband und biss den Pfleger. Um Mitternacht war er überhaupt kein Patient mehr. Ich vermerke: Der Wandel kam mit der Dunkelheit, nicht mit dem Schmerz."
+			},
+			{
+				"text": "Fall vier. Dasselbe, aber er wurde in der Nacht im alten Steinkeller unter der Kapelle festgehalten. Er blieb ruhig. Er schlief. Ich habe die Maurer gefragt, welcher Stein der Keller ist. Sie wissen es nicht. Er ist kalt und nass in der Hand."
+			},
+			{
+				"text": "Fall neun. In einer Hochscheinnacht zu den Standsteinen im Moor gebracht, wo die Luft glitzerte. Der Patient, ein rasender, wurde zwischen den Steinen ruhig und weinte. Ich halte das Weinen fest, ohne eine Theorie dafür."
+			},
+			{
+				"text": "Ich nenne das Leiden das Hungern, mangels eines besseren Wortes. Es ist keine Bosheit. Wenn ich sagen muss, was es ähnelt, dann einem Mann, der lange ohne Brot war. Ich habe das niemandem gezeigt, und der Orden würde es Gefühlsduselei nennen."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_blade",
+		"title": "Briefe eines Nachtwächters",
+		"byline": "Briefe von Pell Aldwin, frisch vereidigter Nachtwächter, an seine Mutter in Distelbach.",
+		"pages": [
+			{
+				"text": "Liebe Ma, sie gaben mir einen grauen Umhang und einen Speer und sagten, ich solle nicht tapfer sein. Ich dachte, ich hätte mich verhört. Sie sagten, wer tapfer ist, kommt auf die Tafel. Ich soll vorsichtig sein, langweilig, und bei Morgengrauen zu Hause."
+			},
+			{
+				"text": "Der Feldwebel sagt: Sei langweilig. Eine langweilige Nacht ist eine gute Nacht. Ich bin seit einem Monat sehr langweilig, und der Feldwebel sagt, ich mache mich prächtig. Außerdem lerne ich, Tee für zwölf in einem Topf zu kochen."
+			},
+			{
+				"text": "In der fünften Nacht des Monats gab es einen Überfall. Wir hielten stand. Ich bin nicht gerannt. Ich hatte die ganze Zeit Angst, und niemand sagte ein Wort darüber, was, wie ich verstand, die Freundlichkeit war. Danach zitterten meine Hände über dem Tee."
+			},
+			{
+				"text": "Schick Socken. Sag Da, die Mauer zu Hause ist dicker, als sie aussieht, und er soll aufhören, sich um das Dach zu sorgen. Sag den Hühnern Grüße von mir. Ich weiß, du tust es nicht, aber ich stelle mir gern vor, dass du es sagst. Dein Sohn Pell."
+			}
+		]
+	},
+	{
+		"id": "item:book_clasped",
+		"title": "Der graue Stein",
+		"byline": "Der Bergmannsgilde von Grimdelve erzählt vom alten Vorarbeiter Dunmar Kell.",
+		"pages": [
+			{
+				"text": "Wir trieben einen neuen Stollen voran, als die Spitzhacke auf eine Ader aus grauem Stein traf, kühl wie ein Brunnen. Die Lampen brannten in ihrer Nähe niedriger. Mein Großvater sagte, der Stein trinke das Licht. Das war das Erste, was man über Dampstone wusste."
+			},
+			{
+				"text": "Der Rest wurde uns von einem Goblin beigebracht, der sich verirrt hatte. Der Morgen erwischte ihn in unserem Schacht, und er kroch auf die Ader zu und blieb einen Schritt davor stehen. Er kam nicht näher. Er zitterte wie ein Wesen gegen einen kalten Wind. Dann floh er den Stollen hinauf."
+			},
+			{
+				"text": "In jenem Winter errichteten wir eine Mauer aus dem Stein um das Lager. Kein Goblin überschritt sie. Niemand kann sagen, warum. Der Orden nennt es Gnade. Die Bergleute sagen, der Stein sei einfach etwas, das Goblins nicht mögen, wie eine Katze Wasser nicht mag."
+			},
+			{
+				"text": "Ein Wort vom alten Vorarbeiter. Der Stein ist schwer, nasskalt in der Hand und ein schlechtes Dach. Nimm ihn für Mauern und Herde. Schnitz dir kein Bett daraus, was die Kesselflicker auch erzählen. Frag mich, woher ich das weiß."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_pink",
+		"title": "Väterchen Dochts Nacht",
+		"byline": "Eine Gutenachtgeschichte für die Laternennacht. Lies sie langsam und halte inne, wenn das Kind schläft.",
+		"pages": [
+			{
+				"text": "In der längsten Nacht des Jahres, wenn die Dunkelheit am dichtesten ist und die Sterne klein sind, wandert ein alter Mann im roten Mantel von Dorf zu Dorf, mit einer silbernen Schere und einer Tasche voller Streichhölzer."
+			},
+			{
+				"text": "Er heißt Väterchen Docht, und er stutzt jede Lampe der Welt, eine nach der anderen, damit das Licht sauber brennt und die Menschen schlafen können. Er weckt nicht die Hunde. Er weckt nicht die Babys. Er weckt nur die Lampen, und die sind froh."
+			},
+			{
+				"text": "Einmal blieb ein Junge wach, um ihn zu sehen. Väterchen Docht kam durchs Schlüsselloch, dünn wie ein Wunsch, stutzte die Lampe und lächelte. Der Junge sagte: Aber du bist nicht echt. Väterchen Docht sagte: Nein. Aber die Lampe ist es, und die Nacht, und du."
+			},
+			{
+				"text": "Und am Morgen war der letzte Docht in der Straße ein wenig zu lang, und der Junge wusste es. Er erzählte es nie jemandem. Er wuchs auf, stutzte selbst Lampen und ließ einen Docht ein wenig lang für die Kinder. So wird die Geschichte bewahrt. Gute Nacht."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_orange",
+		"title": "Die Herdköchin",
+		"byline": "Von Bess Quillfeather vom Gasthaus Distelbach. Kochen für sechs, für zwölf oder für jeden, der anklopft.",
+		"pages": [
+			{
+				"text": "Auch ein Herd ist ein Gespräch. Bau das Feuer niedrig und langsam, mit Eiche für die Hitze und Apfel für die Süße. Ein Topf, der den ganzen Tag köchelt, ist drei wert, die eine Stunde kochen. Früh salzen, spät würzen, oft kosten."
+			},
+			{
+				"text": "Eintopf: was der Keller hergibt, Zwiebeln zuerst, ein Knochen für den Boden, ein Löffel Essig, um ihn zu wecken. Brot: siehe Elsbeth, sie ist besser. Käse: Geduld. Suppe bei einem Überfall: dick, heiß, in Bechern, damit die Hände frei bleiben."
+			},
+			{
+				"text": "Eine Köchin lernt zweierlei. Menschen erinnern sich eher daran, satt geworden zu sein, als an das, was gesagt wurde. Und niemand hat je bereut, noch für eine Schüssel zu bleiben. Deck einen Platz mehr. Es gibt immer jemanden, der ihn braucht."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_gem",
+		"title": "Kuriositäten aus der Ostmark",
+		"byline": "Der Katalog eines Händlers für Kuriositäten aus den Freien Städten. Nichts darin wurde zum Laufen gebracht. Alles darin ist reizend.",
+		"pages": [
+			{
+				"text": "Posten eins: eine Kiste mit gläserner Front, leise summend. In der Ostmark, heißt es, erscheint ein Bild im Glas. Hier zeigt es nur den Besitzer, verwirrt blickend. Hervorragend für den Kaminsims. Posten zwei: ein Stuhl auf Rädern, der rollt, aber leider nirgendwohin fährt."
+			},
+			{
+				"text": "Posten drei: ein weißes Porzellanstück mit einer Kette, sehr schön, Zweck unbekannt. Ich habe es in den Garten gestellt, und die Rosen gedeihen. Posten vier: ein summender Schrank. Innen ist es kalt. Wir haben den Käse darin gelagert, und der Käse ist, ich gebe es zu, vollkommen zufrieden."
+			},
+			{
+				"text": "Eine Anmerkung an den Käufer. Niemand in Ardenmere kann eines davon zum Laufen bringen, und ich vermute, in der Ostmark auch niemand. Sie werden aus Vertrauen verkauft, wegen der Schönheit und der Freude, ein Rätsel zu besitzen. Ich hatte nie eine Beschwerde. Ich hatte viele Einladungen zum Tee."
+			}
+		]
+	},
+	{
+		"id": "item:book_watching",
+		"title": "Das Gerücht von Lanternhold",
+		"byline": "Erzählt im Gasthaus Salzreling von Nan Thessaly, Deckshand, die schwört, es sei wahr, und das seit Jahren schwört.",
+		"pages": [
+			{
+				"text": "Wir wurden im Herbststurm nach Norden getrieben, am letzten verzeichneten Felsen vorbei, und die See wurde schwarz und flach wie Schiefer. Keine Sterne. Dann, voraus, ein Licht. Eine Laterne, dann drei, dann hundert, aufgereiht an einem Ufer wie Perlen."
+			},
+			{
+				"text": "Am Kai standen Menschen. Sie winkten uns herein und riefen in einer Sprache wie unserer, an der die Ecken abgeschliffen waren. Manche hatten spitze Ohren. Eine alte Frau gab mir Tee in einer Tasse mit einem aufgemalten Huhn. Es war guter Tee."
+			},
+			{
+				"text": "Sie wollten nicht sagen, wo sie waren. Sie sagten nur, sie seien Lanternhold, und sie hielten die Lichter an für jeden, der sie brauchen mochte, auf beiden Seiten. Ich fand das eine seltsame Art, es zu sagen. Ich dachte vieles."
+			},
+			{
+				"text": "Im Morgengrauen war das Schiff auf offener See, einen Tag südlich von dort, wo ich geschworen hätte, gewesen zu sein. Die Mannschaft sagt, ich hätte geträumt. Die Tasse liegt in meiner Seekiste. Das Huhn ist ein wenig abgewetzt. Ich trinke jede Laternennacht daraus."
+			}
+		]
+	},
+	{
+		"id": "item:book_crown",
+		"title": "Die Jahre der Charta",
+		"byline": "Ein Bericht an die Krone von Marta Pellam, erster Schreiberin der Nachtwächter.",
+		"pages": [
+			{
+				"text": "Vor der Charta hielt jedes Dorf seine eigene Wache oder keine. Manche Mauern waren aus Stein, manche waren Hecken. Ein Dorf mit guter Mauer verlor nichts. Ein Dorf ohne verlor seine Kinder. Die Krone konnte das nicht ertragen."
+			},
+			{
+				"text": "Die Charta stellte drei Regeln auf. Jedes Dorf hält eine Wache. Jede Wache führt eine Lampe, eine Glocke und einen Dienstplan. Jede Stadt bezahlt eine stehende Wache, die Nachtwächter, die der Krone antworten und nicht dem Bürgermeister."
+			},
+			{
+				"text": "Die Nachtwächter wurden anfangs gehasst. Sie nahmen Korn für Lampenöl und Männer für die Mauern. Dann kam der erste Winter, und die Dörfer, die gezahlt hatten, standen noch. Danach wurde ihnen gedankt, ein wenig, und meist im Stillen."
+			},
+			{
+				"text": "Eine Wache ist nichts Kühnes. Sie ist ein Dienstplan, eine Kanne Tee und jemand, der wach ist, wenn du es nicht sein kannst. Das hat die Charta geschaffen. Deshalb stehen die Dörfer noch, und deshalb halte ich den Dienstplan in Ordnung."
+			}
+		]
+	},
+	{
+		"id": "item:book_pale_mark",
+		"title": "Die Namen an der Wand",
+		"byline": "Ein Verzeichnis, abgeschrieben von Ede Marrin, Schreiber von Distelbach, von den Namen an der Kapellenwand.",
+		"pages": [
+			{
+				"text": "Warum eine Wand. Ein Buch kann verloren gehen, und eine Tafel kann brennen. Stein ist langsam. Wir meißeln jeden Namen dorthin, wo das ganze Dorf auf dem Weg zur Glocke vorbeikommt, damit niemand sagen kann, er habe nicht gewusst, wer verschleppt wurde."
+			},
+			{
+				"text": "Die alten Namen sind abgewetzt. Orlan Ash, ein Pflüger, im ersten Winter. Die Schwestern Garrow, die Wasser holen gingen. Ein Säugling ohne Namen, nur als das Hale-Kind gemeißelt, weil die Familie nicht blieb, um einen zu geben."
+			},
+			{
+				"text": "Die neueren Namen sind scharf. Wat Hollin, einunddreißig. Dory Pike, neun. Bett Corley, die hinausging, um ihren Mann zu finden, und von niemandem gefunden wurde. Bei vielen sah man nicht, wie sie gingen. Sie waren einfach nicht beim Frühstück."
+			},
+			{
+				"text": "An der Wand ist noch Platz. Es gefällt mir nicht, dass ich das weiß. Jedes Jahr fragt der Steinmetz, ob wir Raum lassen sollen, und jedes Jahr sagt der Schultheiß: ja, ein wenig. Ich füge unten in dieses Verzeichnis eine Zeile ein: möge der Platz leer bleiben."
+			}
+		]
+	},
+	{
+		"id": "item:book_heart",
+		"title": "Briefe zwischen Glocken",
+		"byline": "Briefe zwischen zwei Läutern der Morgenglocke, von einer von ihnen in einem Band aufbewahrt.",
+		"pages": [
+			{
+				"text": "Erster Brief. Der Osturm ist kalt. Deine Hände wären auf dem Seil wärmer als meine, aber ich lerne. Ich habe heute Morgen die Schläge gezählt und bei dreißig den Faden verloren, weil ich an dich dachte. Der Glocke machte es nichts. Die Glocke ist großzügig."
+			},
+			{
+				"text": "Antwort. Der Westturm ist kälter, wenn du es glauben kannst. Eine Taube hat im Schalloch genistet, und ich bringe es nicht übers Herz, sie zu vertreiben. Ich läute um sie herum. Sie scheint es zu billigen. Der Glockenwart sagt, das stehe nicht in den Regeln. Ich sage, es ist Platz."
+			},
+			{
+				"text": "Später. Strenger Frost. Ein Überfall in der Nacht, drei Straßen weiter. Wir läuteten das lange Geläut, und ich dachte an jede Hand an jedem Seil in Ardenmere, wir alle ziehen auf denselben Morgen zu. Du warst eine davon. Das ist ein großer Trost im Dunkeln."
+			},
+			{
+				"text": "Letzter Brief. Der Frühling kommt. Triff mich am Fuß des Osturms am ersten klaren Morgen, und wir läuten gemeinsam, wir beide, so laut, wie das Seil es erlaubt. Bring Brot mit. Ich bringe die Entschuldigungen der Taube mit."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_eye",
+		"title": "Die Narbenglas-Warnung",
+		"byline": "Von einem Überlebenden geschrieben und an jeder Querung des Narbenlandes angeschlagen. Lies es, ehe du gehst.",
+		"pages": [
+			{
+				"text": "Das Glas ist alt, scharf und warm im Griff. Es hält Motes auch bei Tageslicht. Das heißt, die Dinge, die nachts gehen, vor allem die Knochen, gehen dort mittags. Trau der Sonne im Narbenland nicht. Sie dekoriert nur."
+			},
+			{
+				"text": "Geh an der toten Baumlinie entlang, nie an der glitzernden. Nimm Wasser mit. Nimm Salz mit. Tritt, wo andere getreten sind. Heb die hübschen Scherben nicht auf, sie summen und sie beißen. Schlaf nicht. Wenn du deinen Namen hörst, ist es kein Freund."
+			},
+			{
+				"text": "Ich ging mit vieren hinein. Zwei kamen heraus. Der dritte sitzt in der Wand der Querung und ich sehe ihn nicht an. Den vierten trug ich und trug ihn nicht gut genug. Ich sage dir das, damit du den Rest glaubst."
+			},
+			{
+				"text": "Wenn du queren musst, quere in der grauen Stunde vor der Morgendämmerung, wenn das Glas am kältesten ist. Quere schnell und schweigend. Und wenn du die andere Seite erreichst, dreh dich um und sag dem Boden danke. Er hat dich nicht genommen. Das ist ein Gefallen."
+			}
+		]
+	},
+	{
+		"id": "item:book_long_watch",
+		"title": "Die lange Wache",
+		"byline": "Eine Geschichte Ardenmeres für die Glockenschulen, niedergeschrieben von Schwester Wenna Hale vom Orden der Morgenglocke.",
+		"pages": [
+			{
+				"text": "Vor langer Zeit, im Zeitalter der Motes, war Magie so alltäglich wie Brot. Eines von zwanzig Kindern kam mit der Gabe zur Welt. Zauberer errichteten Mauern mit einem Wort und heilten über Nacht ein gebrochenes Bein. Ihre große Schule stand am Sternenfallfels: das Astralkolleg."
+			},
+			{
+				"text": "Die alten Straßen, Brücken und Wachtürme, die heute in Trümmern liegen, errichteten die Magierfürsten. Doch jede Generation von Zauberern war ein wenig schwächer als die vorige. Die Weisen nannten es eine magere Zeit und warteten, dass sie vorüberging. Sie ging nicht vorüber."
+			},
+			{
+				"text": "Dann kam die Erste Nacht. In einer Nacht im späten Herbst brachen Goblins überall im Königreich aus der Dunkelheit. Tausende gingen verloren, und viele wurden verschleppt und nie gefunden. Im Morgengrauen waren die Goblins fort. Bei Einbruch der Dämmerung kehrten sie zurück."
+			},
+			{
+				"text": "Im Jahr darauf befahl die Krone jedem Dorf, eine Mauer zu bauen und bei Dämmerung und Morgengrauen eine Glocke zu läuten. So wurde unser Orden geboren. Im dritten Jahr gaben verängstigte Menschen den Magiern die Schuld und brannten das Kolleg nieder. Es war eine grausame Tat, und seine Bücher sind verloren."
+			},
+			{
+				"text": "Einige Jahre später fanden die Bergleute von Grimdelve Dampstone, den grauen Stein, den Goblins meiden. Unsere Herde sind bis heute daraus gebaut. Dann gab die Nachtwache-Charta jedem Dorf seine Wache, und die Krone stellte die Nachtwächter auf, um die Städte zu schützen."
+			},
+			{
+				"text": "Warum kommen die Nächte? Manche geben dem Mond die Schuld, andere flüsternd den alten Magiern. Der Orden lehrt, die Nächte seien eine Prüfung, und es sei nicht an uns, mehr zu wissen. Eines aber wissen wir: Jede Nacht geht zu Ende, und im Morgengrauen läutet die Glocke."
+			},
+			{
+				"text": "Darum halte deine Laterne gestutzt und deine Läden verriegelt. Beobachte den Himmel zum Hochschein, wenn die Nächte am schlimmsten sind. Erleuchte in der Laternennacht jedes Fenster und haltet gemeinsam Wache. Sei vor der Abendglocke zu Hause. Sä nach der Sonne, schlaf nach der Glocke."
+			},
+			{
+				"text": "Auf der Innenseite des hinteren Einbands, in großen Kinderbuchstaben: Edwin Ashgrove, sein Buch. Wenn ich groß bin, werde ich Nachtwächter."
+			}
+		]
+	},
+	{
+		"id": "item:book_lantern_keeper",
+		"title": "Der Laternenwärter",
+		"byline": "Ein Handbuch für alle, die Straßenlaternen pflegen, von Wilmot Cray, Laternenanzünder von Highcrown.",
+		"pages": [
+			{
+				"text": "Kürze den Docht jeden Abend, kurz und gerade. Ein langer Docht raucht, und eine rauchende Lampe ist eine Lampe, die um drei Uhr morgens erlischt, wenn du schläfst. Wisch das Glas mit einem trockenen Lappen ab. Niemals mit einem nassen."
+			},
+			{
+				"text": "Öl. Rapsöl im Sommer, Fischöl in den Küstenstädten, und nie das billige Zeug zum Hochschein. In den Nächten, in denen der Himmel schimmert, brennt jede Lampe gieriger. Füll sie bis zum Hals und trag eine Flasche mit."
+			},
+			{
+				"text": "Laternennacht. Jedes Fenster ist erleuchtet, und so zählt jede Straßenlaterne weniger, aber zünde die an der Ecke zuletzt an. So ist die Straße zwischen einem Haus und dem nächsten nie dunkel, nicht einmal einen Augenblick."
+			},
+			{
+				"text": "Die Kinder sagen, Väterchen Docht stutze in der Laternennacht in rotem Mantel die Lampen. Ich lasse sie reden. An der letzten Lampe lasse ich den Docht ein wenig lang, damit die Geschichte am Morgen wahr ist. Es kostet mich nichts."
+			}
+		]
+	},
+	{
+		"id": "item:book_mortar_dampstone",
+		"title": "Mörtel und Dampstone",
+		"byline": "Regeln zum Verlegen von Dampstone, von Meisterin Brenna Flint, Mauermeisterin von Grimdelve.",
+		"pages": [
+			{
+				"text": "Leg eine Lage grauen Steins am Fuß und eine zweite an der Krone, dazwischen gewöhnlichen Stein. Zwei Lagen halten die Kälte der Mauer. Eine dritte ist für die sehr Verängstigten, und es ist keine Schande, so zu sein."
+			},
+			{
+				"text": "Misch den Mörtel mit Splitt vom Stein selbst. Mörtel von anderswo zerbröselt in der Nässe, und der erste harte Frost öffnet die Fugen. Grauen Splitt, Kalk und Wasser aus einem tiefen Brunnen. Kein Bachwasser. Niemals."
+			},
+			{
+				"text": "Lass keine Lücke, so klein sie auch sei. Goblins finden eine Fuge, wie Wasser sie findet. Wenn du eine Öffnung lassen musst, mach eine Tür daraus, häng eine Tür hinein und verriegle die Tür. Eine ehrliche Lücke ist besser als eine versteckte."
+			},
+			{
+				"text": "Herdsteine sind Dampstone, und deshalb behält ein bewohntes Haus seine Schwelle. Wenn du einen guten Herd setzen kannst, kannst du eine Mauer setzen. Der Rest ist Geduld und schlechte Knie. Meine sind sehr schlecht. Die Mauern sind sehr gut."
+			}
+		]
+	},
+	{
+		"id": "item:book_watch_songs",
+		"title": "Lieder der Nachtwache",
+		"byline": "Gesammelt von Dabney Farrow, der schlecht Wache stand und gut sang.",
+		"pages": [
+			{
+				"text": "Die Laternenrunde. Geh die Mauer ab und sing es langsam. Eine Lampe an und eine Lampe klein. Zähl die Steine, zähl die Sterne. Hier ist nichts, was nicht uns gehört. Rund und rund, bis der Morgen kommt, rund und rund bis zur Sonne."
+			},
+			{
+				"text": "Tee um Drei. Oh, um drei kocht der Kessel, und die Mauer steht noch. Wer hat die Kekse gebracht? Nicht ich. Nicht ich. Oh, um drei kocht der Kessel, und keiner schläft, und wenn doch einer schläft, nun, wir sagen es dem Hauptmann nicht."
+			},
+			{
+				"text": "Haltet die Mauer. Haltet die Mauer, haltet die Mauer, erst eine Hand, dann die andere. Haltet die Mauer, haltet die Mauer, ich halte meinen Bruder. Wenn die Dunkelheit über den Hügel kommt, halten wir sie still, wir halten sie still."
+			},
+			{
+				"text": "Wiegenlied für einen neuen Wächter. Still jetzt, Kleiner, die Mauer ist hoch. Die Lampe brennt, und die Sterne sind nah. Wenn du Angst hast, ist das gut. Wir hatten alle Angst in unserer ersten Nacht. Schlaf ein wenig. Wir wecken dich um drei."
+			}
+		]
+	},
+	{
+		"id": "item:book_ashgrove_ledger",
+		"title": "Das Ashgrove-Hauptbuch",
+		"byline": "Geführt von Edwin Ashgrove, Bauer, in schlichter Handschrift und noch schlichterer Stimmung.",
+		"pages": [
+			{
+				"text": "Frühling. Saatgerste, zwei Säcke. Lampenöl, sechs Flaschen, teurer als im Vorjahr. Den Nordzaun geflickt, schon wieder. Dem Morgenglockenorden den Zehnten in Eiern gezahlt, was der Glockenwart für unüblich hält."
+			},
+			{
+				"text": "Sommer. Vierzig Eier verkauft, einen Widder und einen schlechten Karren. Einen guten Karren gekauft. Hühner legen gut. Kuh unpässlich. Anmerkung: Das neue graue Schaf bleibt nicht im Paddock und hat Ansichten über Tore."
+			},
+			{
+				"text": "Herbst. Erntefest. Zwei Knechte für die Woche gedungen. Überfälle: drei, alle leicht, alle nach dem Abendessen. Mehr für Fensterläden als für Saatgut ausgegeben. Der Nachtwächter sagt, so bleibt ein Hof ein Hof."
+			},
+			{
+				"text": "Winter. Das Dach hielt. Rechnungen bezahlt, knapp. Am Fuß dieser Seite hat Elsbeth mit Bleistift geschrieben: Und die Apfelbäume? Ich habe sie nicht eingetragen. Sie kosten nichts. Das soll so bleiben."
+			}
+		]
+	},
+	{
+		"id": "item:book_elsbeth_receipts",
+		"title": "Elsbeths Rezepte",
+		"byline": "Elsbeth Ashgrove, Hofköchin. Für wen auch immer als Nächstes an diesem Herd steht.",
+		"pages": [
+			{
+				"text": "Haferbrot. Vier Tassen Hafer, eine Tasse Mehl, Wasser, bis es sich wie ein guter Streit anfühlt, eine Prise Salz. Backen, bis die Kruste beim Klopfen klingt. Warm essen. Am dritten Tag ist das Brot alt, also iss es vorher."
+			},
+			{
+				"text": "Ei-und-Lauch-Pastete. Sechs Eier, drei Lauchstangen, etwas Sahne, Teig nur unten. Frag nicht, warum. Edwin mochte den Teig oben, ich unten, und die Pastete mochte uns beide, solange sie still blieb."
+			},
+			{
+				"text": "Apfelmus-Butter. Fallobst, geschält, mit Most und Nelken, einen Nachmittag auf kleinster Flamme. Rühren und dabei an etwas anderes denken. Ein zu scharf beobachteter Topf brennt an. Ein Topf, mit dem man sanft spricht, nicht."
+			},
+			{
+				"text": "Letzte Seite. Manche Nächte koche ich ohne Grund Suppe und stelle sie auf die Fensterbank. Morgens ist die Schüssel leer. Ich frage nicht. Ich spüle die Schüssel. Wenn du das findest, darfst du das auch, und halte den Kessel warm."
+			}
+		]
+	},
+	{
+		"id": "item:book_edwin_almanac",
+		"title": "Edwins Almanach",
+		"byline": "Edwin Ashgroves Almanach für den Hof: Sprüche, Termine und was das Wetter letztes Jahr tat.",
+		"pages": [
+			{
+				"text": "Säe die Gerste, wenn der Schlehdorn blüht, nicht früher. Frost am Dorn heißt Frost am Keimling. Setzen sich die Hühner früh in der Dämmerung, hol die Wäsche rein. Setzen sie sich gar nicht, hol alles rein."
+			},
+			{
+				"text": "Regen vor sieben, klar um elf. Ein roter Morgen ist ein schlechtes Zeichen für die Wäsche und ein gutes für die Nacht, denn die Goblins mögen graues Wetter lieber. Eine lange Dürre verlangt ein Gebet und einen Eimer, in dieser Reihenfolge."
+			},
+			{
+				"text": "Notiz für den Erben, falls es einen gibt: Die Apfelbäume an der Südmauer blühen zehn Tage zu spät und tragen das beste Obst. Sprich mit ihnen. Sag niemandem, dass ich es dir gesagt habe. Es ist keine Magie. Es ist Anstand."
+			},
+			{
+				"text": "Das Jahr dreht sich mit dem ersten Frost und der ersten harten Nacht. Ich habe sie elf Jahre lang aufgeschrieben, und sie fallen nie auf denselben Tag. Das ist die Lehre eines Almanachs: Er lehrt dich, aus dem Fenster zu sehen."
+			},
+			{
+				"text": "Plan für ein kurzes Beet westlich der Tür: Karotten, Kohl, Gurken, grüne Bohnen, Rote Bete und am Ende ein Kürbis zur Gesellschaft. Nicht der beste Boden. Er hat das Abendlicht. Dort denke ich nach."
+			},
+			{
+				"text": "Suppe, Fensterbrett, Glocke. In dieser Reihenfolge. Alles andere in diesem Buch kann bis zum Morgen warten."
+			}
+		]
+	},
+	{
+		"id": "item:book_seedsmans_year",
+		"title": "Das Jahr des Saatguthändlers",
+		"byline": "Von Hobb Bentwhistle, Saatguthändler dreier Marktstädte, für alle, die zum Leben oder aus Liebe pflanzen.",
+		"pages": [
+			{
+				"text": "Frühling. Sä, was der Boden tragen kann, nicht was das Herz will. Möhren mögen lockeren Boden, Kohl festen. Halte Saat trocken und dunkel, nie in einer Scheune, wo die Mäuse Versammlungen abhalten."
+			},
+			{
+				"text": "Sommer. Gieße in der Dämmerung, nicht mittags, und nie so spät, dass die Blätter nass schlafen. Zieh Unkraut jung, dann kommt es heraus wie ein lockerer Zahn. Lass eine Bohne, einen Kürbis, eine Sonnenblume für nächstes Jahr in Samen gehen, so hungrig du auch bist."
+			},
+			{
+				"text": "Herbst. Sammle Saat an einem trockenen Nachmittag und beschrifte sie, ehe du denkst, du würdest dich erinnern. Du wirst es nicht. Winter. Flicke Werkzeug, flicke Pläne und lies dieses Buch noch einmal. Jedes Jahr sagt es etwas anderes. Es ist der Leser, der sich ändert."
+			}
+		]
+	},
+	{
+		"id": "item:book_kind_to_hens",
+		"title": "Gut zu Hühnern",
+		"byline": "Von Marta Pennywhistle, die seit vierzig Jahren Hühner hält und von den meisten gepickt wurde.",
+		"pages": [
+			{
+				"text": "Ein Huhn will vier Dinge: trockenes Stroh, eine hohe Stange, ein Staubbad und seine Ruhe. Gib ihr das, und sie gibt dir ein Ei am Tag und gelegentlich eine Meinung. Jage nie ein Huhn. Es merkt sich das."
+			},
+			{
+				"text": "Sperre sie bei Dämmerung ein, immer, und zähle zweimal. In einer harten Zeit legen gut gefütterte Hühner besser als verängstigte. Hühner, die auf der Stange singen, sind zufrieden. Hühner, die auf einmal verstummen, sagen dir etwas mit ihrem ganzen Körper."
+			},
+			{
+				"text": "Nun zum rotäugigen Huhn, das aus der Dämmerung hereinspaziert. Scheuche es nicht fort. Es ist kein Huhn, wie wir es meinen. Sperr es ein, trag Handschuhe, füttere es mit Korn, und es legt rote Eier und ist jahrelang unhöflich zu dir. Ich halte das für einen fairen Handel."
+			},
+			{
+				"text": "Letzter Rat. Sprich mit deinen Hühnern. Nicht ihretwegen, deinetwegen. Ein Hof ist ein einsames Geschäft, und Hühner sind die einzigen Kollegen, die nicht über den Preis streiten. Jetzt geh. Es wird fast dunkel, und irgendwer ist noch nicht gezählt."
+			}
+		]
+	},
+	{
+		"id": "item:book_herd_paddock",
+		"title": "Herde und Koppel",
+		"byline": "Notizen eines Hirten, der nie das Eilen lernte. Für alle, die eine Kuh, eine Ziege, ein paar Schafe, ein Schwein und ein Pferd halten.",
+		"pages": [
+			{
+				"text": "Die Kuh will Gewohnheit mehr als Gras. Melke sie zur selben Stunde, und sie gibt. Die Ziege will einen Zaun, höher als sie denkt. Schafe wollen Gesellschaft. Ein einsames Schaf ist ein trauriges Schaf, und ein trauriges Schaf ist ein verlorenes Schaf."
+			},
+			{
+				"text": "Das Schwein ist klüger, als es aussieht, und es sieht klug aus. Halte nie ein Schwein in einem Pferch, den es öffnen kann, und benenne es nie, wenn du vernünftig sein willst. Das Pferd erinnert sich an jede Freundlichkeit und jede Möhre. Gib beides großzügig."
+			},
+			{
+				"text": "Der Reichtum eines Hofes ist seine Herde, und der Reichtum einer Herde ist deine Aufmerksamkeit. Hol sie in der Dämmerung herein, zähle sie und sage laut gute Nacht. Die Herde, mit der man spricht, schläft besser, und der Hirte, wie ich finde, auch."
+			}
+		]
+	},
+	{
+		"id": "item:book_skep_keeper",
+		"title": "Der Korbimker",
+		"byline": "Von dem alten Hale von der Kleewiese, der den Bienen meist das Reden überlässt.",
+		"pages": [
+			{
+				"text": "Ein Korb ist ein geflochtenes Gefäß, ein Stock ist ein Zuhause. Stell ihn in die Sonne, windgeschützt, mit dem Flugloch vom Weg abgewandt. Bienen mögen es nicht, angestarrt zu werden. Nähere dich langsam, von der Seite, mit warmen Händen und ohne Eile."
+			},
+			{
+				"text": "Frühling: füttere sie, wenn die Kälte lang war. Sommer: gib ihnen Platz, sonst schwärmen sie. Hängt ein Schwarm an einem Ast, fluche nicht, es ist ein Geschenk, das eine Adresse sucht. Herbst: nimm nur, was sie entbehren können."
+			},
+			{
+				"text": "Bienen halten sich an den Tag. In der Dämmerung kommen sie heim, schließen die Reihen und summen leise durch die Nacht. Ich habe bei den Körben gesessen während eines Überfalls und nichts Schlimmeres gehört als dieses Summen. Ich sage nicht, es schütze uns. Ich sage, es leistet mir Gesellschaft."
+			},
+			{
+				"text": "Wenn du dir nur eins merken musst: Honig wird nicht für uns gemacht. Er wird für den Winter gemacht, und wir dürfen einen Anteil nehmen. Sag am Stock danke und meine es. Sie wissen es. Frag mich nicht, woher. Ich habe das Fragen aufgegeben."
+			}
+		]
+	},
+	{
+		"id": "item:book_orchard_year",
+		"title": "Das Obstgartenjahr",
+		"byline": "Von Tamsin Orrel, Obstbäuerin, die viele Jahre auf viele Äpfel gewartet hat.",
+		"pages": [
+			{
+				"text": "Winter: Schneide an einem trockenen Tag, so, dass Licht hinein und Wind hindurch kann. Ein Baum ist ein Gespräch in Zeitlupe. Schneidest du zu viel, schmollt er ein Jahr. Schneidest du zu wenig, streitet er zwei."
+			},
+			{
+				"text": "Frühling: Blüte, und halte den Atem an. Ein später Frost kann das Jahr in einer Nacht nehmen. Verbrenne nichts, wünsche nichts und bring die Bienen. Sommer: Dünne die Früchte aus. Es tut weh. Ein Baum, der alles trägt, trägt nichts gut."
+			},
+			{
+				"text": "Herbst: Pflücke, wenn sich die Frucht mit einer Drehung löst, nicht mit einem Ruck. Lagere in Stroh, einzeln, kühl. Fallobst für das Schwein und das Mostfass. Ein angeschlagener Apfel ist kein Versagen. Er ist einfach das nächste Rezept."
+			},
+			{
+				"text": "Ich habe einen alten Baum, der neun Jahre nichts gab und dann, in einem Frühling, mehr, als ich tragen konnte. Ich tat nichts anders. Jemand sagte mir einmal, ein Baum gebe, wenn er entschieden habe, dass du bleibst. Ich blieb."
+			}
+		]
+	},
+	{
+		"id": "item:book_fishers_tides",
+		"title": "Die Gezeiten des Fischers",
+		"byline": "Von Jonas Saltmarsh aus Gullhaven, mit Berichtigungen seiner Frau in anderer Tinte.",
+		"pages": [
+			{
+				"text": "Die Flut kommt zweimal am Tag und ist jedes Mal etwa eine Stunde später. Merk dir das, und du ertrinkst nie an einem Kai. Springfluten nach Neu- und Vollmond, Nippfluten dazwischen. Plane den Tag nach dem Wasser, nicht nach der Uhr."
+			},
+			{
+				"text": "Hering im Frühling, im Morgengrauen dicht herangezogen, am selben Tag gesalzen und gefasst. Aal im Herbst, im Lampenlicht in Reusen gefangen. Flicke Netze drinnen und flicke sie gut. Ein Loch ist ein Versprechen an die See, und die hält sie."
+			},
+			{
+				"text": "In der Dämmerung werden die Leitern hochgezogen. Streite nicht mit der Dämmerung. Gestrandete Dinge in den Gezeitenhöhlen gehen uns nichts an, und eine Lampe ist kein Köder. Die Alten sagen, Goblins wateten nicht über das Knie hinaus. Ich habe es einmal getestet. Einmal."
+			},
+			{
+				"text": "In anderer Handschrift mit Bleistift geschrieben: Er hat es nicht einmal getestet. Er hat es dreimal getestet, und ich habe ihn zweimal heimgetragen. Komm zum Abendessen. Es gibt Aal. Komm, ehe die Flut kippt, die Planken werden in der Dämmerung eingezogen."
+			}
+		]
+	},
+	{
+		"id": "item:book_metals_forge",
+		"title": "Metalle und die Esse",
+		"byline": "Von einem Schmied der Schmiede von Distelbach, der von einem Schmied lernte, der von einem Schmied lernte.",
+		"pages": [
+			{
+				"text": "Kupfer ist weich und freundlich und beugt sich einer schlechten Idee. Eisen ist ehrlich und hält eine Schneide, wenn du es geduldig ins Feuer hältst. Bronze, Kupfer und Zinn, ist für die, die den Klang einer Glocke schätzen. Stahl ist Eisen, dem man gesagt hat, was es sein soll."
+			},
+			{
+				"text": "Erhitze bis zur Farbe einer reifen Aprikose, nie bis zur Weißglut. Hämmere gleichmäßig, drehend, und lösche in Öl, nicht in Wasser, es sei denn, du willst es zerspringen lassen. Eine Klinge wird einmal gehärtet. Ein Fehler in diesem Augenblick hängt für immer an der Wand."
+			},
+			{
+				"text": "Werkzeuge überdauern Schwerter. Eine gute Hacke ist mehr wert als ein Schwert, denn sie ernährt ein Haus vierzig Jahre. Mach den Griff passend zur Hand, die ihn halten wird. Ein Werkzeug, das passt, fällt nicht auf. Das ist die ganze Kunst."
+			},
+			{
+				"text": "Zuletzt. Dampstone nimmt eine gute Schneide und eine schlechte Laune an, und beides habe ich nicht gemeistert. Trag eine Lederschürze und halte einen Eimer an der Tür bereit. Schmiede sterben nicht an Altersschwäche. Sie sterben an einer Schürze, die am Haken blieb."
+			}
+		]
+	},
+	{
+		"id": "item:book_tide_caves",
+		"title": "Gezeitenhöhlen",
+		"byline": "Lehren der Fischereiflotte von Gullhaven, auf die kalte Art gelernt, für alle, die meinen, eine Höhle sei nur eine Höhle.",
+		"pages": [
+			{
+				"text": "Die Höhlen nördlich des Hafens sind reich an Krabben und arm an Glück. Sie füllen sich von hinten, nicht von vorn, sodass das Wasser, das dich einsperrt, von hinten kommt. Geh bei Ebbe hinein. Verlass sie zur Hälfte. Nimm ein Seil und einen Freund mit."
+			},
+			{
+				"text": "In den trockenen hinteren Kammern findest du vielleicht Dinge, die das Meer aufbewahrt hat. Seile, Planken, eine Lampe, einen Stiefel. Lass den Stiefel liegen. In den Tümpeln gibt es leuchtende Algen, die hübsch sind und sehr schlecht für den Magen."
+			},
+			{
+				"text": "In der Dämmerung gehören die Höhlen dem, was der Morgen zurückließ. Gestrandete Goblins drängen sich dort, nass, mürrisch und nicht so gefährlich, wie sie aussehen, aber ich würde keinen Finger darauf wetten. Wenn das Licht orange wird, bist du spät."
+			},
+			{
+				"text": "Mein Großvater wurde in diesem Gewerbe neunzig mit drei Regeln. Kenne die Flut. Kenne den Weg hinaus. Und gehe nie in eine Höhle, weil jemand anderes mit einer Geschichte daraus zurückkam. Er ist der einzige Mann, den ich kenne, der nie eine erzählte."
+			}
+		]
+	},
+	{
+		"id": "item:book_capybara_tale",
+		"title": "Die Geschichte vom Wasserschwein",
+		"byline": "Eine Geschichte für die Kleinsten, über ein Wasserschwein, einen Goblin und einen sehr warmen Teich.",
+		"pages": [
+			{
+				"text": "Es war einmal ein Wasserschwein, das im Hofteich lebte und sich nie in seinem Leben beeilt hatte. Frösche eilten. Enten eilten. Der Bauer eilte am meisten. Das Wasserschwein saß mit halb geschlossenen Augen im Wasser und dachte: Warum?"
+			},
+			{
+				"text": "Eines Abends kroch ein kleiner Goblin aus dem Schilf. Er war nass und mürrisch und sehr hungrig. Die Frösche flohen. Die Enten flohen. Das Wasserschwein floh nicht. Es rückte nur ein bisschen, um Platz zu machen."
+			},
+			{
+				"text": "Der Goblin setzte sich ins warme Wasser. Er war noch nie warm gewesen. Er vergaß, wütend zu sein. Er vergaß, hungrig zu sein. Er schloss die Augen. Und als der Himmel rosa wurde, war das Wasserschwein kein einziges Mal gebissen worden."
+			},
+			{
+				"text": "Im Morgengrauen war der Goblin fort, aber ein Stück weiter am Ufer lag ein glatter grauer Stein, wie ein Dankeschön zurückgelassen. Das Wasserschwein schob ihn in den Teich. Es ist noch dort. Der Stein auch. Beeil dich nicht. Für nichts."
+			}
+		]
+	},
+	{
+		"id": "item:book_gloam_hen_fable",
+		"title": "Die Fabel vom Dämmerhuhn",
+		"byline": "Eine Fabel, die auf dem Hochmoor erzählt wird, meist wenn jemand gierig ist.",
+		"pages": [
+			{
+				"text": "Ein Bauer fand eines Abends ein rotäugiges Huhn an seinem Tor und nahm es herein. Am Morgen legte es ein rotes Ei, und es war sehr fein. Der Bauer sagte: Leg zwei. Das Huhn sagte nichts. Es sah ihn nur mit einem roten Auge an."
+			},
+			{
+				"text": "Am nächsten Tag legte es zwei. Der Bauer sagte: Leg vier. Am nächsten Tag legte es vier, und die Scheune wurde kalt. Der Bauer sagte: Leg zehn. Das Huhn legte zehn, und sie begannen zu summen, alle zehn, ein tiefer, tiefer Ton, als würde etwas weit weg geweckt."
+			},
+			{
+				"text": "In dieser Nacht erlosch die Laterne des Bauern von allein. Etwas stand in der Scheunentür, groß, dünn und sehr geduldig. Das Huhn saß auf seiner Stange und sah den Bauern an. Dann sah es zur Tür. Es sagte: Ich lege nur, was man mich bittet."
+			},
+			{
+				"text": "Man sagt, der Bauer sei nie gefunden worden. Man sagt, das Huhn sei im Morgengrauen hinausgegangen, die roten Augen geschlossen, und die Scheune sei leer und sauber gewesen. Die Lehre, Kinder, lautet: Bitte um ein Ei am Tag und sag danke. Das Huhn hat es schon gehört."
+			}
+		]
+	},
+	{
+		"id": "item:book_inn_tales",
+		"title": "Gasthausgeschichten und Gerüchte",
+		"byline": "Aus vielen Schankstuben von einem geduldigen Zuhörer zusammengetragen. Der Verfasser bürgt für nichts davon.",
+		"pages": [
+			{
+				"text": "Man sagt, ein Mann in Distelbach verkaufte dem Bäcker einen verhexten Laib, und der Bäcker aß ihn trotzdem. Man sagt, es sei der beste Laib gewesen, den er je gebacken habe. Man sagt, der Bäcker höre ihn jetzt in der Speisekammer summen und finde das erholsam."
+			},
+			{
+				"text": "Man sagt, die Nachtwache habe einen Geist auf der Gehaltsliste. Man sagt, ein Nachtwächter in Highcrown habe seit der Zerreißung nicht geschlafen und besitze einen sehr guten Bart. Man sagt, die Händler zwinkerten einander auf dem Platz zu, wenn sie glaubten, niemand sehe es, und das glaube ich."
+			},
+			{
+				"text": "Man sagt, nördlich des Graufangs gebe es ein Loch in der Welt, wo die Goblins hingehen, um die Sterne zu zählen. Man sagt, eine Frau sei auf einer Ziege hereingeritten, habe Eintopf bestellt und sei gegangen, ohne zu zahlen, und die Wirtin sage, es sei der schönste Abend des Jahres gewesen."
+			},
+			{
+				"text": "Das ist alles, was ich gehört habe. Wenn du etwas davon widerlegen kannst, gib dem Tisch eine Runde aus und sag, wie. Wenn nicht, gib trotzdem eine aus. Schankstuben sind die älteste Bibliothek, die wir haben, und die einzige, die Bier ausschenkt."
+			}
+		]
+	},
+	{
+		"id": "item:book_hedge_robber_ballads",
+		"title": "Heckenräuber-Balladen",
+		"byline": "Lieder der Straße, wie Fuhrleute sie singen und die Krone nie. Sing laut und halte deinen Beutel nah.",
+		"pages": [
+			{
+				"text": "O Hobby vom Weißdorn, er raubte mit Verbeugung und fragte: Darf ich Eure Münze leihn? Er nahm nur die Hälfte und ließ Euch den Rest und eine Pastete für unterwegs, kommt mit."
+			},
+			{
+				"text": "Da kam der Nachtwächter mit Laterne und Stirnrunzeln und sagte: Ihr seid Hobby, glaube ich. Sagte Hobby: Das bin ich, und Ihr auch, wenn Ihr mögt, denn wir gehen beide die Straße, wenn es dunkel ist."
+			},
+			{
+				"text": "Und seit jener Nacht, so heißt es, brennt auf der Straße, wo der Dornbusch wächst, eine Laterne, liegt ein Beutel zurück und eine Pastete, doch niemand weiß, wer sie backt. Sing hey, sing ho, für die Hecke."
+			}
+		]
+	},
+	{
+		"id": "item:book_riddles",
+		"title": "Rätsel für die lange Dunkelheit",
+		"byline": "Rätsel, von den Glockenschulen für Kinder gesammelt, die nicht schlafen können. Die Antworten stehen auf der letzten Seite auf dem Kopf.",
+		"pages": [
+			{
+				"text": "Eins: Ich werde bei Dämmerung entzündet und in der Nacht gestutzt, ich habe keine Geheimnisse, aber ich bewahre das Licht. Zwei: Ich habe keinen Mund, und doch läute ich. Ich habe keine Hände, und doch rufe ich. Ich habe keine Füße, und doch kommen bei Tagesanbruch alle."
+			},
+			{
+				"text": "Drei: Im Keller bin ich weiß, auf dem Feld bin ich grün, und ich bin das, wovon man sich nährt, wenn der Winter hart ist. Vier: Sieben Läden, einer nach dem andern, schließen die sinkende Sonne aus. Zähl mich, und ich bin nicht da. Zähl mich zweimal, und ich erscheine."
+			},
+			{
+				"text": "Fünf: Was geht in der Nacht und scheut den Stein und fürchtet sich, allein zu sein? Antworten, auf dem Kopf: eine Kerze. Eine Glocke. Eine Kartoffel. Die Dunkelheit, die du zweimal gezählt hast. Niemand kennt die letzte, und deshalb ist es ein Rätsel. Schlaf jetzt."
+			}
+		]
+	},
+	{
+		"id": "item:book_corwin_diary",
+		"title": "Corwins Tagebuch",
+		"byline": "Das Buch von C. Ashgrove. Privat, außer für die Familie.",
+		"pages": [
+			{
+				"text": "Wer das findet, ist entweder Familie oder eine Maus. Für Mäuse: Die späteren Kapitel sind besser. Für die Familie: Ich bin Corwin Ashgrove, ich rede mit Bäumen, und man sagt mir gerade, dass ich zu spät zum Abendessen komme.",
+				"kind": "plain"
+			},
+			{
+				"text": "Herbst. Elsbeth hat mich heute ausgelacht, weil ich mit den Apfelbäumen redete. Ich sagte, ich höre ihnen zu. Sie meinte, das sei schlimmer. Unsere erste gemeinsame Ernte, und der Keller ist voll. Nie war ich so zufrieden, und nie hatte ich solche Angst, etwas zu verlieren.",
+				"kind": "plain"
+			},
+			{
+				"text": "Mit neun schickte man mich ins Collegium, mit einem sauberen Hemd und einem Käse. Die Meister fragten, was ich könne. Ich zündete jede Kerze im Saal an und dann das Tischtuch. Behalten haben sie mich wegen der Kerzen.",
+				"kind": "plain"
+			},
+			{
+				"text": "Einst gehörte sie allen, und ich habe gelesen, die Menschen seien glücklich gewesen. Heute gehört sie ein paar hundert von uns in einem Turm, und wir sind stolz darauf. Dafür schäme ich mich.",
+				"kind": "plain"
+			},
+			{
+				"text": "Elsbeth hat keine Gabe und will deshalb nicht bedauert werden. Ich ließ die Laterne über den Hof zu ihr schweben. Sie fing sie auf, hängte sie an ihren Nagel und sagte, der Nagel tue dasselbe und wolle nie ein Abendessen.",
+				"kind": "plain"
+			},
+			{
+				"text": "Winter. Alles ist geflickt, und an den Zaun darf ich nicht mehr. Stattdessen lese ich ihr vor. Schnee auf dem Dach, zwei Tassen, das Feuer. Fragte mich jemand, wozu Magie gut ist, ich würde ihm diese Stube zeigen.",
+				"kind": "plain"
+			},
+			{
+				"text": "Frühling. Ich habe Äpfel an die Südmauer gepflanzt, und nun kommt die Gerste dort zehn Tage zu spät. Elsbeth gibt meinen Bäumen die Schuld. Ich sage, die Gerste denkt nach. Wir sind uns einig, dass einer von uns recht hat.",
+				"kind": "plain"
+			},
+			{
+				"text": "Ein Junge lief zwei Tage bis an unser Tor, um zu fragen, ob er die Gabe habe. Ich hielt lange seine Hände. Da war nichts. Er dankte mir und ging heim. Ich will sie zurückgeben, ganz, an alle. Noch weiß ich nicht, wie.",
+				"kind": "plain"
+			},
+			{
+				"text": "Heute wieder ein Kind geprüft, keine Spur der Gabe. Das vierte in diesem Jahr. Der Rat spricht von einem mageren Jahrzehnt. Es ist kein mageres Jahrzehnt. Es ist ein Sonnenuntergang. Wenn auf dieser Seite das Licht erlischt, werde ich finden, woher es kommt.",
+				"kind": "night"
+			},
+			{
+				"text": "Ich schlafe nicht. Ich zähle. Elsbeth lässt die Lampe für mich brennen und fragt nicht. Ich schreibe dies in einer Tinte, die nur unsereins sieht, und nur im Dunkeln. Nicht, dass ich ihr nicht traute. Es ist nur, dass sie recht hätte.",
+				"kind": "night"
+			},
+			{
+				"text": "Zwölf Kinder in diesem Jahr, in vier Dörfern. Ich hielt ihre Hände, lächelte und ließ niemanden sehen, wie ich die Zahl aufschrieb. Eines fragte, ob es etwas falsch gemacht habe. Ich sagte Nein. Seitdem denke ich darüber nach.",
+				"kind": "night"
+			},
+			{
+				"text": "Ich habe acht Blätter aus diesem Buch gerissen, an einem Lineal entlang, damit es ordentlich wird. Sie dürfen nicht in einem Haus mit einem Kind sein. Ich habe sie dorthin gebracht, wo ich glücklich war. So versteckt man nichts gut.",
+				"kind": "night"
+			},
+			{
+				"text": "(eine Zeichnung: ein Ring aus Steinen, dazwischen gewickeltes Kupfer) Er macht keine Motes. Das kann niemand. Er zieht sie, wie eine Pumpe Wasser zieht. Bleibt die Frage nach dem Brunnen.",
+				"kind": "found"
+			},
+			{
+				"text": "(derselbe Ring, größer, mit einer türgroßen Lücke in der Mitte) Ich war ein Narr. Ich habe die Quelle unter der Erde gesucht und dann am Himmel. Sie ist weder dort noch dort. Sie ist nebenan.",
+				"kind": "found"
+			},
+			{
+				"text": "(der Ring, vollendet; die Lücke ist weiß gelassen) Heute Nacht hielt er einen Atemzug lang, und ich habe hindurchgesehen. Von dort also kommt die Magie. Die Andere Seite ist hell, und ich glaube, sie ist leer.",
+				"kind": "found"
+			},
+			{
+				"text": "(eine klein gezeichnete Karte: ein Weg ohne Namen und ein Kreuz, wo er endet) Der Rat hat es verboten. Also gehe ich dorthin, wo es keinen Rat gibt, kein Dorf und niemanden, den ich wecken könnte. Wenn ich mich irre, irre ich mich allein.",
+				"kind": "found"
+			},
+			{
+				"text": "Sie baten mich, es niederzuschreiben, also habe ich es getan: Man kann das Licht holen. Neun Meister lasen es, und neun Meister verboten es. Keiner von ihnen sagte, ich irre mich.",
+				"kind": "found"
+			},
+			{
+				"text": "Ich fragte, was wir den Kindern sagen sollten. Niemand antwortete. Dann bemerkte jemand, es sei bald Zeit fürs Abendessen. Ich habe meine Werkzeuge gepackt.",
+				"kind": "found"
+			},
+			{
+				"text": "(die letzte Zeichnung der Maschine: ein gläsernes Auge, in das von allen Seiten Linien laufen) Keine Linie läuft wieder hinaus. Das sah ich heute. Eine Kleinigkeit, die bis zum nächsten Entwurf warten kann.",
+				"kind": "found"
+			},
+			{
+				"text": "Ich höre Singen im Apparat. Vier Töne, dann eine Pause, als warte jemand auf Antwort. Elsbeth sagt, sie höre nichts. Ich schloss die Tür und lauschte, bis die Lampe erlosch.",
+				"kind": "found"
+			},
+			{
+				"text": "Ich habe mir gesagt, es sei der Wind. Kein Fenster steht offen. Dreimal habe ich Wind an den Rand geschrieben, mit fester Hand, damit ich morgen dem Mann glauben kann, der es schrieb.",
+				"kind": "found"
+			},
+			{
+				"text": "Morgen. Crane hat es zweimal verboten und glaubt mir. Elsbeth sagte ich, es sei nur ein langer Arbeitsabend. Jede Zahl habe ich geprüft. Tobias wollte nicht schlafen, also sang ich ihm vor. Hält es, hat jedes Fenster in Ardenmere Licht. Mir fällt nicht ein, was ich übersehen habe.",
+				"kind": "found"
+			},
+			{
+				"text": "Es hat gewirkt. Eine Stunde lang hat es gewirkt. Jede Lampe im Haus brannte, und ich hatte keine berührt. Elsbeth lachte.\n\nDann fiel etwas vom Himmel auf unsere Mauer, und es war ein Kind. Keines von unseren. Aber ganz gewiss jemandes Kind.",
+				"kind": "found"
+			},
+			{
+				"text": "Dort sind Leute. Dort waren immer Leute. Ich hörte sie im Apparat singen und sagte mir, es sei der Wind.\n\nIch habe etwas getan, das sich nicht rückgängig machen lässt. Nein. Das darf ich nicht schreiben. Es muss rückgängig gemacht werden, von mir oder von den Meinen.",
+				"kind": "found"
+			},
+			{
+				"text": "Elsbeth, verzeih mir. Versteck dies. Sollen sie meinen Namen vergessen, bis jemand von meinem Blut stark genug ist, ihn zu brauchen.",
+				"kind": "found"
+			},
+			{
+				"text": "Wer immer dies liest: Hier ist meine Hälfte, und ich bin mir ihrer sicher.\nWas ein Atem war, machte ich zur Wunde.\nWas eine Gabe war, nahm ich.\nIch öffne meine Hand.\n\nEs braucht noch eine Stimme. Ich glaube, sie ginge ...",
+				"kind": "found"
+			},
+			{
+				"text": "Ich habe ihnen eine Strophe gemacht. Sie sagt, die Aschenhand hat dies getan, und nennt meinen ganzen Namen und den meines Vaters. Sie sollen beim Singen nichts mildern müssen. Sie soll schwer sein. Sie ist das Einzige von mir, das wiegt, was es soll.",
+				"kind": "found"
+			}
+		]
+	}
+]

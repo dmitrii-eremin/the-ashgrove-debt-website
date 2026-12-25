@@ -1,0 +1,677 @@
+[
+	{
+		"id": "bake",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Pan",
+					"link": "item:bread"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Galletas",
+					"link": "item:cookies"
+				},
+				"min": 8,
+				"max": 12,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Tarta de manzana",
+					"link": "item:apple_pie"
+				},
+				"min": 2,
+				"max": 3,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Pastel",
+					"link": "item:cake"
+				},
+				"min": 1,
+				"max": 2,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Para la capilla",
+			"Una pequeña fiesta",
+			"Se buscan panaderos"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "bring",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Tronco",
+					"link": "item:log"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Piedra",
+					"link": "item:stone"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Carbón",
+					"link": "item:coal"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Lana",
+					"link": "item:wool"
+				},
+				"min": 3,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Miel",
+					"link": "item:honey"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Champiñón silvestre"
+				},
+				"min": 5,
+				"max": 10,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Verano",
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Mineral de cobre",
+					"link": "item:ore_copper"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 6
+			},
+			{
+				"thing": {
+					"text": "Mineral de hierro",
+					"link": "item:ore_iron"
+				},
+				"min": 8,
+				"max": 15,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Para el molino",
+			"Se busca, en serio",
+			"Suministros"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "camp",
+		"kind": "camp",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 90,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Ladrones en el bosque",
+			"Nuestro carro, por favor",
+			"Humo sobre los árboles"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "catch",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Carpa",
+					"link": "item:carp"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Perca",
+					"link": "item:perch"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Arenque",
+					"link": "item:herring"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Sardina",
+					"link": "item:sardine"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Lucio",
+					"link": "item:pike"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Lucioperca",
+					"link": "item:walleye"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Abeja"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Verano",
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Hormiga"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Verano",
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Grillo"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Verano",
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Blanquita de la col"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Verano",
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Vanesa atalanta"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Verano",
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Mariposa monarca"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Verano",
+					"Otoño"
+				]
+			}
+		],
+		"titles": [
+			"Por una apuesta",
+			"Escribe un coleccionista",
+			"Viernes",
+			"Para la escuela",
+			"Pequeños, muchos, vivos",
+			"Para un estudio"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "deliver",
+		"kind": "deliver",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 25,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Un paquete",
+			"Para llevar",
+			"Urgente, desde primavera"
+		],
+		"xpShare": 0.4,
+		"held": 3,
+		"payPerMapSquare": 12
+	},
+	{
+		"id": "harvest",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Zanahoria",
+					"link": "item:carrot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Invierno"
+				]
+			},
+			{
+				"thing": {
+					"text": "Patata",
+					"link": "item:potato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Invierno"
+				]
+			},
+			{
+				"thing": {
+					"text": "Cebolla",
+					"link": "item:onion"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Invierno"
+				]
+			},
+			{
+				"thing": {
+					"text": "Repollo",
+					"link": "item:cabbage"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Primavera",
+					"Invierno"
+				]
+			},
+			{
+				"thing": {
+					"text": "Tomate",
+					"link": "item:tomato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Verano"
+				]
+			},
+			{
+				"thing": {
+					"text": "Pepino",
+					"link": "item:cucumber"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Verano"
+				]
+			},
+			{
+				"thing": {
+					"text": "Trigo",
+					"link": "item:wheat"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Verano"
+				]
+			},
+			{
+				"thing": {
+					"text": "Guindilla",
+					"link": "item:hot_pepper"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Verano"
+				]
+			},
+			{
+				"thing": {
+					"text": "Judías verdes",
+					"link": "item:green_beans"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Verano"
+				]
+			},
+			{
+				"thing": {
+					"text": "Girasol",
+					"link": "item:sunflower"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Verano"
+				]
+			},
+			{
+				"thing": {
+					"text": "Calabaza",
+					"link": "item:pumpkin"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Maíz",
+					"link": "item:corn"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Berenjena",
+					"link": "item:eggplant"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Otoño"
+				]
+			},
+			{
+				"thing": {
+					"text": "Remolacha",
+					"link": "item:beetroot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Otoño"
+				]
+			}
+		],
+		"titles": [
+			"Antes de la feria",
+			"La olla es grande",
+			"Una necesidad creciente"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "hunt",
+		"kind": "hunt",
+		"entries": [
+			{
+				"thing": {
+					"text": "Limo",
+					"link": "creature:slime"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 4,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Goblin"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Murciélago",
+					"link": "creature:bat"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1,
+				"pay": 3,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Lobo",
+					"link": "creature:wolf"
+				},
+				"min": 6,
+				"max": 10,
+				"level": 6,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Araña",
+					"link": "creature:spider"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 6,
+				"pay": 5,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Esqueleto",
+					"link": "creature:skeleton"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 15,
+				"pay": 8,
+				"perOne": true
+			}
+		],
+		"titles": [
+			"Problemas en el camino del norte",
+			"De noche hay mucho ruido",
+			"Se busca persona valiente"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "look",
+		"kind": "look",
+		"entries": [
+			{
+				"thing": {
+					"text": "Mine"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 30,
+				"perOne": false
+			},
+			{
+				"thing": {
+					"text": "Torre"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 80,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Por el pozo viejo",
+			"Golpes allá abajo",
+			"Una vieja concesión",
+			"Ve a mirar",
+			"Cuestión de luces",
+			"Para curiosos"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "mend",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Valla de madera",
+					"link": "item:fence_wood"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			}
+		],
+		"titles": [
+			"Valla caída",
+			"Un hueco en el seto",
+			"Buenos vecinos"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "watch",
+		"kind": "watch",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 60,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Una noche en la puerta",
+			"Alguien despierto",
+			"Trabajo tranquilo"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	}
+]

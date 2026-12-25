@@ -1,0 +1,1318 @@
+[
+	{
+		"id": "item:book_leather",
+		"title": "Kamienie Ostowego Potoku",
+		"byline": "Historia wsi autorstwa mistrza Orrina Fella, nauczyciela, na dwusetne święto.",
+		"pages": [
+			{
+				"text": "Ostowy Potok zaczął się od trzech gospodarstw nad strumieniem, gdzie gęsto rosły ostrożenie. Pierwszy mur był z drewna i spłonął w drugim roku. Drugi był z kamienia, wzniesiony pracą każdego domu, i stoi do dziś. Znak każdej rodziny jest wykuty na kamieniu."
+			},
+			{
+				"text": "Kaplicę Dzwonu Świtu zbudowano obok muru w siódmym roku, a jej dzwon przelewano dwa razy. Hesta Moss strzeże chaty na skraju wsi, tak jak czarownica z żywopłotu przed nią, i przeżyła dwóch wójtów, jak twierdzi, samym uporem."
+			},
+			{
+				"text": "Wartę prowadzi teraz kapitan Bram Holloway. Przed nim był kapitan Dyer, a przed Dyerem ten, kto akurat nie spał. W wartowni wisi tablica z każdym imieniem, kto kiedykolwiek przestał noc na straży. Jest dłuższa niż nasz cmentarz i krótsza, niż powinna być."
+			},
+			{
+				"text": "Imię Edwina Ashgrove'a też jest na tablicy, pod najnowszym. Przestał wiele nocy. Gospodarstwo przy południowej drodze jest najstarsze w dolinie. Moja babka mówiła, że Ashgrove'owie byli tam przed murami i będą po nich."
+			}
+		]
+	},
+	{
+		"id": "item:book_dagger",
+		"title": "Podręcznik strażnika",
+		"byline": "Dla ochotników Nocnej Straży, napisał kapitan Edda Dyer, dawniej z Ostowego Potoku.",
+		"pages": [
+			{
+				"text": "Grafik. Na murze nigdy mniej niż czterech: dwóch czuwa, jeden roznosi wieści, jeden śpi. Zmieniajcie się co godzinę. Zmęczony strażnik widzi gobliny w każdym cieniu. Wypoczęty widzi cień."
+			},
+			{
+				"text": "Światło. Lampa pokazuje im, gdzie jesteś, i tobie, gdzie są oni. Wybierz, co ważniejsze tej nocy. Trzymaj jedną lampę zapaloną przy bramie i drugą, której nie pokazujesz. Ukryta lampa jest na wypadek, gdy pierwsza zgaśnie."
+			},
+			{
+				"text": "Dzwon. Raz na jednego zbłąkanego, dwa razy na watahę, a trzy razy znaczy: bij i biegnij do kaplicy. Nie bądź dumny. Straż, która dzwoni za wcześnie, dożywa, by rano ją wyśmiano, a to dobra cena."
+			},
+			{
+				"text": "Świt. Licz głowy, nie gobliny. Wpisz każde imię na tablicę, nawet tych, którzy tylko przynieśli herbatę. Straż to ludzie, którzy ją odstali. Idź do domu, umyj się i prześpij. Mur będzie tam o zmierzchu."
+			}
+		]
+	},
+	{
+		"id": "item:book_white_cross",
+		"title": "Godziny Dzwonu Świtu",
+		"byline": "Modlitwy na zmierzch i świt, zebrane przez Zakon Dzwonu Świtu.",
+		"pages": [
+			{
+				"text": "Przy wieczornym dzwonie. Dzień się skończył, drzwi są zaryglowane. Niech lampa pali się nisko i spokojnie. Niech mury będą łaskawe, straż czujna, a ciemność tylko ciemnością. Jesteśmy mali i jesteśmy razem."
+			},
+			{
+				"text": "Za straż. Błogosław tych, którzy czuwają, gdy my śpimy. Ogrzej ich dłonie i podtrzymaj ich latarnie. Daj im herbaty i opowieść do snucia. Przyprowadź ich do domu na poranny dzwon, z imionami wciąż na tablicy."
+			},
+			{
+				"text": "Za uprowadzonych. Nie wiemy, dokąd poszliście, i wypowiadamy wasze imiona w ciemności, byście nie byli w niej sami. Jeśli słyszycie dzwon, idźcie ku niemu. Jeśli nie, zadzwonimy znów jutro."
+			},
+			{
+				"text": "Przy porannym dzwonie. Noc minęła, a my tu jesteśmy. Otwórzcie okiennice. Policzcie kury. Naprawcie, co się zepsuło, i podziękujcie temu, kto stał na murze. Dzień jest darem, a dzwon zabije znów o zmierzchu."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_ribbon",
+		"title": "O uczciwej wątpliwości",
+		"byline": "Broszura dzwonnika z trzeciego roku, który podpisuje się tylko: dzwonnik, który wciąż dzwoni.",
+		"pages": [
+			{
+				"text": "Kocham Zakon. Chcę to powiedzieć najpierw. Zadzwoniłem wieczornym dzwonem dziewięćset razy i zadzwoniłbym jeszcze dziewięćset. Nic na tych stronach nie jest wymierzone przeciw dzwonowi ani tym, którzy go strzegą."
+			},
+			{
+				"text": "Ale uczymy, że noce są próbą. Próba ma cel, a cel ma kogoś, kto go wyznaczył. Kogo? I dlaczego jest coraz gorzej? Odpowiedzieć, że nie nam wiedzieć, to odpowiedzieć na inne pytanie niż to, które zadałem."
+			},
+			{
+				"text": "Nie proszę o opuszczenie murów. Proszę o możliwość zastanawiania się na głos w kaplicy, przy zapalonych świecach. Pytać to nie wątpić. Lampa nie boi się pytania. Jest tym, dzięki czemu możemy je zobaczyć."
+			},
+			{
+				"text": "Jeśli Kustosz Dzwonów to czyta: proszę, tylko jedną półkę. Jedną półkę starych ksiąg, otwartą, z lampą. Sam ją zamiotę. Niczego nie przeczytam na głos, czego Zakon nie czytałby na głos. Podpisano: dzwonnik, który wciąż dzwoni."
+			}
+		]
+	},
+	{
+		"id": "item:book_black",
+		"title": "Listy Crane'a",
+		"byline": "Listy Valena Crane'a, arcymistrza, do starego przyjaciela. Pieczęć jest złamana. Przyjaciel nie został wymieniony.",
+		"pages": [
+			{
+				"text": "Drogi przyjacielu. Kolegium ma się dobrze. Lampy jasne, semestr pełny, a ja śpię we własnym łóżku. Piszę głównie, by powiedzieć, że piszę. Zapytałeś kiedyś, czy ufam własnym uczniom. Stwierdzam, że nie chcę odpowiadać atramentem."
+			},
+			{
+				"text": "Później. Uczeń niezwykłej bystrości przychodzi w nocy do mojej pracowni i zadaje pytania, o jakie żaden pierwszoroczniak nie powinien umieć zapytać. Jest uprzejmy. Zacząłem zamykać szafę na klucz. Mówię sobie, że to przez wilgoć."
+			},
+			{
+				"text": "Milczałem i powiem, dlaczego, tylko raz i tylko tu. Człowiek, który oskarża swojego najlepszego ucznia o rzecz, której nie może udowodnić, wykonał za niego pierwszą połowę jego dzieła. Wolę uchodzić za tchórza niż być użyteczny."
+			},
+			{
+				"text": "Spal ten list. Nie spalisz. Ja też bym nie spalił. Jeśli gwiazdy staną się dziwne, będziesz wiedział, że miałem rację i byłem tchórzem zarazem, i proszę, bądź łagodniejszy, niż ja byłem. Czuwaj nad dzwonami. Robią to lepiej niż my."
+			}
+		]
+	},
+	{
+		"id": "item:book_crimson_crest",
+		"title": "Mury i okiennice",
+		"byline": "Poradnik budowniczego autorstwa Josa Tarrowa, murarza i stolarza okiennic z Gullhaven.",
+		"pages": [
+			{
+				"text": "Dobry mur jest wysoki jak dwóch ludzi i gruby jak jeden. Zostaw koronę szorstką, nigdy gładką. Mur, którego nie da się chwycić, nie musi być tak pilnie strzeżony. Gładkie jest dla próżnych. Szorstkie dla żywych."
+			},
+			{
+				"text": "Okiennice. Dąb, zaryglowane od środka, ze szczeliną szerokości dwóch palców, by lampa trochę prześwitywała. Żadnego szkła na parterze. Szkło pokazuje światło i pęka. Okiennice nic nie pokazują i da się je naprawić."
+			},
+			{
+				"text": "Drzwi. Osadź je o dłoń w progu i zawieś tak, by otwierały się do środka. Gobliny pchają. Niech pchają w stronę, w którą drzwi i tak chcą. Trzymaj za nimi żelazną sztabę, a za nią mniejszą, na noce, gdy pierwsza zawiedzie."
+			},
+			{
+				"text": "Maluj okiennice na dowolny kolor. Wieś, która maluje okiennice, to wieś, która spodziewa się dożyć poranka. Malowałem na niebiesko, czerwono i raz na bardzo zły zielony. Wszystkie były na miejscu o świcie."
+			}
+		]
+	},
+	{
+		"id": "item:book_horned",
+		"title": "Bestiariusz nocy",
+		"byline": "Przewodnik terenowy przyrodnika Ansela Dunmore'a o tym, co przychodzi o zmierzchu, a co nie.",
+		"pages": [
+			{
+				"text": "Szlam kiełek. Mały, zielony, z głowy rośnie mu liść. Neutralny. Nie będzie ci przeszkadzał, jeśli ty nie przeszkodzisz jemu. Jeśli go uderzysz, ugryzie, a ugryzienie jest bardziej zaskoczone niż gniewne."
+			},
+			{
+				"text": "Zarodnik i mykonid. Z kapeluszami, krewni grzybów, przychodzą o zmierzchu w Starych Lasach. Zarodnik jest wielkości kota i ciekawski. Mykonid nosi siekierkę i ma poglądy. Żaden nie jest goblinem. Żaden nie jest całkiem zwierzęciem."
+			},
+			{
+				"text": "Zmierzchowa kura. Czerwonooka, zła, ptak, który przechodzi tam, gdzie Zasłona jest cienka. Znosi czerwone jajka. Odchodzi o poranku, jeśli się jej nie zamknie. Zamknięta znosi przez lata i dziobie przez wszystkie te lata. Noś rękawice."
+			},
+			{
+				"text": "Nie umiem powiedzieć, dlaczego przychodzą. Zaznaczam tylko, że żadne z tych stworzeń nie jest okrutne. Są zagubione, ciekawskie albo zirytowane, jak to stworzenia. Gobliny to inna sprawa i inna księga, i nie ja ją napiszę."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered",
+		"title": "Liczenie poranka",
+		"byline": "Z porannej księgi wójta Hobba Quillana, pisanej po każdej nocy.",
+		"pages": [
+			{
+				"text": "Zginęły trzy kury. Jedna grządka marchwi zadeptana. Zachodnia brama poorana pazurami, niegłęboko. Płot naprawiony do południa. Nikogo nie utracono. Piszę to tak, najpierw i prosto, bo następny wiersz jest zawsze tym, którego się boję."
+			},
+			{
+				"text": "Zbłąkane o świcie. Znaleziono dwa. Jeden w piwnicy młyna, drugi w sianie. Oba małe i drżące. Straż je zabrała. Pierwszemu dałem koc, zanim przypomniałem sobie zasadę. Zapisuję to tu, by nikt nie musiał pytać mnie dwa razy."
+			},
+			{
+				"text": "Utracony. Wat Hollin, trzydzieści jeden lat, ostatnio widziany na wschodnim murze. Ani ciała, ani krwi. Piszę: uprowadzony, i piszę jego imię, i idę do jego żony, zanim zrobi to dzwon. To też część pracy. Tablica jest dłuższa."
+			},
+			{
+				"text": "Wydatki. Herbata dla straży. Chleb dla zbłąkanych. Olej do lamp. Nić do sieci. Dodaję to każdego ranka i nigdy nie jest tego tyle, ile noc. To, postanowiłem, jedyna suma, którą warto prowadzić."
+			}
+		]
+	},
+	{
+		"id": "item:book_sun",
+		"title": "Kazania Długiego Mroku",
+		"byline": "Wygłoszone w zimowe noce przez brata Anselma Rowe'a z Zakonu Dzwonu Świtu.",
+		"pages": [
+			{
+				"text": "O najdłuższej nocy. Przyjaciele, ciemność jest długa i nie powiem wam, że krótka. Zima to pora, gdy mury są wystawiane na próbę, a więc pora, gdy uczymy się, kto stoi obok nas. Spójrzcie w lewo. Spójrzcie w prawo."
+			},
+			{
+				"text": "O Wielkim Blasku. Gdy niebo migoce, a noce są najgorsze, niektórzy mówią, że świat się gniewa. Ja mówię, że świat jest po prostu głośny. Nie trzeba rozumieć burzy, żeby zamknąć przed nią drzwi. Zamknijcie drzwi i usiądźcie blisko."
+			},
+			{
+				"text": "O uprowadzonych. Nie powiem, że są zgubieni. Nie powiem, że odnalezieni. Powiem, że byli kochani, a miłość nie potrzebuje odpowiedzi, by trwać. Wymawiajcie ich imiona przy porannym dzwonie."
+			},
+			{
+				"text": "O świcie. Zawsze przychodzi. Stoję w tej kaplicy trzydzieści zim, a świt ani razu się nie spóźnił. Czegokolwiek byśmy nie wiedzieli, to wiemy. Idźcie do domu, zjedzcie coś ciepłego i prześpijcie się. Amen i dzień dobry."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_gem",
+		"title": "Cuda magów-władców",
+		"byline": "Popularna księga cudów kronikarza Odona Brandisha, pisana u szczytu czarodziejstwa.",
+		"pages": [
+			{
+				"text": "Widziałem, jak most nad wąwozem Szarego Kła powstał w jedno popołudnie. Mag-władca stał na bliskim brzegu, nucił, a kamienie wspinały się na miejsce jak koty na płot. Potem zapytał, co na kolację."
+			},
+			{
+				"text": "W szczytowym okresie Kolegium lampy płonęły bez oleju, studnie utrzymywano słodkie jednym słowem, a student z katarem był wyleczony do obiadu. Dzieci rodziły się z darem równie często jak z piegami."
+			},
+			{
+				"text": "Powiem jedno przeciw własnej książce. Cuda się nudzą. Trzeciego lata goście nie podnosili już oczu na unoszące się latarnie. Zapisałem to, myśląc, że to żart. To najsmutniejszy wiersz tutaj."
+			},
+			{
+				"text": "Mimo to. Mag-władca uniósł śpiące dziecko z płonącego domu na powiewie wiatru, położył je na trawie i wrócił po psa. Biorę swoje cuda, gdzie je znajdę, i te znalazłem."
+			}
+		]
+	},
+	{
+		"id": "item:book_blue_gem",
+		"title": "Wybrzeże Sallow",
+		"byline": "Spisane przez kapitana Ferrina Salta, kapitana portu w Gullhaven.",
+		"pages": [
+			{
+				"text": "Gullhaven stoi na palach, bo przypływ jest lepszym sąsiadem niż goblin. O zmierzchu podciąga się drabiny i wciąga deski, a całe miasto staje się wyspą. Starzy mówią, że gobliny nie brodzą głębiej niż do kolana."
+			},
+			{
+				"text": "Łowimy w dzień, a w nocy łatamy sieci w domu, przy lampie. Śledzie na wiosnę, węgorze jesienią. Jaskinie pływowe na północy są bogate w kraby i ubogie w szczęście. Zbłąkane gobliny kryją się tam, gdy świt je zaskoczy."
+			},
+			{
+				"text": "Praca kapitana portu to lista. O zmierzchu lampy na każdym maszcie. Drabiny podciągnięte. Łodzie przywiązane do pali, a nie do brzegu. Morze zabrało nam mniej niż noce, a mimo to zwiemy je uczciwszym sąsiadem."
+			},
+			{
+				"text": "Z Ostmarku przypływają statki z dziwnym ładunkiem: skrzynie ze szklanymi twarzami, szafy, które buczą. Kupujemy je z uprzejmości i stawiamy na strychu. Nikt nie zdołał żadnej uruchomić, a kupcom to najwyraźniej nie przeszkadza."
+			}
+		]
+	},
+	{
+		"id": "item:book_flame",
+		"title": "Rok pożogi",
+		"byline": "Opowiada Tam Orrel, kopista, który miał wtedy dwadzieścia lat.",
+		"pages": [
+			{
+				"text": "Przepisywałem księgę rachunkową, gdy krzyki dotarły na naszą ulicę. Kaznodzieje od dwóch lat mówili, że magowie sprowadzili gobliny. Tej nocy ludzie przestali słuchać kogokolwiek innego i ruszyli z pochodniami na Gwiezdną Turnię."
+			},
+			{
+				"text": "Poszedłem z nimi. Mówię o tym, bo się wstydzę. Myślałem, że tylko pokrzyczymy pod bramami. Biblioteka mistrzów nie płonie jak stodoła. Płonie powoli, godzinami, i wydaje dźwięk, którego nie opiszę."
+			},
+			{
+				"text": "Niektórzy mistrzowie uciekali. Niektórzy stali na dziedzińcu i nie uciekali. Kobieta w szarej todze niosła naręcze ksiąg do wozu i za to ją powalono. Ja się nie ruszyłem. Nie wybaczyłem sobie tego, że się nie ruszyłem."
+			},
+			{
+				"text": "O świcie wracałem do domu przez popiół. O zmierzchu przyszły gobliny, jak zawsze. Spaliliśmy jedynych ludzi, którzy mogliby wiedzieć dlaczego. Przepisałem potem wiele ksiąg. Nigdy nie przepisuję strony, nie myśląc o tamtym dziedzińcu."
+			}
+		]
+	},
+	{
+		"id": "item:book_gilded_red",
+		"title": "Rachuba lat",
+		"byline": "Spisane dla Korony przez Aldousa Penna, Stróża Dat w Highcrown.",
+		"pages": [
+			{
+				"text": "Rok 0: Pierwsza Noc, którą uczeni zwą Rozdarciem, choć nikt nie umie rzec, co się rozdarło. Od niej liczymy lata. Rok 1: gobliny wracają i zaczynają się mury oraz dzwony."
+			},
+			{
+				"text": "Rok 3: spalono Kolegium. Rok 10 lub około: w Grimdelve znaleziono szary kamień. Rok 40 lub około: Karta Nocnej Straży i powołanie Nocnych Stróży. Gdzie zapiski się różnią, podaję obie wersje i mówię o tym."
+			},
+			{
+				"text": "Rok 60: podobno umarł ostatni uczony wykształcony w Kolegium. Rok 100: czarownice z żywopłotów, które umieją tylko zapalić świecę, to wszystko, co zostało z daru. Rok 150: Noc Latarni obchodzi się w każdej wsi."
+			},
+			{
+				"text": "Rok 200: uczeni z Highcrown zaczynają głośno się zastanawiać, czy noce zaczęły się od dawnych magów. Kustosz Dzwonów poprosił, by zastanawiali się cicho. Rok 251: noce się pogarszają. Ta księga kończy się tutaj, choć opowieść nie."
+			}
+		]
+	},
+	{
+		"id": "item:book_star",
+		"title": "Drobiny dla początkujących",
+		"byline": "Elementarz dla uczniów pierwszego roku Kolegium Astralnego, napisał mistrz Ilbert Quane.",
+		"pages": [
+			{
+				"text": "Lekcja pierwsza. Drobina to najmniejsza cząstka własnej mocy świata, zbyt mała, by ją dostrzec za dnia. W nocy, tam gdzie powietrze jest czyste, możesz zobaczyć kilka migoczących. Patrz i nie sięgaj. Drobina, po którą się sięga, nie przychodzi."
+			},
+			{
+				"text": "Lekcja druga. Drobiny gromadzą się tam, gdzie jest cisza: w kamieniach, w starych drzewach, w kręgu menhirów. Dziecko obdarzone darem czuje je jako ciepło. Dziecko bez daru czuje chłód. Żadne nie jest lepsze. Oba są nauczycielami."
+			},
+			{
+				"text": "Lekcja trzecia. Drobiny oddychają wraz ze światem, wdech i wydech, łagodnie, jak śpiący. Uczeń pierwszego roku, który o tym zapomni, potraktuje je jak studnię do wyczerpania. Pamiętaj o śpiącym. Nie trząsa się śpiącym, by prosić go o przysługę."
+			},
+			{
+				"text": "Lekcja czwarta, ostatnia w semestrze. Po co się tego uczymy? Byś był łagodny wobec rzeczy, której nie widzisz. Poproś mistrza o herbatę. Napisz swoje imię na tabliczce. Reszta kursu zaczyna się, gdy nauczysz się czekać."
+			}
+		]
+	},
+	{
+		"id": "item:book_locked",
+		"title": "Zapieczętowana półka",
+		"byline": "Katalog sporządzony przez Hobba Lantry'ego, młodszego pisarza Archiwum Dzwonu Świtu.",
+		"pages": [
+			{
+				"text": "Zapieczętowana półka Archiwum w tym roku. Pozycje idą według numerów, nie tytułów, z rozkazu Kustosza Dzwonów. Tam, gdzie byłby tytuł, zapisałem szerokość grzbietu, bym znów rozpoznał księgę."
+			},
+			{
+				"text": "Nr 1: spis mistrzów Kolegium, nadpalony na brzegach. Nr 2: listy, związane szarą wstążką, w liczbie dwudziestu jeden. Nr 3: trzy tomy jednej ręki, o Zasłonie. Każde czytanie za zgodą Kustosza Dzwonów."
+			},
+			{
+				"text": "Nr 4: księga bez tytułu, która zimą jest ciepła w dotyku. Nr 5: rysunki, złożone małe, dużo oglądane. Nr 6: zamknięta szkatuła, klucz zgubiony. Nr 7: nic. Miejsce jest puste. W zeszłym roku nie było puste."
+			},
+			{
+				"text": "Pisarz nie ma zgadywać i ja nie zgaduję. Odnotowuję tylko, że kurz na półce jest zaburzony w kształt dłoni, która nie jest moja. Powiedziałem Kustoszowi Dzwonów. Kustosz mi podziękował, a półkę zamknięto na klucz."
+			}
+		]
+	},
+	{
+		"id": "item:book_skull",
+		"title": "Ostatnie strony poszukiwacza",
+		"byline": "Znalezione obok poszukiwacza, który nie wrócił na górę. Atrament rozmył się w dwóch miejscach, które nie są od deszczu.",
+		"pages": [
+			{
+				"text": "Trzeci poziom. Dobra żyła, miedź i trochę cyny. Strop tu śpiewa, gdy zmienia się wiatr. Chyba gdzieś jest szyb wentylacyjny. Oznaczyłem trzy pęknięcia, czwartego nie. To jest błąd. Zapisz to."
+			},
+			{
+				"text": "Później. Za mną zawalił się strop. Lampa dobra. Powietrze dobre. Woda na dzień. Słyszę, jak inni kopią, chyba, choć to może moje echo. Krzyk to marnotrawstwo. Oszczędzę oddech na kamień, a ręce na linę."
+			},
+			{
+				"text": "Lampa przygasa. Rozmawiałem z ciemnością. Jest łagodniejsza, niż się spodziewałem. Jeśli to czytasz, też jesteś poszukiwaczem, więc słuchaj: oznaczaj każde pęknięcie. Idź we dwoje. Powiedz komuś, którego dnia wrócisz. To nie są zasady. To ludzie."
+			}
+		]
+	},
+	{
+		"id": "item:book_chained",
+		"title": "Za Zasłoną",
+		"byline": "Traktat o niepewnym autorstwie, znaleziony przykuty łańcuchem do półki w Kolegium. Ten, kto go przykuł, bał się tej księgi albo o nią.",
+		"pages": [
+			{
+				"text": "I. Zakłada się, że Zasłona jest murem. Twierdzę, że jest skórą, a pod nią jest coś ciepłego i niezłego, co nie wie, że nas dotyka. To najbardziej pełne nadziei zdanie traktatu."
+			},
+			{
+				"text": "II. Noce nie są atakiem. Zmierzch, tak zwany, to to, co robią ciepłe rzeczy w zetknięciu z zimną ręką. My jesteśmy zimną ręką. Napisałem to zdanie jedenaście razy i żadna wersja mi się nie podoba."
+			},
+			{
+				"text": "III. Nie zapisałem żadnej metody. Nie ma żadnej do zapisania, a kto twierdzi, że ją ma, ten ją sprzedaje. Zasłony dotyka się tylko, zostawiając ją w spokoju. Zamknij tę księgę. Idź i nakarm coś. To cała sztuka."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_wing",
+		"title": "Pierwsi dzwonnicy",
+		"byline": "Krótkie żywoty pierwszych dzwonników, spisane przez siostrę Odile Marrow z Zakonu Dzwonu Świtu.",
+		"pages": [
+			{
+				"text": "Stara Ysolt zadzwoniła pierwszym wieczornym dzwonem w Ostowym Potoku, w pierwszą zimę. Nie miała dzwonu, więc uderzała łyżką w lemiesz. Wszyscy usłyszeli. Wszyscy weszli do domów. Mówiła potem, że to nie było święte. Było głośne."
+			},
+			{
+				"text": "Brat Tolliver dzwonił w Grimdelve przez czterdzieści lat, a ostatnie dziesięć był głuchy. Dzwonił dalej na liczenie, według tętna. Górnicy mówią, że dzwon ani razu się nie spóźnił. Mówią, że on go nie słyszał i właśnie dlatego."
+			},
+			{
+				"text": "Siostra Perpetua biła w Dzwon Świtu w Gullhaven przez wielką burzę. Wieża kołysała się, a lina paliła jej dłonie. Dzwoniła, aż wzeszło słońce. Flota rybacka, zagubiona w ciemności, wróciła do domu na ten dźwięk."
+			},
+			{
+				"text": "Dzwon to tylko garnek z językiem. Ale znałam ludzi, którzy nie mogli zasnąć, póki go nie usłyszeli. To dali nam dzwonnicy: dźwięk, na który można się zdać. Niech będą pamiętani i niech będą nakarmieni."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_letter",
+		"title": "Highcrown pieszo",
+		"byline": "Przewodnik dla piechurów autorstwa Ilsy Brandt, która przeszła każdą jego ulicę dwa razy.",
+		"pages": [
+			{
+				"text": "Wejdź południową bramą w południe, gdy strażnikom się nudzi. Przed tobą wznosi się Wielka Dzwonnica, której dzwon słychać w każdej dzielnicy. Stań raz pod nią o zmierzchu, jeśli uszy to zniosą. Potem nigdy więcej."
+			},
+			{
+				"text": "Zamek stoi na wzgórzu, gdzie mieszka królowa Izolda, rzadko widywana. Jej Nocnych Stróży widać wszędzie, w szarych płaszczach, i są uprzejmi, jeśli ty też. Nie pytaj ich o drogę do zamku. Pomyślą najgorsze."
+			},
+			{
+				"text": "Za Dzwonnicą mieści się Archiwum Dzwonu Świtu. Gość może zobaczyć hol i herbaciarnię pisarzy. Regały dalej są za zgodą Kustosza Dzwonów, a zgody udziela się rzadko. Prosiłam."
+			},
+			{
+				"text": "Jedz na rynku, gdzie paszteciki są dobre. Śpij za murami, za okiennicą, przed zmierzchem. I uważaj na dachy starej dzielnicy: latarnicy noszą długie tyczki i krótką cierpliwość."
+			}
+		]
+	},
+	{
+		"id": "item:book_first_volume",
+		"title": "Elementarz Dzwonu",
+		"byline": "Dla najmłodszych dzieci ze szkół Dzwonu: liczenie, pierwsze litery i zasady szkoły.",
+		"pages": [
+			{
+				"text": "Jeden dzwon budzi poranek. Dwie kury grzebią na podwórku. Trzy lampy oświetlają okno. Cztery ręce trzymają wóz. Pięć chlebów stygnie na półce. Sześć owiec schodzi ze wzgórza."
+			},
+			{
+				"text": "Siedem okiennic się zamyka. Osiem gwiazd nad murem. Dziewięć świec dla paleniska. Dziesięć dla straży, stojącej prosto. Policz je dwa razy i powoli, a ciemności nigdy nie licz."
+			},
+			{
+				"text": "Pierwsze litery. Narysuj kreskę dla muru, garb dla wzgórza, pętlę dla dzwonu i kropkę dla lampy. Tak dziecko uczy się pisać: z rzeczy, które widzi z okna."
+			},
+			{
+				"text": "Zasady szkoły. Umyj ręce. Powieś płaszcz. Nie biegaj po podwórku po wieczornym dzwonie. Pytaj nauczyciela co, jak i kiedy. Dlaczego jest na później, gdy będziesz stary, i wtedy nauczyciel ci powie."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_eye",
+		"title": "Czterdzieści słów goblinów",
+		"byline": "Zebrane przez dwanaście lat handlu przez Joseppa Ketcha, który przyznaje, że rozumie mniej więcej połowę.",
+		"pages": [
+			{
+				"text": "Najpierw słowo, którym nazywają samych siebie: ruun. Mówiono mi, że znaczy ludzie, albo my, albo może ci, którzy śpiewają. Goblin, który mówi ruun, wskazując pierś, nie grozi ci. Przedstawia się."
+			},
+			{
+				"text": "Ruunhal. Miejsce. Ich dom, choć słowa używają też, wskazując niebo, ognisko i raz bardzo dobrą zupę. Nie doszedłem, co mają ze sobą wspólnego te trzy rzeczy. Mam teorię o zupie."
+			},
+			{
+				"text": "Sa znaczy tak, thu znaczy nie, a goblin, który mówi oba naraz, jest w czymś uprzejmy. Lai to światło albo lampa albo nadzieja, zależnie od tego, jak się to nuci. Nucą więcej, niż mówią. Ja mam tylko mowę."
+			},
+			{
+				"text": "Reszty mojej czterdziestki tu nie zapiszę, bo połowę musiałbym zgadywać, a złe słowo powiedziane niewłaściwej osobie o zmierzchu jest gorsze niż milczenie. Naucz się ruun, sa i lai. Mów je łagodnie."
+			}
+		]
+	},
+	{
+		"id": "item:book_ember_script",
+		"title": "Świeca bez krzesiwa",
+		"byline": "Ulotka dla ciekawskich autorstwa Bryony Tull, czarownicy z żywopłotu z Wysokich Wrzosowisk, która mówi, że jest głównie o cierpliwości.",
+		"pages": [
+			{
+				"text": "Ludzie proszą, bym ich nauczyła. Mówię: mogę nauczyć cię siedzieć. Potem jesteście ty i świeca. Nigdy nie zapaliłam jednej tak samo dwa razy, a zapaliłam ich sporo."
+			},
+			{
+				"text": "Co mogę ci powiedzieć: bądź w cieple. Bądź najedzony. Nie próbuj. Im mocniej człowiek sięga, tym mniej przychodzi. Świeca zapalona przez przestraszoną wiedźmę to świeca zapalona zapałką. Trzymam zapałki na dni strachu. Nie ma w tym wstydu."
+			},
+			{
+				"text": "Czasem w nocy, w pobliżu kamieni na wrzosowisku, świeca zapala się, zanim skończę siadać. Nie biorę tego na siebie. Powietrze było tej nocy łaskawe. W takie noce mówię głośno dziękuję, do nikogo, i robię herbatę."
+			},
+			{
+				"text": "To wszystko, co wiem, i nie będę udawać inaczej dla grubszej książki. Jeśli zapalisz świecę, powiedz mi. Jeśli zapalisz dwie, powiedz jak, a ja powiem, że też nie wiem. Przyjdź na herbatę. Przynieś chleb."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_ring",
+		"title": "Listy kuzynki",
+		"byline": "Listy od kuzynki z drugiej strony rodziny, do tego, kto teraz prowadzi gospodarstwo.",
+		"pages": [
+			{
+				"text": "Wyszliśmy za mąż poza rodzinę trzy pokolenia temu, więc jestem Ashgrove tylko po brodzie. Babcia mówiła, że rodzina zawsze miała rękę do roślin. Powiedziałam, że pewnie ma na myśli kapustę. Powiedziała, że nie."
+			},
+			{
+				"text": "Nasz ogród rośnie dziwnie dobrze. Fasola pnie się, zanim wbiję tyczki. Myślałam, że to gleba. Mąż mówi, że to pochlebstwo. Dziękuję fasoli po cichu, na wszelki wypadek."
+			},
+			{
+				"text": "Nie myśl, że chcę gospodarstwa. Chcę niedzielnej wizyty, krzesła w kuchni i jednej z tart Elsbeth, jeśli przepis wciąż jest w rodzinie. Mówią, że to był piękny dom w dawnych czasach. Mówią wiele rzeczy."
+			},
+			{
+				"text": "U nas krąży opowieść, że ktoś z rodziny zrobił kiedyś coś strasznego i dlatego się rozproszyliśmy. Nie wierzę w to. Rodziny się rozpraszają, bo łóżka są małe, a drogi długie. Odpisz. Przechowuję swoje listy."
+			}
+		]
+	},
+	{
+		"id": "item:book_rune",
+		"title": "Odłamki z Gwiezdnego Upadku",
+		"byline": "Notatnik polowy Sable Wynn, łowczyni reliktów. Strony poplamione herbatą i czymś bardziej zielonym.",
+		"pages": [
+			{
+				"text": "Dzień trzeci na Turni. Ziemia jest szklista w pierścieniu na czterdzieści kroków. Cokolwiek tu spadło, spadło powoli, inaczej byłby krater. Znalezione: odłamek, ciepły jak chleb. Do kieszeni. Nikomu nie mów."
+			},
+			{
+				"text": "Dzień piąty. Poprzedni łowca zaznaczył na starej mapie: jedenaście upadków w latach przed Rozdarciem. Naliczyłam trzy w zasięgu ręki. Reszta to bagno, jezioro albo czyjś majątek. Odłamki brzęczą, gdy wstaje księżyc."
+			},
+			{
+				"text": "Dzień szósty. Myśl, która mi się nie podoba. Jedenaście upadków, a potem niebo się rozwarło. Mówiono mi, że jedno z drugim nie ma związku. Mówili mi też wiele ludzie, którzy sprzedawali mi mapy. Na moim stole leżą odłamki. Źle śpię."
+			}
+		]
+	},
+	{
+		"id": "item:book_crystal",
+		"title": "Menhiry",
+		"byline": "Katalog kręgów kamiennych Ardenmere, spisany przez antykwariusza, który ufa miarce.",
+		"pages": [
+			{
+				"text": "W Ardenmere jest co najmniej czterdzieści kręgów. Są starsze niż karta, starsze niż Zakon i, jak sądzę, starsze niż budowniczowie, kimkolwiek byli. Kamienie nie są obrobione. Są wybrane. Ręka czuje różnicę."
+			},
+			{
+				"text": "Moje przyrządy nic nie mówią. Moja ręka na kamieniu o zmierzchu mówi ciepło. Kolegium nauczało, że kręgi gromadzą drobiny. Nie mylą się, ale sądzę, że opisują tylko kształt miski, a nie zupę."
+			},
+			{
+				"text": "W największym kręgu na Wysokim Wrzosowisku trawa w środku ma inną zieleń. Żadna owca jej nie skubie. Nic nie jest ogrodzone. Owce po prostu odmawiają. Uważam to za najlepszy argument, jaki znam, by zostawić miejsce w spokoju."
+			},
+			{
+				"text": "Zakończę prostą instrukcją. Obejdź krąg raz, zgodnie ze słońcem, z ręką na każdym kamieniu. Nic nie mów. Nic nie zabieraj. Zanim skończysz, będziesz wiedział, czy jesteś mile widziany. Ja byłem, przeważnie. Raz nie byłem i poszedłem do domu."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_sigil",
+		"title": "Rejestr Kolegium",
+		"byline": "Rejestr mistrzów Kolegium Astralnego, prowadzony przez Stróża Imion.",
+		"pages": [
+			{
+				"text": "Pierwsza ranga, według stażu: Ilbert Quane, Mistrz Początków. Orsolya Marle, Mistrzyni Studni. Lucan Thorne, Mistrz Wątpliwości. Każdy przyjęty głosowaniem, uczony trzy lata, wpisany tu ręką Stróża."
+			},
+			{
+				"text": "Druga ranga: Wilmot Greve, Mistrz Lamp. Dorothea Pask, Mistrzyni Pogody. Bertrand Sill, Mistrz Kamieni. Arcymistrz Valen Crane, który zasiada ponad rangami i podpisuje za wszystkich, jego ręka pewna i równa."
+			},
+			{
+				"text": "Trzecia ranga. Ostatni wpis trzeciej rangi to nazwisko przekreślone tak mocno, że pióro rozdarło stronę. Pod nim, schludnym pismem Stróża: Nie wymawiać w tym domu. Powód nie został zapisany."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered_skull",
+		"title": "Notatki łowcy zbłąkanych",
+		"byline": "Prywatny notes Garricka Vossa, który polował na zbłąkane o świcie dla wójta górskiej wsi.",
+		"pages": [
+			{
+				"text": "Pierwszy sezon. Czterech w kamieniołomie, dwóch w stodole. Wszystkie małe, wszystkie słabe za dnia. Płaca to trzy korony za głowę. Wójt mówi, że to uczciwa praca, i wierzę mu. Śpię dobrze. Zapisuję to tylko na później."
+			},
+			{
+				"text": "Trzeci sezon. Jeden z nich śpiewał. Nie krzyk. Melodia, cicha, wciąż te same cztery nuty. Śpiewał, gdy wiązałem mu ręce. Pomyślałem: nie mają słów, więc śpiewają. Potem pomyślałem: dziwna to myśl."
+			},
+			{
+				"text": "Piąty sezon. Piwnica przy starym brodzie. Mały, może dziecko, z obandażowaną łapą w miejscu, gdzie rozciął się o szkło. Ktoś go opatrzył. Nie ktoś z nas. Schowałem sznur. Powiedziałem wójtowi, że piwnica była pusta."
+			},
+			{
+				"text": "Siódmy sezon. Przestałem. Teraz hoduję kozy. Wójt znalazł innego człowieka, tańszego i dobrze śpiącego. Czasem wieczorem wciąż słyszę te cztery nuty ze wzgórza. Nie wiem, co znaczą. Wiem, że nie są dla mnie."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_star",
+		"title": "Dlaczego dar blaknie",
+		"byline": "Wykład profesora Lucana Thorne'a z Akademii w Highcrown, spisany przez jego studentów.",
+		"pages": [
+			{
+				"text": "Są trzy teorie. Pierwsza: dar to ziarno, a ziarna słabną, gdy sieje się je wieki na tym samym polu. Krew się męczy. Druga: to dług i został wezwany do zapłaty. Trzecia, moja, nudna."
+			},
+			{
+				"text": "Moja jest taka. Dar to świeca, a noce to wiatr. Świeca w cichym pokoju pali się przez wiek. Świeca w przeciągu migocze, a jej dzieci migoczą, i tak dalej, aż pokój zgaśnie. Nie mogę wam pokazać przeciągu."
+			},
+			{
+				"text": "Student pyta: jeśli noce to wiatr, kto otworzył okno? Odpowiadam: to pytanie, które Zakon poprosił mnie przestać zadawać. Przestaję je zadawać w sali wykładowej. Nie twierdzę, że przestaję się nad nim zastanawiać w łóżku."
+			},
+			{
+				"text": "Czy dar zniknął? Nie. Hesta z Wysokich Wrzosowisk zapala świecę myślą, i widziałem to. Jeden knot, w suchym pokoju, w bezwietrzny dzień. To nie cud. To mały, dzielny fakt. Zapiszcie to."
+			}
+		]
+	},
+	{
+		"id": "item:book_green",
+		"title": "Dzika przyroda Ardenmere",
+		"byline": "Przewodnik polowy przyrodnika, pisany za dnia, z lukami tam, gdzie autor chował się za drzewem.",
+		"pages": [
+			{
+				"text": "Lis rudy jest sprytny i trzyma dystans. Jeleń jesienią nie jest ani jednym, ani drugim. Zające boksują się wiosną. Jeże nucą w liściach. Zimorodek to jedyne stworzenie, które widziałem zawstydzone tym, że przyłapano je na pięknie."
+			},
+			{
+				"text": "Żaby śpiewają przy stawach w ciepłe wieczory, tak głośno, że zapomina się, jak mała jest żaba. Ćmy przylatują do lamp. Świetliki przychodzą latem i są jedynym światłem, jakie z wdzięcznością znalazłem w żywopłocie."
+			},
+			{
+				"text": "Niektórych stworzeń nie włączyłem. Te, które poruszają się po drugiej stronie zmierzchu, nie mają miejsca w przewodniku pisanym za dnia. Przyrodnik powinien znać brzeg swojej strony. Widziałem brzeg. Zostaję po tej stronie."
+			},
+			{
+				"text": "Ostatnia uwaga o metodzie. By poznać zwierzę, siedź nieruchomo godzinę, a potem jeszcze jedną. Większość tego, co warto zobaczyć w Ardenmere, przychodzi w drugiej godzinie, gdy przestaniesz na to liczyć."
+			}
+		]
+	},
+	{
+		"id": "item:book_night_eye",
+		"title": "Pieśń z piwnicy",
+		"byline": "Spisane przez Maribel Corrow, gospodynię gospody Hob i Kominek, w noc pierwszego mrozu.",
+		"pages": [
+			{
+				"text": "Usłyszałam to najpierw przez drzwi piwnicy, po dzwonie, gdy dom był zaryglowany. Nie drapanie. Nie warczenie. Nucenie, cienkie i równe, jak czajnik myślący o wrzeniu. Usiadłam na schodach z pogrzebaczem."
+			},
+			{
+				"text": "Trwało to do północy. Melodia z końcem, a potem zaczynała się od nowa. Nigdy nie słyszałam niczego tak cierpliwego. Gdy w końcu otworzyłam drzwi, piwnica była pusta, jeśli nie liczyć kurzego jajka, które ogrzała czyjaś dłoń."
+			},
+			{
+				"text": "Nikomu nie powiedziałam, nawet straży. Następnej nocy zostawiłam drzwi piwnicy bez rygla i miskę owsianki na trzecim stopniu. Rano miska była pusta, umyta i ułożona starannie obok schodka."
+			},
+			{
+				"text": "Nie wiem, co śpiewało w mojej piwnicy. Wiem, że ktokolwiek to był, podziękował w jedyny sposób, w jaki nie umiałaby ścierka. Jeśli piwnica będzie nucić tej zimy znowu, zostawię drzwi otwarte. Nie powiem kapitanowi. Powiem tobie."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_script",
+		"title": "Podróżnik z Valcrest",
+		"byline": "Notatki podróżnika zza gór, który przybył zobaczyć słynne noce, a został dla zupy.",
+		"pages": [
+			{
+				"text": "W Valcrest mamy takie same noce, ale znosimy je z większym smakiem. Ardenmere znosi je z latarnią, gulaszem i całkowitym brakiem dramatyzmu, co uważam za zdumiewające. Boją się ciemności i stawiają czajnik. My się jej boimy i piszemy wiersze."
+			},
+			{
+				"text": "Ich zwyczaje są osobliwe. Rozmawiają ze swoimi jabłoniami. Mówią kurom dobranoc. Sękatego człowieczka z latarnią traktują jak ministra stanu. Robiłem notatki. Użyję ich w pamiętniku, zmieniając imiona."
+			},
+			{
+				"text": "Przyznaję, że w jednej rzeczy się myliłem. Trzeciej nocy napad dotarł do gospody. Oberżystka wcisnęła mi łyżkę do ręki i rzekła: Trzymaj pan drzwi. Trzymałem. Nigdy nie byłem tak przerażony ani tak użyteczny. Proszę nie mówić Valcrest."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_flower",
+		"title": "Zielnik żywopłotu",
+		"byline": "Autorstwa Aldith Fenn, która dwa razy pomyliła się z grzybami i zmądrzała.",
+		"pages": [
+			{
+				"text": "Krwawnik tamuje krwawienie. Babka łagodzi ukąszenie. Żywokost zrasta to, co złamane, ale powoli, i nie przy ranie jeszcze brudnej. Pokrzywa to zupa, nić i wzmacniacz, i jedyna roślina, która żąda szacunku."
+			},
+			{
+				"text": "Naucz się najpierw trucizn. Naparstnica wygląda jak przyjaciel, a zachowuje się jak złodziej. Szczwół wygląda jak kuzyn marchewki. Jeśli nie jesteś pewien, nie wiesz. Jeśli nie wiesz, nie jesz. Żywopłot jest hojny, ale nie wybacza."
+			},
+			{
+				"text": "Zbieraj rano, po rosie i przed upałem. Weź jedną trzecią, zostaw dwie. Podziękuj roślinie, głośno, jeśli chcesz, w ciszy, jeśli musisz. To nie przesąd. W ten sposób dbasz, by w przyszłym roku był żywopłot."
+			},
+			{
+				"text": "Na koniec drobiazg. Gdy człowiek choruje, ziele to jedna trzecia kuracji. Czajnik, koc i ktoś siedzący obok to pozostałe dwie trzecie. Nigdy nie znalazłam żywopłotu, w którym to rośnie."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_tree",
+		"title": "Spacer po starych lasach",
+		"byline": "Notatki wędrowca ze złym zmysłem orientacji i dobrym zmysłem ciszy.",
+		"pages": [
+			{
+				"text": "Stare lasy są stare jak babcia. Nie są straszne. Są po prostu pewne. Dęby stoją o długie ramię od siebie, a między nimi światło spada zielone i powolne. Chodź łagodnie. Jesteś gościem."
+			},
+			{
+				"text": "Znalazłem ścieżkę, której nie było na żadnej mapie, i poszedłem nią na polanę, gdzie krąg grzybów rósł wokół płaskiego kamienia. Nie wszedłem do środka. Byłem dobrze wychowany. Usiadłem na zewnątrz i zjadłem chleb, a kamień zdawał się zadowolony."
+			},
+			{
+				"text": "Lasy nie są bezpieczne po zmierzchu. Nie mówię tego, by straszyć. Mówię, bo drzewa mają własne godziny, a stworzenia chodzące pod nimi inne. Bądź na skraju lasu, zanim światło zżółknie."
+			},
+			{
+				"text": "W drodze powrotnej lis szedł kilka kroków przede mną i od czasu do czasu oglądał się przez ramię, jakby sprawdzał, czy idę. Odprowadził mnie do bramy. Nigdy nie byłem tak uprzejmie eskortowany. Zostawiłem jabłko na słupku."
+			}
+		]
+	},
+	{
+		"id": "item:book_staring",
+		"title": "Notatki o Głodzie",
+		"byline": "Notatki kliniczne doktora Imre Halloran, lekarza z lazaretu w Highcrown.",
+		"pages": [
+			{
+				"text": "Przypadek pierwszy. Goblin przyniesiony o świcie ze złamaną ręką. W dzień spokojny i drżący. O zmierzchu dziki. Zerwał opatrunek i ugryzł sanitariusza. O północy nie był już w ogóle pacjentem. Zaznaczam: zmiana przyszła z ciemnością, nie z bólem."
+			},
+			{
+				"text": "Przypadek czwarty. To samo, ale tej nocy trzymano go w starej kamiennej piwnicy pod kaplicą. Pozostał spokojny. Spał. Pytałem murarzy, z jakiego kamienia jest ta piwnica. Nie wiedzą. Jest zimna i wilgotna w dotyku."
+			},
+			{
+				"text": "Przypadek dziewiąty. Zabrany w noc Wielkiego Blasku do menhirów na wrzosowisku, gdzie powietrze skrzyło. Pacjent, szalejący, uspokoił się między kamieniami i płakał. Zapisuję płacz bez żadnej teorii."
+			},
+			{
+				"text": "Ten stan nazywam Głodem, nie mając lepszego słowa. To nie złośliwość. Jeśli mam powiedzieć, do czego jest podobny, powiem: do człowieka, który długo nie miał chleba. Nikomu tego nie pokazałem, a Zakon nazwałby to sentymentem."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_blade",
+		"title": "Listy Nocnego Stróża",
+		"byline": "Listy do domu Pella Aldwina, świeżo zaprzysiężonego Nocnego Stróża, do matki w Ostowym Potoku.",
+		"pages": [
+			{
+				"text": "Droga mamo, dali mi szary płaszcz i włócznię i kazali nie być odważnym. Myślałem, że się przesłyszałem. Powiedzieli, że przez odwagę trafia się na tablicę. Mam być ostrożny, nudny i w domu o świcie."
+			},
+			{
+				"text": "Sierżant mówi: bądź nudny. Nudna noc to dobra noc. Jestem bardzo nudny od miesiąca i sierżant mówi, że robię wspaniałe postępy. Uczę się też parzyć herbatę dla dwunastu w jednym garnku."
+			},
+			{
+				"text": "Piątej nocy miesiąca był napad. Wytrwaliśmy. Nie uciekłem. Bałem się przez cały czas i nikt ani słowem o tym nie wspomniał, co zrozumiałem jako uprzejmość. Potem ręce drżały mi nad herbatą."
+			},
+			{
+				"text": "Przyślij skarpety. Powiedz tacie, że mur w domu jest grubszy, niż wygląda, i żeby przestał się martwić o dach. Pozdrów ode mnie kury. Wiem, że tego nie zrobisz, ale lubię sobie wyobrażać, jak to mówisz. Twój syn, Pell."
+			}
+		]
+	},
+	{
+		"id": "item:book_clasped",
+		"title": "Szary kamień",
+		"byline": "Opowiedziane Cechowi Górników z Grimdelve przez starego sztygara Dunmara Kella.",
+		"pages": [
+			{
+				"text": "Kuliśmy nowy chodnik, gdy kilof trafił w żyłę szarego kamienia, chłodnego jak studnia. Lampy paliły się przy niej słabiej. Dziadek mówił, że kamień pije światło. To było pierwsze, co o dampstone wiedziano."
+			},
+			{
+				"text": "Resztę nauczył nas zbłąkany goblin. Świt zastał go w naszym szybie, podkradł się do żyły i stanął o krok przed nią. Nie chciał podejść bliżej. Drżał jak ktoś, kto stoi pod zimnym wiatrem. Potem uciekł chodnikiem w górę."
+			},
+			{
+				"text": "Tej zimy wzniesiliśmy z tego kamienia mur wokół obozu. Żaden goblin go nie przekroczył. Nikt nie umie powiedzieć dlaczego. Zakon zwie to miłosierdziem. Górnicy mówią, że kamień po prostu jest czymś, czego gobliny nie lubią, jak kot nie lubi wody."
+			},
+			{
+				"text": "Słowo starego sztygara. Kamień jest ciężki, mokro zimny w dotyku i marny na dach. Używaj go na mury i paleniska. Nie wykuwaj z niego łóżka, cokolwiek gadają druciarze. Zapytaj, skąd to wiem."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_pink",
+		"title": "Noc Dziadka Knota",
+		"byline": "Bajka na dobranoc na Noc Latarni. Czytaj powoli i przerwij, gdy dziecko zaśnie.",
+		"pages": [
+			{
+				"text": "W najdłuższą noc roku, gdy ciemność jest najgęstsza, a gwiazdy małe, stary człowiek w czerwonym płaszczu wędruje od wsi do wsi ze srebrnymi nożyczkami i kieszenią pełną zapałek."
+			},
+			{
+				"text": "Zowią go Dziadek Knot i przycina każdą lampę na świecie, jedną po drugiej, by światło paliło się czysto, a ludzie mogli spać. Nie budzi psów. Nie budzi niemowląt. Budzi tylko lampy, a one się cieszą."
+			},
+			{
+				"text": "Pewnego razu chłopiec został na nogach, by go zobaczyć. Dziadek Knot wszedł przez dziurkę od klucza, cienki jak życzenie, przyciął lampę i uśmiechnął się. Chłopiec rzekł: Ale ty nie jesteś prawdziwy. Dziadek Knot rzekł: Nie. Ale lampa jest, i noc, i ty."
+			},
+			{
+				"text": "A rano ostatni knot przy ulicy był nieco za długi, i chłopiec wiedział. Nigdy nikomu nie powiedział. Dorósł, sam przycinał lampy i zostawiał jeden knot trochę za długi dla dzieci. Tak opowieść jest strzeżona. Dobranoc."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_orange",
+		"title": "Kucharka przy palenisku",
+		"byline": "Autorstwa Bess Quillfeather z gospody w Ostowym Potoku. Gotowanie dla sześciu, dla dwunastu albo dla każdego, kto zapuka.",
+		"pages": [
+			{
+				"text": "Palenisko to też rozmowa. Rozpal ogień niski i powolny, dąb dla żaru, jabłoń dla słodyczy. Garnek gotujący się cały dzień wart jest trzech, które wrą godzinę. Soli wcześnie, przyprawiaj późno, próbuj często."
+			},
+			{
+				"text": "Gulasz: co jest w piwnicy, najpierw cebula, kość na dno, łyżka octu, by go obudzić. Chleb: patrz Elsbeth, ona jest lepsza. Ser: cierpliwość. Zupa podczas napadu: gęsta, gorąca, w kubkach, żeby ręce zostały wolne."
+			},
+			{
+				"text": "Kucharka uczy się dwóch rzeczy. Ludzie pamiętają, że ich nakarmiono, bardziej niż to, co powiedziano. I nikt nigdy nie żałował, że został na jeszcze jedną miskę. Nakryj jedno miejsce więcej. Zawsze ktoś go potrzebuje."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_gem",
+		"title": "Osobliwości z Ostmarku",
+		"byline": "Katalog handlarza osobliwości z Wolnych Miast. Nic z wymienionych rzeczy nie udało się uruchomić. Wszystko wymienione jest urocze.",
+		"pages": [
+			{
+				"text": "Partia pierwsza: skrzynka ze szklanym frontem, cicho brzęcząca. W Ostmarku, jak mi mówiono, w szkle pojawia się obraz. Tutaj pokazuje tylko właściciela z zakłopotaną miną. Doskonała na kominek. Partia druga: krzesło na kółkach, które toczy się, ale niestety nigdzie nie jedzie."
+			},
+			{
+				"text": "Partia trzecia: biała porcelanowa armatura z łańcuszkiem, bardzo urodziwa, o nieznanym przeznaczeniu. Postawiłem ją w ogrodzie i róże mają się dobrze. Partia czwarta: brzęcząca szafa. W środku jest zimno. Trzymaliśmy w niej ser i ser, przyznaję, jest całkowicie zadowolony."
+			},
+			{
+				"text": "Uwaga dla kupującego. Nikt w Ardenmere nie potrafi uruchomić żadnej z tych rzeczy i podejrzewam, że nikt w Ostmarku też nie. Sprzedaje się je na zaufanie, na piękno i na przyjemność posiadania tajemnicy. Nigdy nie miałem skargi. Miałem wiele zaproszeń na herbatę."
+			}
+		]
+	},
+	{
+		"id": "item:book_watching",
+		"title": "Plotka o Lanternhold",
+		"byline": "Opowiedziane w gospodzie Słona Reling przez Nan Thessaly, majtka, która przysięga, że to prawda, i przysięga od lat.",
+		"pages": [
+			{
+				"text": "Porwał nas na północ jesienny szkwał, za ostatnią zaznaczoną skałę, a morze zrobiło się czarne i płaskie jak łupek. Bez gwiazd. Potem, przed nami, światło. Latarnia, potem trzy, potem sto, nanizane na brzeg jak paciorki."
+			},
+			{
+				"text": "Na nabrzeżu stali ludzie. Machali, byśmy wchodzili, wołając w mowie jak nasza, tylko z wytartymi rogami. Niektórzy mieli spiczaste uszy. Stara kobieta dała mi herbatę w kubku z namalowaną kurą. To była dobra herbata."
+			},
+			{
+				"text": "Nie chcieli powiedzieć, gdzie są. Powiedzieli tylko, że są Lanternhold i że utrzymują światła dla każdego, kto ich potrzebuje, po jednej stronie czy po drugiej. Uznałam to za dziwny sposób wyrażenia się. Pomyślałam wiele rzeczy."
+			},
+			{
+				"text": "O świcie statek był na otwartym morzu, dzień drogi na południe od miejsca, w którym przysięgłabym, że byłam. Załoga mówi, że śniłam. Kubek leży w mojej skrzyni żeglarskiej. Kura jest trochę wytarta. Piję z niego w każdą Noc Latarni."
+			}
+		]
+	},
+	{
+		"id": "item:book_crown",
+		"title": "Lata Karty",
+		"byline": "Sprawozdanie dla Korony autorstwa Marty Pellam, pierwszej pisarki Nocnych Stróży.",
+		"pages": [
+			{
+				"text": "Przed Kartą każda wieś trzymała własną straż albo nie trzymała żadnej. Niektóre mury były z kamienia, inne były żywopłotami. Wieś z dobrym murem nic nie traciła. Wieś bez muru traciła dzieci. Korona nie mogła tego znieść."
+			},
+			{
+				"text": "Karta ustanowiła trzy zasady. Każda wieś utrzymuje straż. Każda straż ma lampę, dzwon i grafik. Każde miasto płaci za stałą gwardię, Nocnych Stróży, którzy odpowiadają przed Koroną, a nie przed burmistrzem."
+			},
+			{
+				"text": "Nocnych Stróży z początku nienawidzono. Zabierali zboże na olej do lamp i ludzi na mury. Potem przyszła pierwsza zima, a wsie, które zapłaciły, wciąż stały. Potem im dziękowano, trochę, i najczęściej po cichu."
+			},
+			{
+				"text": "Straż nie jest rzeczą śmiałą. To grafik, manierka herbaty i ktoś, kto czuwa, gdy ty nie możesz. To właśnie zbudowała Karta. Dlatego wsie wciąż stoją i dlatego pilnuję porządku w grafiku."
+			}
+		]
+	},
+	{
+		"id": "item:book_pale_mark",
+		"title": "Imiona na murze",
+		"byline": "Rejestr przepisany przez Edego Marrina, pisarza z Ostowego Potoku, z imion wykutych na ścianie kaplicy.",
+		"pages": [
+			{
+				"text": "Dlaczego ściana. Księga może zginąć, a tablica spłonąć. Kamień jest powolny. Wykuwamy każde imię tam, gdzie cała wieś przechodzi w drodze do dzwonu, by nikt nie mógł powiedzieć, że nie wiedział, kogo uprowadzono."
+			},
+			{
+				"text": "Stare imiona są zatarte. Orlan Ash, oracz, w pierwszą zimę. Siostry Garrow, które poszły po wodę. Niemowlę bez imienia, wykute tylko jako dziecko Hale'ów, bo rodzina nie została, by je nadać."
+			},
+			{
+				"text": "Nowsze imiona są ostre. Wat Hollin, trzydzieści jeden. Dory Pike, dziewięć. Bett Corley, która wyszła szukać męża i której nikt nie znalazł. Wielu nie widziano, jak odchodzą. Po prostu nie było ich na śniadaniu."
+			},
+			{
+				"text": "Na ścianie zostało miejsce. Nie podoba mi się, że o tym wiem. Co roku kamieniarz pyta, czy zostawić miejsce, i co roku wójt mówi: tak, trochę. Dopisuję na końcu rejestru wiersz: oby to miejsce pozostało puste."
+			}
+		]
+	},
+	{
+		"id": "item:book_heart",
+		"title": "Listy między dzwonami",
+		"byline": "Listy między dwoma dzwonnikami Dzwonu Świtu, przechowywane przez jedno z nich w wstążce.",
+		"pages": [
+			{
+				"text": "Pierwszy list. Wieża wschodnia jest zimna. Twoje dłonie byłyby cieplejsze na linie niż moje, ale uczę się. Liczyłem dziś rano uderzenia i zgubiłem rachubę na trzydziestu, myśląc o tobie. Dzwonowi to nie przeszkadzało. Dzwon jest hojny."
+			},
+			{
+				"text": "Odpowiedź. Wieża zachodnia jest zimniejsza, jeśli w to uwierzysz. Gołąb uwił gniazdo w żaluzji dzwonnicy i nie mam serca go ruszyć. Dzwonię wokół niej. Zdaje się to pochwalać. Kustosz Dzwonów mówi, że to nie jest w regułach. Ja mówię, że jest miejsce."
+			},
+			{
+				"text": "Później. Siarczysty mróz. Nocny napad, trzy ulice dalej. Bijemy długi dzwon i myślałem o każdej ręce na każdej linie w Ardenmere, wszyscy ciągniemy ku temu samemu rankowi. Ty byłaś jedną z nich. To wielka pociecha w ciemności."
+			},
+			{
+				"text": "Ostatni list. Idzie wiosna. Spotkaj mnie u stóp wieży wschodniej w pierwszy jasny świt, a zadzwonimy razem, we dwoje, tak głośno, jak pozwoli lina. Przynieś chleb. Ja przyniosę przeprosiny gołębia."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_eye",
+		"title": "Ostrzeżenie szkła-blizny",
+		"byline": "Napisane przez ocalałego i przybite na każdym przejściu Ziem Blizn. Przeczytaj, zanim pójdziesz.",
+		"pages": [
+			{
+				"text": "Szkło jest stare, ostre i ciepłe w dotyku. Trzyma drobiny nawet za dnia. To znaczy, że rzeczy chodzące w nocy, zwłaszcza kości, chodzą tam w południe. Nie ufaj słońcu na Ziemiach Blizn. Ono tylko dekoruje."
+			},
+			{
+				"text": "Idź wzdłuż linii martwych drzew, nigdy wzdłuż migoczącej. Zabierz wodę. Zabierz sól. Stawiaj kroki tam, gdzie stawiali inni. Nie podnoś ładnych odłamków, brzęczą i gryzą. Nie śpij. Jeśli usłyszysz swoje imię, to nie przyjaciel."
+			},
+			{
+				"text": "Weszłam we czwórkę. Wyszło dwoje. Trzeci siedzi w ścianie przejścia i nie patrzę na niego. Czwartego niosłam i nie niosłam wystarczająco dobrze. Mówię ci to, żebyś uwierzył w resztę."
+			},
+			{
+				"text": "Jeśli musisz przejść, przejdź w szarą godzinę przed świtem, gdy szkło jest najzimniejsze. Przejdź szybko i w milczeniu. A gdy dotrzesz na drugą stronę, odwróć się i podziękuj ziemi. Nie wzięła cię. To przysługa."
+			}
+		]
+	},
+	{
+		"id": "item:book_long_watch",
+		"title": "Długa warta",
+		"byline": "Historia Ardenmere dla szkół Dzwonu, spisana przez siostrę Wennę Hale z Zakonu Dzwonu Świtu.",
+		"pages": [
+			{
+				"text": "Dawno temu, w Wieku Drobin, magia była tak powszechna jak chleb. Co dwudzieste dziecko rodziło się z darem. Czarodzieje wznosili mury jednym słowem i goili złamaną nogę w jedną noc. Ich wielka szkoła stała na Gwiezdnej Turni: Kolegium Astralne."
+			},
+			{
+				"text": "Dawne drogi, mosty i wieże strażnicze, które dziś leżą w ruinie, wznieśli władcy-magowie. Lecz każde pokolenie czarodziejów było nieco słabsze od poprzedniego. Mędrcy nazywali to chudym czasem i czekali, aż minie. Nie minął."
+			},
+			{
+				"text": "Potem nadeszła Pierwsza Noc. Pewnej nocy późną jesienią gobliny wyszły z ciemności w całym królestwie. Tysiące zginęło, a wielu uprowadzono i nigdy nie odnaleziono. O świcie goblinów już nie było. O zmierzchu wróciły."
+			},
+			{
+				"text": "W następnym roku Korona nakazała każdej wsi zbudować mur i bić w dzwon o zmierzchu i o świcie. Tak narodził się nasz Zakon. W trzecim roku przestraszeni ludzie obwinili magów i spalili Kolegium. To był okrutny czyn, a jego księgi przepadły."
+			},
+			{
+				"text": "Kilka lat później górnicy z Grimdelve odkryli dampstone, szary kamień, którego gobliny unikają. Nasze paleniska do dziś z niego budujemy. Potem Karta Nocnej Straży dała każdej wsi własną wartę, a Korona powołała Nocnych Stróżów do ochrony miast."
+			},
+			{
+				"text": "Dlaczego przychodzą noce? Jedni winią księżyc, inni, szeptem, dawnych magów. Zakon naucza, że noce są próbą i że nie nam wiedzieć więcej. Wiemy jednak jedno: każda noc się kończy, a o świcie rozbrzmiewa dzwon."
+			},
+			{
+				"text": "Dlatego dbaj o swoją latarnię i zaryglowane okiennice. Wypatruj nieba podczas Wielkiego Blasku, gdy noce są najgorsze. W Noc Latarni zapal światło w każdym oknie i czuwajcie razem. Wracaj do domu przed wieczornym dzwonem. Siej według słońca, śpij według dzwonu."
+			},
+			{
+				"text": "Wewnątrz tylnej okładki, dziecięcymi, wielkimi literami: Edwin Ashgrove, jego książka. Jak będę duży, zostanę Nocnym Stróżem."
+			}
+		]
+	},
+	{
+		"id": "item:book_lantern_keeper",
+		"title": "Latarnik",
+		"byline": "Podręcznik dla opiekunów latarni ulicznych, napisał Wilmot Cray, latarnik z Highcrown.",
+		"pages": [
+			{
+				"text": "Przycinaj knot co wieczór, krótko i równo. Długi knot kopci, a kopcąca lampa to lampa, która gaśnie o trzeciej nad ranem, gdy śpisz. Wycieraj szkło suchą szmatką. Nigdy mokrą."
+			},
+			{
+				"text": "Olej. Rzepakowy latem, rybi w miastach nadmorskich, i nigdy tani na Wielki Blask. W noce, gdy niebo migoce, każda lampa pali się łapczywiej. Napełniaj do szyjki i noś ze sobą flaszkę."
+			},
+			{
+				"text": "Noc Latarni. Każde okno jest oświetlone, więc każda latarnia znaczy mniej, ale zapal tę na rogu jako ostatnią. Wtedy ulica nigdy nie jest ciemna między jednym domem a następnym, nawet na chwilę."
+			},
+			{
+				"text": "Dzieci mówią, że w Noc Latarni Dziadek Knot w czerwonym płaszczu przycina knoty lamp. Pozwalam im mówić. W ostatniej lampie zostawiam knot trochę dłuższy, żeby rano opowieść była prawdziwa. Nic mnie to nie kosztuje."
+			}
+		]
+	},
+	{
+		"id": "item:book_mortar_dampstone",
+		"title": "Zaprawa i dampstone",
+		"byline": "Zasady układania dampstone, spisane przez mistrzynię Brennę Flint, mistrzynię murarską z Grimdelve.",
+		"pages": [
+			{
+				"text": "Połóż warstwę szarego kamienia u podstawy i drugą na koronie, a pomiędzy zwykły kamień. Dwie warstwy trzymają chłód muru. Trzecia jest dla bardzo przestraszonych i nie ma w tym wstydu."
+			},
+			{
+				"text": "Zaprawę mieszaj z żwirem z samego kamienia. Zaprawa skądinąd kruszy się w wilgoci, a pierwszy mocny mróz otwiera spoiny. Szary żwir, wapno i woda z głębokiej studni. Żadnej wody ze strumienia. Nigdy."
+			},
+			{
+				"text": "Nie zostawiaj szczeliny, choćby najmniejszej. Gobliny znajdują spoinę tak, jak znajduje ją woda. Jeśli musisz zostawić otwór, zrób z niego drzwi, powieś w nim drzwi i zaryglu je. Uczciwa luka jest lepsza niż ukryta."
+			},
+			{
+				"text": "Kamienie paleniskowe to dampstone i dlatego zamieszkany dom zachowuje swój próg. Jeśli umiesz położyć jedno dobre palenisko, umiesz postawić mur. Reszta to cierpliwość i złe kolana. Moje są bardzo złe. Mury są bardzo dobre."
+			}
+		]
+	},
+	{
+		"id": "item:book_watch_songs",
+		"title": "Pieśni Straży",
+		"byline": "Zebrane przez Dabneya Farrowa, który źle stał na warcie i dobrze śpiewał.",
+		"pages": [
+			{
+				"text": "Obchód z latarnią. Idź po murze i śpiewaj powoli. Jedna lampa wysoko, druga nisko. Licz kamienie, licz gwiazdy. Nie ma tu nic, co nie jest nasze. Dookoła i dookoła, aż przyjdzie ranek, dookoła i dookoła aż do słońca."
+			},
+			{
+				"text": "Herbata o trzeciej. Oj, czajnik na ogniu o trzeciej, a mur wciąż stoi. Kto przyniósł ciastka? Nie ja. Nie ja. Oj, czajnik na ogniu o trzeciej, nikt nie śpi, a jeśli ktoś śpi, no cóż, kapitanowi nie powiemy."
+			},
+			{
+				"text": "Trzymajcie mur. Trzymajcie mur, trzymajcie mur, jedna ręka, potem druga. Trzymajcie mur, trzymajcie mur, ja będę trzymał brata. Gdy ciemność przyjdzie przez wzgórze, zatrzymamy ją w miejscu, zatrzymamy ją w miejscu."
+			},
+			{
+				"text": "Kołysanka dla nowego strażnika. Cicho już, mały, mur jest wysoki. Lampa się pali, a gwiazdy są blisko. Jeśli się boisz, to nic. Wszyscy baliśmy się pierwszej nocy. Prześpij się trochę. Obudzimy cię o trzeciej."
+			}
+		]
+	},
+	{
+		"id": "item:book_ashgrove_ledger",
+		"title": "Księga rachunkowa Ashgrove",
+		"byline": "Prowadzona przez Edwina Ashgrove'a, rolnika, prostym pismem i jeszcze prostszym nastrojem.",
+		"pages": [
+			{
+				"text": "Wiosna. Jęczmień siewny, dwa worki. Olej do lamp, sześć flaszek, drożej niż w zeszłym roku. Naprawiłem północne ogrodzenie, znów. Zapłaciłem Dzwonowi Świtu dziesięcinę w jajkach, co według Kustosza Dzwonów tak nie działa."
+			},
+			{
+				"text": "Lato. Sprzedałem czterdzieści jajek, barana i zły wóz. Kupiłem dobry wóz. Kury niosą się dobrze. Krowa markotna. Uwaga: nowa szara owca nie zostaje w zagrodzie i ma zdanie o bramach."
+			},
+			{
+				"text": "Jesień. Targ żniwny. Najęty dwóch parobków na tydzień. Napadów trzy, wszystkie lekkie, wszystkie po kolacji. Wydałem więcej na okiennice niż na ziarno. Nocny Stróż mówi, że tak gospodarstwo pozostaje gospodarstwem."
+			},
+			{
+				"text": "Zima. Dach wytrzymał. Rachunki zapłacone, ledwo. Na dole tej strony Elsbeth dopisała ołówkiem: A jabłonie? Nie wpisałam ich. Nic nie kosztują. Niech tak zostanie."
+			}
+		]
+	},
+	{
+		"id": "item:book_elsbeth_receipts",
+		"title": "Przepisy Elsbeth",
+		"byline": "Elsbeth Ashgrove, kucharka z gospodarstwa. Dla tego, kto stanie po mnie przy tym piecu.",
+		"pages": [
+			{
+				"text": "Chleb owsiany. Cztery kubki owsa, jeden mąki, woda, aż ciasto będzie jak dobra kłótnia, szczypta soli. Piec, aż skórka zadźwięczy przy stukaniu. Jeść ciepły. Trzeciego dnia chleb czerstwieje, więc zjedz go wcześniej."
+			},
+			{
+				"text": "Tarta z jajek i porów. Sześć jajek, trzy pory, trochę śmietany, ciasto tylko na spodzie. Nie pytaj dlaczego. Edwin lubił ciasto na wierzchu, ja na spodzie, a tarta lubiła nas oboje, dopóki siedziała cicho."
+			},
+			{
+				"text": "Masło jabłkowe. Spadziochy, obrane, z cydrem i goździkami, całe popołudnie na najmniejszym ogniu. Mieszać, myśląc o czymś innym. Garnek obserwowany zbyt natarczywie przypala się. Garnek, do którego mówi się łagodnie, nie."
+			},
+			{
+				"text": "Ostatnia strona. Czasem w nocy gotuję zupę bez powodu i zostawiam na parapecie. Rano miska jest pusta. Nie pytam. Myję miskę. Jeśli to znajdziesz, możesz robić tak samo, i trzymaj czajnik ciepły."
+			}
+		]
+	},
+	{
+		"id": "item:book_edwin_almanac",
+		"title": "Almanach Edwina",
+		"byline": "Almanach gospodarstwa Edwina Ashgrove'a: przysłowia, daty i co robiła pogoda w zeszłym roku.",
+		"pages": [
+			{
+				"text": "Siej jęczmień, gdy kwitnie tarnina, nie wcześniej. Szron na cierniu to szron na siewce. Jeśli kury siadają o zmierzchu wcześnie, zbierz pranie. Jeśli nie siadają wcale, zbierz wszystko."
+			},
+			{
+				"text": "Deszcz przed siódmą, pogoda przed jedenastą. Czerwony świt to zły znak dla prania, a dobry dla nocy, bo gobliny wolą szarą pogodę. Długa susza chce modlitwy i wiadra, w tej kolejności."
+			},
+			{
+				"text": "Notatka dla dziedzica, jeśli jakiś jest: jabłonie przy południowym murze kwitną dziesięć dni spóźnione i rodzą najlepsze owoce. Rozmawiaj z nimi. Nie mów nikomu, że ci powiedziałem. To nie magia. To dobre maniery."
+			},
+			{
+				"text": "Rok obraca się wokół pierwszego przymrozku i pierwszej twardej nocy. Zapisywałem je jedenaście lat i nigdy nie wypadają tego samego dnia. Oto nauka almanachu: uczy patrzeć przez okno."
+			},
+			{
+				"text": "Plan jednej krótkiej grządki na zachód od drzwi: marchew, kapusta, ogórki, fasolka szparagowa, buraki i dynia na końcu do towarzystwa. Ziemia nie najlepsza. Ma wieczorne światło. Tam sobie rozmyślam."
+			},
+			{
+				"text": "Zupa, parapet, dzwon. W tej kolejności. Cała reszta tej książki może poczekać do rana."
+			}
+		]
+	},
+	{
+		"id": "item:book_seedsmans_year",
+		"title": "Rok nasiennika",
+		"byline": "Hobb Bentwhistle, nasiennik z trzech miast targowych, dla tych, którzy sieją z zawodu lub z miłości.",
+		"pages": [
+			{
+				"text": "Wiosna. Siej to, co gleba udźwignie, nie to, czego chce serce. Marchew lubi ziemię luźną, kapusta zwartą. Trzymaj nasiona w suchu i ciemności, nigdy w stodole, gdzie myszy odbywają zebrania."
+			},
+			{
+				"text": "Lato. Podlewaj o zmierzchu, nie w południe, i nigdy tak późno, by liście spały mokre. Wyrywaj chwasty młode, wychodzą jak rozchwiane zęby. Zostaw jedną fasolę, jedną dynię, jeden słonecznik na nasiona na przyszły rok, choćbyś był bardzo głodny."
+			},
+			{
+				"text": "Jesień. Zbieraj nasiona w suche popołudnie i podpisz je, zanim pomyślisz, że zapamiętasz. Nie zapamiętasz. Zima. Naprawiaj narzędzia, naprawiaj plany i przeczytaj tę księgę jeszcze raz. Co roku mówi coś innego. To czytelnik się zmienia."
+			}
+		]
+	},
+	{
+		"id": "item:book_kind_to_hens",
+		"title": "Łagodnie z kurami",
+		"byline": "Marta Pennywhistle, która hoduje kury od czterdziestu lat i została dziobnięta przez większość z nich.",
+		"pages": [
+			{
+				"text": "Kura chce czterech rzeczy: suchej słomy, wysokiego grzędy, kąpieli piaskowej i świętego spokoju. Daj jej to, a da ci jajko dziennie i od czasu do czasu opinię. Nigdy nie gań kury. Zapamięta."
+			},
+			{
+				"text": "Zamykaj je o zmierzchu, zawsze, i licz dwa razy. W twardą porę kury najedzone niosą się lepiej niż przestraszone. Kury śpiewające na grzędzie są zadowolone. Kury, które nagle milkną, mówią ci coś całym ciałem."
+			},
+			{
+				"text": "Teraz kura o czerwonych oczach, która wchodzi z zmierzchu. Nie przeganiaj jej. To nie jest kura w naszym rozumieniu. Zamknij ją, włóż rękawice, daj ziarna, a będzie niosła czerwone jajka i przez lata będzie wobec ciebie niegrzeczna. Uważam to za uczciwą umowę."
+			},
+			{
+				"text": "Ostatnia rada. Rozmawiaj ze swoimi kurami. Nie dla nich, dla siebie. Gospodarstwo to samotny interes, a kury są jedynymi koleżankami, które nie targują się o cenę. A teraz idź. Zaraz zmierzch i któraś nie jest policzona."
+			}
+		]
+	},
+	{
+		"id": "item:book_herd_paddock",
+		"title": "Stado i zagroda",
+		"byline": "Notatki pasterza, który nigdy nie nauczył się spieszyć. Dla tych, którzy trzymają krowę, kozę, kilka owiec, świnię i konia.",
+		"pages": [
+			{
+				"text": "Krowa chce rutyny bardziej niż trawy. Dój ją o tej samej porze, a da mleko. Koza chce płotu wyższego, niż myśli. Owce chcą towarzystwa. Samotna owca to smutna owca, a smutna owca to owca zgubiona."
+			},
+			{
+				"text": "Świnia jest mądrzejsza, niż wygląda, a wygląda na mądrą. Nigdy nie trzymaj świni w chlewie, który potrafi otworzyć, i nigdy nie nadawaj jej imienia, jeśli chcesz być rozsądny. Koń pamięta każdą życzliwość i każdą marchewkę. Daj jedno i drugie hojnie."
+			},
+			{
+				"text": "Bogactwem gospodarstwa jest stado, a bogactwem stada twoja uwaga. O zmierzchu zagnaj je, policz i powiedz głośno dobranoc. Stado, do którego się mówi, śpi lepiej, a pasterz, jak zauważyłem, też."
+			}
+		]
+	},
+	{
+		"id": "item:book_skep_keeper",
+		"title": "Strażnik barci",
+		"byline": "Autorstwa starego Hale'a z łąki koniczyny, który zostawia większość mówienia pszczołom.",
+		"pages": [
+			{
+				"text": "Kosz to plecione naczynie, ul to dom. Postaw go w słońcu, osłonięty od wiatru, wylotem od ścieżki. Pszczoły nie lubią, gdy się na nie patrzy. Podchodź powoli, z boku, ciepłymi rękami i bez pośpiechu."
+			},
+			{
+				"text": "Wiosna: dokarmiaj je, jeśli zimno trwało długo. Lato: daj im miejsce, bo inaczej się roją. Jeśli rój wisi na gałęzi, nie przeklinaj go, to dar szukający adresu. Jesień: bierz tylko tyle, ile mogą oddać."
+			},
+			{
+				"text": "Pszczoły trzymają się dnia. O zmierzchu wracają do domu, zwierają szeregi i brzęczą nisko przez noc. Siedziałem przy koszach podczas napadu i nie słyszałem nic gorszego niż to brzęczenie. Nie mówię, że nas chroni. Mówię, że dotrzymuje mi towarzystwa."
+			},
+			{
+				"text": "Jeśli masz zapamiętać jedno: miód nie powstaje dla nas. Powstaje na zimę, a my mamy prawo do udziału. Powiedz przy ulu dziękuję i naprawdę tak myśl. Wiedzą. Nie pytaj mnie jak. Przestałem pytać."
+			}
+		]
+	},
+	{
+		"id": "item:book_orchard_year",
+		"title": "Rok sadu",
+		"byline": "Autorstwa Tamsin Orrel, sadowniczki, która wiele lat czekała na wiele jabłek.",
+		"pages": [
+			{
+				"text": "Zima: przycinaj w suchy dzień, tnąc tak, by wpuścić światło i przepuścić wiatr. Drzewo to rozmowa w zwolnionym tempie. Utnij za dużo, a będzie się dąsać rok. Za mało, będzie się spierać dwa."
+			},
+			{
+				"text": "Wiosna: kwitnienie i wstrzymaj oddech. Późny przymrozek może zabrać rok w jedną noc. Niczego nie pal, niczego nie życz, i sprowadź pszczoły. Lato: przerzedź owoce. Boli. Drzewo, które rodzi wszystko, nie rodzi dobrze nic."
+			},
+			{
+				"text": "Jesień: zrywaj, gdy owoc odchodzi przy obrocie, nie przy szarpnięciu. Przechowuj w słomie, osobno, w chłodzie. Spadziochy dla świni i beczki na cydr. Obite jabłko to nie porażka. To po prostu następny przepis."
+			},
+			{
+				"text": "Mam stare drzewo, które przez dziewięć lat nie dawało nic, a potem, pewnej wiosny, więcej, niż mogłam unieść. Nie zrobiłam nic inaczej. Ktoś mi kiedyś powiedział, że drzewo daje, gdy zdecyduje, że zostajesz. Zostałam."
+			}
+		]
+	},
+	{
+		"id": "item:book_fishers_tides",
+		"title": "Pływy rybaka",
+		"byline": "Jonas Saltmarsh z Gullhaven, z poprawkami żony innym atramentem.",
+		"pages": [
+			{
+				"text": "Przypływ przychodzi dwa razy dziennie i spóźnia się za każdym razem o godzinę. Zapamiętaj to, a nigdy nie utoniesz przy nabrzeżu. Przypływy syzygijne po nowiu i pełni, kwadrowe pomiędzy. Planuj dzień według wody, nie zegara."
+			},
+			{
+				"text": "Śledź na wiosnę, ciągnięty blisko o świcie, solony i beczkowany tego samego dnia. Węgorz jesienią, łowiony w pułapki przy lampie. Naprawiaj sieci w domu i naprawiaj dobrze. Dziura to obietnica złożona morzu, a morze dotrzymuje swoich."
+			},
+			{
+				"text": "O zmierzchu podciąga się drabiny. Nie kłóć się ze zmierzchem. Rzeczy wyrzucone w jaskiniach pływowych nie są naszą sprawą, a lampa nie jest przynętą. Starzy mówią, że gobliny nie brodzą głębiej niż do kolan. Sprawdziłem to raz. Raz."
+			},
+			{
+				"text": "Ołówkiem, innym pismem: Nie sprawdził raz. Sprawdził trzy razy, a ja dwa razy niosłam go do domu. Przyjdź na kolację. Jest węgorz. Przyjdź przed odpływem, deski zbieramy o zmierzchu."
+			}
+		]
+	},
+	{
+		"id": "item:book_metals_forge",
+		"title": "Metale i kuźnia",
+		"byline": "Kowala z kuźni w Ostowym Potoku, który uczył się od kowala, który uczył się od kowala.",
+		"pages": [
+			{
+				"text": "Miedź jest miękka i łagodna i ugina się pod złym pomysłem. Żelazo jest uczciwe i trzyma ostrze, jeśli cierpliwie trzymasz je w ogniu. Brąz, miedź i cyna, jest dla tych, którzy cenią dźwięk dzwonu. Stal to żelazo, któremu powiedziano, czym ma być."
+			},
+			{
+				"text": "Rozgrzej do koloru dojrzałej moreli, nigdy do biała. Kuj równo, obracając, i hartuj w oleju, nie w wodzie, chyba że chcesz ją pęknąć. Ostrze hartuje się raz. Błąd w tej chwili wisi na ścianie na zawsze."
+			},
+			{
+				"text": "Narzędzia przeżywają miecze. Dobra motyka warta jest więcej niż miecz, bo żywi dom przez czterdzieści lat. Zrób rączkę dla ręki, która ją będzie trzymać. Narzędzia, które pasuje, się nie zauważa. To cała sztuka."
+			},
+			{
+				"text": "Na koniec. Dampstone przyjmuje dobre ostrze i zły charakter, a ja nie opanowałem żadnego z nich. Noś skórzany fartuch i trzymaj wiadro przy drzwiach. Kowale nie umierają ze starości. Umierają od fartucha zostawionego na haku."
+			}
+		]
+	},
+	{
+		"id": "item:book_tide_caves",
+		"title": "Jaskinie pływowe",
+		"byline": "Lekcje floty rybackiej z Gullhaven, wyniesione na zimno, dla każdego, kto uważa, że jaskinia to tylko jaskinia.",
+		"pages": [
+			{
+				"text": "Jaskinie na północ od portu są bogate w kraby i ubogie w szczęście. Napełniają się od tyłu, nie od wejścia, więc woda, która cię uwięzi, przychodzi z tyłu. Wchodź przy odpływie. Wychodź w połowie. Zabierz linę i przyjaciela."
+			},
+			{
+				"text": "W suchych tylnych komorach możesz znaleźć rzeczy, które morze przechowało. Liny, deski, lampę, but. Zostaw but. W basenach rosną świecące wodorosty, ładne i bardzo złe dla żołądka."
+			},
+			{
+				"text": "O zmierzchu jaskinie należą do tego, co świt zostawił za sobą. Gobliny uwięzione na brzegu tłoczą się tam, mokre, nadąsane i nie tak groźne, jak wyglądają, ale nie postawiłbym na to palca. Jeśli światło robi się pomarańczowe, jesteś spóźniony."
+			},
+			{
+				"text": "Mój dziadek dożył dziewięćdziesięciu lat w tym fachu dzięki trzem zasadom. Znaj przypływ. Znaj wyjście. I nigdy nie idź do jaskini dlatego, że ktoś inny wrócił z niej z opowieścią. To jedyny człowiek, jakiego znam, który nigdy żadnej nie opowiedział."
+			}
+		]
+	},
+	{
+		"id": "item:book_capybara_tale",
+		"title": "Opowieść o kapibarze",
+		"byline": "Opowieść dla najmłodszych słuchaczy o kapibarze, goblinie i bardzo ciepłym stawie.",
+		"pages": [
+			{
+				"text": "Dawno temu w stawie przy gospodarstwie mieszkała kapibara, która nigdy w życiu się nie spieszyła. Żaby się spieszyły. Kaczki się spieszyły. Rolnik najbardziej. Kapibara siedziała w wodzie z półprzymkniętymi oczami i myślała: Po co?"
+			},
+			{
+				"text": "Pewnego zmierzchu z trzcin wypełzł mały goblin. Był mokry, markotny i bardzo głodny. Żaby uciekły. Kaczki uciekły. Kapibara nie uciekła. Przesunęła się tylko trochę, by zrobić miejsce."
+			},
+			{
+				"text": "Goblin usiadł w ciepłej wodzie. Nigdy wcześniej nie było mu ciepło. Zapomniał się gniewać. Zapomniał być głodny. Zamknął oczy. A gdy niebo zrobiło się różowe, kapibara ani razu nie została ugryziona."
+			},
+			{
+				"text": "O świcie goblina nie było, ale kawałek dalej na brzegu leżał jeden gładki, szary kamień, zostawiony jak podziękowanie. Kapibara wepchnęła go do stawu. Wciąż tam jest. Kamień też. Nie spiesz się. Za nic."
+			}
+		]
+	},
+	{
+		"id": "item:book_gloam_hen_fable",
+		"title": "Bajka o zmierzchowej kurze",
+		"byline": "Bajka opowiadana na Wysokim Wrzosowisku, zwykle gdy ktoś jest chciwy.",
+		"pages": [
+			{
+				"text": "Rolnik znalazł o zmierzchu przy bramie kurę o czerwonych oczach i wziął ją do domu. Rano zniosła czerwone jajko, bardzo piękne. Rolnik rzekł: Zniesz dwa. Kura nie powiedziała nic. Patrzyła tylko na niego jednym czerwonym okiem."
+			},
+			{
+				"text": "Następnego dnia zniosła dwa. Rolnik rzekł: Zniesz cztery. Następnego dnia zniosła cztery, a stodoła wychłodła. Rolnik rzekł: Zniesz dziesięć. Kura zniosła dziesięć i zaczęły brzęczeć, wszystkie dziesięć, niski, bardzo niski dźwięk, jakby coś odległego budzono."
+			},
+			{
+				"text": "Tej nocy latarnia rolnika zgasła sama. W drzwiach stodoły stało coś, wysokie, chude i bardzo cierpliwe. Kura siedziała na grzędzie i patrzyła na rolnika. Potem spojrzała na drzwi. Rzekła: Znoszę tylko to, o co proszą."
+			},
+			{
+				"text": "Mówią, że rolnika nigdy nie odnaleziono. Mówią, że kura wyszła o świcie z zamkniętymi czerwonymi oczami, a stodoła była pusta i czysta. Morał, dzieci, jest taki: proście o jedno jajko dziennie i mówcie dziękuję. Kura już to słyszała."
+			}
+		]
+	},
+	{
+		"id": "item:book_inn_tales",
+		"title": "Opowieści i plotki z gospody",
+		"byline": "Zebrane z wielu karczem przez cierpliwego słuchacza. Autor za nic nie ręczy.",
+		"pages": [
+			{
+				"text": "Podobno człowiek z Ostowego Potoku sprzedał piekarzowi nawiedzony bochen, a piekarz i tak go zjadł. Podobno był to najlepszy chleb, jaki kiedykolwiek upiekł. Podobno piekarz słyszy go teraz nucącego w spiżarni i uważa to za kojące."
+			},
+			{
+				"text": "Podobno Nocna Straż ma na liście płac ducha. Podobno nocny stróż w Highcrown nie spał od Rozdarcia i ma bardzo piękną brodę. Podobno kupcy mrugają do siebie na placu, gdy sądzą, że nikt nie widzi, i w to wierzę."
+			},
+			{
+				"text": "Podobno na północ od Szarego Kła jest dziura w świecie, dokąd gobliny chodzą liczyć gwiazdy. Podobno jakaś kobieta wjechała na kozie, zamówiła gulasz i wyszła bez płacenia, a oberżystka mówi, że to był najlepszy wieczór roku."
+			},
+			{
+				"text": "To wszystko, co usłyszałem. Jeśli możesz coś obalić, postaw stołowi kolejkę i powiedz jak. Jeśli nie możesz, postaw mimo to. Karczmy to najstarsza biblioteka, jaką mamy, i jedyna, która podaje piwo."
+			}
+		]
+	},
+	{
+		"id": "item:book_hedge_robber_ballads",
+		"title": "Ballady zbója spod żywopłotu",
+		"byline": "Pieśni z drogi, jak śpiewają je furmani, a nigdy Korona. Śpiewaj głośno i trzymaj sakiewkę blisko.",
+		"pages": [
+			{
+				"text": "Oj, Hobby spod Głogu, rabował z ukłonem i pytał: Mogę pożyczyć wasz grosz? Brał tylko połowę, resztę zostawiał i placek na drogę, jeśli pójdziecie."
+			},
+			{
+				"text": "Wtem nadszedł Nocny Stróż z latarnią i zmarszczonym czołem i rzekł: Ty jesteś Hobby, zdaje się. Rzekł Hobby: Jestem, i wy też, jeśli chcecie, bo obaj chodzimy drogą, gdy ciemno."
+			},
+			{
+				"text": "I od tamtej nocy, jak mówią, na drodze, gdzie rośnie głóg, zostaje płonąca latarnia, zostawiona sakiewka i placek, choć nikt nie wie, kto go piecze. Śpiewaj hej, śpiewaj ho, za żywopłot."
+			}
+		]
+	},
+	{
+		"id": "item:book_riddles",
+		"title": "Zagadki na Długi Mrok",
+		"byline": "Zagadki zebrane przez Szkoły Dzwonu dla dzieci, które nie mogą spać. Odpowiedzi wydrukowano do góry nogami na ostatniej stronie.",
+		"pages": [
+			{
+				"text": "Pierwsza: Zapalają mnie o zmierzchu i przycinają w nocy, nie dochowuję tajemnic, ale dochowuję światła. Druga: Nie mam ust, a jednak dzwonię. Nie mam rąk, a jednak wołam. Nie mam nóg, a jednak o świcie wszyscy przychodzą."
+			},
+			{
+				"text": "Trzecia: W piwnicy jestem biała, na polu zielona, i tym się żywisz, gdy zima twardnieje. Czwarta: Siedem okiennic, jedna po drugiej, zamyka zachodzące słońce. Policz mnie, a mnie nie ma. Policz dwa razy, a się pojawię."
+			},
+			{
+				"text": "Piąta: Co chodzi nocą, boi się kamienia i lęka się samotności? Odpowiedzi, do góry nogami: świeca. Dzwon. Ziemniak. Ciemność, którą policzyłeś dwa razy. Nikt nie zna ostatniej, i dlatego to zagadka. Śpij już."
+			}
+		]
+	},
+	{
+		"id": "item:book_corwin_diary",
+		"title": "Dziennik Corwina",
+		"byline": "Księga C. Ashgrove'a. Prywatna, chyba że jesteś z rodziny.",
+		"pages": [
+			{
+				"text": "Jeśli to trafiło w twoje ręce, to jesteś z rodziny albo jesteś myszą. Myszom polecam dalsze rozdziały. Rodzinie: nazywam się Corwin Ashgrove, rozmawiam z drzewami i właśnie słyszę, że spóźniam się na kolację.",
+				"kind": "plain"
+			},
+			{
+				"text": "Jesień. Elsbeth śmiała się dziś ze mnie, że gadam do jabłoni. Powiedziałem, że ich słucham. Odparła, że to jeszcze gorzej. Nasze pierwsze wspólne zbiory i pełna piwnica. Nigdy nie byłem tak szczęśliwy i nigdy tak się nie bałem, że coś stracę.",
+				"kind": "plain"
+			},
+			{
+				"text": "Miałem dziewięć lat, gdy posłano mnie do Collegium z jedną czystą koszulą i serem. Mistrzowie zapytali, co potrafię. Zapaliłem wszystkie świece w sali, a potem obrus. Przyjęli mnie za te świece.",
+				"kind": "plain"
+			},
+			{
+				"text": "Kiedyś należała do wszystkich i czytałem, że ludzie byli szczęśliwi. Dziś należy do kilkuset z nas w wieży i jesteśmy z tego dumni. Wstydzę się tego.",
+				"kind": "plain"
+			},
+			{
+				"text": "Elsbeth nie ma daru i nie życzy sobie litości z tego powodu. Posłałem jej latarnię, żeby przefrunęła przez podwórze. Złapała ją, powiesiła na gwoździu i powiedziała, że gwóźdź robi to samo i nigdy nie chce kolacji.",
+				"kind": "plain"
+			},
+			{
+				"text": "Zima. Wszystko naprawione, a mnie nie wolno już zbliżać się do płotu. Zamiast tego czytam jej na głos. Śnieg na dachu, dwa kubki, ogień. Gdyby ktoś zapytał, po co jest magia, pokazałbym mu tę izbę.",
+				"kind": "plain"
+			},
+			{
+				"text": "Wiosna. Posadziłem jabłonie przy południowym murze i teraz jęczmień wschodzi tam dziesięć dni później. Elsbeth wini moje drzewa. Ja mówię, że jęczmień się namyśla. Zgodziliśmy się, że jedno z nas ma rację.",
+				"kind": "plain"
+			},
+			{
+				"text": "Pewien chłopiec szedł dwa dni do naszej furtki, żeby zapytać, czy ma dar. Długo trzymałem go za ręce. Nic tam nie było. Podziękował i poszedł do domu. Chcę go oddać, cały, wszystkim. Jeszcze nie wiem jak.",
+				"kind": "plain"
+			},
+			{
+				"text": "Dziś zbadano kolejne dziecko i ani śladu daru. Czwarte w tym roku. Rada mówi o chudym dziesięcioleciu. To nie jest chude dziesięciolecie. To zachód słońca. Jeśli po tej stronie gaśnie światło, znajdę to, skąd ono płynie.",
+				"kind": "night"
+			},
+			{
+				"text": "Nie śpię. Liczę. Elsbeth zostawia mi zapaloną lampę i o nic nie pyta. Piszę to atramentem, który widzą tylko tacy jak ja, i tylko po ciemku. Nie chodzi o to, że jej nie ufam. Chodzi o to, że miałaby rację.",
+				"kind": "night"
+			},
+			{
+				"text": "Dwanaścioro dzieci w tym roku, w czterech wsiach. Trzymałem je za ręce, uśmiechałem się i nie pozwoliłem nikomu zobaczyć, jak zapisuję liczbę. Jedna dziewczynka spytała, czy zrobiła coś złego. Powiedziałem, że nie. Od tamtej pory o tym myślę.",
+				"kind": "night"
+			},
+			{
+				"text": "Wyrwałem z tej księgi osiem kart, przy linijce, żeby było porządnie. Nie powinny leżeć w domu, w którym jest dziecko. Schowałem je tam, gdzie byłem szczęśliwy. Marny to sposób na ukrycie czegokolwiek.",
+				"kind": "night"
+			},
+			{
+				"text": "(rysunek: krąg kamieni, a między nimi nawinięta miedź) On nie wytwarza drobin. Nikt tego nie potrafi. On je czerpie, jak pompa czerpie wodę. Zostaje więc sprawa studni.",
+				"kind": "found"
+			},
+			{
+				"text": "(ten sam krąg, większy, z luką wielkości drzwi pośrodku) Byłem głupcem. Szukałem źródła pod ziemią, a potem na niebie. Nie ma go ani tu, ani tam. Jest tuż obok.",
+				"kind": "found"
+			},
+			{
+				"text": "(krąg ukończony; luka została biała) Dziś w nocy wytrzymał przez jeden oddech i zobaczyłem, co jest dalej. A więc stamtąd bierze się magia. Druga Strona jest jasna i myślę, że pusta.",
+				"kind": "found"
+			},
+			{
+				"text": "(maleńka mapa: droga bez nazwy i krzyżyk tam, gdzie się kończy) Rada zakazała. Pójdę więc tam, gdzie nie ma rady ani wioski i nie ma kogo obudzić. Jeśli się mylę, będę się mylił sam.",
+				"kind": "found"
+			},
+			{
+				"text": "Poprosili, żebym to spisał, więc spisałem: światło można sprowadzić. Dziewięciu mistrzów to przeczytało i dziewięciu mistrzów tego zakazało. Żaden nie powiedział, że się mylę.",
+				"kind": "found"
+			},
+			{
+				"text": "Zapytałem, co mamy powiedzieć dzieciom. Nikt nie odpowiedział. Potem ktoś zauważył, że zaraz pora na kolację. Spakowałem narzędzia.",
+				"kind": "found"
+			},
+			{
+				"text": "(ostatni rysunek machiny: szklane oko i linie wbiegające w nie ze wszystkich stron) Żadna linia nie wybiega z powrotem. Zauważyłem to dzisiaj. Drobiazg, poczeka do następnego szkicu.",
+				"kind": "found"
+			},
+			{
+				"text": "Słyszę śpiew w aparacie. Cztery nuty, potem pauza, jakby ktoś czekał na odpowiedź. Elsbeth mówi, że nic nie słyszy. Zamknąłem drzwi i słuchałem, aż lampa zgasła.",
+				"kind": "found"
+			},
+			{
+				"text": "Powiedziałem sobie, że to wiatr. Żadne okno nie jest otwarte. Trzy razy napisałem na marginesie „wiatr”, pewną ręką, żeby jutro uwierzyć człowiekowi, który to napisał.",
+				"kind": "found"
+			},
+			{
+				"text": "Jutro. Crane zakazał dwa razy i mi wierzy. Elsbeth powiedziałem, że to tylko długi wieczór pracy. Sprawdziłem każdą liczbę. Tobias nie chciał spać, więc mu śpiewałem. Jeśli wytrzyma, w każdym oknie Ardenmere będzie światło. Nie wiem, co mogłem przeoczyć.",
+				"kind": "found"
+			},
+			{
+				"text": "Zadziałało. Przez godzinę działało. Paliła się każda lampa w domu, a ja nie tknąłem żadnej. Elsbeth się śmiała.\n\nPotem coś spadło z nieba na nasz mur i było to dziecko. Nie nasze. Ale bez wątpienia czyjeś.",
+				"kind": "found"
+			},
+			{
+				"text": "Tam są ludzie. Zawsze tam byli. Słyszałem w aparacie, jak śpiewają, i mówiłem sobie, że to wiatr.\n\nZrobiłem coś, czego nie da się cofnąć. Nie. Tego nie wolno mi pisać. To musi zostać cofnięte, przeze mnie albo przez moich.",
+				"kind": "found"
+			},
+			{
+				"text": "Elsbeth, wybacz mi. Ukryj to. Niech zapomną moje imię, póki ktoś z mojej krwi nie będzie dość silny, by go potrzebować.",
+				"kind": "found"
+			},
+			{
+				"text": "Ktokolwiek to czyta: oto moja połowa i jestem jej pewien.\nCo było jednym tchnieniem, uczyniłem raną.\nCo było darem, wziąłem.\nOtwieram dłoń.\n\nPotrzeba drugiego głosu. Myślę, że brzmiałby...",
+				"kind": "found"
+			},
+			{
+				"text": "Ułożyłem im zwrotkę. Mówi, że zrobiła to Popielna Dłoń, i podaje moje pełne imię i imię ojca. Niech śpiewając nie muszą jej łagodzić. Niech będzie ciężka. To jedyna moja rzecz, która waży, ile powinna.",
+				"kind": "found"
+			}
+		]
+	}
+]

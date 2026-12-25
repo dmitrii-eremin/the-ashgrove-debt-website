@@ -158,3 +158,19 @@ export function groupLead(members, [, plural], name, show) {
   const shared = common[0].filter((s) => common.every((c) => c.includes(s)) && !/^(collected|milked|taken|grown)/.test(s));
   return `${name}: ${members.length} ${plural} that share this page.${shared.length ? ` Each of them can be ${list(shared.slice(0, 3), "or")}.` : ""}`;
 }
+
+/**
+ * The first sentences in the other languages: what the page is, then up to three facts as
+ * "Caption: values", which needs no grammar of its own.
+ */
+export function plainLead(e, [noun], name, show, ui) {
+  const captions = [...new Set(e.facts.filter((f) => f.caption !== "See also").map((f) => f.caption))];
+  const out = [`${noun}${ui.stop}`];
+  for (const caption of captions) {
+    if (out.length > 3) break;
+    const facts = factsOf(e, caption);
+    const values = unique(facts.flatMap((f) => f.values.map(show))).slice(0, 3);
+    if (values.length) out.push(`${facts[0].caption_l ?? caption}${ui.colon}${values.join(ui.listSep)}${ui.stop}`);
+  }
+  return `${name}${ui.colon}${out.join("")}`.trim();
+}

@@ -1,0 +1,677 @@
+[
+	{
+		"id": "bake",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Chleb",
+					"link": "item:bread"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Ciasteczka",
+					"link": "item:cookies"
+				},
+				"min": 8,
+				"max": 12,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Szarlotka",
+					"link": "item:apple_pie"
+				},
+				"min": 2,
+				"max": 3,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Tort",
+					"link": "item:cake"
+				},
+				"min": 1,
+				"max": 2,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Dla kaplicy",
+			"Małe święto",
+			"Potrzebni piekarze"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "bring",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Pień",
+					"link": "item:log"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Kamień",
+					"link": "item:stone"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Węgiel",
+					"link": "item:coal"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Wełna",
+					"link": "item:wool"
+				},
+				"min": 3,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Miód",
+					"link": "item:honey"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Pieczarka polna"
+				},
+				"min": 5,
+				"max": 10,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Lato",
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Ruda miedzi",
+					"link": "item:ore_copper"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 6
+			},
+			{
+				"thing": {
+					"text": "Ruda żelaza",
+					"link": "item:ore_iron"
+				},
+				"min": 8,
+				"max": 15,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Dla młyna",
+			"Poszukiwane na poważnie",
+			"Zaopatrzenie"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "camp",
+		"kind": "camp",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 90,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Zbójcy w lesie",
+			"Nasz wóz, proszę",
+			"Dym nad drzewami"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "catch",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Karp",
+					"link": "item:carp"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Okoń",
+					"link": "item:perch"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Śledź",
+					"link": "item:herring"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Sardynka",
+					"link": "item:sardine"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Szczupak",
+					"link": "item:pike"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Sandacz",
+					"link": "item:walleye"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Pszczoła"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Lato",
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Mrówka"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Lato",
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Świerszcz"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Lato",
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Bielinek kapustnik"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Lato",
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Rusałka admirał"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Lato",
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Motyl monarcha"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Lato",
+					"Jesień"
+				]
+			}
+		],
+		"titles": [
+			"Dla zakładu",
+			"Pisze kolekcjoner",
+			"Piątek",
+			"Dla szkolnej izby",
+			"Małe, liczne, żywe",
+			"Do badań"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "deliver",
+		"kind": "deliver",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 25,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Jedna paczka",
+			"Do zaniesienia",
+			"Pilne od wiosny"
+		],
+		"xpShare": 0.4,
+		"held": 3,
+		"payPerMapSquare": 12
+	},
+	{
+		"id": "harvest",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Marchew",
+					"link": "item:carrot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Zima"
+				]
+			},
+			{
+				"thing": {
+					"text": "Ziemniak",
+					"link": "item:potato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Zima"
+				]
+			},
+			{
+				"thing": {
+					"text": "Cebula",
+					"link": "item:onion"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Zima"
+				]
+			},
+			{
+				"thing": {
+					"text": "Kapusta",
+					"link": "item:cabbage"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Wiosna",
+					"Zima"
+				]
+			},
+			{
+				"thing": {
+					"text": "Pomidor",
+					"link": "item:tomato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Lato"
+				]
+			},
+			{
+				"thing": {
+					"text": "Ogórek",
+					"link": "item:cucumber"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Lato"
+				]
+			},
+			{
+				"thing": {
+					"text": "Pszenica",
+					"link": "item:wheat"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Lato"
+				]
+			},
+			{
+				"thing": {
+					"text": "Ostra papryczka",
+					"link": "item:hot_pepper"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Lato"
+				]
+			},
+			{
+				"thing": {
+					"text": "Fasolka szparagowa",
+					"link": "item:green_beans"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Lato"
+				]
+			},
+			{
+				"thing": {
+					"text": "Słonecznik",
+					"link": "item:sunflower"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Lato"
+				]
+			},
+			{
+				"thing": {
+					"text": "Dynia",
+					"link": "item:pumpkin"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Kukurydza",
+					"link": "item:corn"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Bakłażan",
+					"link": "item:eggplant"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Jesień"
+				]
+			},
+			{
+				"thing": {
+					"text": "Burak",
+					"link": "item:beetroot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Jesień"
+				]
+			}
+		],
+		"titles": [
+			"Przed jarmarkiem",
+			"Garnek jest duży",
+			"Rosnąca potrzeba"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "hunt",
+		"kind": "hunt",
+		"entries": [
+			{
+				"thing": {
+					"text": "Szlam",
+					"link": "creature:slime"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 4,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Goblin"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Nietoperz",
+					"link": "creature:bat"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1,
+				"pay": 3,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Wilk",
+					"link": "creature:wolf"
+				},
+				"min": 6,
+				"max": 10,
+				"level": 6,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Pająk",
+					"link": "creature:spider"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 6,
+				"pay": 5,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Szkielet",
+					"link": "creature:skeleton"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 15,
+				"pay": 8,
+				"perOne": true
+			}
+		],
+		"titles": [
+			"Kłopoty na północnym trakcie",
+			"Nocami robi się głośno",
+			"Szukam kogoś odważnego"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "look",
+		"kind": "look",
+		"entries": [
+			{
+				"thing": {
+					"text": "Mine"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 30,
+				"perOne": false
+			},
+			{
+				"thing": {
+					"text": "Wieża"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 80,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"W dół starego szybu",
+			"Pukanie z dołu",
+			"Stara działka górnicza",
+			"Idź i zobacz",
+			"Sprawa świateł",
+			"Dla ciekawskich"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "mend",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Drewniany płot",
+					"link": "item:fence_wood"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			}
+		],
+		"titles": [
+			"Płot leży",
+			"Dziura w żywopłocie",
+			"Dobrzy sąsiedzi"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "watch",
+		"kind": "watch",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 60,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Jedna noc przy bramie",
+			"Ktoś przytomny",
+			"Spokojna robota"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	}
+]

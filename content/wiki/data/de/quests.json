@@ -1,0 +1,3772 @@
+[
+	{
+		"id": "mq01_letter",
+		"line": "main",
+		"chapter": 1,
+		"number": 0,
+		"title": "Der Brief und der Schlüssel",
+		"people": [],
+		"steps": [
+			{
+				"text": "Lies den Brief, der dich hergebracht hat.",
+				"goals": []
+			},
+			{
+				"text": "Am Tor wartet jemand.",
+				"goals": []
+			},
+			{
+				"text": "Sieh dich auf dem Hof um.",
+				"goals": [
+					{
+						"text": "Die Haustür",
+						"count": 1
+					},
+					{
+						"text": "Die Gräber",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"item": {
+					"text": "Brot",
+					"link": "item:bread"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "Grüne Suppe",
+					"link": "item:soup"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Der Hof gehört jetzt dir. Edwins Schwert hing über der Tür; es ist in deiner Tasche."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "mq02_farmers_day",
+		"line": "main",
+		"chapter": 2,
+		"number": 0,
+		"title": "Ein Tag als Bauer",
+		"people": [],
+		"steps": [
+			{
+				"text": "Edwins Almanach liegt aufgeschlagen auf dem Tisch: „Suppe, Fensterbrett, Glocke. In dieser Reihenfolge.“ Vor der Nacht gibt es zu tun.",
+				"goals": [
+					{
+						"text": "Samen pflanzen",
+						"count": 6
+					},
+					{
+						"text": "Die Erde gießen",
+						"count": 6
+					},
+					{
+						"text": "Etwas essen",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [],
+		"endings": [
+			{
+				"text": "Dein erster Tag auf dem Hof liegt hinter dir."
+			}
+		],
+		"requires": [
+			"mq01_letter"
+		]
+	},
+	{
+		"id": "mq03_first_night",
+		"line": "main",
+		"chapter": 3,
+		"number": 0,
+		"title": "Die erste Nacht",
+		"people": [],
+		"steps": [
+			{
+				"text": "Warte auf dem Hof auf die Nacht.",
+				"goals": []
+			},
+			{
+				"text": "Überstehe die Nacht.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 20,
+				"xp": 30
+			}
+		],
+		"endings": [
+			{
+				"text": "In der Nacht kamen Goblins. Am Morgen waren sie fort."
+			}
+		],
+		"requires": [
+			"mq02_farmers_day"
+		]
+	},
+	{
+		"id": "mq04_what_everyone_knows",
+		"line": "main",
+		"chapter": 4,
+		"number": 0,
+		"title": "Was jeder weiß",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Hauptmann Bram Holloway",
+				"link": "people:bram",
+				"town": "Distelbach"
+			},
+			{
+				"key": "dora",
+				"text": "Dora Finch",
+				"link": "people:dora",
+				"town": "Distelbach"
+			},
+			{
+				"key": "ivo",
+				"text": "Bruder Ivo",
+				"link": "people:ivo",
+				"town": "Distelbach"
+			},
+			{
+				"key": "child",
+				"town": "Distelbach",
+				"child": true
+			},
+			{
+				"key": "old_mother",
+				"text": "Die alte Frau",
+				"link": "people:old_mother",
+				"town": "Distelbach"
+			},
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Schlag in Distelbach Alarm.",
+				"goals": [
+					{
+						"text": "Sag es Hauptmann Bram",
+						"count": 1
+					},
+					{
+						"text": "Sag es Dora Finch",
+						"count": 1
+					},
+					{
+						"text": "Sag es Bruder Ivo",
+						"count": 1
+					},
+					{
+						"text": "Sprich mit einem Kind",
+						"count": 1
+					},
+					{
+						"text": "Sprich mit der alten Frau",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Besuch Hesta Moss.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 40
+			}
+		],
+		"endings": [
+			{
+				"text": "Nach Distelbach kommen die Goblins jede Nacht. Nur Hesta hat gefragt, wie eine Nacht ohne sie ist."
+			}
+		],
+		"requires": [
+			"mq03_first_night"
+		]
+	},
+	{
+		"id": "mq05_good_hammer",
+		"line": "main",
+		"chapter": 5,
+		"number": 0,
+		"title": "Der gute Hammer",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Hauptmann Bram Holloway",
+				"link": "people:bram",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Frag Hauptmann Bram, wie man den Zaun flickt.",
+				"goals": []
+			},
+			{
+				"text": "Ein Brief ist da. Geh am Tag zur Tür des Hauses.",
+				"goals": []
+			},
+			{
+				"text": "Steig auf den Dachboden und nimm Edwins Hammer.",
+				"goals": []
+			},
+			{
+				"text": "Flick den Zaun: zwei Stücke, gehämmert oder neu gesetzt.",
+				"goals": []
+			},
+			{
+				"text": "Öffne die Eisenkiste, auf der der Hammer lag.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 30,
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Der Zaun steht, und vom Dachboden kam Corwins Tagebuch."
+			}
+		],
+		"requires": [
+			"mq04_what_everyone_knows"
+		]
+	},
+	{
+		"id": "mq06_plain_pages",
+		"line": "main",
+		"chapter": 6,
+		"number": 0,
+		"title": "Schlichte Seiten",
+		"people": [
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Lies drei Seiten aus Corwins Tagebuch. Falls es verloren ist, liegt in der Eisenkiste auf dem Dachboden ein weiteres.",
+				"goals": []
+			},
+			{
+				"text": "Zeig Hesta Moss den Namen im Tagebuch.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 50
+			}
+		],
+		"endings": [
+			{
+				"text": "In der Familie gab es einen Magier. Die Hälfte der Seiten in seinem Tagebuch ist leer."
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "mq07_stray",
+		"line": "main",
+		"chapter": 7,
+		"number": 0,
+		"title": "Der Streuner",
+		"people": [],
+		"steps": [
+			{
+				"text": "Es wird spät. Mal sehen, was der Morgen bringt.",
+				"goals": []
+			},
+			{
+				"text": "Auf dem Hof summt etwas, am helllichten Tag. Folge dem Klang.",
+				"goals": []
+			},
+			{
+				"text": "Entscheidet gemeinsam, was mit dem kleinen Goblin geschieht. Er versteckt sich vor der Sonne und ist deshalb nur am Tag da.",
+				"goals": []
+			},
+			{
+				"text": "Bring dem kleinen Goblin eine Schale Suppe oder Eintopf. Er ist nur am Tag da.",
+				"goals": []
+			},
+			{
+				"text": "Sieh nach, ob ihm die Suppe schmeckt.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf die Dämmerung.",
+				"goals": [],
+				"outcome": "fed"
+			},
+			{
+				"text": "Warte auf die Dämmerung.",
+				"goals": [],
+				"outcome": "left"
+			},
+			{
+				"text": "Verjage den kleinen Goblin.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf die Dämmerung.",
+				"goals": [],
+				"outcome": "driven"
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Als es dunkel wurde, war der kleine Goblin fort. Der Eimer hing an seinem Nagel."
+			}
+		],
+		"requires": [
+			"mq06_plain_pages"
+		]
+	},
+	{
+		"id": "mq08_in_the_blood",
+		"line": "main",
+		"chapter": 8,
+		"number": 0,
+		"title": "Etwas im Blut",
+		"people": [
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Nachts regt sich etwas in dir. Die alten Geschichten sagen, es erwacht auf Stufe 5, wenn dir eine schwarze Katze auf den Fersen ist.",
+				"goals": []
+			},
+			{
+				"text": "Sei mit erwachter Gabe unter freiem Himmel, wenn eine Hochschein-Nacht beginnt. Hesta Moss kann sagen, wann die nächste kommt.",
+				"goals": []
+			},
+			{
+				"text": "Zeig Hesta Moss deine Hände.",
+				"goals": []
+			},
+			{
+				"text": "Lerne einen Zauber. Die Lehrkraft an der Schule in einer größeren Stadt kennt die alten Formen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 30,
+				"xp": 80
+			}
+		],
+		"endings": [
+			{
+				"text": "In einer Hochschein-Nacht gingen die Motes in deine Hände, und Hesta lachte, bis ihr die Tränen kamen. Die Magie liegt in der Familie."
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "mq09_night_ink",
+		"line": "main",
+		"chapter": 9,
+		"number": 0,
+		"title": "Tinte, die nachts erwacht",
+		"people": [],
+		"steps": [
+			{
+				"text": "Manche Seiten des Tagebuchs bleiben leer. Sie scheinen auf etwas in dir zu warten.",
+				"goals": []
+			},
+			{
+				"text": "Lies nach Einbruch der Dunkelheit vier Seiten der grünen Schrift. Je mehr du wächst, desto mehr davon erwacht.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 100
+			}
+		],
+		"endings": [
+			{
+				"text": "Nachts erzählt das Tagebuch eine andere Geschichte: Er zählte Kinder ohne die Gabe und schlief nicht. Acht Blätter wurden an einem Lineal entlang herausgerissen."
+			}
+		],
+		"requires": [
+			"mq08_in_the_blood"
+		]
+	},
+	{
+		"id": "mq10_man_at_graves",
+		"line": "main",
+		"chapter": 10,
+		"number": 0,
+		"title": "Der Mann an den Gräbern",
+		"people": [],
+		"steps": [
+			{
+				"text": "Nachts ruft jemand von den Familiengräbern, zu schwach, um ihn zu verstehen.",
+				"goals": []
+			},
+			{
+				"text": "Sprich nach Einbruch der Dunkelheit mit dem Mann an den Familiengräbern über sein Tagebuch.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 120
+			}
+		],
+		"endings": [
+			{
+				"text": "Corwin Ashgrove steht nachts bei den Gräbern. Er erinnert sich an Elsbeth und daran, die Blätter herausgerissen zu haben, aber nicht, warum."
+			}
+		],
+		"requires": [
+			"mq09_night_ink"
+		]
+	},
+	{
+		"id": "mq11_torn_leaves",
+		"line": "main",
+		"chapter": 11,
+		"number": 0,
+		"title": "Herausgerissene Blätter",
+		"people": [],
+		"steps": [
+			{
+				"text": "Corwin mochte die zerfallenen Mauern in den Alten Wäldern. Durchsucht die Ruine dort.",
+				"goals": []
+			},
+			{
+				"text": "Seht euch bei Tageslicht die alten Steine in den Hochmooren an.",
+				"goals": []
+			},
+			{
+				"text": "Sable Wynn hat das zweite Blatt. Bezahlt sie, bringt ihr ein sehr gutes Abendessen oder tut ihr einen Gefallen.",
+				"goals": []
+			},
+			{
+				"text": "Für Sable: Durchsucht alte Orte in Ruinen, Minen oder Türmen.",
+				"goals": []
+			},
+			{
+				"text": "Erzählt Sable Wynn bei Tageslicht, was ihr gefunden habt.",
+				"goals": []
+			},
+			{
+				"text": "Corwin sprach von alten Booten am Ufer der Salzmarsch. Sucht dort.",
+				"goals": []
+			},
+			{
+				"text": "Lest die drei Blätter in Corwins Tagebuch.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 50,
+				"xp": 130
+			}
+		],
+		"endings": [
+			{
+				"text": "Drei der acht Blätter sind wieder im Tagebuch. Sie zeigen eine Maschine und einen Ort, den er die Andere Seite nannte."
+			}
+		],
+		"requires": [
+			"mq10_man_at_graves"
+		]
+	},
+	{
+		"id": "mq12_starfall_tor",
+		"line": "main",
+		"chapter": 12,
+		"number": 0,
+		"title": "Sternenfallfels",
+		"people": [],
+		"steps": [
+			{
+				"text": "Corwins Schule, das Astralkolleg, stand auf dem Sternenfallfels. Nur ein verbrannter Turm ist übrig. Geht gut bewaffnet: Stufe 12 ist ratsam.",
+				"goals": []
+			},
+			{
+				"text": "Steigt durch die Luke im ersten Stock des Turms hinab und seht nach, was das Feuer übrig gelassen hat.",
+				"goals": [
+					{
+						"text": "Die Schulräume",
+						"count": 1
+					},
+					{
+						"text": "Die Registratur",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Öffnet die Truhe im Gewölbe, ganz unten im Sternenfallfels.",
+				"goals": []
+			},
+			{
+				"text": "Lest in Corwins Tagebuch das vierte Blatt und die beiden Geheimschrift-Seiten.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Karte auf dem vierten Blatt endet in den Narbenlanden. Dorthin ist er gegangen. Was er dort tat, verrät sie nicht."
+			}
+		],
+		"requires": [
+			"mq11_torn_leaves"
+		]
+	},
+	{
+		"id": "mq13_long_dark",
+		"line": "main",
+		"chapter": 13,
+		"number": 0,
+		"title": "Das lange Dunkel",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Hauptmann Bram Holloway",
+				"link": "people:bram",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Hauptmann Bram Holloway will vor der längsten Nacht mit euch reden.",
+				"goals": []
+			},
+			{
+				"text": "Macht den Hof für zehn Gäste bereit. Essen und Bettzeug kommen in die Kiste an der Haustür.",
+				"goals": [
+					{
+						"text": "Zaunstücke setzen",
+						"count": 10
+					},
+					{
+						"text": "Vier Lichter im Freien",
+						"count": 1
+					},
+					{
+						"text": "Gekochtes Essen",
+						"count": 10
+					},
+					{
+						"text": "Wolle, Stoff, Heuballen oder Betten",
+						"count": 6
+					}
+				]
+			},
+			{
+				"text": "Seid zur Laternennacht, am 14. Wintertag, in der Dämmerung auf dem Hof. Ist sie vorbei, geht auch ein späterer Hochschein oder die letzte Winternacht.",
+				"goals": []
+			},
+			{
+				"text": "Haltet den Hof bis zum Morgengrauen. Nach jeder Welle gibt es Suppe an der Tür.",
+				"goals": []
+			},
+			{
+				"text": "Es wird hell. Geht hinaus auf den Hof.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 250
+			}
+		],
+		"endings": [
+			{
+				"text": "Das Dorf nennt euch Nachbarn. Ihr wisst, wohin Corwin ging. Ihr wisst nicht, was er tat."
+			}
+		],
+		"requires": [
+			"mq12_starfall_tor"
+		]
+	},
+	{
+		"id": "mq14_falling",
+		"line": "main",
+		"chapter": 14,
+		"number": 0,
+		"title": "Der Sturz",
+		"people": [],
+		"steps": [
+			{
+				"text": "An der Haustür wartet ein Brief von Linnet. Lies ihn am Tag.",
+				"goals": []
+			},
+			{
+				"text": "Die Karte führt zu einem Glasfeld in den Narbenlanden. Geh und sieh nach.",
+				"goals": []
+			},
+			{
+				"text": "Über dem Glas ist die Luft zerrissen. Steh dort in einer Hochschein-Nacht, ab der Dämmerung, mit einer erwachten Gabe.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Flut hat dich mitgenommen. Du bist in einem Sumpf unter grünem Himmel gelandet."
+			}
+		],
+		"requires": [
+			"mq13_long_dark"
+		]
+	},
+	{
+		"id": "mq15_bright_country",
+		"line": "main",
+		"chapter": 15,
+		"number": 0,
+		"title": "Das helle Land",
+		"people": [
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Du erwachst in einem Sumpf, unter einem Himmel, der nie dunkel wird.",
+				"goals": []
+			},
+			{
+				"text": "Entzünde die Goblinlampe: Nimm sie in die Hand.",
+				"goals": []
+			},
+			{
+				"text": "Such Skrit am Tor ihres Dorfes. Lass die Lampe brennen und halte die Hände leer.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "Mit brennender Lampe lässt dich das Dorf ein. Wer als Fremder eine Lampe trägt, ist Gast."
+			}
+		],
+		"requires": [
+			"mq14_falling"
+		]
+	},
+	{
+		"id": "mq16_other_farm",
+		"line": "main",
+		"chapter": 16,
+		"number": 0,
+		"title": "Der andere Hof",
+		"people": [
+			{
+				"key": "father",
+				"text": "Skrits Vater",
+				"link": "people:skrit_father"
+			},
+			{
+				"key": "mother",
+				"text": "Skrits Mutter",
+				"link": "people:skrit_mother"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			},
+			{
+				"key": "tolly",
+				"text": "Tolly",
+				"link": "people:tolly"
+			},
+			{
+				"key": "pedlar",
+				"text": "Goblin-Hausierer",
+				"link": "people:ruun_pedlar"
+			}
+		],
+		"steps": [
+			{
+				"text": "Lerne Skrits Vater an ihrer Tür kennen.",
+				"goals": []
+			},
+			{
+				"text": "Hacke die vier Pilzreihen.",
+				"goals": []
+			},
+			{
+				"text": "Geh zu Skrits Mutter an der Tür.",
+				"goals": []
+			},
+			{
+				"text": "Bleib bei der Tür.",
+				"goals": []
+			},
+			{
+				"text": "Sprich mit Skrit.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 200
+			}
+		],
+		"endings": [
+			{
+				"text": "Sie kommen nicht. Sie fallen."
+			}
+		],
+		"requires": [
+			"mq15_bright_country"
+		]
+	},
+	{
+		"id": "mq17_lanternhold",
+		"line": "main",
+		"chapter": 17,
+		"number": 0,
+		"title": "Lanternhold",
+		"people": [
+			{
+				"key": "maren",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Finde den Ort, wo Menschen wohnen. Skrit kennt den Weg.",
+				"goals": []
+			},
+			{
+				"text": "Sprich mit Maren, die den Ort hütet.",
+				"goals": []
+			},
+			{
+				"text": "Lies die Mauer der Namen.",
+				"goals": []
+			},
+			{
+				"text": "Geh zurück zu Maren.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 200
+			}
+		],
+		"endings": [
+			{
+				"text": "Sie lassen ein Licht brennen, für beide Seiten."
+			}
+		],
+		"requires": [
+			"mq16_other_farm"
+		]
+	},
+	{
+		"id": "mq18_ash_hand",
+		"line": "main",
+		"chapter": 18,
+		"number": 0,
+		"title": "Das Lied der Aschenhand",
+		"people": [
+			{
+				"key": "ruuk",
+				"text": "Mutter Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "singer",
+				"text": "Junge Stimme",
+				"link": "people:hollow_keeper"
+			},
+			{
+				"key": "tolly",
+				"text": "Tolly",
+				"link": "people:tolly"
+			}
+		],
+		"steps": [
+			{
+				"text": "Geh nach Hollowroot, in die Siedlung der hohlen Bäume. Dort singt Mutter Ruuk.",
+				"goals": []
+			},
+			{
+				"text": "Verschaff dir Gehör: Putz drei Lampen oder bring Mutter Ruuk Suppe oder drei Pilze von drüben.",
+				"goals": [
+					{
+						"text": "Bring Mutter Ruuk, worum sie bittet",
+						"count": 1
+					},
+					{
+						"text": "Oder putz die Lampen",
+						"count": 3
+					}
+				]
+			},
+			{
+				"text": "Stell dich zu Mutter Ruuk und hör zu.",
+				"goals": []
+			},
+			{
+				"text": "Geh heim. Die Risssteine antworten jetzt auf das Lied.",
+				"goals": []
+			},
+			{
+				"text": "In deiner Scheune schnarcht jemand.",
+				"goals": []
+			},
+			{
+				"text": "Bring Tolly zurück an seine Tür im Goblindorf.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Du kennst die Weise unter der Weise, und Tolly ist daheim."
+			}
+		],
+		"requires": [
+			"mq17_lanternhold"
+		]
+	},
+	{
+		"id": "mq19_two_worlds",
+		"line": "main",
+		"chapter": 19,
+		"number": 0,
+		"title": "Zwei Welten",
+		"people": [
+			{
+				"key": "father",
+				"text": "Skrits Vater",
+				"link": "people:skrit_father"
+			},
+			{
+				"key": "maren",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			},
+			{
+				"key": "ruuk",
+				"text": "Mutter Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "keeper",
+				"text": "Steinhut",
+				"link": "people:downs_keeper"
+			}
+		],
+		"steps": [
+			{
+				"text": "An der Tür des Hofhauses wartet ein Brief von Linnet.",
+				"goals": []
+			},
+			{
+				"text": "Erzähl Maren in Lanternhold, was du gesehen hast.",
+				"goals": []
+			},
+			{
+				"text": "Gewinne das Vertrauen von zwei der drei Goblinsippen. Nichts drängt.",
+				"goals": [
+					{
+						"text": "Moor: fünf Rote Bete für Skrits Vater",
+						"item": {
+							"text": "Rote Bete",
+							"link": "item:beetroot"
+						},
+						"count": 5
+					},
+					{
+						"text": "Hollowroot: Spiel für Mutter Ruuk auf deiner Flöte",
+						"count": 1
+					},
+					{
+						"text": "Hollowroot: Sprich mit Mutter Ruuk",
+						"count": 1
+					},
+					{
+						"text": "Hügel: Berühre die drei singenden Steine",
+						"count": 3
+					},
+					{
+						"text": "Hügel: Sprich mit der Steinhut",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Lies die drei neuen Blätter in Corwins Tagebuch.",
+				"goals": [
+					{
+						"text": "Das erste der drei Blätter",
+						"count": 1
+					},
+					{
+						"text": "Das zweite Blatt",
+						"count": 1
+					},
+					{
+						"text": "Das dritte Blatt",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Zwei Goblinsippen vertrauen deiner Familie."
+			}
+		],
+		"requires": [
+			"mq18_ash_hand"
+		]
+	},
+	{
+		"id": "mq20_sealed_shelf",
+		"line": "main",
+		"chapter": 20,
+		"number": 0,
+		"title": "Das versiegelte Regal",
+		"people": [
+			{
+				"key": "ivo",
+				"text": "Bruder Ivo",
+				"link": "people:ivo",
+				"town": "Distelbach"
+			},
+			{
+				"key": "ostric",
+				"text": "Hoher Glockenwart Ostric",
+				"link": "people:ostric",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "sable",
+				"text": "Sable Wynn",
+				"link": "people:sable"
+			}
+		],
+		"steps": [
+			{
+				"text": "Frag Bruder Ivo nach dem letzten Blatt",
+				"goals": []
+			},
+			{
+				"text": "Finde einen Weg ins Archiv von Highcrown",
+				"goals": []
+			},
+			{
+				"text": "Geh ins Archiv neben der Kapelle",
+				"goals": []
+			},
+			{
+				"text": "Lies das achte Blatt in Corwins Tagebuch",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 80,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Alle acht Blätter sind wieder daheim."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "mq21_graths_war",
+		"line": "main",
+		"chapter": 21,
+		"number": 0,
+		"title": "Graths Krieg",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Hauptmann Bram Holloway",
+				"link": "people:bram",
+				"town": "Distelbach"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			},
+			{
+				"key": "grath",
+				"text": "Grath Eisenkiefer",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "Jenseits des Zauns brennen viele Feuer. Frag Bram und frag Skrit im Goblindorf, wessen sie sind.",
+				"goals": [
+					{
+						"text": "Mit Bram sprechen",
+						"count": 1
+					},
+					{
+						"text": "Skrit im Goblindorf fragen",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Skrit wartet an deiner Tür. Entscheidet gemeinsam, wie ihr Grath begegnet.",
+				"goals": []
+			},
+			{
+				"text": "Nimm eine brennende Goblinlampe in die Hand, trag eine Suppe bei dir und geh in der Dämmerung oder nachts von der Hoftür los.",
+				"goals": []
+			},
+			{
+				"text": "Grath kommt mit allen, die er hat. Halte den Hof bis zum Morgen.",
+				"goals": []
+			},
+			{
+				"text": "Grath wartet am Zaun des Hofes.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 120,
+				"xp": 400
+			}
+		],
+		"endings": [
+			{
+				"text": "Zwei Völker warten auf dieselbe Antwort."
+			}
+		],
+		"requires": [
+			"mq20_sealed_shelf"
+		]
+	},
+	{
+		"id": "mq22_last_entry",
+		"line": "main",
+		"chapter": 22,
+		"number": 0,
+		"title": "Der letzte Eintrag",
+		"people": [],
+		"steps": [
+			{
+				"text": "Alle acht Blätter sind wieder im Tagebuch, und die letzte Seite ist nicht mehr leer. Lies sie nachts auf dem Hof.",
+				"goals": []
+			},
+			{
+				"text": "Geh nachts zu den Gräbern. Auch jemand anderem ist etwas wieder eingefallen. Nur mit der Gabe erscheint er.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Es war das Werk der Ashgroves: die Nächte, die Geholten, alles. Corwin erinnert sich, und du weißt es jetzt auch."
+			}
+		],
+		"requires": [
+			"mq21_graths_war"
+		]
+	},
+	{
+		"id": "mq23_what_you_tell",
+		"line": "main",
+		"chapter": 23,
+		"number": 0,
+		"title": "Was du ihnen erzählst",
+		"people": [],
+		"steps": [
+			{
+				"text": "Du musst es niemandem sagen. Aber sie haben deine Tiere gefüttert. Sag es, wem du willst: mindestens einem in Distelbach und einem im Zwielicht.",
+				"goals": [
+					{
+						"text": "Sag es Bram, Hesta oder Bruder Ivo",
+						"count": 1
+					},
+					{
+						"text": "Sag es Maren, Mutter Ruuk oder Skrit",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Es ist ausgesprochen, auf beiden Seiten. Anderen kannst du es immer noch sagen."
+			}
+		],
+		"requires": [
+			"mq22_last_entry"
+		]
+	},
+	{
+		"id": "mq24_faded_page",
+		"line": "main",
+		"chapter": 24,
+		"number": 0,
+		"title": "Die verblasste Seite",
+		"people": [
+			{
+				"key": "ruuk",
+				"text": "Mutter Ruuk",
+				"link": "people:ruuk"
+			}
+		],
+		"steps": [
+			{
+				"text": "Unter dem Geständnis steht noch mehr. Lies es nachts auf dem Hof.",
+				"goals": []
+			},
+			{
+				"text": "Die Seite bricht mittendrin ab. Frag Corwin nachts bei den Gräbern.",
+				"goals": []
+			},
+			{
+				"text": "Frag Mutter Ruuk, wer den Rest gehört haben könnte.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Aschenhand hatte einen Schüler, der dorthin zog, wo die Farbe endet. Geh stark, sagt Ruuk (Stufe 20 ist klug), und nimm eine Lampe mit."
+			}
+		],
+		"requires": [
+			"mq23_what_you_tell"
+		]
+	},
+	{
+		"id": "mq25_colour_ends",
+		"line": "main",
+		"chapter": 25,
+		"number": 0,
+		"title": "Wo die Farbe endet",
+		"people": [
+			{
+				"key": "grath",
+				"text": "Grath Eisenkiefer",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "Der Weg führt ins Graue Land. Finde die erste Lampe. Nimm eine Koboldlampe mit.",
+				"goals": []
+			},
+			{
+				"text": "Erleuchte den Weg, Lampe für Lampe, mit der Flamme deiner eigenen.",
+				"goals": [
+					{
+						"text": "Weglampen entzündet",
+						"count": 9
+					}
+				]
+			},
+			{
+				"text": "Der Weg ist erleuchtet. An seinem Ende brennt Licht in einem Fenster.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 80,
+				"xp": 400
+			}
+		],
+		"endings": [
+			{
+				"text": "Neun Lampen brennen quer durch das Grau. Am Ende steht ein Haus mit Licht im Fenster und einem Apfelbaum davor."
+			}
+		],
+		"requires": [
+			"mq24_faded_page"
+		]
+	},
+	{
+		"id": "mq26_house_in_grey",
+		"line": "main",
+		"chapter": 26,
+		"number": 0,
+		"title": "Das Haus im Grau",
+		"people": [
+			{
+				"key": "izzik",
+				"text": "Izzik",
+				"link": "people:izzik"
+			}
+		],
+		"steps": [
+			{
+				"text": "Setz dich im erleuchteten Haus zum Abendessen.",
+				"goals": []
+			},
+			{
+				"text": "Hör Izzik zu.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Das Essen ist gegessen, und ein halber Zauber ist mehr als zuvor."
+			}
+		],
+		"requires": [
+			"mq25_colour_ends"
+		]
+	},
+	{
+		"id": "mq27_grandad",
+		"line": "main",
+		"chapter": 27,
+		"number": 0,
+		"title": "Opa",
+		"people": [
+			{
+				"key": "edwin",
+				"text": "Edwin Ashgrove",
+				"link": "people:edwin"
+			}
+		],
+		"steps": [
+			{
+				"text": "Hier drinnen ist es warm. Es eilt nicht.",
+				"goals": []
+			},
+			{
+				"text": "Unterhaltet euch, so lange du magst.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Jemand hat nach den Hühnern gefragt."
+			}
+		],
+		"requires": [
+			"mq26_house_in_grey"
+		]
+	},
+	{
+		"id": "mq28_one_who_held",
+		"line": "main",
+		"chapter": 28,
+		"number": 0,
+		"title": "Der es gehalten hat",
+		"people": [
+			{
+				"key": "corwin_echo",
+				"text": "Corwin",
+				"link": "people:corwin_echo"
+			}
+		],
+		"steps": [
+			{
+				"text": "Geh hinter das Haus, zur Ruine.",
+				"goals": []
+			},
+			{
+				"text": "Sprich mit dem Mann in der Ruine.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Er weiß, wer ihr seid."
+			}
+		],
+		"requires": [
+			"mq27_grandad"
+		]
+	},
+	{
+		"id": "mq29_choice",
+		"line": "main",
+		"chapter": 29,
+		"number": 0,
+		"title": "Die Wahl",
+		"people": [
+			{
+				"key": "izzik",
+				"text": "Izzik",
+				"link": "people:izzik"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Frag Izzik, was die beiden Hälften bewirken können.",
+				"goals": []
+			},
+			{
+				"text": "Zu Hause wartet Post auf dich.",
+				"goals": []
+			},
+			{
+				"text": "Entscheidet, wenn ihr bereit seid. Skrit kommt in der Dämmerung zu den Familiengräbern.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Familie hat gewählt."
+			},
+			{
+				"outcome": "mend",
+				"text": "Ihr habt das Gemeinsam gewählt: den Schleier zu heilen."
+			},
+			{
+				"outcome": "seal",
+				"text": "Ihr habt das Getrennt gewählt: ihn zu schließen."
+			}
+		],
+		"requires": [
+			"mq28_one_who_held"
+		]
+	},
+	{
+		"id": "mq30_reading",
+		"line": "main",
+		"chapter": 30,
+		"number": 0,
+		"title": "Die Lesung",
+		"people": [
+			{
+				"key": "edwin",
+				"text": "Edwin Ashgrove",
+				"link": "people:edwin"
+			},
+			{
+				"key": "bram",
+				"text": "Hauptmann Bram Holloway",
+				"link": "people:bram",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Lest den Zauber in der Dämmerung an den Familiengräbern.",
+				"goals": []
+			},
+			{
+				"text": "Lest den Zauber in der Dämmerung an den Familiengräbern.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf den Morgen.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf den Morgen.",
+				"goals": []
+			},
+			{
+				"text": "Geh und sag zu Hause guten Morgen.",
+				"goals": []
+			},
+			{
+				"text": "Geh und sag zu Hause guten Morgen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 200,
+				"xp": 600
+			}
+		],
+		"endings": [
+			{
+				"text": "Der Zauber ist gelesen."
+			}
+		],
+		"requires": [
+			"mq29_choice"
+		]
+	},
+	{
+		"id": "s01_gerald",
+		"line": "side",
+		"chapter": 0,
+		"number": 1,
+		"title": "Gerald",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			},
+			{
+				"key": "witness",
+				"text": "Bauer",
+				"link": "people:farmer",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Gerald ist braun, würdevoll und verschwunden. Jemand in Distelbach hat sie vielleicht gehen sehen.",
+				"goals": []
+			},
+			{
+				"text": "Zuletzt ging sie unsere eigene Straße entlang. Sieh hinter der Scheune nach.",
+				"goals": []
+			},
+			{
+				"text": "Elf Eier. Das sollte ihre Familie erfahren.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 5,
+				"xp": 20,
+				"item": {
+					"text": "Edwins Almanach",
+					"link": "item:book_edwin_almanac"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Sie darf bleiben. Sie hat Pläne."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s02_mayors_hat",
+		"line": "side",
+		"chapter": 0,
+		"number": 2,
+		"title": "Der Hut des Bürgermeisters",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			},
+			{
+				"key": "goblin",
+				"text": "Der Goblin mit dem Hut",
+				"link": "people:hat_goblin"
+			}
+		],
+		"steps": [
+			{
+				"text": "Folge den Krümeln durch Thistlebrook.",
+				"goals": []
+			},
+			{
+				"text": "Lege einen Apfelkuchen auf den Teller.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf die Nacht und behalte die Straße im Auge.",
+				"goals": []
+			},
+			{
+				"text": "Sieh dir bei Tageslicht den Teller an.",
+				"goals": []
+			},
+			{
+				"text": "Sag, wer den Hut behält.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Apfelkuchen",
+					"link": "item:apple_pie"
+				},
+				"count": 2
+			},
+			{
+				"item": {
+					"text": "Der Hut des Bürgermeisters",
+					"link": "item:mayors_hat"
+				},
+				"count": 1,
+				"outcome": "returned"
+			}
+		],
+		"endings": [
+			{
+				"outcome": "returned",
+				"text": "Der Bürgermeister hat seinen Hut wieder. Er nennt ihn den neuen."
+			},
+			{
+				"outcome": "kept",
+				"text": "Der Bürgermeister hat einen neuen Hut gekauft. Er nennt ihn den alten."
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "s03_scarecrow",
+		"line": "side",
+		"chapter": 0,
+		"number": 3,
+		"title": "Wer die Scheuche verrückt",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Bauer Elm",
+				"link": "people:elm",
+				"town": "Distelbach"
+			},
+			{
+				"key": "son",
+				"text": "Elms Sohn",
+				"link": "people:elm_son",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Bewache Elms Feld in Distelbach nach neun Uhr abends.",
+				"goals": []
+			},
+			{
+				"text": "Folge dem, der die Scheuche hat.",
+				"goals": []
+			},
+			{
+				"text": "Sag es Elm oder seinem Sohn.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Vogelscheuche",
+					"link": "item:scarecrow"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Kartoffelsamen",
+					"link": "item:potato_seeds"
+				},
+				"count": 10
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Scheuche bleibt, wo Elm sie hingestellt hat. Sie hat jemanden zum Zuhören."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s04_place_table",
+		"line": "side",
+		"chapter": 0,
+		"number": 4,
+		"title": "Ein Platz am Tisch",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Bring ihnen eine Schale Suppe.",
+				"goals": [
+					{
+						"item": {
+							"text": "Grüne Suppe",
+							"link": "item:soup"
+						},
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Setz dich abends zu ihnen, von 18 bis 22 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Hör zu.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Der Löffel des Bruders",
+					"link": "item:spoon"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Drei Plätze, und auf jedem jemand. Man gab dir seinen Löffel: Du kommst weiter herum als sie."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s05_large_key",
+		"line": "side",
+		"chapter": 0,
+		"number": 5,
+		"title": "Der sehr große Schlüssel",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Hauptmann Bram Holloway",
+				"link": "people:bram",
+				"town": "Distelbach"
+			},
+			{
+				"key": "mayor",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Nimm den Schlüssel in die Hand, stell dich vor eine Tür in einer Ortschaft und probier ihn.",
+				"goals": []
+			},
+			{
+				"text": "Fünf Türen, und er passt in keine. Jemand hat vom Fenster aus zugesehen und ist blass geworden.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Flaschen",
+					"link": "item:drink_bottle_wine"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Er passt zum Weinkeller im Bürgermeisterhaus. Wir sind uns einig, das nicht zu wissen."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s06_cellar_song",
+		"line": "side",
+		"chapter": 0,
+		"number": 6,
+		"title": "Was im Keller sang",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Maribel Corrow",
+				"link": "people:maribel",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "listener",
+				"text": "Wer im Keller wohnt",
+				"link": "people:cellar_ruun"
+			}
+		],
+		"steps": [
+			{
+				"text": "Stell nach Einbruch der Dunkelheit den Brei auf die Kellertreppe in Maribels Gasthaus.",
+				"goals": []
+			},
+			{
+				"text": "Lausche bis zum Morgen oder antworte auf einer Flöte.",
+				"goals": []
+			},
+			{
+				"text": "Es kommt herauf.",
+				"goals": []
+			},
+			{
+				"text": "Sag es Maribel.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Schüssel war gespült. Maribel nimmt für ein Bett kein Geld mehr von dir."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s07_names_wall",
+		"line": "side",
+		"chapter": 0,
+		"number": 7,
+		"title": "Namen an der Mauer",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Ede Marrin",
+				"link": "people:ede",
+				"town": "Distelbach"
+			},
+			{
+				"key": "hale",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Putze die alten Namen an der Mauer.",
+				"goals": []
+			},
+			{
+				"text": "Frage die Hales nach dem Kind.",
+				"goals": []
+			},
+			{
+				"text": "Sag Ede, welcher Name gemeißelt wird.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Die Namen an der Wand",
+					"link": "item:book_pale_mark"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Der Steinmetz kam an einem trockenen Tag. Die Hales standen da und sahen zu."
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "s08_halt",
+		"line": "side",
+		"chapter": 0,
+		"number": 8,
+		"title": "Halt",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Hauptfrau Merrin",
+				"link": "people:merrin",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Geh nachts die drei Posten in der großen Stadt ab.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf den Tag.",
+				"goals": []
+			},
+			{
+				"text": "Steh zwischen 1 und 4 Uhr am ersten Posten.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf den Tag.",
+				"goals": []
+			},
+			{
+				"text": "Nachts regt sich etwas am dritten Posten. Ruf es an.",
+				"goals": []
+			},
+			{
+				"text": "Melde dich bei Hauptfrau Merrin.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Eisenlaterne",
+					"link": "item:iron_lantern_grey"
+				},
+				"count": 1
+			},
+			{
+				"coins": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Du darfst Wache stehen, wann immer du magst. Das Brett zahlt."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s09_wrens_sword",
+		"line": "side",
+		"chapter": 0,
+		"number": 9,
+		"title": "Wrens Schwert",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Wren Finch",
+				"link": "people:wren",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Zeig Wren einen Zaun: Stelle zwei Stücke auf.",
+				"goals": []
+			},
+			{
+				"text": "Zeig Wren, wie man ein Brot backt.",
+				"goals": []
+			},
+			{
+				"text": "Fülle die Schale auf dem Sims.",
+				"goals": []
+			},
+			{
+				"text": "Sprich mit Wren.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Wrens Zeichnung",
+					"link": "item:wren_drawing"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "sword",
+				"text": "Wren hat den Hof gezeichnet. Der Zaun ist das Größte darauf. Sie sagt immer noch: Schwert."
+			},
+			{
+				"outcome": "lamp",
+				"text": "Wren hat den Hof gezeichnet. Der Zaun ist das Größte darauf. Sie hat eine Lampe darauf gemalt."
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "s10_hen_feud",
+		"line": "side",
+		"chapter": 0,
+		"number": 10,
+		"title": "Zwei Hühner und ein Groll",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			},
+			{
+				"key": "other",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Richte nebenan aus, dass das Huhn ein Dieb ist. Die Worte darfst du wählen.",
+				"goals": []
+			},
+			{
+				"text": "Bring die Antwort zurück: etwas über Geschmack und Bohnen.",
+				"goals": []
+			},
+			{
+				"text": "Jetzt soll eine Mauer her. Geh und sag das, irgendwie.",
+				"goals": []
+			},
+			{
+				"text": "Jetzt sind Goblins im Spiel. Richte es aus, so klein du willst.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Holzzaun",
+					"link": "item:fence_wood"
+				},
+				"count": 20
+			}
+		],
+		"endings": [
+			{
+				"text": "Es gibt einen Zaun, auf jeder Seite ein Huhn, und Frieden."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s11_edwins_rows",
+		"line": "side",
+		"chapter": 0,
+		"number": 11,
+		"title": "Edwins Reihen",
+		"people": [],
+		"steps": [
+			{
+				"text": "Zieh die sechs Pflanzen des Plans dort, wo Edwin sie gezeichnet hat: ein kurzes Beet westlich der Tür.",
+				"goals": [
+					{
+						"text": "Karotte",
+						"count": 1
+					},
+					{
+						"text": "Kohl",
+						"count": 1
+					},
+					{
+						"text": "Gurke",
+						"count": 1
+					},
+					{
+						"text": "Grüne Bohnen",
+						"count": 1
+					},
+					{
+						"text": "Rote Bete",
+						"count": 1
+					},
+					{
+						"text": "Kürbis",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Das Beet ist gewachsen. Hier hat er im Abendlicht nachgedacht.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Sonnenuhr",
+					"link": "item:sundial"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Eine gewöhnliche Reihe Gemüse, genau dort, wo er stand, um den Sonnenuntergang zu sehen. Der Spaten hatte im letzten Rest Erde eine Sonnenuhr gefunden."
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "Edwins Almanach",
+			"link": "item:book_edwin_almanac"
+		}
+	},
+	{
+		"id": "s12_grandmothers_pie",
+		"line": "side",
+		"chapter": 0,
+		"number": 12,
+		"title": "Großmutters Kuchen",
+		"people": [
+			{
+				"key": "cousin",
+				"text": "Base Tansy",
+				"link": "people:cousin"
+			}
+		],
+		"steps": [
+			{
+				"text": "Backe zwei Apfelkuchen: einen mit dem Teig oben, einen mit dem Teig unten.",
+				"goals": []
+			},
+			{
+				"text": "Verschicke einen Kuchen am Briefkasten in Thistlebrook.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf den Sonntag: den 7., 14., 21. oder 28.",
+				"goals": []
+			},
+			{
+				"text": "Empfange deine Base an der Haustür.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Beerentorte",
+					"link": "item:cake_berry"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Stuhl",
+					"link": "item:chair_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Base Tansy hat jetzt einen Stuhl in der Küche. Sie sagt, es sei immer ihrer gewesen."
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "Briefe einer Cousine",
+			"link": "item:book_gold_ring"
+		}
+	},
+	{
+		"id": "s13_haunted_cart",
+		"line": "side",
+		"chapter": 0,
+		"number": 13,
+		"title": "Leicht verspukter Karren",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Schmied Tobb",
+				"link": "people:tobb",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "cart",
+				"text": "Der Karren",
+				"link": "people:haunted_cart"
+			}
+		],
+		"steps": [
+			{
+				"text": "Folge nach neun Uhr abends dem Karren von Tobbs Schmiede aus.",
+				"goals": []
+			},
+			{
+				"text": "Gib dem Grab einen Stein, oder sprich mit dem Karren und lass es so.",
+				"goals": []
+			},
+			{
+				"text": "Sag Tobb, dass der Fuhrmann einen Stein hat.",
+				"goals": [],
+				"outcome": "silent"
+			},
+			{
+				"text": "Sag Tobb, dass das Grab bleibt, wie es ist.",
+				"goals": [],
+				"outcome": "voice"
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80
+			},
+			{
+				"item": {
+					"text": "Handkarren",
+					"link": "item:handcart"
+				},
+				"count": 1,
+				"outcome": "silent"
+			},
+			{
+				"item": {
+					"text": "Handkarren",
+					"link": "item:handcart_haunted"
+				},
+				"count": 1,
+				"outcome": "voice"
+			}
+		],
+		"endings": [
+			{
+				"outcome": "silent",
+				"text": "Der Fuhrmann hat seinen Stein. Der Karren hat seither kein Wort gesagt. Ein wenig langweilig."
+			},
+			{
+				"outcome": "voice",
+				"text": "Das Grab ist, wie es war. Der Karren sagt „links“. Meistens hat er recht."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s14_three_rules",
+		"line": "side",
+		"chapter": 0,
+		"number": 14,
+		"title": "Drei Regeln",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Sieh dir zwischen 5 und 9 Uhr den Felssims an der Küste an. Niedrigwasser ist früh.",
+				"goals": []
+			},
+			{
+				"text": "Erzähl, was dort ist.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Eisenangel",
+					"link": "item:fishing_rod_iron"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Koralle"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"text": "Er hat im Leben nie eine Geschichte erzählt. Das war sie also. Das war die Geschichte."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s15_goat_hunter",
+		"line": "side",
+		"chapter": 0,
+		"number": 15,
+		"title": "Der Jäger, der Ziegen hält",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Garrick Voss",
+				"link": "people:voss",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "old",
+				"text": "Die alte Frau",
+				"link": "people:old_mother",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Sei abends von 18 bis 22 Uhr an Voss’ Tür.",
+				"goals": []
+			},
+			{
+				"text": "Frag die alte Frau aus Thistlebrook nach den vier Tönen.",
+				"goals": []
+			},
+			{
+				"text": "Erzähl Voss, was sie sagte. Oder auch nicht.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Rankenseil",
+					"link": "item:vine_rope"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "Ziegenkäse",
+					"link": "item:cheese_goat"
+				},
+				"count": 6
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Dann hat es gerufen. Das weiß er jetzt."
+			},
+			{
+				"outcome": "spared",
+				"text": "Er fragte nicht noch einmal. Er ging zu den Ziegen."
+			}
+		],
+		"requires": [
+			"mq13_long_dark"
+		]
+	},
+	{
+		"id": "s16_delvers_pack",
+		"line": "side",
+		"chapter": 0,
+		"number": 16,
+		"title": "Die letzte Seite eines Grubengängers",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager"
+			}
+		],
+		"steps": [
+			{
+				"text": "Tam stieg in den Graufang hinab und kam nicht wieder herauf. Die Rucksäcke verschollener Grubengänger liegen im dritten Stock der Minen und tiefer.",
+				"goals": []
+			},
+			{
+				"text": "Ein Rucksack mit einem eingebrannten T am Riemen. Bring ihn zu dem Menschen, der wartet.",
+				"goals": [
+					{
+						"item": {
+							"text": "Rucksack eines Grubengängers",
+							"link": "item:delver_pack"
+						},
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"xp": 120,
+				"item": {
+					"text": "Eisenerz",
+					"link": "item:ore_iron"
+				},
+				"count": 10
+			},
+			{
+				"item": {
+					"text": "Eisenspitzhacke",
+					"link": "item:pickaxe_iron"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Die eine Hälfte des Briefs handelte von Liebe, die andere von Stiefeln."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s17_boy_glows",
+		"line": "side",
+		"chapter": 0,
+		"number": 17,
+		"title": "Ein Junge, der leuchtet",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "oswin",
+				"text": "Oswin",
+				"link": "people:oswin",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Triff Oswin nachts vor seiner Tür.",
+				"goals": []
+			},
+			{
+				"text": "Wirke den Schutzzauber nahe bei Oswin, oder sag ihm, dass es ihm steht.",
+				"goals": []
+			},
+			{
+				"text": "Sag seiner Tante, dass er schläft.",
+				"goals": []
+			},
+			{
+				"text": "Sag seiner Tante, dass es ihm gefällt.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Honig",
+					"link": "item:honey"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "Zierlampe",
+					"link": "item:fancy_lamp_toadstool"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "sleeps",
+				"text": "Er schläft jetzt im Dunkeln. Seine Tante sieht trotzdem nach."
+			},
+			{
+				"outcome": "glows",
+				"text": "Manche Nächte liest er laut im eigenen Licht."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s18_old_wick",
+		"line": "side",
+		"chapter": 0,
+		"number": 18,
+		"title": "Väterchen Docht",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Hartley",
+				"link": "people:hartley",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Sei in der längsten Nacht in Distelbach.",
+				"goals": []
+			},
+			{
+				"text": "An der ersten Laterne hängt ein roter Mantel an einem Nagel.",
+				"goals": []
+			},
+			{
+				"text": "Es gibt eine Liste mit Namen.",
+				"goals": []
+			},
+			{
+				"text": "Putze die Dochte der anderen Laternen.",
+				"goals": []
+			},
+			{
+				"text": "Erzähl es Hartley bei Tag.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Roter Mantel",
+					"link": "item:coat_red"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Hartley lachte, bis er sich setzen musste. Er hat es keiner Seele erzählt."
+			},
+			{
+				"outcome": "kept",
+				"text": "Hartley ist wieder blass und sehr glücklich."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s19_hobs_bargain",
+		"line": "side",
+		"chapter": 0,
+		"number": 19,
+		"title": "Hobs Handel",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Hauptmann Bram Holloway",
+				"link": "people:bram",
+				"town": "Distelbach"
+			},
+			{
+				"key": "hob",
+				"text": "Hob",
+				"link": "people:hob"
+			}
+		],
+		"steps": [
+			{
+				"text": "Triff den Räuber tagsüber im Alten Wald.",
+				"goals": []
+			},
+			{
+				"text": "Lege bei Hauptmann Bram ein Wort für ihn ein.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 80
+			},
+			{
+				"item": {
+					"text": "Brot",
+					"link": "item:bread"
+				},
+				"count": 4
+			}
+		],
+		"endings": [
+			{
+				"text": "Hob hat einen Platz in Thistlebrook, und dein Tor quietscht seither nicht mehr."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s20_last_swarm",
+		"line": "side",
+		"chapter": 0,
+		"number": 20,
+		"title": "Bienen ohne Imker",
+		"people": [],
+		"steps": [
+			{
+				"text": "Sieh in die vier Strohkörbe auf den Hochmooren.",
+				"goals": []
+			},
+			{
+				"text": "Hol den Schwarm in der Dämmerung, wenn alle daheim sind (18 Uhr bis Mitternacht).",
+				"goals": []
+			},
+			{
+				"text": "Stelle den Korb auf dem Hof ab, im freien Beet beim Haus.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Honig",
+					"link": "item:honey"
+				},
+				"count": 6
+			},
+			{
+				"item": {
+					"text": "Bienenstock",
+					"link": "item:beehive_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Du hast am Stock Danke gesagt. Das schien erwartet zu werden."
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "Der Korbimker",
+			"link": "item:book_skep_keeper"
+		}
+	},
+	{
+		"id": "s21_case_ten",
+		"line": "side",
+		"chapter": 0,
+		"number": 21,
+		"title": "Fall Zehn",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Doktor Imre Halloran",
+				"link": "people:halloran",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "case",
+				"text": "Fall Zehn",
+				"link": "people:case_ten"
+			}
+		],
+		"steps": [
+			{
+				"text": "Bring Doktor Halloran eine Trüffel und zwei Gläser Honig.",
+				"goals": [
+					{
+						"item": {
+							"text": "Trüffel",
+							"link": "item:truffle"
+						},
+						"count": 1
+					},
+					{
+						"item": {
+							"text": "Honig",
+							"link": "item:honey"
+						},
+						"count": 2
+					}
+				]
+			},
+			{
+				"text": "Stell nachts in der großen Stadt die Schale für Fall Zehn hin.",
+				"goals": []
+			},
+			{
+				"text": "Sitz zwischen 1 und 4 Uhr dabei.",
+				"goals": []
+			},
+			{
+				"text": "Berichte Doktor Halloran.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Notizen zum Hungern",
+					"link": "item:book_staring"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Grüne Suppe",
+					"link": "item:soup"
+				},
+				"count": 3
+			}
+		],
+		"endings": [
+			{
+				"text": "Es aß und dann schlief es. Der Doktor schrieb es auf."
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "s22_late_bell",
+		"line": "side",
+		"chapter": 0,
+		"number": 22,
+		"title": "Die verspätete Glocke",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Bruder Ivo",
+				"link": "people:ivo",
+				"town": "Distelbach"
+			},
+			{
+				"key": "ringer",
+				"text": "Jorum",
+				"link": "people:jorum",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Sieh, wer abends zur Glocke geht.",
+				"goals": []
+			},
+			{
+				"text": "Sprich mit Jorum.",
+				"goals": []
+			},
+			{
+				"text": "Läute die Glocke mit ihm, von 18 bis 21 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Sag es Bruder Ivo.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Glocke mit Schleife",
+					"link": "item:ribbon_bell_gold"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Bruder Ivo steht jetzt jeden Abend beim Läuter und zählt."
+			},
+			{
+				"outcome": "kept",
+				"text": "Bruder Ivo hat beschlossen, dass er die Sonne falsch gehört hat."
+			}
+		],
+		"requires": [
+			"mq04_what_everyone_knows"
+		]
+	},
+	{
+		"id": "s23_moth_herding",
+		"line": "side",
+		"chapter": 0,
+		"number": 23,
+		"title": "Falter hüten",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Mit brennender Goblinlampe die drei verirrten Funkenfalter im Schilf finden.",
+				"goals": []
+			},
+			{
+				"text": "Sie zum Falterpfosten im Dorf führen.",
+				"goals": []
+			},
+			{
+				"text": "Skrit Bescheid sagen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Falter sitzen auf ihrem Pfosten. Einer ist an die Tür des Hofhauses gezogen."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s24_turnip_diplomacy",
+		"line": "side",
+		"chapter": 0,
+		"number": 24,
+		"title": "Rübendiplomatie",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Skrits Mutter",
+				"link": "people:skrit_mother"
+			}
+		],
+		"steps": [
+			{
+				"text": "Möhrensamen in die drei Beete im Dorf säen.",
+				"goals": []
+			},
+			{
+				"text": "Auf die Nacht warten.",
+				"goals": []
+			},
+			{
+				"text": "Auf den Morgen warten.",
+				"goals": []
+			},
+			{
+				"text": "Die drei Möhren ziehen.",
+				"goals": []
+			},
+			{
+				"text": "Zur Beerdigung der Möhre gehen.",
+				"goals": []
+			},
+			{
+				"text": "Mit Skrits Mutter sprechen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Topf mit Leuchttrieb",
+					"link": "item:gloam_pot"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Das Dorf kennt jetzt ein oranges Gemüse und denkt gern an es zurück."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s25_ropes",
+		"line": "side",
+		"chapter": 0,
+		"number": 25,
+		"title": "Seile für die Kleinen",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Skrits Vater",
+				"link": "people:skrit_father"
+			}
+		],
+		"steps": [
+			{
+				"text": "Skrits Vater Stein bringen, den grauen, aus dem eure Herde sind.",
+				"goals": [
+					{
+						"item": {
+							"text": "Stein",
+							"link": "item:stone"
+						},
+						"count": 20
+					}
+				]
+			},
+			{
+				"text": "Die drei Steine im Dorf setzen.",
+				"goals": []
+			},
+			{
+				"text": "In der Dämmerung im Dorf sein.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Dämmerhorn",
+					"link": "item:ruun_horn"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Steine, wo die Seile waren. Die erste Dämmerung, in der niemand verloren ging."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s26_true_name",
+		"line": "side",
+		"chapter": 0,
+		"number": 26,
+		"title": "Ein Name zum Singen",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Mutter Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Bei Mutter Ruuk Flöte spielen und die vier Töne lernen.",
+				"goals": []
+			},
+			{
+				"text": "Mit Mutter Ruuk sprechen.",
+				"goals": []
+			},
+			{
+				"text": "Skrit ruft über das Schilf. Mit der Flöte antworten.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90
+			}
+		],
+		"endings": [
+			{
+				"text": "Vier Töne, der letzte steigt. In jedem Dorf bist das du."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s27_heavy_song",
+		"line": "side",
+		"chapter": 0,
+		"number": 27,
+		"title": "Das schwere Lied",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Junge Stimme",
+				"link": "people:hollow_keeper"
+			},
+			{
+				"key": "ruuk",
+				"text": "Mutter Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "maren",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			}
+		],
+		"steps": [
+			{
+				"text": "Mutter Ruuk fragen, wer die letzte Strophe gemacht hat.",
+				"goals": []
+			},
+			{
+				"text": "Maren in Lanternhold fragen.",
+				"goals": []
+			},
+			{
+				"text": "Der jungen Stimme die Antwort bringen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90
+			}
+		],
+		"endings": [
+			{
+				"outcome": "kept",
+				"text": "Er hat die Strophe über sich selbst gemacht. Sie wird noch gesungen."
+			},
+			{
+				"outcome": "dropped",
+				"text": "Er hat die Strophe über sich selbst gemacht. Das Lied endet jetzt eine Strophe früher."
+			}
+		],
+		"requires": [
+			"mq22_last_entry"
+		]
+	},
+	{
+		"id": "s28_stones_remember",
+		"line": "side",
+		"chapter": 0,
+		"number": 28,
+		"title": "Steine, die sich erinnern",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Steinhut",
+				"link": "people:downs_keeper"
+			}
+		],
+		"steps": [
+			{
+				"text": "Die drei verstimmten Steine auf den Hügeln stimmen.",
+				"goals": []
+			},
+			{
+				"text": "Dem Steinhüter auf der Flöte vorspielen.",
+				"goals": []
+			},
+			{
+				"text": "Mit dem Steinhüter sprechen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90,
+				"item": {
+					"text": "Steinspiel",
+					"link": "item:stone_chime"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Steine sind gestimmt und die Knochen schlafen."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s29_upside_down_ship",
+		"line": "side",
+		"chapter": 0,
+		"number": 29,
+		"title": "Das kopfstehende Schiff",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			},
+			{
+				"key": "nan",
+				"text": "Nan Thessaly",
+				"link": "people:thessaly",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Nan Thessaly im Gasthaus der großen Stadt Marens Seite der Geschichte bringen. Sie nennt es die Salzreling.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 60,
+				"item": {
+					"text": "Tasse mit Huhn",
+					"link": "item:teacup_hen"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Nan hatte recht. Der ganze Schankraum weiß es jetzt."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s30_what_grath_kept",
+		"line": "side",
+		"chapter": 0,
+		"number": 30,
+		"title": "Was Grath behielt",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Grath Eisenkiefer",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "Bei den Gräbern einen Apfel pflanzen.",
+				"goals": []
+			},
+			{
+				"text": "Die vier kleinen Helme darunter setzen.",
+				"goals": []
+			},
+			{
+				"text": "In der Dämmerung beim Baum stehen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Helme sind, wo der Himmel nicht herankommt. Die Kriegsrotten jenes Tals lassen euch nun öfter in Ruhe."
+			}
+		],
+		"requires": [
+			"mq21_graths_war"
+		]
+	},
+	{
+		"id": "s31_name_cow",
+		"line": "side",
+		"chapter": 0,
+		"number": 31,
+		"title": "Wer benennt die Kuh?",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Bauer",
+				"link": "people:farmer",
+				"town": "Distelbach"
+			},
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Distelbach"
+			},
+			{
+				"key": "dora",
+				"text": "Dora Finch",
+				"link": "people:dora",
+				"town": "Distelbach"
+			},
+			{
+				"key": "old",
+				"text": "Die alte Frau",
+				"link": "people:old_mother",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Frag Hesta, Dora und die alte Frau, wie die Kuh heißen soll.",
+				"goals": []
+			},
+			{
+				"text": "Wähle den Namen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Butter",
+					"link": "item:butter"
+				},
+				"count": 2
+			},
+			{
+				"item": {
+					"text": "Große Kuhmilch",
+					"link": "item:milk_cow_large"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"outcome": "buttercup",
+				"text": "Butterblume. Hesta war nicht überrascht."
+			},
+			{
+				"outcome": "duchess",
+				"text": "Herzogin. Seitdem ist sie unausstehlich."
+			},
+			{
+				"outcome": "cow",
+				"text": "Die Kuh. Mit großem D. Sie wirkt zufrieden."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s32_under_bed",
+		"line": "side",
+		"chapter": 0,
+		"number": 32,
+		"title": "Unter dem Bett",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Anselm",
+				"link": "people:anselm",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Schau nachts unter das Bett auf der Straße.",
+				"goals": []
+			},
+			{
+				"text": "Sag Anselm, was dort ist.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Feststrumpf",
+					"link": "item:holiday_stocking_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "glove",
+				"text": "Anselm hat beide Handschuhe. Er sieht das Paar länger an, als ein Paar braucht."
+			},
+			{
+				"outcome": "nest",
+				"text": "Anselm schläft gut. Es auch."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s33_not_sad_one",
+		"line": "side",
+		"chapter": 0,
+		"number": 33,
+		"title": "Nicht das traurige",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Schwester Orla",
+				"link": "people:orla",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Spiel Schwester Orla etwas Flottes auf der Flöte, zwischen 18 und 22 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Frag Orla, wie sie es fand.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Geige",
+					"link": "item:violin_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Sie summt trotzdem das traurige."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s34_ladder",
+		"line": "side",
+		"chapter": 0,
+		"number": 34,
+		"title": "Die Leiter",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "first",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "second",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "third",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Frag, wer die Leiter zuerst geliehen bekam.",
+				"goals": []
+			},
+			{
+				"text": "Frag, wohin sie als Nächstes ging.",
+				"goals": []
+			},
+			{
+				"text": "Frag die dritte Person.",
+				"goals": []
+			},
+			{
+				"text": "Sag dem Besitzer, wo die Leiter ist.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Nutzholz",
+					"link": "item:timber"
+				},
+				"count": 10
+			}
+		],
+		"endings": [
+			{
+				"outcome": "back",
+				"text": "Die Leiter ist daheim. Irgendwo ist ein Dach sehr vorsichtig."
+			},
+			{
+				"outcome": "lent",
+				"text": "Es ist eine gute Leiter. Sie kann ebenso gut ein gutes Dach sein."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s35_free_pig",
+		"line": "side",
+		"chapter": 0,
+		"number": 35,
+		"title": "Das fehlende Schwein",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Finde das letzte Schwein in den Alten Wäldern.",
+				"goals": []
+			},
+			{
+				"text": "Melde das Schwein.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Trüffel",
+					"link": "item:truffle"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"outcome": "home",
+				"text": "Das Schwein ist verbucht. Die Rechnerei hat es nicht verziehen."
+			},
+			{
+				"outcome": "free",
+				"text": "Vermutlich geht es ihm gut. Vermerkt als bestätigt."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s36_empty_jar",
+		"line": "side",
+		"chapter": 0,
+		"number": 36,
+		"title": "Glas Glühwürmchen (leer)",
+		"people": [
+			{
+				"key": "giver",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Warte, bis es wieder Insekten gibt.",
+				"goals": []
+			},
+			{
+				"text": "Fang mit dem Kescher etwas für das Glas.",
+				"goals": []
+			},
+			{
+				"text": "Öffne das Glas zwischen 18 und 4 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Erzähl es dem Kind.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Honigtropfen",
+					"link": "item:honey_drop"
+				},
+				"count": 3
+			}
+		],
+		"endings": [
+			{
+				"text": "Sie stiegen auf. Eines kam zurück, um zu schauen."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s37_water_plants",
+		"line": "side",
+		"chapter": 0,
+		"number": 37,
+		"title": "Gute Seelen gesucht",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Gieße die drei Töpfe.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf die Nacht.",
+				"goals": []
+			},
+			{
+				"text": "Füttere die mit den Zähnen mit rohem Rindfleisch.",
+				"goals": []
+			},
+			{
+				"text": "Gib Bescheid.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Topfsetzling",
+					"link": "item:leaf_pot_sprout"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Blütentopf",
+					"link": "item:bloom_pot_sunflower"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Für eine Pflanze hat sie Manieren."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s38_nervous_bride",
+		"line": "side",
+		"chapter": 0,
+		"number": 38,
+		"title": "Die nervöse Braut",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Anselm",
+				"link": "people:anselm",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "bride",
+				"text": "Rosamund",
+				"link": "people:rosamund",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Bring Anselm einen Beerenkuchen.",
+				"goals": [
+					{
+						"item": {
+							"text": "Beerentorte",
+							"link": "item:cake_berry"
+						},
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Finde Rosamund am Abend, zwischen 17 und 21 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Warte auf den nächsten Tag.",
+				"goals": []
+			},
+			{
+				"text": "Geh zur Hochzeit, zwischen 9 und 17 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Gratuliere Anselm.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Festtagstorte",
+					"link": "item:party_cake_cream"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Die Braut war sicher. Der Bräutigam war nervös. Beide hatten einen sehr guten Hut."
+			}
+		],
+		"requires": [
+			"s32_under_bed"
+		]
+	},
+	{
+		"id": "s39_moon_moved",
+		"line": "side",
+		"chapter": 0,
+		"number": 39,
+		"title": "Der Mond ist verrückt",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Große Stadt"
+			}
+		],
+		"steps": [
+			{
+				"text": "Miss nachts den Mond vom Stuhl aus.",
+				"goals": []
+			},
+			{
+				"text": "Sieh ihn dir nachts von den Steinen im Moor an.",
+				"goals": []
+			},
+			{
+				"text": "Miss ihn noch einmal vom Stuhl aus. Der Stuhl wurde die Straße hinaufgetragen.",
+				"goals": []
+			},
+			{
+				"text": "Berichte dem Mondbeobachter.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Sternstuhl",
+					"link": "item:chair_star_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Der Mond ist, wo er war. Es liegt am Stuhl."
+			},
+			{
+				"outcome": "kept",
+				"text": "Der Mond hat sich verschoben. Amtlich."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s40_biscuit",
+		"line": "side",
+		"chapter": 0,
+		"number": 40,
+		"title": "Abendessen",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Nachtwache",
+				"link": "people:watch",
+				"town": "Große Stadt"
+			},
+			{
+				"key": "neighbour",
+				"text": "Dorfbewohner",
+				"link": "people:villager",
+				"town": "Distelbach"
+			}
+		],
+		"steps": [
+			{
+				"text": "Bring dem Hund an der Straße gebratenes Rindfleisch, zwischen 17 und 21 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Setz dich zu ihm, von 20 bis 22 Uhr.",
+				"goals": []
+			},
+			{
+				"text": "Sieh dir sein Halsband an.",
+				"goals": []
+			},
+			{
+				"text": "Frag in Thistlebrook nach dem Namen Hollin.",
+				"goals": []
+			},
+			{
+				"text": "Erzähl der Wache, was du erfahren hast.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Futternapf",
+					"link": "item:food_bowl_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "hollin",
+				"text": "Er lebt jetzt in Thistlebrook und schläft abends."
+			},
+			{
+				"outcome": "watch",
+				"text": "Er bleibt bei der Nachtwache und schläft abends."
+			}
+		],
+		"requires": []
+	}
+]

@@ -171,6 +171,19 @@ export function visibleText(html) {
   return `${s.replace(/<[^>]+>/g, " ")} ${attrs.join(" ")}`.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " ");
 }
 
-/** Case matters: the guarded words are names, and "engine" or "the other side" are ordinary words. */
-export const guardPattern = (words) =>
-  new RegExp(`(?<![A-Za-z])(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![A-Za-z])`);
+/**
+ * Case matters: the guarded words are names, and "engine" or "the other side" are ordinary words.
+ * In other languages `stems` are the translated words, matched as word beginnings so that case
+ * endings are caught too (Japanese has no spaces between words); the English words still count
+ * there, but only whole.
+ */
+export const guardPattern = (words, lang = "en", stems = []) => {
+  const list = (l) => l.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+  if (lang === "en") return new RegExp(`(?<![A-Za-z])(${list(words)})(?![A-Za-z])`);
+  const whole = lang === "ja" ? `(?<![A-Za-z])(?:${list(words)})(?![A-Za-z])` : `(?<!\\p{L})(?:${list(words)})(?!\\p{L})`;
+  // A stem that ends in "$" is a whole word: it has no case endings and begins an innocent word.
+  const ends = lang === "ja" ? "" : "(?!\\p{L})";
+  const one = (w) => (w.endsWith("$") ? list([w.slice(0, -1)]) + ends : list([w]));
+  const begins = stems.length ? `|${lang === "ja" ? "" : "(?<!\\p{L})"}(?:${stems.map(one).join("|")})` : "";
+  return new RegExp(`(${whole}${begins})`, "u");
+};

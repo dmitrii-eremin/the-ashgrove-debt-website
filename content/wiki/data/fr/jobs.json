@@ -1,0 +1,677 @@
+[
+	{
+		"id": "bake",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Pain",
+					"link": "item:bread"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Biscuits",
+					"link": "item:cookies"
+				},
+				"min": 8,
+				"max": 12,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Tourte aux pommes",
+					"link": "item:apple_pie"
+				},
+				"min": 2,
+				"max": 3,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Gâteau",
+					"link": "item:cake"
+				},
+				"min": 1,
+				"max": 2,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Pour la chapelle",
+			"Une petite fête",
+			"On cherche des boulangers"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "bring",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Bûche",
+					"link": "item:log"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Pierre",
+					"link": "item:stone"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Charbon",
+					"link": "item:coal"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Laine",
+					"link": "item:wool"
+				},
+				"min": 3,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Miel",
+					"link": "item:honey"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Champignon des prés"
+				},
+				"min": 5,
+				"max": 10,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Été",
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Minerai de cuivre",
+					"link": "item:ore_copper"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 6
+			},
+			{
+				"thing": {
+					"text": "Minerai de fer",
+					"link": "item:ore_iron"
+				},
+				"min": 8,
+				"max": 15,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Pour le moulin",
+			"Recherché, sérieusement",
+			"Fournitures"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "camp",
+		"kind": "camp",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 90,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Des brigands dans le bois",
+			"Notre charrette, s’il vous plaît",
+			"De la fumée au-dessus des arbres"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "catch",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Carpe",
+					"link": "item:carp"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Perche",
+					"link": "item:perch"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Hareng",
+					"link": "item:herring"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Sardine",
+					"link": "item:sardine"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Brochet",
+					"link": "item:pike"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Doré jaune",
+					"link": "item:walleye"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Abeille"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Été",
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Fourmi"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Été",
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Grillon"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Été",
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Piéride du chou"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Été",
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Vulcain"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Été",
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Papillon monarque"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Été",
+					"Automne"
+				]
+			}
+		],
+		"titles": [
+			"Pour un pari",
+			"Un collectionneur écrit",
+			"Vendredi",
+			"Pour la salle de classe",
+			"Petits, nombreux, vivants",
+			"Pour une étude"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "deliver",
+		"kind": "deliver",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 25,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Un colis",
+			"À porter",
+			"Urgent, depuis le printemps"
+		],
+		"xpShare": 0.4,
+		"held": 3,
+		"payPerMapSquare": 12
+	},
+	{
+		"id": "harvest",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Carotte",
+					"link": "item:carrot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Hiver"
+				]
+			},
+			{
+				"thing": {
+					"text": "Pomme de terre",
+					"link": "item:potato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Hiver"
+				]
+			},
+			{
+				"thing": {
+					"text": "Oignon",
+					"link": "item:onion"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Hiver"
+				]
+			},
+			{
+				"thing": {
+					"text": "Chou",
+					"link": "item:cabbage"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Printemps",
+					"Hiver"
+				]
+			},
+			{
+				"thing": {
+					"text": "Tomate",
+					"link": "item:tomato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Été"
+				]
+			},
+			{
+				"thing": {
+					"text": "Concombre",
+					"link": "item:cucumber"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Été"
+				]
+			},
+			{
+				"thing": {
+					"text": "Blé",
+					"link": "item:wheat"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Été"
+				]
+			},
+			{
+				"thing": {
+					"text": "Piment fort",
+					"link": "item:hot_pepper"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Été"
+				]
+			},
+			{
+				"thing": {
+					"text": "Haricots verts",
+					"link": "item:green_beans"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Été"
+				]
+			},
+			{
+				"thing": {
+					"text": "Tournesol",
+					"link": "item:sunflower"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Été"
+				]
+			},
+			{
+				"thing": {
+					"text": "Citrouille",
+					"link": "item:pumpkin"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Maïs",
+					"link": "item:corn"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Aubergine",
+					"link": "item:eggplant"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Automne"
+				]
+			},
+			{
+				"thing": {
+					"text": "Betterave",
+					"link": "item:beetroot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Automne"
+				]
+			}
+		],
+		"titles": [
+			"Avant la foire",
+			"La marmite est grande",
+			"Un besoin grandissant"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "hunt",
+		"kind": "hunt",
+		"entries": [
+			{
+				"thing": {
+					"text": "Gelée",
+					"link": "creature:slime"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 4,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Gobelin"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Chauve-souris",
+					"link": "creature:bat"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1,
+				"pay": 3,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Loup",
+					"link": "creature:wolf"
+				},
+				"min": 6,
+				"max": 10,
+				"level": 6,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Araignée",
+					"link": "creature:spider"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 6,
+				"pay": 5,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Squelette",
+					"link": "creature:skeleton"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 15,
+				"pay": 8,
+				"perOne": true
+			}
+		],
+		"titles": [
+			"Des ennuis sur la route du nord",
+			"Les nuits deviennent bruyantes",
+			"Cherche personne courageuse"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "look",
+		"kind": "look",
+		"entries": [
+			{
+				"thing": {
+					"text": "Mine"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 30,
+				"perOne": false
+			},
+			{
+				"thing": {
+					"text": "Tour"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 80,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Au fond du vieux puits",
+			"Des coups sous terre",
+			"Une vieille concession",
+			"Allez voir",
+			"Une histoire de lumières",
+			"Pour les curieux"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "mend",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Clôture en bois",
+					"link": "item:fence_wood"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			}
+		],
+		"titles": [
+			"Clôture à terre",
+			"Un trou dans la haie",
+			"Bons voisins"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "watch",
+		"kind": "watch",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 60,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Une nuit à la porte",
+			"Quelqu’un d’éveillé",
+			"Travail tranquille"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	}
+]

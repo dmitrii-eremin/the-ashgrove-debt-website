@@ -223,7 +223,7 @@
         th.setAttribute("aria-sort", up ? "ascending" : "descending");
         Array.prototype.slice.call(body.rows)
           .sort(function (a, b) {
-            return (up ? 1 : -1) * a.cells[column].textContent.localeCompare(b.cells[column].textContent, "en", { numeric: true });
+            return (up ? 1 : -1) * a.cells[column].textContent.localeCompare(b.cells[column].textContent, html.lang, { numeric: true });
           })
           .forEach(function (row) { body.appendChild(row); });
       });

@@ -1,0 +1,3772 @@
+[
+	{
+		"id": "mq01_letter",
+		"line": "main",
+		"chapter": 1,
+		"number": 0,
+		"title": "Kirje ja avain",
+		"people": [],
+		"steps": [
+			{
+				"text": "Lue kirje, joka toi sinut tänne.",
+				"goals": []
+			},
+			{
+				"text": "Joku odottaa portilla.",
+				"goals": []
+			},
+			{
+				"text": "Katsele ympärillesi maatilalla.",
+				"goals": [
+					{
+						"text": "Talon ovi",
+						"count": 1
+					},
+					{
+						"text": "Haudat",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"item": {
+					"text": "Leipä",
+					"link": "item:bread"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "Vihreä keitto",
+					"link": "item:soup"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Maatila on nyt sinun. Edwinin miekka riippui oven yllä; nyt se on laukussasi."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "mq02_farmers_day",
+		"line": "main",
+		"chapter": 2,
+		"number": 0,
+		"title": "Maanviljelijän päivä",
+		"people": [],
+		"steps": [
+			{
+				"text": "Edwinin almanakka on auki pöydällä: ”Keitto, ikkunalauta, kello. Siinä järjestyksessä.” Ennen pimeää on töitä tehtävänä.",
+				"goals": [
+					{
+						"text": "Kylvä siemeniä",
+						"count": 6
+					},
+					{
+						"text": "Kastele maata",
+						"count": 6
+					},
+					{
+						"text": "Syö jotain",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [],
+		"endings": [
+			{
+				"text": "Ensimmäinen päiväsi maatilalla on takana."
+			}
+		],
+		"requires": [
+			"mq01_letter"
+		]
+	},
+	{
+		"id": "mq03_first_night",
+		"line": "main",
+		"chapter": 3,
+		"number": 0,
+		"title": "Ensimmäinen yö",
+		"people": [],
+		"steps": [
+			{
+				"text": "Odota yötä maatilalla.",
+				"goals": []
+			},
+			{
+				"text": "Selviä yöstä.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 20,
+				"xp": 30
+			}
+		],
+		"endings": [
+			{
+				"text": "Yöllä tulivat peikot. Aamuun mennessä ne olivat poissa."
+			}
+		],
+		"requires": [
+			"mq02_farmers_day"
+		]
+	},
+	{
+		"id": "mq04_what_everyone_knows",
+		"line": "main",
+		"chapter": 4,
+		"number": 0,
+		"title": "Minkä kaikki tietävät",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Kapteeni Bram Holloway",
+				"link": "people:bram",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "dora",
+				"text": "Dora Finch",
+				"link": "people:dora",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "ivo",
+				"text": "Veli Ivo",
+				"link": "people:ivo",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "child",
+				"town": "Ohdakepuro",
+				"child": true
+			},
+			{
+				"key": "old_mother",
+				"text": "Vanha muori",
+				"link": "people:old_mother",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Nosta hälytys Ohdakepurossa.",
+				"goals": [
+					{
+						"text": "Kerro kapteeni Bramille",
+						"count": 1
+					},
+					{
+						"text": "Kerro Dora Finchille",
+						"count": 1
+					},
+					{
+						"text": "Kerro veli Ivolle",
+						"count": 1
+					},
+					{
+						"text": "Puhu lapselle",
+						"count": 1
+					},
+					{
+						"text": "Puhu vanhalle muorille",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Käy Hesta Mossin luona.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 40
+			}
+		],
+		"endings": [
+			{
+				"text": "Ohdakepuroon peikot tulevat joka yö. Vain Hesta kysyi, millainen yö on ilman niitä."
+			}
+		],
+		"requires": [
+			"mq03_first_night"
+		]
+	},
+	{
+		"id": "mq05_good_hammer",
+		"line": "main",
+		"chapter": 5,
+		"number": 0,
+		"title": "Hyvä vasara",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Kapteeni Bram Holloway",
+				"link": "people:bram",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kysy kapteeni Bramilta, miten aita korjataan.",
+				"goals": []
+			},
+			{
+				"text": "Kirje on tullut. Mene päivällä maalaistalon ovelle.",
+				"goals": []
+			},
+			{
+				"text": "Kiipeä ullakolle ja ota Edwinin vasara.",
+				"goals": []
+			},
+			{
+				"text": "Korjaa aita: kaksi pätkää, vasaroituna tai uutena.",
+				"goals": []
+			},
+			{
+				"text": "Avaa rautalipas, jonka päällä vasara oli.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 30,
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Aita seisoo, ja ullakolta löytyi Corwinin päiväkirja."
+			}
+		],
+		"requires": [
+			"mq04_what_everyone_knows"
+		]
+	},
+	{
+		"id": "mq06_plain_pages",
+		"line": "main",
+		"chapter": 6,
+		"number": 0,
+		"title": "Tavalliset sivut",
+		"people": [
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Lue kolme sivua Corwinin päiväkirjasta. Jos se on kadonnut, ullakon rautalippaassa on toinen.",
+				"goals": []
+			},
+			{
+				"text": "Näytä Hesta Mossille päiväkirjassa oleva nimi.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 50
+			}
+		],
+		"endings": [
+			{
+				"text": "Suvussa oli taikuri. Puolet hänen päiväkirjansa sivuista on tyhjiä."
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "mq07_stray",
+		"line": "main",
+		"chapter": 7,
+		"number": 0,
+		"title": "Eksynyt",
+		"people": [],
+		"steps": [
+			{
+				"text": "Alkaa olla myöhä. Katso, mitä aamu tuo tullessaan.",
+				"goals": []
+			},
+			{
+				"text": "Joku hyräilee maatilalla keskellä päivää. Seuraa ääntä.",
+				"goals": []
+			},
+			{
+				"text": "Päättäkää yhdessä, mitä pienelle peikolle tehdään. Se piileskelee auringolta, joten se on siellä vain päivisin.",
+				"goals": []
+			},
+			{
+				"text": "Vie pienelle peikolle kulho keittoa tai muhennosta. Se on siellä vain päivisin.",
+				"goals": []
+			},
+			{
+				"text": "Katso, maistuuko keitto sille.",
+				"goals": []
+			},
+			{
+				"text": "Odota hämärää.",
+				"goals": [],
+				"outcome": "fed"
+			},
+			{
+				"text": "Odota hämärää.",
+				"goals": [],
+				"outcome": "left"
+			},
+			{
+				"text": "Hätistä pieni peikko pois.",
+				"goals": []
+			},
+			{
+				"text": "Odota hämärää.",
+				"goals": [],
+				"outcome": "driven"
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Pimeän tullen pieni peikko oli poissa. Ämpäri riippui naulassaan."
+			}
+		],
+		"requires": [
+			"mq06_plain_pages"
+		]
+	},
+	{
+		"id": "mq08_in_the_blood",
+		"line": "main",
+		"chapter": 8,
+		"number": 0,
+		"title": "Jotakin veressä",
+		"people": [
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Jokin sinussa liikahtaa öisin. Vanhojen tarinoiden mukaan se herää tasolla 5, kun musta kissa kulkee kintereilläsi.",
+				"goals": []
+			},
+			{
+				"text": "Ole taivasalla, lahja hereillä, kun Suurhohteen yö alkaa. Hesta Moss osaa kertoa, milloin seuraava tulee.",
+				"goals": []
+			},
+			{
+				"text": "Näytä kätesi Hesta Mossille.",
+				"goals": []
+			},
+			{
+				"text": "Opettele loitsu. Isomman kaupungin koulun opettaja tuntee vanhat kaavat.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 30,
+				"xp": 80
+			}
+		],
+		"endings": [
+			{
+				"text": "Suurhohteen yönä hiukkaset menivät käsiisi, ja Hesta nauroi, kunnes itki. Taikuus kulkee suvussa."
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "mq09_night_ink",
+		"line": "main",
+		"chapter": 9,
+		"number": 0,
+		"title": "Yöllä heräävä muste",
+		"people": [],
+		"steps": [
+			{
+				"text": "Jotkin päiväkirjan sivut pysyvät tyhjinä. Ne tuntuvat odottavan jotain sinussa.",
+				"goals": []
+			},
+			{
+				"text": "Lue pimeän tultua neljä sivua vihreää kirjoitusta. Sitä herää lisää, kun kehityt.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 100
+			}
+		],
+		"endings": [
+			{
+				"text": "Yöllä päiväkirja kertoo toista tarinaa: hän laski lahjattomia lapsia eikä nukkunut. Kahdeksan lehteä on revitty irti viivainta pitkin."
+			}
+		],
+		"requires": [
+			"mq08_in_the_blood"
+		]
+	},
+	{
+		"id": "mq10_man_at_graves",
+		"line": "main",
+		"chapter": 10,
+		"number": 0,
+		"title": "Mies haudoilla",
+		"people": [],
+		"steps": [
+			{
+				"text": "Joku huutelee öisin suvun haudoilta, liian heikosti, jotta siitä saisi selvää.",
+				"goals": []
+			},
+			{
+				"text": "Puhu pimeän tultua suvun haudoilla seisovalle miehelle hänen päiväkirjastaan.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 120
+			}
+		],
+		"endings": [
+			{
+				"text": "Corwin Ashgrove seisoo öisin haudoilla. Hän muistaa Elsbethin ja lehtien repimisen, muttei syytä."
+			}
+		],
+		"requires": [
+			"mq09_night_ink"
+		]
+	},
+	{
+		"id": "mq11_torn_leaves",
+		"line": "main",
+		"chapter": 11,
+		"number": 0,
+		"title": "Revityt lehdet",
+		"people": [],
+		"steps": [
+			{
+				"text": "Corwin piti Vanhojen metsien sortuneista muureista. Tutkikaa sikäläiset rauniot.",
+				"goals": []
+			},
+			{
+				"text": "Katsokaa Ylänummien vanhoja kiviä päivänvalossa.",
+				"goals": []
+			},
+			{
+				"text": "Toinen lehti on Sable Wynnillä. Maksakaa hänelle, tuokaa hänelle oikein hyvä illallinen tai tehkää hänelle palvelus.",
+				"goals": []
+			},
+			{
+				"text": "Sablea varten: tutkikaa vanhoja paikkoja raunioissa, kaivoksissa tai torneissa.",
+				"goals": []
+			},
+			{
+				"text": "Kertokaa Sable Wynnille päivänvalossa, mitä löysitte.",
+				"goals": []
+			},
+			{
+				"text": "Corwin puhui Suolasuon rannan vanhoista veneistä. Etsikää sieltä.",
+				"goals": []
+			},
+			{
+				"text": "Lukekaa kolme lehteä Corwinin päiväkirjasta.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 50,
+				"xp": 130
+			}
+		],
+		"endings": [
+			{
+				"text": "Kolme kahdeksasta lehdestä on taas päiväkirjassa. Niissä näkyy kone ja paikka, jota hän kutsui Toiseksi puoleksi."
+			}
+		],
+		"requires": [
+			"mq10_man_at_graves"
+		]
+	},
+	{
+		"id": "mq12_starfall_tor",
+		"line": "main",
+		"chapter": 12,
+		"number": 0,
+		"title": "Tähdenlennonkallio",
+		"people": [],
+		"steps": [
+			{
+				"text": "Corwinin koulu, Tähtikollegio, seisoi Tähdenlennonkalliolla. Jäljellä on vain palanut torni. Menkää hyvin aseistautuneina: taso 12 olisi viisasta.",
+				"goals": []
+			},
+			{
+				"text": "Laskeutukaa tornin ensimmäisen kerroksen luukusta ja katsokaa, mitä tuli jätti jäljelle.",
+				"goals": [
+					{
+						"text": "Luokkahuoneet",
+						"count": 1
+					},
+					{
+						"text": "Arkisto",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Avatkaa arkku holvissa, Tähdenlennonkallion pohjalla.",
+				"goals": []
+			},
+			{
+				"text": "Lukekaa Corwinin päiväkirjasta neljäs lehti ja kaksi salakirjoitettua sivua.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "Neljännen lehden kartta päättyy Arpimaille. Sinne hän meni. Mitä hän siellä teki, sitä se ei kerro."
+			}
+		],
+		"requires": [
+			"mq11_torn_leaves"
+		]
+	},
+	{
+		"id": "mq13_long_dark",
+		"line": "main",
+		"chapter": 13,
+		"number": 0,
+		"title": "Pitkä pimeys",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Kapteeni Bram Holloway",
+				"link": "people:bram",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kapteeni Bram Holloway haluaa puhua ennen vuoden pisintä yötä.",
+				"goals": []
+			},
+			{
+				"text": "Valmistele maatila kymmenelle vieraalle. Ruoka ja vuodetarvikkeet laitetaan laatikkoon talon oven viereen.",
+				"goals": [
+					{
+						"text": "Pystytetyt aitapätkät",
+						"count": 10
+					},
+					{
+						"text": "Neljä valoa ulkona",
+						"count": 1
+					},
+					{
+						"text": "Valmista ruokaa",
+						"count": 10
+					},
+					{
+						"text": "Villaa, kangasta, heinäpaaleja tai sänkyjä",
+						"count": 6
+					}
+				]
+			},
+			{
+				"text": "Olkaa pihalla hämärässä Lyhtyyönä, talven 14. päivänä. Jos se on jo ohi, käy myöhempi Suurhohde tai talven viimeinen yö.",
+				"goals": []
+			},
+			{
+				"text": "Puolustakaa maatilaa aamunkoittoon asti. Jokaisen aallon jälkeen oven vieressä on keittoa.",
+				"goals": []
+			},
+			{
+				"text": "Alkaa valjeta. Menkää pihalle.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 250
+			}
+		],
+		"endings": [
+			{
+				"text": "Kylä kutsuu teitä naapureiksi. Tiedätte, minne Corwin meni. Ette tiedä, mitä hän teki."
+			}
+		],
+		"requires": [
+			"mq12_starfall_tor"
+		]
+	},
+	{
+		"id": "mq14_falling",
+		"line": "main",
+		"chapter": 14,
+		"number": 0,
+		"title": "Putoaminen",
+		"people": [],
+		"steps": [
+			{
+				"text": "Talon ovella odottaa kirje Linnetiltä. Lue se päivällä.",
+				"goals": []
+			},
+			{
+				"text": "Kartta vie lasikentälle Arpimaille. Käy katsomassa.",
+				"goals": []
+			},
+			{
+				"text": "Ilma on repeytynyt lasin yllä. Seiso siinä Suurhohteen yönä, hämärästä alkaen, yksi lahja hereillä.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "Vuorovesi vei sinut. Putosit suolle vihreän taivaan alle."
+			}
+		],
+		"requires": [
+			"mq13_long_dark"
+		]
+	},
+	{
+		"id": "mq15_bright_country",
+		"line": "main",
+		"chapter": 15,
+		"number": 0,
+		"title": "Valoisa maa",
+		"people": [
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Heräät suolla taivaan alla, joka ei koskaan pimene.",
+				"goals": []
+			},
+			{
+				"text": "Sytytä peikkojen lamppu: ota se käteen.",
+				"goals": []
+			},
+			{
+				"text": "Etsi Skrit hänen kylänsä portilta. Pidä lamppu palamassa ja kädet tyhjinä.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "Kun lamppu palaa, kylä päästää sinut sisään. Muukalainen, jolla on lamppu, on vieras."
+			}
+		],
+		"requires": [
+			"mq14_falling"
+		]
+	},
+	{
+		"id": "mq16_other_farm",
+		"line": "main",
+		"chapter": 16,
+		"number": 0,
+		"title": "Toinen maatila",
+		"people": [
+			{
+				"key": "father",
+				"text": "Skritin isä",
+				"link": "people:skrit_father"
+			},
+			{
+				"key": "mother",
+				"text": "Skritin äiti",
+				"link": "people:skrit_mother"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			},
+			{
+				"key": "tolly",
+				"text": "Tolly",
+				"link": "people:tolly"
+			},
+			{
+				"key": "pedlar",
+				"text": "Kulkukauppiaspeikko",
+				"link": "people:ruun_pedlar"
+			}
+		],
+		"steps": [
+			{
+				"text": "Tapaa Skritin isä heidän ovellaan.",
+				"goals": []
+			},
+			{
+				"text": "Kuokkaa neljä sieniriviä.",
+				"goals": []
+			},
+			{
+				"text": "Käy Skritin äidin luona ovella.",
+				"goals": []
+			},
+			{
+				"text": "Pysy oven luona.",
+				"goals": []
+			},
+			{
+				"text": "Puhu Skritin kanssa.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 200
+			}
+		],
+		"endings": [
+			{
+				"text": "He eivät tule. He putoavat."
+			}
+		],
+		"requires": [
+			"mq15_bright_country"
+		]
+	},
+	{
+		"id": "mq17_lanternhold",
+		"line": "main",
+		"chapter": 17,
+		"number": 0,
+		"title": "Lanternhold",
+		"people": [
+			{
+				"key": "maren",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Etsi kylä, jossa ihmisiä asuu. Skrit tietää tien.",
+				"goals": []
+			},
+			{
+				"text": "Puhu Marenille, joka pitää kylästä huolta.",
+				"goals": []
+			},
+			{
+				"text": "Lue nimien muuri.",
+				"goals": []
+			},
+			{
+				"text": "Palaa Marenin luo.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 200
+			}
+		],
+		"endings": [
+			{
+				"text": "He jättävät valon palamaan kumpaakin puolta varten."
+			}
+		],
+		"requires": [
+			"mq16_other_farm"
+		]
+	},
+	{
+		"id": "mq18_ash_hand",
+		"line": "main",
+		"chapter": 18,
+		"number": 0,
+		"title": "Tuhkakäden laulu",
+		"people": [
+			{
+				"key": "ruuk",
+				"text": "Äiti Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "singer",
+				"text": "Nuori laulaja",
+				"link": "people:hollow_keeper"
+			},
+			{
+				"key": "tolly",
+				"text": "Tolly",
+				"link": "people:tolly"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kävele Hollowrootiin, kylään onttojen puiden keskellä. Äiti Ruuk laulaa siellä.",
+				"goals": []
+			},
+			{
+				"text": "Ansaitse kuulijasi: leikkaa kolme lamppua tai tuo Äiti Ruukille keittoa tai kolme sientä kotipuolelta.",
+				"goals": [
+					{
+						"text": "Tuo Äiti Ruukille, mitä hän pyytää",
+						"count": 1
+					},
+					{
+						"text": "Tai leikkaa lamput",
+						"count": 3
+					}
+				]
+			},
+			{
+				"text": "Seiso Äiti Ruukin vierellä ja kuuntele.",
+				"goals": []
+			},
+			{
+				"text": "Palaa kotiin. Repeämän kivet vastaavat nyt lauluun.",
+				"goals": []
+			},
+			{
+				"text": "Joku kuorsaa ladossasi.",
+				"goals": []
+			},
+			{
+				"text": "Vie Tolly takaisin kotiovelleen peikkojen kylään.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Osaat sävelen sävelen alta, ja Tolly on kotona."
+			}
+		],
+		"requires": [
+			"mq17_lanternhold"
+		]
+	},
+	{
+		"id": "mq19_two_worlds",
+		"line": "main",
+		"chapter": 19,
+		"number": 0,
+		"title": "Kaksi maailmaa",
+		"people": [
+			{
+				"key": "father",
+				"text": "Skritin isä",
+				"link": "people:skrit_father"
+			},
+			{
+				"key": "maren",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			},
+			{
+				"key": "ruuk",
+				"text": "Äiti Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "keeper",
+				"text": "Kivien vartija",
+				"link": "people:downs_keeper"
+			}
+		],
+		"steps": [
+			{
+				"text": "Linnetin kirje odottaa maatilan ovella.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Marenille Lanternholdissa, mitä olet nähnyt.",
+				"goals": []
+			},
+			{
+				"text": "Voita kahden kolmesta peikkoklaanista luottamus. Kiirettä ei ole.",
+				"goals": [
+					{
+						"text": "Suot: viisi punajuurta Skritin isälle",
+						"item": {
+							"text": "Punajuuri",
+							"link": "item:beetroot"
+						},
+						"count": 5
+					},
+					{
+						"text": "Hollowroot: soita huiluasi Äiti Ruukille",
+						"count": 1
+					},
+					{
+						"text": "Hollowroot: puhu Äiti Ruukin kanssa",
+						"count": 1
+					},
+					{
+						"text": "Kummut: kosketa kolmea laulavaa kiveä",
+						"count": 3
+					},
+					{
+						"text": "Kummut: puhu kivien vartijan kanssa",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Lue Corwinin päiväkirjan kolme uutta lehteä.",
+				"goals": [
+					{
+						"text": "Ensimmäinen kolmesta lehdestä",
+						"count": 1
+					},
+					{
+						"text": "Toinen lehti",
+						"count": 1
+					},
+					{
+						"text": "Kolmas lehti",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Kaksi peikkoklaania luottaa perheeseesi."
+			}
+		],
+		"requires": [
+			"mq18_ash_hand"
+		]
+	},
+	{
+		"id": "mq20_sealed_shelf",
+		"line": "main",
+		"chapter": 20,
+		"number": 0,
+		"title": "Sinetöity hylly",
+		"people": [
+			{
+				"key": "ivo",
+				"text": "Veli Ivo",
+				"link": "people:ivo",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "ostric",
+				"text": "Ylin Kellonvartija Ostric",
+				"link": "people:ostric",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "sable",
+				"text": "Sable Wynn",
+				"link": "people:sable"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kysy veli Ivolta viimeisestä lehdestä",
+				"goals": []
+			},
+			{
+				"text": "Etsi keino päästä Highcrownin arkistoon",
+				"goals": []
+			},
+			{
+				"text": "Mene arkistoon kappelin viereen",
+				"goals": []
+			},
+			{
+				"text": "Lue kahdeksas lehti Corwinin päiväkirjasta",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 80,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Kaikki kahdeksan lehteä ovat kotona."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "mq21_graths_war",
+		"line": "main",
+		"chapter": 21,
+		"number": 0,
+		"title": "Grathin sota",
+		"people": [
+			{
+				"key": "bram",
+				"text": "Kapteeni Bram Holloway",
+				"link": "people:bram",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			},
+			{
+				"key": "grath",
+				"text": "Grath Rautaleuka",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "Aidan takana palaa monta nuotiota. Kysy Bramilta ja kysy Skritiltä peikkokylässä, kenen ne ovat.",
+				"goals": [
+					{
+						"text": "Puhu Bramin kanssa",
+						"count": 1
+					},
+					{
+						"text": "Kysy Skritiltä peikkokylässä",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Skrit odottaa ovellasi. Päättäkää yhdessä, miten Grath kohdataan.",
+				"goals": []
+			},
+			{
+				"text": "Ota peikkojen lamppu käteen, pidä keitto mukanasi ja kävele tilan ovelta hämärässä tai yöllä.",
+				"goals": []
+			},
+			{
+				"text": "Grath tulee kaikkien väkensä kanssa. Pidä tila aamuun asti.",
+				"goals": []
+			},
+			{
+				"text": "Grath odottaa tilan aidalla.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 120,
+				"xp": 400
+			}
+		],
+		"endings": [
+			{
+				"text": "Kaksi kansaa odottaa samaa vastausta."
+			}
+		],
+		"requires": [
+			"mq20_sealed_shelf"
+		]
+	},
+	{
+		"id": "mq22_last_entry",
+		"line": "main",
+		"chapter": 22,
+		"number": 0,
+		"title": "Viimeinen merkintä",
+		"people": [],
+		"steps": [
+			{
+				"text": "Kaikki kahdeksan lehteä ovat taas päiväkirjassa, eikä viimeinen sivu ole enää tyhjä. Lue se tilalla yöllä.",
+				"goals": []
+			},
+			{
+				"text": "Mene yöllä haudoille. Joku muukin on muistanut jotain. Hänen näkemiseensä tarvitaan lahja.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Se oli Ashgrovien työtä: yöt, viedyt, kaikki. Corwin muistaa, ja nyt tiedät sinäkin."
+			}
+		],
+		"requires": [
+			"mq21_graths_war"
+		]
+	},
+	{
+		"id": "mq23_what_you_tell",
+		"line": "main",
+		"chapter": 23,
+		"number": 0,
+		"title": "Mitä heille kerrot",
+		"people": [],
+		"steps": [
+			{
+				"text": "Kenellekään ei ole pakko kertoa. Mutta he ovat ruokkineet eläimiäsi. Kerro kenelle haluat: ainakin yhdelle Ohdakepurossa ja yhdelle Hämärässä.",
+				"goals": [
+					{
+						"text": "Kerro Bramille, Hestalle tai veli Ivolle",
+						"count": 1
+					},
+					{
+						"text": "Kerro Marenille, äiti Ruukille tai Skritille",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Se on sanottu ääneen, kummallakin puolella. Muillekin voi vielä kertoa."
+			}
+		],
+		"requires": [
+			"mq22_last_entry"
+		]
+	},
+	{
+		"id": "mq24_faded_page",
+		"line": "main",
+		"chapter": 24,
+		"number": 0,
+		"title": "Haalistunut sivu",
+		"people": [
+			{
+				"key": "ruuk",
+				"text": "Äiti Ruuk",
+				"link": "people:ruuk"
+			}
+		],
+		"steps": [
+			{
+				"text": "Tunnustuksen alla on vielä jotain. Lue se tilalla yöllä.",
+				"goals": []
+			},
+			{
+				"text": "Sivu katkeaa puoliväliin. Kysy Corwinilta haudoilla yöllä.",
+				"goals": []
+			},
+			{
+				"text": "Kysy äiti Ruukilta, kuka on voinut kuulla loput.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Tuhkakädellä oli oppilas, joka muutti sinne, missä väri loppuu. Mene vahvana, sanoo Ruuk (taso 20 on viisas), ja ota lamppu mukaan."
+			}
+		],
+		"requires": [
+			"mq23_what_you_tell"
+		]
+	},
+	{
+		"id": "mq25_colour_ends",
+		"line": "main",
+		"chapter": 25,
+		"number": 0,
+		"title": "Missä väri loppuu",
+		"people": [
+			{
+				"key": "grath",
+				"text": "Grath Rautaleuka",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "Tie vie Harmaaseen maahan. Etsi ensimmäinen lamppu. Ota peikkojen lamppu mukaan.",
+				"goals": []
+			},
+			{
+				"text": "Sytytä tie, lamppu kerrallaan, oman lamppusi liekillä.",
+				"goals": [
+					{
+						"text": "Tielamppuja sytytetty",
+						"count": 9
+					}
+				]
+			},
+			{
+				"text": "Tie on valaistu. Sen päässä palaa valo yhdessä ikkunassa.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 80,
+				"xp": 400
+			}
+		],
+		"endings": [
+			{
+				"text": "Yhdeksän lamppua palaa harmaan halki. Päässä on talo, jonka ikkunassa on valo ja edessä omenapuu."
+			}
+		],
+		"requires": [
+			"mq24_faded_page"
+		]
+	},
+	{
+		"id": "mq26_house_in_grey",
+		"line": "main",
+		"chapter": 26,
+		"number": 0,
+		"title": "Talo harmaassa",
+		"people": [
+			{
+				"key": "izzik",
+				"text": "Izzik",
+				"link": "people:izzik"
+			}
+		],
+		"steps": [
+			{
+				"text": "Istu illalliselle valaistussa talossa.",
+				"goals": []
+			},
+			{
+				"text": "Kuuntele Izzikiä.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Illallinen on syöty, ja puolikas loitsu on enemmän kuin ennen."
+			}
+		],
+		"requires": [
+			"mq25_colour_ends"
+		]
+	},
+	{
+		"id": "mq27_grandad",
+		"line": "main",
+		"chapter": 27,
+		"number": 0,
+		"title": "Ukki",
+		"people": [
+			{
+				"key": "edwin",
+				"text": "Edwin Ashgrove",
+				"link": "people:edwin"
+			}
+		],
+		"steps": [
+			{
+				"text": "Täällä on lämmin. Ei ole kiirettä.",
+				"goals": []
+			},
+			{
+				"text": "Juttele niin pitkään kuin haluat.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Joku on kysellyt kanoista."
+			}
+		],
+		"requires": [
+			"mq26_house_in_grey"
+		]
+	},
+	{
+		"id": "mq28_one_who_held",
+		"line": "main",
+		"chapter": 28,
+		"number": 0,
+		"title": "Se, joka piti kiinni",
+		"people": [
+			{
+				"key": "corwin_echo",
+				"text": "Corwin",
+				"link": "people:corwin_echo"
+			}
+		],
+		"steps": [
+			{
+				"text": "Mene talon taakse, raunioille.",
+				"goals": []
+			},
+			{
+				"text": "Puhu raunioissa olevan miehen kanssa.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Hän tietää, keitä olette."
+			}
+		],
+		"requires": [
+			"mq27_grandad"
+		]
+	},
+	{
+		"id": "mq29_choice",
+		"line": "main",
+		"chapter": 29,
+		"number": 0,
+		"title": "Valinta",
+		"people": [
+			{
+				"key": "izzik",
+				"text": "Izzik",
+				"link": "people:izzik"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kysy Izzikiltä, mitä kaksi puoliskoa voivat tehdä.",
+				"goals": []
+			},
+			{
+				"text": "Kotona odottaa sinulle postia.",
+				"goals": []
+			},
+			{
+				"text": "Päättäkää, kun olette valmiita. Skrit tulee suvun haudoille hämärässä.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "Suku on valinnut."
+			},
+			{
+				"outcome": "mend",
+				"text": "Valitsitte yhdessä: parantaa Verhon."
+			},
+			{
+				"outcome": "seal",
+				"text": "Valitsitte erikseen: sulkea sen."
+			}
+		],
+		"requires": [
+			"mq28_one_who_held"
+		]
+	},
+	{
+		"id": "mq30_reading",
+		"line": "main",
+		"chapter": 30,
+		"number": 0,
+		"title": "Luenta",
+		"people": [
+			{
+				"key": "edwin",
+				"text": "Edwin Ashgrove",
+				"link": "people:edwin"
+			},
+			{
+				"key": "bram",
+				"text": "Kapteeni Bram Holloway",
+				"link": "people:bram",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Lukekaa loitsu hämärässä suvun haudoilla.",
+				"goals": []
+			},
+			{
+				"text": "Lukekaa loitsu hämärässä suvun haudoilla.",
+				"goals": []
+			},
+			{
+				"text": "Odota aamua.",
+				"goals": []
+			},
+			{
+				"text": "Odota aamua.",
+				"goals": []
+			},
+			{
+				"text": "Käy sanomassa kotona huomenta.",
+				"goals": []
+			},
+			{
+				"text": "Käy sanomassa kotona huomenta.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 200,
+				"xp": 600
+			}
+		],
+		"endings": [
+			{
+				"text": "Loitsu on luettu."
+			}
+		],
+		"requires": [
+			"mq29_choice"
+		]
+	},
+	{
+		"id": "s01_gerald",
+		"line": "side",
+		"chapter": 0,
+		"number": 1,
+		"title": "Gerald",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "witness",
+				"text": "Maanviljelijä",
+				"link": "people:farmer",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Gerald on ruskea, arvokas ja kadoksissa. Joku Ohdakepurossa on voinut nähdä sen lähtevän.",
+				"goals": []
+			},
+			{
+				"text": "Se nähtiin viimeksi kävelemässä meidän tietämme pitkin. Katso ladon takaa.",
+				"goals": []
+			},
+			{
+				"text": "Yksitoista munaa. Perheelle pitäisi kertoa.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 5,
+				"xp": 20,
+				"item": {
+					"text": "Edwinin almanakka",
+					"link": "item:book_edwin_almanac"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Se saa jäädä. Sillä on suunnitelmia."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s02_mayors_hat",
+		"line": "side",
+		"chapter": 0,
+		"number": 2,
+		"title": "Pormestarin hattu",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "goblin",
+				"text": "Hattupäinen peikko",
+				"link": "people:hat_goblin"
+			}
+		],
+		"steps": [
+			{
+				"text": "Seuraa murusia Thistlebrookissa.",
+				"goals": []
+			},
+			{
+				"text": "Jätä omenapiirakka lautaselle.",
+				"goals": []
+			},
+			{
+				"text": "Odota yötä ja tarkkaile katua.",
+				"goals": []
+			},
+			{
+				"text": "Katso lautasta päivänvalossa.",
+				"goals": []
+			},
+			{
+				"text": "Kerro, kenelle hattu jää.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Omenapiirakka",
+					"link": "item:apple_pie"
+				},
+				"count": 2
+			},
+			{
+				"item": {
+					"text": "Pormestarin hattu",
+					"link": "item:mayors_hat"
+				},
+				"count": 1,
+				"outcome": "returned"
+			}
+		],
+		"endings": [
+			{
+				"outcome": "returned",
+				"text": "Pormestari sai hattunsa takaisin. Hän sanoo sitä uudeksi."
+			},
+			{
+				"outcome": "kept",
+				"text": "Pormestari osti uuden hatun. Hän sanoo sitä vanhaksi."
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "s03_scarecrow",
+		"line": "side",
+		"chapter": 0,
+		"number": 3,
+		"title": "Kuka siirtää pelätintä",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Maanviljelijä Elm",
+				"link": "people:elm",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "son",
+				"text": "Elmin poika",
+				"link": "people:elm_son",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vahdi Elmin peltoa Ohdakepurossa iltayhdeksän jälkeen.",
+				"goals": []
+			},
+			{
+				"text": "Seuraa sitä, jolla pelätin on.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Elmille tai hänen pojalleen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Linnunpelätin",
+					"link": "item:scarecrow"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Perunan siemenet",
+					"link": "item:potato_seeds"
+				},
+				"count": 10
+			}
+		],
+		"endings": [
+			{
+				"text": "Pelätin pysyy siellä, minne Elm sen laittoi. Sillä on joku, jota kuunnella."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s04_place_table",
+		"line": "side",
+		"chapter": 0,
+		"number": 4,
+		"title": "Paikka pöydässä",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vie heille kulho keittoa.",
+				"goals": [
+					{
+						"item": {
+							"text": "Vihreä keitto",
+							"link": "item:soup"
+						},
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Istu heidän kanssaan illalla klo 18–22.",
+				"goals": []
+			},
+			{
+				"text": "Kuuntele.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Veljen lusikka",
+					"link": "item:spoon"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Kolme paikkaa, ja jokaisessa joku. Sait hänen lusikkansa: sinä kuljet kauemmas kuin he."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s05_large_key",
+		"line": "side",
+		"chapter": 0,
+		"number": 5,
+		"title": "Hyvin suuri avain",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kapteeni Bram Holloway",
+				"link": "people:bram",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "mayor",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Ota avain käteen, käänny kaupungin oven puoleen ja kokeile.",
+				"goals": []
+			},
+			{
+				"text": "Viisi ovea, eikä avain sovi yhteenkään. Joku katseli ikkunasta ja kalpeni.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Pullot",
+					"link": "item:drink_bottle_wine"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Se sopii pormestarin viinikellariin. Sovimme, ettemme tiedä sitä."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s06_cellar_song",
+		"line": "side",
+		"chapter": 0,
+		"number": 6,
+		"title": "Kuka lauloi kellarissa",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Maribel Corrow",
+				"link": "people:maribel",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "listener",
+				"text": "Kellarin asukki",
+				"link": "people:cellar_ruun"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vie puuro Maribelin majatalon kellarin portaalle pimeän tultua.",
+				"goals": []
+			},
+			{
+				"text": "Kuuntele aamuun asti tai vastaa huilulla.",
+				"goals": []
+			},
+			{
+				"text": "Se on tulossa ylös.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Maribelille.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Kulho oli pesty. Maribel ei enää ota sinulta rahaa vuoteesta."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s07_names_wall",
+		"line": "side",
+		"chapter": 0,
+		"number": 7,
+		"title": "Nimet seinässä",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Ede Marrin",
+				"link": "people:ede",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "hale",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Puhdista vanhat nimet seinästä.",
+				"goals": []
+			},
+			{
+				"text": "Kysy Haleilta lapsesta.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Edelle, mikä nimi hakataan.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Nimet seinällä",
+					"link": "item:book_pale_mark"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Kivenhakkaaja tuli kuivana päivänä. Halet seisoivat ja katselivat."
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "s08_halt",
+		"line": "side",
+		"chapter": 0,
+		"number": 8,
+		"title": "Seis",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kapteeni Merrin",
+				"link": "people:merrin",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kierrä yöllä kolme vartiopaikkaa suuressa kaupungissa.",
+				"goals": []
+			},
+			{
+				"text": "Odota päivää.",
+				"goals": []
+			},
+			{
+				"text": "Seiso ensimmäisellä paikalla klo 1–4.",
+				"goals": []
+			},
+			{
+				"text": "Odota päivää.",
+				"goals": []
+			},
+			{
+				"text": "Yöllä kolmannella paikalla liikkuu jokin. Pysäytä se.",
+				"goals": []
+			},
+			{
+				"text": "Raportoi kapteeni Merrinille.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Rautalyhty",
+					"link": "item:iron_lantern_grey"
+				},
+				"count": 1
+			},
+			{
+				"coins": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "Saat vartioida milloin vain. Ilmoitustaulu maksaa."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s09_wrens_sword",
+		"line": "side",
+		"chapter": 0,
+		"number": 9,
+		"title": "Wrenin miekka",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Wren Finch",
+				"link": "people:wren",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Näytä Wrenille aita: pystytä kaksi pätkää.",
+				"goals": []
+			},
+			{
+				"text": "Näytä Wrenille, miten leipä leivotaan.",
+				"goals": []
+			},
+			{
+				"text": "Täytä ikkunalaudan kulho.",
+				"goals": []
+			},
+			{
+				"text": "Puhu Wrenin kanssa.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Wrenin piirros",
+					"link": "item:wren_drawing"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "sword",
+				"text": "Wren piirsi maatilan. Aita on kuvan suurin asia. Hän sanoo yhä: miekka."
+			},
+			{
+				"outcome": "lamp",
+				"text": "Wren piirsi maatilan. Aita on kuvan suurin asia. Hän on piirtänyt siihen lyhdyn."
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "s10_hen_feud",
+		"line": "side",
+		"chapter": 0,
+		"number": 10,
+		"title": "Kaksi kanaa ja kauna",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "other",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kerro naapurille, että heidän kanansa on varas. Sanat saat valita.",
+				"goals": []
+			},
+			{
+				"text": "Vie vastaus takaisin: jotain mausta ja pavuista.",
+				"goals": []
+			},
+			{
+				"text": "Nyt on luvassa muuri. Käy kertomassa se jotenkin.",
+				"goals": []
+			},
+			{
+				"text": "Mukaan on tullut hiisiä. Vie viesti takaisin niin pienenä kuin haluat.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Puuaita",
+					"link": "item:fence_wood"
+				},
+				"count": 20
+			}
+		],
+		"endings": [
+			{
+				"text": "On aita, kana kummallakin puolella ja rauha."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s11_edwins_rows",
+		"line": "side",
+		"chapter": 0,
+		"number": 11,
+		"title": "Edwinin penkit",
+		"people": [],
+		"steps": [
+			{
+				"text": "Kasvata suunnitelman kuusi kasvia sinne, minne Edwin ne piirsi: lyhyeen penkkiin oven länsipuolella.",
+				"goals": [
+					{
+						"text": "Porkkana",
+						"count": 1
+					},
+					{
+						"text": "Kaali",
+						"count": 1
+					},
+					{
+						"text": "Kurkku",
+						"count": 1
+					},
+					{
+						"text": "Vihreät pavut",
+						"count": 1
+					},
+					{
+						"text": "Punajuuri",
+						"count": 1
+					},
+					{
+						"text": "Kurpitsa",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Penkki on kasvanut. Täällä hän mietiskeli iltavalossa.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Aurinkokello",
+					"link": "item:sundial"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Tavallinen vihannesrivi juuri siinä, missä hän seisoi katsomassa auringonlaskua. Lapio oli löytänyt aurinkokellon viimeisestä mullasta."
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "Edwinin almanakka",
+			"link": "item:book_edwin_almanac"
+		}
+	},
+	{
+		"id": "s12_grandmothers_pie",
+		"line": "side",
+		"chapter": 0,
+		"number": 12,
+		"title": "Isoäidin piirakka",
+		"people": [
+			{
+				"key": "cousin",
+				"text": "Serkku Tansy",
+				"link": "people:cousin"
+			}
+		],
+		"steps": [
+			{
+				"text": "Leivo kaksi omenapiirakkaa: toiseen kuori päälle, toiseen alle.",
+				"goals": []
+			},
+			{
+				"text": "Lähetä yksi piirakka Thistlebrookin postilaatikosta.",
+				"goals": []
+			},
+			{
+				"text": "Odota sunnuntaita: 7., 14., 21. tai 28. päivää.",
+				"goals": []
+			},
+			{
+				"text": "Ota serkkusi vastaan talon ovella.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Marjakakku",
+					"link": "item:cake_berry"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Tuoli",
+					"link": "item:chair_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Serkku Tansylla on nyt tuoli keittiössä. Hän sanoo, että se on aina ollut hänen."
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "Serkun kirjeitä",
+			"link": "item:book_gold_ring"
+		}
+	},
+	{
+		"id": "s13_haunted_cart",
+		"line": "side",
+		"chapter": 0,
+		"number": 13,
+		"title": "Hiukan kummitteleva kärry",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Seppä Tobb",
+				"link": "people:tobb",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "cart",
+				"text": "Kärry",
+				"link": "people:haunted_cart"
+			}
+		],
+		"steps": [
+			{
+				"text": "Seuraa kärryä Tobbin pajalta iltayhdeksän jälkeen.",
+				"goals": []
+			},
+			{
+				"text": "Anna haudalle kivi tai puhu kärrylle ja jätä se paljaaksi.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Tobbille, että ajurilla on nyt kivi.",
+				"goals": [],
+				"outcome": "silent"
+			},
+			{
+				"text": "Kerro Tobbille, että hauta jää ennalleen.",
+				"goals": [],
+				"outcome": "voice"
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80
+			},
+			{
+				"item": {
+					"text": "Käsikärry",
+					"link": "item:handcart"
+				},
+				"count": 1,
+				"outcome": "silent"
+			},
+			{
+				"item": {
+					"text": "Käsikärry",
+					"link": "item:handcart_haunted"
+				},
+				"count": 1,
+				"outcome": "voice"
+			}
+		],
+		"endings": [
+			{
+				"outcome": "silent",
+				"text": "Ajurilla on kivensä. Kärry ei ole sanonut sanaakaan sen jälkeen. Vähän tylsää."
+			},
+			{
+				"outcome": "voice",
+				"text": "Hauta on ennallaan. Kärry sanoo ”vasemmalle”. Yleensä se on oikeassa."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s14_three_rules",
+		"line": "side",
+		"chapter": 0,
+		"number": 14,
+		"title": "Kolme sääntöä",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Käy katsomassa rannikon kielekettä klo 5–9. Laskuvesi on aikaisin.",
+				"goals": []
+			},
+			{
+				"text": "Kerro, mitä siellä on.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Rautaonki",
+					"link": "item:fishing_rod_iron"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Koralli"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"text": "Hän ei kertonut eläessään yhtään tarinaa. Se siis oli se. Se oli tarina."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s15_goat_hunter",
+		"line": "side",
+		"chapter": 0,
+		"number": 15,
+		"title": "Metsästäjä, joka pitää vuohia",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Garrick Voss",
+				"link": "people:voss",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "old",
+				"text": "Vanha muori",
+				"link": "people:old_mother",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Ole illalla klo 18–22 Vossin ovella.",
+				"goals": []
+			},
+			{
+				"text": "Kysy Thistlebrookin vanhalta naiselta neljästä sävelestä.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Vossille, mitä hän sanoi, tai jätä kertomatta.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Köynnösköysi",
+					"link": "item:vine_rope"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "Vuohenjuusto",
+					"link": "item:cheese_goat"
+				},
+				"count": 6
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Sitten se kutsui. Nyt hän tietää sen."
+			},
+			{
+				"outcome": "spared",
+				"text": "Hän ei kysynyt uudestaan. Hän meni hoitamaan vuohia."
+			}
+		],
+		"requires": [
+			"mq13_long_dark"
+		]
+	},
+	{
+		"id": "s16_delvers_pack",
+		"line": "side",
+		"chapter": 0,
+		"number": 16,
+		"title": "Kaivajan viimeinen sivu",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager"
+			}
+		],
+		"steps": [
+			{
+				"text": "Tam laskeutui Harmaahampaaseen eikä palannut. Kadonneiden kaivajien reput lojuvat kaivosten kolmannessa kerroksessa ja sen alla.",
+				"goals": []
+			},
+			{
+				"text": "Reppu, jonka hihnaan on poltettu T. Vie se sille, joka odottaa.",
+				"goals": [
+					{
+						"item": {
+							"text": "Kaivajan reppu",
+							"link": "item:delver_pack"
+						},
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"xp": 120,
+				"item": {
+					"text": "Rautamalmi",
+					"link": "item:ore_iron"
+				},
+				"count": 10
+			},
+			{
+				"item": {
+					"text": "Rautahakku",
+					"link": "item:pickaxe_iron"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Puolet kirjeestä kertoi rakkaudesta, puolet saappaista."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s17_boy_glows",
+		"line": "side",
+		"chapter": 0,
+		"number": 17,
+		"title": "Poika, joka hohtaa",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "oswin",
+				"text": "Oswin",
+				"link": "people:oswin",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Tapaa Oswin yöllä hänen ovensa edessä.",
+				"goals": []
+			},
+			{
+				"text": "Loitsi suojaloitsu Oswinin lähellä tai sano, että hohde sopii hänelle.",
+				"goals": []
+			},
+			{
+				"text": "Kerro hänen tädilleen, että hän nukkuu.",
+				"goals": []
+			},
+			{
+				"text": "Kerro hänen tädilleen, että hän pitää siitä.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Hunaja",
+					"link": "item:honey"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "Koristelamppu",
+					"link": "item:fancy_lamp_toadstool"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "sleeps",
+				"text": "Nyt hän nukkuu pimeässä. Täti käy silti katsomassa."
+			},
+			{
+				"outcome": "glows",
+				"text": "Joinakin öinä hän lukee ääneen omassa valossaan."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s18_old_wick",
+		"line": "side",
+		"chapter": 0,
+		"number": 18,
+		"title": "Sydänlankavaari",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Hartley",
+				"link": "people:hartley",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Ole Ohdakepurossa vuoden pisimpänä yönä.",
+				"goals": []
+			},
+			{
+				"text": "Ensimmäisen lyhdyn naulassa roikkuu punainen takki.",
+				"goals": []
+			},
+			{
+				"text": "Siellä on nimilista.",
+				"goals": []
+			},
+			{
+				"text": "Niistä muiden lyhtyjen sydämet.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Hartleylle päivällä.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Punainen takki",
+					"link": "item:coat_red"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Hartley nauroi, kunnes hänen piti istua alas. Hän ei ole kertonut kenellekään."
+			},
+			{
+				"outcome": "kept",
+				"text": "Hartley on taas kalpea ja hyvin onnellinen."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s19_hobs_bargain",
+		"line": "side",
+		"chapter": 0,
+		"number": 19,
+		"title": "Hobin kauppa",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kapteeni Bram Holloway",
+				"link": "people:bram",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "hob",
+				"text": "Hob",
+				"link": "people:hob"
+			}
+		],
+		"steps": [
+			{
+				"text": "Tapaa rosvo Vanhassa metsässä päivällä.",
+				"goals": []
+			},
+			{
+				"text": "Puhu hänen puolestaan kapteeni Bramille.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 80
+			},
+			{
+				"item": {
+					"text": "Leipä",
+					"link": "item:bread"
+				},
+				"count": 4
+			}
+		],
+		"endings": [
+			{
+				"text": "Hobilla on paikka Thistlebrookissa, eikä porttisi ole sen koommin narissut."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s20_last_swarm",
+		"line": "side",
+		"chapter": 0,
+		"number": 20,
+		"title": "Mehiläiset ilman hoitajaa",
+		"people": [],
+		"steps": [
+			{
+				"text": "Katso Ylänummien neljään olkipesään.",
+				"goals": []
+			},
+			{
+				"text": "Hae parvi hämärissä, kun kaikki ovat kotona (klo 18–24).",
+				"goals": []
+			},
+			{
+				"text": "Laske pesä maatilalle, vapaalle penkille talon viereen.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Hunaja",
+					"link": "item:honey"
+				},
+				"count": 6
+			},
+			{
+				"item": {
+					"text": "Mehiläispesä",
+					"link": "item:beehive_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Sanoit pesällä kiitos. Sitä näytettiin odottavan."
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "Mehiläiskorin hoitaja",
+			"link": "item:book_skep_keeper"
+		}
+	},
+	{
+		"id": "s21_case_ten",
+		"line": "side",
+		"chapter": 0,
+		"number": 21,
+		"title": "Tapaus kymmenen",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Tohtori Imre Halloran",
+				"link": "people:halloran",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "case",
+				"text": "Tapaus kymmenen",
+				"link": "people:case_ten"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vie tohtori Halloranille tryffeli ja kaksi purkkia hunajaa.",
+				"goals": [
+					{
+						"item": {
+							"text": "Tryffeli",
+							"link": "item:truffle"
+						},
+						"count": 1
+					},
+					{
+						"item": {
+							"text": "Hunaja",
+							"link": "item:honey"
+						},
+						"count": 2
+					}
+				]
+			},
+			{
+				"text": "Laske yöllä kulho tapaus kymmenen eteen suuressa kaupungissa.",
+				"goals": []
+			},
+			{
+				"text": "Istu sen seurana klo 1–4.",
+				"goals": []
+			},
+			{
+				"text": "Kerro tohtori Halloranille.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Muistiinpanoja Nälästä",
+					"link": "item:book_staring"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Vihreä keitto",
+					"link": "item:soup"
+				},
+				"count": 3
+			}
+		],
+		"endings": [
+			{
+				"text": "Se söi ja nukahti. Tohtori kirjasi sen."
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "s22_late_bell",
+		"line": "side",
+		"chapter": 0,
+		"number": 22,
+		"title": "Myöhästynyt kello",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Veli Ivo",
+				"link": "people:ivo",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "ringer",
+				"text": "Jorum",
+				"link": "people:jorum",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Katso, kuka menee illalla kellolle.",
+				"goals": []
+			},
+			{
+				"text": "Puhu Jorumin kanssa.",
+				"goals": []
+			},
+			{
+				"text": "Soita kelloa hänen kanssaan klo 18–21.",
+				"goals": []
+			},
+			{
+				"text": "Kerro veli Ivolle.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Rusettikello",
+					"link": "item:ribbon_bell_gold"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Veli Ivo seisoo nyt joka ilta soittajan vierellä ja laskee."
+			},
+			{
+				"outcome": "kept",
+				"text": "Veli Ivo on päättänyt, että hän kuuli auringon väärin."
+			}
+		],
+		"requires": [
+			"mq04_what_everyone_knows"
+		]
+	},
+	{
+		"id": "s23_moth_herding",
+		"line": "side",
+		"chapter": 0,
+		"number": 23,
+		"title": "Yöperhosten paimennus",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Etsi sytytetyllä peikkolyhdyllä ruovikosta kolme eksynyttä hiukkaskiitäjää.",
+				"goals": []
+			},
+			{
+				"text": "Vie ne kylän perhostolpalle.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Skritille.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80
+			}
+		],
+		"endings": [
+			{
+				"text": "Perhoset ovat tolpallaan. Yksi niistä on muuttanut maatilan ovelle."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s24_turnip_diplomacy",
+		"line": "side",
+		"chapter": 0,
+		"number": 24,
+		"title": "Naurisdiplomatiaa",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Skritin äiti",
+				"link": "people:skrit_mother"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kylvä porkkanan siemeniä kylän kolmeen penkkiin.",
+				"goals": []
+			},
+			{
+				"text": "Odota yötä.",
+				"goals": []
+			},
+			{
+				"text": "Odota aamua.",
+				"goals": []
+			},
+			{
+				"text": "Nosta kolme porkkanaa.",
+				"goals": []
+			},
+			{
+				"text": "Osallistu porkkanan hautajaisiin.",
+				"goals": []
+			},
+			{
+				"text": "Puhu Skritin äidille.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Hohtava taimiruukku",
+					"link": "item:gloam_pot"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Kylä tuntee nyt yhden oranssin vihanneksen ja muistelee sitä lämmöllä."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s25_ropes",
+		"line": "side",
+		"chapter": 0,
+		"number": 25,
+		"title": "Köysiä pienille",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Skritin isä",
+				"link": "people:skrit_father"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vie Skritin isälle kiveä, sitä harmaata, josta teidän tulisijanne tehdään.",
+				"goals": [
+					{
+						"item": {
+							"text": "Kivi",
+							"link": "item:stone"
+						},
+						"count": 20
+					}
+				]
+			},
+			{
+				"text": "Aseta kolme kiveä kylään.",
+				"goals": []
+			},
+			{
+				"text": "Ole kylässä hämärän aikaan.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Hämärän torvi",
+					"link": "item:ruun_horn"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Köysien tilalla kivet. Ensimmäinen hämärä, jona ketään ei kadonnut."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s26_true_name",
+		"line": "side",
+		"chapter": 0,
+		"number": 26,
+		"title": "Nimi, jonka voi laulaa",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Äiti Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "skrit",
+				"text": "Skrit",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "Soita huilua Äiti Ruukin vieressä ja opi neljä säveltä.",
+				"goals": []
+			},
+			{
+				"text": "Puhu Äiti Ruukille.",
+				"goals": []
+			},
+			{
+				"text": "Skrit kutsuu ruovikon yli. Vastaa huilulla.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90
+			}
+		],
+		"endings": [
+			{
+				"text": "Neljä säveltä, viimeinen nousee. Joka kylässä se olet sinä."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s27_heavy_song",
+		"line": "side",
+		"chapter": 0,
+		"number": 27,
+		"title": "Raskas laulu",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Nuori laulaja",
+				"link": "people:hollow_keeper"
+			},
+			{
+				"key": "ruuk",
+				"text": "Äiti Ruuk",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "maren",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kysy Äiti Ruukilta, kuka teki viimeisen säkeistön.",
+				"goals": []
+			},
+			{
+				"text": "Kysy Mareniltä Lanternholdissa.",
+				"goals": []
+			},
+			{
+				"text": "Vie vastaus nuorelle laulajalle.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90
+			}
+		],
+		"endings": [
+			{
+				"outcome": "kept",
+				"text": "Hän teki säkeistön itsestään. Sitä lauletaan yhä."
+			},
+			{
+				"outcome": "dropped",
+				"text": "Hän teki säkeistön itsestään. Laulu päättyy nyt säkeistöä aiemmin."
+			}
+		],
+		"requires": [
+			"mq22_last_entry"
+		]
+	},
+	{
+		"id": "s28_stones_remember",
+		"line": "side",
+		"chapter": 0,
+		"number": 28,
+		"title": "Muistavat kivet",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kivien vartija",
+				"link": "people:downs_keeper"
+			}
+		],
+		"steps": [
+			{
+				"text": "Viritä ylängön kolme epävireistä kiveä.",
+				"goals": []
+			},
+			{
+				"text": "Soita huilua Kivenvartijalle.",
+				"goals": []
+			},
+			{
+				"text": "Puhu Kivenvartijalle.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90,
+				"item": {
+					"text": "Kivinen tuulikello",
+					"link": "item:stone_chime"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Kivet ovat vireessä ja luut nukkuvat."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s29_upside_down_ship",
+		"line": "side",
+		"chapter": 0,
+		"number": 29,
+		"title": "Ylösalainen laiva",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Maren",
+				"link": "people:maren",
+				"town": "Lanternhold"
+			},
+			{
+				"key": "nan",
+				"text": "Nan Thessaly",
+				"link": "people:thessaly",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vie Marenin puoli tarinasta Nan Thessalylle ison kaupungin majataloon. Hän sanoo sitä Suolakaiteeksi.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 60,
+				"item": {
+					"text": "Kanakuppi",
+					"link": "item:teacup_hen"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Nan oli oikeassa. Koko tupa tietää sen jo."
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s30_what_grath_kept",
+		"line": "side",
+		"chapter": 0,
+		"number": 30,
+		"title": "Mitä Grath säästi",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Grath Rautaleuka",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "Istuta omena hautojen viereen.",
+				"goals": []
+			},
+			{
+				"text": "Aseta neljä pientä kypärää sen alle.",
+				"goals": []
+			},
+			{
+				"text": "Seiso puun luona hämärän aikaan.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100
+			}
+		],
+		"endings": [
+			{
+				"text": "Kypärät ovat paikassa, johon taivas ei yletä. Sen laakson sotajoukot jättävät teidät nyt enemmän rauhaan."
+			}
+		],
+		"requires": [
+			"mq21_graths_war"
+		]
+	},
+	{
+		"id": "s31_name_cow",
+		"line": "side",
+		"chapter": 0,
+		"number": 31,
+		"title": "Kuka nimeää lehmän",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Maanviljelijä",
+				"link": "people:farmer",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "hesta",
+				"text": "Hesta Moss",
+				"link": "people:hesta",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "dora",
+				"text": "Dora Finch",
+				"link": "people:dora",
+				"town": "Ohdakepuro"
+			},
+			{
+				"key": "old",
+				"text": "Vanha muori",
+				"link": "people:old_mother",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kysy Hestalta, Doralta ja vanhalta naiselta, mikä lehmälle nimeksi.",
+				"goals": []
+			},
+			{
+				"text": "Valitse nimi.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Voi",
+					"link": "item:butter"
+				},
+				"count": 2
+			},
+			{
+				"item": {
+					"text": "Iso pullo maitoa",
+					"link": "item:milk_cow_large"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"outcome": "buttercup",
+				"text": "Buttercup. Hesta ei yllättynyt."
+			},
+			{
+				"outcome": "duchess",
+				"text": "Herttuatar. Sen jälkeen häntä ei ole kestänyt."
+			},
+			{
+				"outcome": "cow",
+				"text": "Lehmä. Isolla alkukirjaimella. Hän vaikuttaa tyytyväiseltä."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s32_under_bed",
+		"line": "side",
+		"chapter": 0,
+		"number": 32,
+		"title": "Sängyn alla",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Anselm",
+				"link": "people:anselm",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kurkista yöllä kadulle kannetun sängyn alle.",
+				"goals": []
+			},
+			{
+				"text": "Kerro Anselmille, mitä siellä on.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Juhlasukka",
+					"link": "item:holiday_stocking_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "glove",
+				"text": "Anselmilla on taas molemmat hansikkaat. Hän katsoo paria pidempään kuin pari vaatii."
+			},
+			{
+				"outcome": "nest",
+				"text": "Anselm nukkuu hyvin. Niin sekin."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s33_not_sad_one",
+		"line": "side",
+		"chapter": 0,
+		"number": 33,
+		"title": "Ei sitä surullista",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Sisar Orla",
+				"link": "people:orla",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Soita sisar Orlalle huilulla jotain reipasta klo 18–22.",
+				"goals": []
+			},
+			{
+				"text": "Kysy Orlalta, mitä hän piti.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Viulu",
+					"link": "item:violin_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Silti hän hyräilee sitä surullista."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s34_ladder",
+		"line": "side",
+		"chapter": 0,
+		"number": 34,
+		"title": "Tikkaat",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "first",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "second",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "third",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kysy siltä, joka lainasi tikkaat ensin.",
+				"goals": []
+			},
+			{
+				"text": "Kysy siltä, jolle tikkaat menivät seuraavaksi.",
+				"goals": []
+			},
+			{
+				"text": "Kysy kolmannelta.",
+				"goals": []
+			},
+			{
+				"text": "Kerro omistajalle, missä tikkaat ovat.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Puutavara",
+					"link": "item:timber"
+				},
+				"count": 10
+			}
+		],
+		"endings": [
+			{
+				"outcome": "back",
+				"text": "Tikkaat ovat kotona. Jossakin eräs katto on hyvin varovainen."
+			},
+			{
+				"outcome": "lent",
+				"text": "Hyvät tikkaat. Yhtä hyvin ne voivat olla hyvä katto."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s35_free_pig",
+		"line": "side",
+		"chapter": 0,
+		"number": 35,
+		"title": "Puuttuva sika",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Etsi viimeinen sika Vanhoista metsistä.",
+				"goals": []
+			},
+			{
+				"text": "Ilmoita siasta.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "Tryffeli",
+					"link": "item:truffle"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"outcome": "home",
+				"text": "Sika on kirjattu. Se ei ole antanut laskutoimitusta anteeksi."
+			},
+			{
+				"outcome": "free",
+				"text": "Oletettavasti viihtyy. Kirjattu vahvistetuksi."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s36_empty_jar",
+		"line": "side",
+		"chapter": 0,
+		"number": 36,
+		"title": "Tulikärpäspurkki (tyhjä)",
+		"people": [
+			{
+				"key": "giver",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Odota, että hyönteisiä on taas.",
+				"goals": []
+			},
+			{
+				"text": "Pyydystä hyönteishaavilla jotain purkkiin.",
+				"goals": []
+			},
+			{
+				"text": "Avaa purkki klo 18–4.",
+				"goals": []
+			},
+			{
+				"text": "Kerro lapselle.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Hunajapisara",
+					"link": "item:honey_drop"
+				},
+				"count": 3
+			}
+		],
+		"endings": [
+			{
+				"text": "Ne nousivat ylös. Yksi palasi katsomaan."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s37_water_plants",
+		"line": "side",
+		"chapter": 0,
+		"number": 37,
+		"title": "Kilttejä ihmisiä kaivataan",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Kastele kolme ruukkua.",
+				"goals": []
+			},
+			{
+				"text": "Odota yötä.",
+				"goals": []
+			},
+			{
+				"text": "Syötä hampaalliselle raakaa naudanlihaa.",
+				"goals": []
+			},
+			{
+				"text": "Kerro naapurille.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "Ruukkutaimi",
+					"link": "item:leaf_pot_sprout"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "Kukkaloisto",
+					"link": "item:bloom_pot_sunflower"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Kasviksi sillä on hyvät tavat."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s38_nervous_bride",
+		"line": "side",
+		"chapter": 0,
+		"number": 38,
+		"title": "Hermostunut morsian",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Anselm",
+				"link": "people:anselm",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "bride",
+				"text": "Rosamund",
+				"link": "people:rosamund",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vie Anselmille marjakakku.",
+				"goals": [
+					{
+						"item": {
+							"text": "Marjakakku",
+							"link": "item:cake_berry"
+						},
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "Etsi Rosamund illalla klo 17–21.",
+				"goals": []
+			},
+			{
+				"text": "Odota seuraavaa päivää.",
+				"goals": []
+			},
+			{
+				"text": "Mene häihin klo 9–17.",
+				"goals": []
+			},
+			{
+				"text": "Onnittele Anselmia.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Koristekakku",
+					"link": "item:party_cake_cream"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "Morsian oli varma. Sulhanen jännitti. Kummallakin oli oikein hyvä hattu."
+			}
+		],
+		"requires": [
+			"s32_under_bed"
+		]
+	},
+	{
+		"id": "s39_moon_moved",
+		"line": "side",
+		"chapter": 0,
+		"number": 39,
+		"title": "Kuu on siirtynyt",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Suuri kaupunki"
+			}
+		],
+		"steps": [
+			{
+				"text": "Mittaa kuu tuolilta yöllä.",
+				"goals": []
+			},
+			{
+				"text": "Katso sitä nummen kiviltä yöllä.",
+				"goals": []
+			},
+			{
+				"text": "Mittaa se taas tuolilta. Tuoli on kannettu kauemmas kadulla.",
+				"goals": []
+			},
+			{
+				"text": "Kerro tähyilijälle.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "Tähtituoli",
+					"link": "item:chair_star_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "Kuu on siellä missä ennenkin. Vika on tuolissa."
+			},
+			{
+				"outcome": "kept",
+				"text": "Kuu on siirtynyt. Virallisesti."
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s40_biscuit",
+		"line": "side",
+		"chapter": 0,
+		"number": 40,
+		"title": "Illallinen",
+		"people": [
+			{
+				"key": "giver",
+				"text": "Yövartio",
+				"link": "people:watch",
+				"town": "Suuri kaupunki"
+			},
+			{
+				"key": "neighbour",
+				"text": "Kyläläinen",
+				"link": "people:villager",
+				"town": "Ohdakepuro"
+			}
+		],
+		"steps": [
+			{
+				"text": "Vie tien varressa olevalle koiralle paistettua naudanlihaa klo 17–21.",
+				"goals": []
+			},
+			{
+				"text": "Istu sen vieressä klo 20–22.",
+				"goals": []
+			},
+			{
+				"text": "Katso sen kaulapantaa.",
+				"goals": []
+			},
+			{
+				"text": "Kysy Thistlebrookissa nimestä Hollin.",
+				"goals": []
+			},
+			{
+				"text": "Kerro vartiostolle, mitä sait selville.",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "Ruokakulho",
+					"link": "item:food_bowl_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "hollin",
+				"text": "Se asuu nyt Thistlebrookissa ja nukkuu iltaisin."
+			},
+			{
+				"outcome": "watch",
+				"text": "Se jää yövartioston luo ja nukkuu iltaisin."
+			}
+		],
+		"requires": []
+	}
+]

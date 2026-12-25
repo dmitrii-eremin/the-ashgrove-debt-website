@@ -1,0 +1,677 @@
+[
+	{
+		"id": "bake",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Хлеб",
+					"link": "item:bread"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Печенье",
+					"link": "item:cookies"
+				},
+				"min": 8,
+				"max": 12,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Яблочный пирог",
+					"link": "item:apple_pie"
+				},
+				"min": 2,
+				"max": 3,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Торт",
+					"link": "item:cake"
+				},
+				"min": 1,
+				"max": 2,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Для часовни",
+			"Маленький праздник",
+			"Нужны пекари"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "bring",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Бревно",
+					"link": "item:log"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Камень",
+					"link": "item:stone"
+				},
+				"min": 20,
+				"max": 40,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Уголь",
+					"link": "item:coal"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Шерсть",
+					"link": "item:wool"
+				},
+				"min": 3,
+				"max": 6,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Мёд",
+					"link": "item:honey"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Шампиньон"
+				},
+				"min": 5,
+				"max": 10,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Лето",
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Медная руда",
+					"link": "item:ore_copper"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 6
+			},
+			{
+				"thing": {
+					"text": "Железная руда",
+					"link": "item:ore_iron"
+				},
+				"min": 8,
+				"max": 15,
+				"level": 6
+			}
+		],
+		"titles": [
+			"Для мельницы",
+			"Нужно всерьёз",
+			"Припасы"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "camp",
+		"kind": "camp",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 90,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Разбойники в лесу",
+			"Верните телегу",
+			"Дым над деревьями"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "catch",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Карп",
+					"link": "item:carp"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Окунь",
+					"link": "item:perch"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Сельдь",
+					"link": "item:herring"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Сардина",
+					"link": "item:sardine"
+				},
+				"min": 3,
+				"max": 5,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Щука",
+					"link": "item:pike"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Судак",
+					"link": "item:walleye"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1
+			},
+			{
+				"thing": {
+					"text": "Пчела"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Лето",
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Муравей"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Лето",
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Сверчок"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Лето",
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Капустница"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Лето",
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Адмирал"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Лето",
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Монарх"
+				},
+				"min": 2,
+				"max": 4,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Лето",
+					"Осень"
+				]
+			}
+		],
+		"titles": [
+			"На спор",
+			"Пишет собиратель",
+			"Пятница",
+			"Для классной комнаты",
+			"Мелкие, много, живые",
+			"Для изысканий"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "deliver",
+		"kind": "deliver",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 25,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Одна посылка",
+			"Отнести",
+			"Срочно, с самой весны"
+		],
+		"xpShare": 0.4,
+		"held": 3,
+		"payPerMapSquare": 12
+	},
+	{
+		"id": "harvest",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Морковь",
+					"link": "item:carrot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Зима"
+				]
+			},
+			{
+				"thing": {
+					"text": "Картофель",
+					"link": "item:potato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Зима"
+				]
+			},
+			{
+				"thing": {
+					"text": "Лук",
+					"link": "item:onion"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Зима"
+				]
+			},
+			{
+				"thing": {
+					"text": "Капуста",
+					"link": "item:cabbage"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Весна",
+					"Зима"
+				]
+			},
+			{
+				"thing": {
+					"text": "Помидор",
+					"link": "item:tomato"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Лето"
+				]
+			},
+			{
+				"thing": {
+					"text": "Огурец",
+					"link": "item:cucumber"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Лето"
+				]
+			},
+			{
+				"thing": {
+					"text": "Пшеница",
+					"link": "item:wheat"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Лето"
+				]
+			},
+			{
+				"thing": {
+					"text": "Острый перец",
+					"link": "item:hot_pepper"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Лето"
+				]
+			},
+			{
+				"thing": {
+					"text": "Стручковая фасоль",
+					"link": "item:green_beans"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Лето"
+				]
+			},
+			{
+				"thing": {
+					"text": "Подсолнух",
+					"link": "item:sunflower"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Лето"
+				]
+			},
+			{
+				"thing": {
+					"text": "Тыква",
+					"link": "item:pumpkin"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Кукуруза",
+					"link": "item:corn"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Баклажан",
+					"link": "item:eggplant"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Осень"
+				]
+			},
+			{
+				"thing": {
+					"text": "Свёкла",
+					"link": "item:beetroot"
+				},
+				"min": 6,
+				"max": 12,
+				"level": 1,
+				"seasons": [
+					"Осень"
+				]
+			}
+		],
+		"titles": [
+			"К ярмарке",
+			"Котёл большой",
+			"Растущая потребность"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "hunt",
+		"kind": "hunt",
+		"entries": [
+			{
+				"thing": {
+					"text": "Слизень",
+					"link": "creature:slime"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 4,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Гоблин"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 1,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Летучая мышь",
+					"link": "creature:bat"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 1,
+				"pay": 3,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Волк",
+					"link": "creature:wolf"
+				},
+				"min": 6,
+				"max": 10,
+				"level": 6,
+				"pay": 7,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Паук",
+					"link": "creature:spider"
+				},
+				"min": 4,
+				"max": 6,
+				"level": 6,
+				"pay": 5,
+				"perOne": true
+			},
+			{
+				"thing": {
+					"text": "Скелет",
+					"link": "creature:skeleton"
+				},
+				"min": 5,
+				"max": 8,
+				"level": 15,
+				"pay": 8,
+				"perOne": true
+			}
+		],
+		"titles": [
+			"Беда на северной дороге",
+			"Ночами стало шумно",
+			"Нужен храбрец"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "look",
+		"kind": "look",
+		"entries": [
+			{
+				"thing": {
+					"text": "Mine"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 30,
+				"perOne": false
+			},
+			{
+				"thing": {
+					"text": "Башня"
+				},
+				"min": 1,
+				"max": 1,
+				"level": 6,
+				"pay": 80,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"В старую шахту",
+			"Стук из-под земли",
+			"Старая заявка",
+			"Сходите посмотрите",
+			"Вопрос об огнях",
+			"Для любопытных"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "mend",
+		"kind": "goods",
+		"entries": [
+			{
+				"thing": {
+					"text": "Деревянный забор",
+					"link": "item:fence_wood"
+				},
+				"min": 10,
+				"max": 20,
+				"level": 1
+			}
+		],
+		"titles": [
+			"Забор упал",
+			"Дыра в изгороди",
+			"Добрые соседи"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	},
+	{
+		"id": "watch",
+		"kind": "watch",
+		"entries": [
+			{
+				"thing": {},
+				"min": 1,
+				"max": 1,
+				"level": 1,
+				"pay": 60,
+				"perOne": false
+			}
+		],
+		"titles": [
+			"Ночь у ворот",
+			"Кто-нибудь бодрый",
+			"Тихая работа"
+		],
+		"xpShare": 0.4,
+		"held": 3
+	}
+]

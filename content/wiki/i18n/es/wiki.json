@@ -1,0 +1,833 @@
+{
+ "source": "46a0a02045",
+ "name": "Wiki de The Ashgrove Debt",
+ "ui": {
+  "wiki": "Wiki",
+  "kindsCount": "(tipos: {count})",
+  "bookSummary": "{title}, un libro que se puede leer en The Ashgrove Debt.",
+  "range": "de {min} a {max}",
+  "colon": ": ",
+  "stop": ". ",
+  "listSep": ", ",
+  "language": "Idioma",
+  "allPages": "Todas las páginas",
+  "allPagesDescription": "Todas las páginas de la wiki de The Ashgrove Debt, en orden alfabético.",
+  "wikiMenu": "Secciones de la wiki",
+  "search": "Buscar en la wiki",
+  "noResults": "No se ha encontrado ninguna página.",
+  "hiddenResults": "Las páginas con spoilers quedan fuera mientras los spoilers estén desactivados.",
+  "showSpoilers": "Mostrar spoilers",
+  "spoiler": "Spoiler",
+  "spoilerPage": "Página con spoilers",
+  "spoilerSection": "Spoiler: historia avanzada",
+  "showPage": "Mostrar esta página",
+  "spoilerBanner": "Esta página cuenta partes avanzadas de la historia.",
+  "spoilerDescription": "Una página con spoilers de la wiki de The Ashgrove Debt. Cuenta partes avanzadas de la historia.",
+  "spoilerPages": "Páginas con spoilers",
+  "spoilerListNote": "Estas páginas cuentan partes avanzadas de la historia. Sus nombres aparecen cuando se activan los spoilers.",
+  "showAll": "Mostrar todo ({count})",
+  "journalSource": "Del cuaderno del juego",
+  "contents": "Índice",
+  "seeAlso": "Véase también",
+  "infobox": "Datos rápidos",
+  "didYouKnow": "¿Sabías que...?",
+  "relatedPages": "Páginas relacionadas",
+  "explore": "Explorar",
+  "randomPage": "Página al azar",
+  "categories": "Categorías",
+  "categoryKind": "Categoría",
+  "subcategories": "Subcategorías",
+  "pageCount": "Páginas: {count}",
+  "startHere": "Empieza aquí",
+  "featured": "Artículo destacado",
+  "creatures": "Criaturas",
+  "spellsBox": "Hechizos",
+  "storyWarning": "La historia",
+  "quests": "Misiones",
+  "quest": "Misión",
+  "variants": "Tipos",
+  "name": "Nombre",
+  "note": "Cuaderno",
+  "plainVariant": "normal",
+  "groupLead": "En esta página: {count} {noun}.",
+  "bookLead": "es un libro que se puede leer en The Ashgrove Debt.",
+  "bookText": "Texto",
+  "diary": {
+   "plain": "Las páginas claras",
+   "night": "Las páginas que aparecen de noche",
+   "found": "Páginas halladas después"
+  },
+  "questType": "Tipo",
+  "mainQuest": "Misión principal",
+  "sideQuest": "Misión secundaria",
+  "chapter": "Capítulo",
+  "act": "Acto",
+  "number": "N.º",
+  "givenBy": "La encarga",
+  "also": "También participan",
+  "startsWith": "Empieza con",
+  "requires": "Después de",
+  "someone": "Alguien",
+  "aChild": "Un niño",
+  "objectives": "Objetivos",
+  "endings": "Finales",
+  "rewards": "Recompensas",
+  "coins": "{count} coronas",
+  "xp": "{count} de experiencia",
+  "previous": "Anterior",
+  "next": "Siguiente",
+  "spell": "Hechizo",
+  "effect": "Cuaderno",
+  "creaturesHere": "Criaturas que se encuentran aquí",
+  "plantsHere": "Plantas que se encuentran aquí",
+  "itemsHere": "Objetos que se encuentran aquí",
+  "wanted": "Se busca",
+  "amount": "Cantidad",
+  "level": "Desde el nivel",
+  "pay": "Pago en coronas",
+  "seasons": "Estaciones",
+  "allYear": "Todo el año",
+  "jobTitles": "Anunciado como",
+  "related": "Relacionado"
+ },
+ "categories": {
+  "Story": {
+   "name": "Historia",
+   "text": "La historia principal, sus actos y la familia que está en su centro."
+  },
+  "World": {
+   "name": "Mundo",
+   "text": "El reino de Ardenmere, sus lugares, su calendario y sus noches."
+  },
+  "Characters": {
+   "name": "Personajes",
+   "text": "La gente que se conoce en el juego, y algunas personas de las que solo habla la historia familiar."
+  },
+  "Creatures": {
+   "name": "Criaturas",
+   "text": "Todo lo que camina, vuela o se arrastra: animales de granja, fauna y lo que sale de noche."
+  },
+  "Farm animals": {
+   "name": "Animales de granja",
+   "text": "Animales que se crían en las granjas."
+  },
+  "Wild animals": {
+   "name": "Animales salvajes",
+   "text": "Animales de las tierras salvajes."
+  },
+  "Night creatures": {
+   "name": "Criaturas de la noche",
+   "text": "Lo que la noche saca fuera."
+  },
+  "Insects": {
+   "name": "Insectos",
+   "text": "Mariposas, polillas y otras cosas pequeñas para un cazamariposas."
+  },
+  "Pets": {
+   "name": "Mascotas",
+   "text": "Callejeros a los que se puede dar un hogar."
+  },
+  "Plants": {
+   "name": "Plantas",
+   "text": "Cultivos, árboles frutales y plantas silvestres."
+  },
+  "Crops": {
+   "name": "Cultivos",
+   "text": "Plantas que se siembran en tierra labrada."
+  },
+  "Fruit trees": {
+   "name": "Árboles frutales",
+   "text": "Árboles que se plantan como plantones y dan fruta una y otra vez."
+  },
+  "Wild plants": {
+   "name": "Plantas silvestres",
+   "text": "Setas, flores y plantas acuáticas que crecen solas."
+  },
+  "Items": {
+   "name": "Objetos",
+   "text": "Todo lo que se puede llevar encima, vestir, colocar, comer o vender."
+  },
+  "Weapons": {
+   "name": "Armas",
+   "text": "Espadas, arcos y flechas."
+  },
+  "Tools": {
+   "name": "Herramientas",
+   "text": "Herramientas de la granja y de la mina."
+  },
+  "Armour": {
+   "name": "Armaduras",
+   "text": "Piezas de armadura para ponerse."
+  },
+  "Accessories": {
+   "name": "Accesorios",
+   "text": "Anillos, amuletos y otras cosas pequeñas para ponerse."
+  },
+  "Potions": {
+   "name": "Pociones",
+   "text": "Frascos de salud, resistencia y maná, y venenos."
+  },
+  "Food": {
+   "name": "Comida",
+   "text": "Cosas para comer y cocinar."
+  },
+  "Materials": {
+   "name": "Materiales",
+   "text": "Aquello con lo que se hacen otras cosas."
+  },
+  "Seeds and saplings": {
+   "name": "Semillas y plantones",
+   "text": "Con lo que se siembra la granja."
+  },
+  "Animals and eggs": {
+   "name": "Animales y huevos",
+   "text": "Animales que se pueden llevar en brazos, sus huevos y su leche."
+  },
+  "Furniture": {
+   "name": "Muebles",
+   "text": "Piezas para poner en una habitación."
+  },
+  "Decorations": {
+   "name": "Decoraciones",
+   "text": "Cositas que hacen que un sitio sea tuyo."
+  },
+  "Wall pieces": {
+   "name": "Adornos de pared",
+   "text": "Cosas para colgar en la pared."
+  },
+  "Rugs": {
+   "name": "Alfombras",
+   "text": "Cosas para extender en el suelo."
+  },
+  "Festive things": {
+   "name": "Cosas de fiesta",
+   "text": "Decoraciones para los días festivos."
+  },
+  "Toys": {
+   "name": "Juguetes",
+   "text": "Juguetes."
+  },
+  "Curios": {
+   "name": "Curiosidades",
+   "text": "Rarezas que nadie entiende del todo."
+  },
+  "Odds and ends": {
+   "name": "Cosas sueltas",
+   "text": "Todo lo que no encaja en ningún otro sitio."
+  },
+  "Building pieces": {
+   "name": "Construcciones",
+   "text": "Vallas, cancelas, raíles y otras piezas para construir."
+  },
+  "Magic": {
+   "name": "Magia",
+   "text": "Las motas, el don y lo que se puede hacer con él."
+  },
+  "Spells": {
+   "name": "Hechizos",
+   "text": "Los hechizos que puede lanzar un don despierto."
+  },
+  "Quests": {
+   "name": "Misiones",
+   "text": "Los treinta capítulos de la historia y las cuarenta misiones secundarias."
+  },
+  "Main quests": {
+   "name": "Misiones principales",
+   "text": "Los capítulos de la historia, en orden."
+  },
+  "Side quests": {
+   "name": "Misiones secundarias",
+   "text": "Historias más pequeñas que nunca bloquean la principal."
+  },
+  "Books": {
+   "name": "Libros",
+   "text": "Los libros que se pueden leer en el juego."
+  },
+  "Guides": {
+   "name": "Guías",
+   "text": "Cómo se hacen las cosas: la granja, el combate, el comercio y lo demás."
+  }
+ },
+ "nouns": {
+  "items/furniture": [
+   "mueble",
+   "muebles"
+  ],
+  "items/food": [
+   "comida",
+   "comidas"
+  ],
+  "items/decoration": [
+   "decoración",
+   "decoraciones"
+  ],
+  "items/curio": [
+   "curiosidad",
+   "curiosidades"
+  ],
+  "items/wall": [
+   "adorno de pared",
+   "adornos de pared"
+  ],
+  "items/misc": [
+   "objeto",
+   "objetos"
+  ],
+  "items/animal": [
+   "objeto animal",
+   "animales y huevos"
+  ],
+  "items/tool": [
+   "herramienta",
+   "herramientas"
+  ],
+  "items/material": [
+   "material",
+   "materiales"
+  ],
+  "items/festive": [
+   "decoración de fiesta",
+   "decoraciones de fiesta"
+  ],
+  "items/rug": [
+   "alfombra",
+   "alfombras"
+  ],
+  "items/armour": [
+   "pieza de armadura",
+   "piezas de armadura"
+  ],
+  "items/seed": [
+   "tipo de semilla o plantón",
+   "semillas y plantones"
+  ],
+  "items/potion": [
+   "poción",
+   "pociones"
+  ],
+  "items/weapon": [
+   "arma",
+   "armas"
+  ],
+  "items/accessory": [
+   "accesorio",
+   "accesorios"
+  ],
+  "items/toy": [
+   "juguete",
+   "juguetes"
+  ],
+  "items/building": [
+   "pieza de construcción",
+   "piezas de construcción"
+  ],
+  "people/story": [
+   "personaje",
+   "personajes"
+  ],
+  "people/trader": [
+   "comerciante",
+   "comerciantes"
+  ],
+  "people/townsfolk": [
+   "persona del vecindario",
+   "vecinos"
+  ],
+  "people/family": [
+   "miembro de la familia",
+   "miembros de la familia"
+  ],
+  "creatures/insect": [
+   "insecto",
+   "insectos"
+  ],
+  "creatures/night": [
+   "criatura de la noche",
+   "criaturas de la noche"
+  ],
+  "creatures/farm": [
+   "animal de granja",
+   "animales de granja"
+  ],
+  "creatures/wild": [
+   "animal salvaje",
+   "animales salvajes"
+  ],
+  "creatures/pet": [
+   "mascota",
+   "mascotas"
+  ],
+  "plants/crop": [
+   "cultivo",
+   "cultivos"
+  ],
+  "plants/wild_plant": [
+   "planta silvestre",
+   "plantas silvestres"
+  ],
+  "plants/fruit_tree": [
+   "árbol frutal",
+   "árboles frutales"
+  ],
+  "magic/taught": [
+   "hechizo que se enseña en las escuelas de la campana",
+   "hechizos"
+  ],
+  "magic/found": [
+   "hechizo que se aprende de una hoja arrancada del diario",
+   "hechizos"
+  ],
+  "topics/work": [
+   "tema del cuaderno",
+   "temas"
+  ],
+  "topics/danger": [
+   "tema del cuaderno",
+   "temas"
+  ],
+  "topics/survival": [
+   "tema del cuaderno",
+   "temas"
+  ],
+  "topics/money": [
+   "tema del cuaderno",
+   "temas"
+  ],
+  "topics/magic": [
+   "tema del cuaderno",
+   "temas"
+  ],
+  "topics/farming": [
+   "tema del cuaderno",
+   "temas"
+  ],
+  "topics/coop": [
+   "tema del cuaderno",
+   "temas"
+  ]
+ },
+ "groupTitles": {
+  "item:sword_wood": "Espadas",
+  "item:bow_wood": "Arcos",
+  "item:arrow_wood": "Flechas",
+  "item:helmet_leather": "Cascos",
+  "item:chestplate_leather": "Petos",
+  "item:leggings_leather": "Perneras",
+  "item:boots_leather": "Botas",
+  "item:gloves_leather": "Guantes",
+  "item:amulet_wood": "Amuletos",
+  "item:ring_wood": "Anillos",
+  "item:hoe_wood": "Azadas",
+  "item:axe_wood": "Hachas",
+  "item:pickaxe_wood": "Picos",
+  "item:shovel_wood": "Palas",
+  "item:sickle_wood": "Hoces",
+  "item:watering_can_wood": "Regaderas",
+  "item:fishing_rod_shadow": "Cañas de pescar",
+  "item:asparagus_seeds": "Semillas de cultivo",
+  "item:apple_sapling": "Plantones frutales",
+  "creature:highland_cow": "Ganado Highland",
+  "creature:goat": "Cabras",
+  "creature:sheep": "Ovejas",
+  "creature:deer": "Ciervos",
+  "creature:skeleton": "Esqueletos"
+ },
+ "jobKinds": {
+  "bake": "Hornear",
+  "bring": "Materiales que llevar",
+  "camp": "Despejar un campamento",
+  "catch": "Capturas",
+  "deliver": "Entregar un paquete",
+  "harvest": "Pedidos de cosecha",
+  "hunt": "Caza",
+  "look": "Registrar lugares antiguos",
+  "mend": "Material para reparaciones",
+  "watch": "Hacer guardia"
+ },
+ "acts": [
+  "Acto I: Siembra con sol",
+  "Acto II: El diario",
+  "Acto III: Más allá de la noche",
+  "Acto IV: La deuda"
+ ],
+ "outcomes": {
+  "mq07_stray": {
+   "fed": "Si le diste de comer",
+   "left": "Si lo dejaste en paz",
+   "driven": "Si lo echaste"
+  },
+  "mq29_choice": {
+   "mend": "Sanar",
+   "seal": "Sellar"
+  },
+  "s02_mayors_hat": {
+   "returned": "El sombrero vuelve",
+   "kept": "El sombrero se queda"
+  },
+  "s09_wrens_sword": {
+   "sword": "Espada",
+   "lamp": "Farol"
+  },
+  "s13_haunted_cart": {
+   "silent": "Con una piedra",
+   "voice": "Sin nada"
+  },
+  "s15_goat_hunter": {
+   "told": "Se le cuenta a Voss",
+   "spared": "Se deja en paz a Voss"
+  },
+  "s17_boy_glows": {
+   "sleeps": "Duerme",
+   "glows": "Le gusta"
+  },
+  "s18_old_wick": {
+   "told": "Se le cuenta a Hartley",
+   "kept": "Se guarda el secreto"
+  },
+  "s22_late_bell": {
+   "told": "Se le cuenta a Ivo",
+   "kept": "Se guarda el secreto"
+  },
+  "s27_heavy_song": {
+   "kept": "La estrofa se queda",
+   "dropped": "La estrofa se quita"
+  },
+  "s31_name_cow": {
+   "buttercup": "Ranúnculo",
+   "duchess": "Duquesa",
+   "cow": "La Vaca"
+  },
+  "s32_under_bed": {
+   "glove": "Un guante",
+   "nest": "Un nido"
+  },
+  "s34_ladder": {
+   "back": "La escalera vuelve",
+   "lent": "La escalera se queda"
+  },
+  "s35_free_pig": {
+   "home": "El cerdo vuelve a casa",
+   "free": "El cerdo sigue libre"
+  },
+  "s39_moon_moved": {
+   "told": "La verdad",
+   "kept": "La versión oficial"
+  },
+  "s40_biscuit": {
+   "hollin": "Hollin",
+   "watch": "La Guardia Nocturna"
+  }
+ },
+ "familyTree": {
+  "name": "Corwin Ashgrove",
+  "note": "Mago. Se casó con Elsbeth Marlowe.",
+  "children": [
+   {
+    "name": "[[Tobias Ashgrove|Tobias]]",
+    "note": "Criado como granjero.",
+    "children": [
+     {
+      "name": "[[Mara Ashgrove|Mara]]",
+      "children": [
+       {
+        "name": "[[Edwin Ashgrove]]",
+        "note": "Se casó con Elsbeth la joven.",
+        "children": [
+         {
+          "name": "[[Linnet Ashgrove|Linnet]]",
+          "note": "Se marchó a Corraway.",
+          "children": [
+           {
+            "name": "[[The siblings|Los hermanos]]",
+            "note": "Los herederos, que sois tú y tus amigos."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "menu": {
+  "Story": "Historia",
+  "World": "Mundo",
+  "Characters": "Personajes",
+  "Creatures": "Criaturas",
+  "Items": "Objetos",
+  "Magic": "Magia",
+  "Quests": "Misiones",
+  "Guides": "Guías"
+ },
+ "front": {
+  "title": "Te damos la bienvenida a la wiki de The Ashgrove Debt",
+  "description": "Una guía de The Ashgrove Debt, un RPG de acción de fantasía acogedora en 2D: su historia, personajes, criaturas, objetos, hechizos y misiones.",
+  "welcome": [
+   "*The Ashgrove Debt* es un RPG de acción en 2D con vista cenital, de granja, construcción y noches peligrosas. Tú y tus hermanos heredáis la granja de vuestro abuelo en [[Ardenmere|Ardenmere]], donde cada noche salen goblins de la oscuridad y a nadie le parece raro.",
+   "Esta wiki reúne lo que se sabe del juego: la [[The story|historia]], los [[Characters|personajes]], las criaturas, todos los objetos del cuaderno, los [[Spells|hechizos]] y las [[Quests|misiones]]. Es de solo lectura y la escriben los creadores del juego."
+  ],
+  "storyWarning": "Las páginas sobre la historia empiezan con suavidad y llegan muy lejos. Lo que destripa la historia está plegado y oculto hasta que actives los spoilers. Empieza por [[The story|La historia]] y [[The Ashgrove family|La familia Ashgrove]]."
+ },
+ "didYouKnow": [
+  "El almanaque de Edwin tiene una línea sobre el atardecer: sopa, alféizar, campana. En ese orden.",
+  "Un [[The black cat|gato negro]] y el nivel 5 son lo que despierta el don.",
+  "Nadie tala los árboles antiguos ni rompe una piedra erguida: las herramientas no hacen mella.",
+  "El maná solo vuelve de noche, y más deprisa donde las motas son densas.",
+  "Una piedra del hogar es [[Dampstone|Dampstone]], así que los goblins no cruzan un umbral habitado.",
+  "Los herederos crecieron en [[Corraway|Corraway]], a seis semanas en barco de Ardenmere, donde las noches solo son oscuras.",
+  "Las casas se pueden comprar: ponte ante la puerta y pregunta.",
+  "La lluvia riega tus cultivos por ti, y te agota si caminas bajo ella sin paraguas.",
+  "Los vecinos dicen: siembra con sol, duerme con la campana.",
+  "Se puede coger miel silvestre de las colmenas viejas, y de día las abejas la defienden un poco."
+ ],
+ "variantWords": {
+  "apples": "manzanas",
+  "apricot": "albaricoque",
+  "arched": "con arco",
+  "beans": "judías",
+  "beetroots": "remolachas",
+  "beige": "beis",
+  "bell": "campana",
+  "berries": "bayas",
+  "berry": "baya",
+  "berry board": "tablón de bayas",
+  "black": "negro",
+  "black 2": "negro 2",
+  "blackberries": "moras",
+  "blooming": "en flor",
+  "blossom": "flor de árbol",
+  "blue": "azul",
+  "blue 2": "azul 2",
+  "blue bow": "lazo azul",
+  "blue sand": "arena azul",
+  "blue stripes": "rayas azules",
+  "blueberries": "arándanos",
+  "blush": "rubor",
+  "books": "libros",
+  "bottles": "botellas",
+  "bow": "lazo",
+  "bread": "pan",
+  "breakfast": "desayuno",
+  "brick": "ladrillo",
+  "broad": "ancho",
+  "broccoli": "brócoli",
+  "brown": "marrón",
+  "brown 2": "marrón 2",
+  "cabbages": "coles",
+  "capped": "con tapa",
+  "carrots": "zanahorias",
+  "cat": "gato",
+  "cauliflowers": "coliflores",
+  "chalked": "con tiza",
+  "checkered": "a cuadros",
+  "cherries": "cerezas",
+  "cherry": "cereza",
+  "clean": "limpio",
+  "clock": "reloj",
+  "closed": "cerrado",
+  "clouds": "nubes",
+  "coral": "coral",
+  "coral bow": "lazo coral",
+  "corn": "maíz",
+  "cream": "crema",
+  "cream tall": "crema alto",
+  "crimson": "carmesí",
+  "cucumbers": "pepinos",
+  "daisy": "margarita",
+  "doily": "tapete",
+  "doily tulip": "tapete con tulipán",
+  "dressed": "vestido",
+  "duck": "pato",
+  "egg": "huevo",
+  "eggplants": "berenjenas",
+  "eggs": "huevos",
+  "eight pane": "ocho cristales",
+  "empty": "vacío",
+  "flat": "plano",
+  "floral": "floral",
+  "fork": "tenedor",
+  "four": "cuatro",
+  "four pane": "cuatro cristales",
+  "framed": "enmarcado",
+  "frosted": "escarchado",
+  "gingham": "vichy",
+  "gold": "oro",
+  "golden": "dorado",
+  "grapes": "uvas",
+  "green": "verde",
+  "green 2": "verde 2",
+  "green bow": "lazo verde",
+  "green flower": "flor verde",
+  "green sand": "arena verde",
+  "greens": "hortalizas verdes",
+  "grey": "gris",
+  "grey stripes": "rayas grises",
+  "hand": "mano",
+  "health": "salud",
+  "herb": "hierbas",
+  "ivory": "marfil",
+  "kitten": "gatito",
+  "knife": "cuchillo",
+  "large": "grande",
+  "lattice": "celosía",
+  "lavender": "lavanda",
+  "leafy": "frondoso",
+  "leaning": "inclinado",
+  "light": "claro",
+  "lilac": "lila",
+  "long": "largo",
+  "low": "bajo",
+  "low two pane": "bajo de dos cristales",
+  "magenta": "magenta",
+  "maroon": "granate",
+  "mirror": "espejo",
+  "mixed": "surtido",
+  "mushroom": "seta",
+  "music": "música",
+  "narrow": "estrecho",
+  "night": "noche",
+  "notebook": "libreta",
+  "notes": "notas",
+  "nuts": "frutos secos",
+  "onions": "cebollas",
+  "open": "abierto",
+  "orange": "naranja",
+  "orange 2": "naranja 2",
+  "orange lidded": "naranja con tapa",
+  "oranges": "naranjas",
+  "pair": "pareja",
+  "parsnips": "chirivías",
+  "peach": "melocotón",
+  "peaches": "melocotones",
+  "peppers": "pimientos",
+  "petal": "pétalo",
+  "pile": "montón",
+  "pink": "rosa",
+  "pink 2": "rosa 2",
+  "pink flower": "flor rosa",
+  "pink sand": "arena rosa",
+  "piping bag": "manga pastelera",
+  "plain": "normal",
+  "plain board": "tablón liso",
+  "planter": "macetero",
+  "porridge": "gachas",
+  "pretzels": "pretzels",
+  "pumpkins": "calabazas",
+  "purple": "morado",
+  "quill": "pluma",
+  "quilted": "acolchado",
+  "radish": "rábano",
+  "radishes": "rábanos",
+  "red": "rojo",
+  "red 2": "rojo 2",
+  "red bow": "lazo rojo",
+  "red check": "cuadros rojos",
+  "red lidded": "rojo con tapa",
+  "red sand": "arena roja",
+  "red toe": "puntera roja",
+  "rolled": "enrollado",
+  "rolling pin": "rodillo",
+  "rose": "rosado",
+  "rosy": "sonrosado",
+  "rounded": "redondeado",
+  "salad": "ensalada",
+  "sand": "arena",
+  "sausages": "salchichas",
+  "short": "corto",
+  "silver": "plata",
+  "single": "individual",
+  "slate": "pizarra",
+  "sleeve": "manga",
+  "small": "pequeño",
+  "speckled": "moteado",
+  "sprig": "ramita",
+  "sprout": "brote",
+  "square": "cuadrado",
+  "star": "estrella",
+  "starry": "estrellado",
+  "stick": "palo",
+  "sticks": "palos",
+  "stocking": "calcetín",
+  "stone": "piedra",
+  "strawberries": "fresas",
+  "strawberry": "fresa",
+  "striped": "a rayas",
+  "stripes": "rayas",
+  "stub": "cabo",
+  "sunflower": "girasol",
+  "sunflowers": "girasoles",
+  "sword axe": "espada y hacha",
+  "swords": "espadas",
+  "tall": "alto",
+  "tan": "canela",
+  "teal": "verde azulado",
+  "teal 2": "verde azulado 2",
+  "three": "tres",
+  "tiny": "diminuto",
+  "toadstool": "seta venenosa",
+  "tomatoes": "tomates",
+  "tonic set": "juego de tónicos",
+  "tools": "herramientas",
+  "towel": "toalla",
+  "tulip": "tulipán",
+  "twelve pane": "doce cristales",
+  "two": "dos",
+  "two pane": "dos cristales",
+  "upright": "vertical",
+  "vials": "viales",
+  "violet": "violeta",
+  "violet 2": "violeta 2",
+  "water": "agua",
+  "water jug": "jarra de agua",
+  "wheat": "trigo",
+  "white": "blanco",
+  "white 2": "blanco 2",
+  "white flower": "flor blanca",
+  "white flowers": "flores blancas",
+  "white tall": "blanco alto",
+  "wine": "vino",
+  "wood": "madera",
+  "wood 2": "madera 2",
+  "yellow": "amarillo"
+ },
+ "guardWords": [
+  "Izzik",
+  "Ruun",
+  "Ruunhal",
+  "Ingenio del Manantial",
+  "Mano de Ceniza",
+  "Skrit",
+  "Tolly",
+  "Lanternhold",
+  "el Ocaso",
+  "El Ocaso",
+  "Hollowroot",
+  "Ciénagas Lumen",
+  "Lomas Resonantes",
+  "Bajohondo",
+  "Costa Ahogada",
+  "Maren",
+  "Ruuk",
+  "Grath",
+  "Mordedor",
+  "Gran Caída",
+  "Ciénagas brillantes",
+  "Ciénagas Brillantes",
+  "Bosques brillantes",
+  "Bosques Brillantes",
+  "Aldea goblin",
+  "Aldea Goblin",
+  "Tierra Gris",
+  "el Ingenio",
+  "El Ingenio",
+  "Edwin vive",
+  "Edwin está vivo",
+  "Edwin sigue vivo",
+  "Edwin sigue con vida",
+  "Edwin está con vida",
+  "cayó en otoño",
+  "Cayó en otoño"
+ ]
+}

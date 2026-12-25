@@ -1,0 +1,1318 @@
+[
+	{
+		"id": "item:book_leather",
+		"title": "As Pedras do Riacho dos Cardos",
+		"byline": "Uma história da vila, pelo mestre Orrin Fell, professor, para a ducentésima festa.",
+		"pages": [
+			{
+				"text": "O Riacho dos Cardos começou como três fazendas junto a um riacho onde os cardos cresciam densos. O primeiro muro era de madeira e queimou no segundo ano. O segundo foi de pedra, erguido pelo trabalho de cada lar, e está de pé até hoje. A marca de cada família está gravada numa pedra."
+			},
+			{
+				"text": "A capela do Sino da Alvorada foi construída junto ao muro no sétimo ano, e seu sino foi refundido duas vezes. Hesta Moss cuida da cabana na beira da vila, como a bruxa de sebe antes dela, e sobreviveu a dois intendentes, diz ela, só por teimosia."
+			},
+			{
+				"text": "O capitão Bram Holloway comanda a guarda agora. Antes dele foi o capitão Dyer, e antes de Dyer, quem estivesse acordado. A casa da guarda tem uma tábua com cada nome que já velou uma noite. É mais comprida que nosso cemitério, e mais curta do que deveria."
+			},
+			{
+				"text": "O nome de Edwin Ashgrove também está na tábua, abaixo do mais recente. Ele velou muitas noites. A fazenda da estrada do sul é a mais antiga do vale. Minha avó dizia que os Ashgrove estavam lá antes dos muros, e estariam depois."
+			}
+		]
+	},
+	{
+		"id": "item:book_dagger",
+		"title": "O Manual do Vigia",
+		"byline": "Para os voluntários da Guarda Noturna, pela capitã Edda Dyer, outrora do Riacho dos Cardos.",
+		"pages": [
+			{
+				"text": "A escala. Nunca menos de quatro num muro: dois vigiam, um leva recado, um dorme. Troquem a cada hora. Um vigia cansado vê goblins em cada sombra. Um descansado vê a sombra."
+			},
+			{
+				"text": "A luz. Uma lamparina mostra a eles onde você está, e mostra a você onde eles estão. Escolha o que importa esta noite. Mantenha uma lamparina acesa no portão e uma segunda que você não mostra. A escondida é para quando a primeira se apagar."
+			},
+			{
+				"text": "O sino. Uma vez para um perdido, duas para um bando, e três significa tocar e correr para a capela. Não tenha orgulho. Uma guarda que toca cedo vive para ser alvo de risos pela manhã, e é um bom preço."
+			},
+			{
+				"text": "O amanhecer. Conte cabeças, não goblins. Escreva cada nome na tábua, até os de quem só trouxe o chá. Uma guarda são as pessoas que a cumpriram. Vá para casa, lave-se e durma. O muro estará lá ao anoitecer."
+			}
+		]
+	},
+	{
+		"id": "item:book_white_cross",
+		"title": "Horas do Sino da Alvorada",
+		"byline": "Orações para o anoitecer e o amanhecer, reunidas pela Ordem do Sino da Alvorada.",
+		"pages": [
+			{
+				"text": "No sino da tarde. O dia acabou e as portas estão trancadas. Que a lamparina arda baixa e firme. Que os muros sejam bondosos, a guarda desperta e a escuridão apenas escuridão. Somos pequenos, e estamos juntos."
+			},
+			{
+				"text": "Pela guarda. Abençoa os que velam enquanto dormimos. Aquece-lhes as mãos e mantém acesas as suas lanternas. Dá-lhes chá e uma história para contar. Traze-os de volta ao sino da manhã com os nomes ainda na tábua."
+			},
+			{
+				"text": "Pelos levados. Não sabemos para onde fostes, e dizemos os vossos nomes no escuro para que não estejais sós nele. Se puderdes ouvir um sino, caminhai até ele. Se não, tocaremos de novo amanhã."
+			},
+			{
+				"text": "No sino da manhã. A noite passou e estamos aqui. Abri as janelas. Contai as galinhas. Consertai o que quebrou e agradecei a quem guardou o muro. O dia é um presente, e o sino tocará de novo ao anoitecer."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_ribbon",
+		"title": "Sobre a Dúvida Honesta",
+		"byline": "Um panfleto de um sineiro do terceiro ano, que assina apenas: um sineiro que ainda toca.",
+		"pages": [
+			{
+				"text": "Amo a Ordem. Quero dizer isso primeiro. Toquei o sino do anoitecer novecentas vezes, e tocaria mais novecentas. Nada nestas páginas é contra o sino, nem contra quem o guarda."
+			},
+			{
+				"text": "Mas ensinamos que as noites são uma provação. Uma provação tem um propósito, e um propósito tem alguém que o fixou. Quem? E por que piora? Responder que não nos cabe saber é responder a uma pergunta diferente da que fiz."
+			},
+			{
+				"text": "Não peço para sair dos muros. Peço para me perguntar em voz alta na capela, com as velas acesas. Perguntar não é duvidar. Uma lamparina não teme uma pergunta. Ela é o que nos permite enxergar uma."
+			},
+			{
+				"text": "Se o Guardião do Sino ler isto: por favor, apenas uma estante. Uma estante dos livros antigos, aberta, com uma lamparina. Eu mesmo a varrerei. Não lerei em voz alta nada que a Ordem não leria em voz alta. Assinado, um sineiro que ainda toca."
+			}
+		]
+	},
+	{
+		"id": "item:book_black",
+		"title": "As Cartas de Crane",
+		"byline": "Cartas de Valen Crane, arquimestre, a um velho amigo. O selo está rompido. O amigo não é nomeado.",
+		"pages": [
+			{
+				"text": "Meu caro amigo. O Colégio vai bem. Os lampiões brilham, o período está cheio e durmo na minha própria cama. Escrevo sobretudo para dizer que escrevo. Você uma vez perguntou se eu confiava nos meus próprios aprendizes. Descubro que não desejo responder com tinta."
+			},
+			{
+				"text": "Mais tarde. Um aluno de brilho incomum vem ao meu estúdio à noite e faz perguntas que nenhum aluno do primeiro ano deveria saber fazer. É cortês. Comecei a trancar o armário. Digo a mim mesmo que é por causa da umidade."
+			},
+			{
+				"text": "Mantive silêncio, e direi por quê apenas uma vez, e apenas aqui. Um homem que acusa seu melhor aluno de algo que não pode provar fez por ele a primeira metade da obra. Prefiro ser tido por covarde a ser útil."
+			},
+			{
+				"text": "Queime esta carta. Você não o fará. Eu também não. Se as estrelas ficarem estranhas, você saberá que eu tinha razão e fui covarde ao mesmo tempo, e eu lhe pediria que seja mais gentil do que eu fui. Cuide dos sinos. Eles o fazem melhor que nós."
+			}
+		]
+	},
+	{
+		"id": "item:book_crimson_crest",
+		"title": "Muros e Janelas",
+		"byline": "Um guia de construtor por Joss Tarrow, pedreiro de muros e fabricante de janelas de Gullhaven.",
+		"pages": [
+			{
+				"text": "Um bom muro é alto como dois homens e grosso como um. Deixe o topo áspero, nunca liso. Um muro que não se agarra não precisa ser guardado tão de perto. O liso é para os vaidosos. O áspero, para os vivos."
+			},
+			{
+				"text": "Janelas. Carvalho, trancadas por dentro, com uma fresta da largura de dois dedos para a lamparina aparecer um pouco. Nada de vidro no térreo. O vidro mostra a luz e quebra. As janelas não mostram nada e se consertam."
+			},
+			{
+				"text": "A porta. Afunde-a um palmo na soleira e pendure-a para abrir para dentro. Goblins empurram. Deixe-os empurrar para onde a porta já quer ir. Mantenha uma barra de ferro atrás, e uma menor atrás dessa, para as noites em que a primeira falhar."
+			},
+			{
+				"text": "Pinte as janelas da cor que quiser. Uma vila que pinta suas janelas é uma vila que espera ver a manhã. Pintei de azul, de vermelho e uma de um verde muito ruim. Todas estavam lá ao amanhecer."
+			}
+		]
+	},
+	{
+		"id": "item:book_horned",
+		"title": "Bestiário da Noite",
+		"byline": "Um guia de campo de Ansel Dunmore, naturalista, sobre o que cruza ao anoitecer e o que não cruza.",
+		"pages": [
+			{
+				"text": "Gosma-broto. Pequena, verde, com uma folha crescendo da cabeça. Neutra. Não o incomodará se você não a incomodar. Se você a golpear, ela morde de volta, e a mordida é mais de surpresa que de raiva."
+			},
+			{
+				"text": "Esporinho e miconídeo. Com chapéu, parentes dos cogumelos, cruzam ao anoitecer nos Bosques Antigos. O esporinho tem o tamanho de um gato e é curioso. O miconídeo carrega um machadinho e tem opiniões. Nenhum é goblin. Nenhum é bem um animal."
+			},
+			{
+				"text": "Galinha do Crepúsculo. De olhos vermelhos, mal-humorada, uma ave que cruza onde o Véu é fino. Põe ovos vermelhos. Vai embora de manhã se não for cercada. Uma cercada põe por anos e bica por todos eles. Use luvas."
+			},
+			{
+				"text": "O que não posso dizer é por que vêm. Anoto apenas que nenhuma dessas criaturas é cruel. Estão perdidas, ou curiosas, ou irritadas, como são as criaturas. Os goblins são outro assunto, e outro livro, e não serei eu a escrevê-lo."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered",
+		"title": "Contando a Manhã",
+		"byline": "Do livro das manhãs do intendente Hobb Quillan, escrito depois de cada noite.",
+		"pages": [
+			{
+				"text": "Três galinhas a menos. Um canteiro de cenouras pisoteado. O portão oeste arranhado por garras, sem fundo. Cerca consertada ao meio-dia. Ninguém perdido. Escrevo assim, primeiro e simplesmente, porque a linha seguinte é sempre a que mais temo."
+			},
+			{
+				"text": "Perdidos do amanhecer. Dois encontrados. Um no porão do moinho, outro no feno. Ambos pequenos e tremendo. A guarda os recolheu. Ao primeiro dei um cobertor antes de lembrar da regra. Deixo escrito aqui para que ninguém precise me perguntar duas vezes."
+			},
+			{
+				"text": "Perdido. Wat Hollin, trinta e um anos, visto pela última vez no muro leste. Sem corpo, sem sangue. Escrevo levado, e escrevo o nome dele, e vou até a esposa antes que o sino o faça. Isso também faz parte do trabalho. A tábua está mais longa."
+			},
+			{
+				"text": "Gastos. Chá para a guarda. Pão para os perdidos. Óleo para os lampiões. Linha para a rede. Somo toda manhã, e nunca é tanto quanto a noite. Essa, decidi, é a única conta que vale a pena guardar."
+			}
+		]
+	},
+	{
+		"id": "item:book_sun",
+		"title": "Sermões da Longa Escuridão",
+		"byline": "Pregados nas noites de inverno pelo irmão Anselm Rowe da Ordem do Sino da Alvorada.",
+		"pages": [
+			{
+				"text": "Sobre a noite mais longa. Amigos, a escuridão é longa, e não direi que é curta. O inverno é a estação em que os muros são postos à prova, e por isso é a estação em que aprendemos quem está ao nosso lado. Olhem para a esquerda. Olhem para a direita."
+			},
+			{
+				"text": "Sobre o Grande Brilho. Quando o céu cintila e as noites são piores, alguns dizem que o mundo está furioso. Eu digo que o mundo está apenas barulhento. Não é preciso entender uma tempestade para fechar-lhe a porta. Fechem a porta e sentem-se juntos."
+			},
+			{
+				"text": "Sobre os levados. Não direi que estão perdidos. Não direi que foram encontrados. Direi que foram amados, e que o amor não precisa de resposta para durar. Digam seus nomes no sino da manhã."
+			},
+			{
+				"text": "Sobre o amanhecer. Ele sempre chega. Estou há trinta invernos nesta capela, e o amanhecer nunca se atrasou uma vez. O que mais não soubermos, isto sabemos. Vão para casa, comam algo quente e durmam. Amém, e bom dia."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_gem",
+		"title": "Maravilhas dos Magos-Senhores",
+		"byline": "Um livro popular de maravilhas do cronista Odo Brandish, escrito no auge da feitiçaria.",
+		"pages": [
+			{
+				"text": "Vi uma ponte ser erguida sobre a garganta de Presa Cinzenta numa única tarde. O mago-senhor estava na margem próxima, cantarolou, e as pedras subiram ao lugar como gatos numa cerca. Depois perguntou o que havia para o jantar."
+			},
+			{
+				"text": "No auge do Colégio, os lampiões ardiam sem óleo, os poços eram mantidos doces com uma palavra, e um aluno resfriado era curado até o almoço. Crianças nasciam com o dom tão seguido quanto com sardas."
+			},
+			{
+				"text": "Direi uma coisa contra o meu próprio livro. É que as maravilhas enfadam. No terceiro verão os convidados já não olhavam para os lampiões flutuantes. Anotei achando que era piada. É a linha mais triste daqui."
+			},
+			{
+				"text": "Mas ainda assim. Um mago-senhor ergueu uma menina adormecida de uma casa em chamas num sopro de vento, deitou-a na grama e voltou para buscar o cachorro. Pego minhas maravilhas onde as encontro, e essas eu encontrei."
+			}
+		]
+	},
+	{
+		"id": "item:book_blue_gem",
+		"title": "A Costa Sallow",
+		"byline": "Escrito pelo capitão Ferrin Salt, capitão do porto de Gullhaven.",
+		"pages": [
+			{
+				"text": "Gullhaven fica sobre palafitas porque a maré é melhor vizinha que um goblin. Ao anoitecer as escadas são recolhidas e as tábuas puxadas, e a cidade toda vira uma ilha. Os velhos dizem que goblins não vadeiam além do joelho."
+			},
+			{
+				"text": "Pescamos de dia e remendamos redes à noite, em casa, à luz de lamparina. Arenque na primavera, enguia no outono. As cavernas da maré ao norte são ricas em caranguejo e pobres em sorte. Goblins perdidos se escondem ali quando o amanhecer os pega."
+			},
+			{
+				"text": "O trabalho de um capitão de porto é uma lista. Lamparinas acesas em cada mastro ao anoitecer. Escadas recolhidas. Barcos amarrados às palafitas e não à margem. O mar levou menos de nós que as noites, e ainda assim o chamamos de vizinho mais honesto."
+			},
+			{
+				"text": "Do Ostmark chegam navios com cargas estranhas: caixas com cara de vidro, armários que zumbem. Compramos por cortesia e deixamos no sótão. Ninguém conseguiu fazer um funcionar, e aos mercadores isso não parece importar."
+			}
+		]
+	},
+	{
+		"id": "item:book_flame",
+		"title": "O Ano do Incêndio",
+		"byline": "Contado por Tam Orrel, um copista que tinha vinte anos quando aconteceu.",
+		"pages": [
+			{
+				"text": "Eu copiava um livro-caixa quando os gritos chegaram à nossa rua. Havia dois anos que os pregadores diziam que os magos trouxeram os goblins. Naquela noite o povo deixou de ouvir qualquer outra pessoa e marchou de tochas até o Rochedo da Estrela Cadente."
+			},
+			{
+				"text": "Fui com eles. Digo isso porque tenho vergonha. Pensei que só gritaríamos diante dos portões. A biblioteca dos mestres não queima como um celeiro. Queima devagar, por horas, e faz um som que não vou descrever."
+			},
+			{
+				"text": "Alguns mestres fugiram. Outros ficaram no pátio e não fugiram. Uma mulher de túnica cinzenta levou um braçado de livros até uma carroça e foi derrubada por isso. Eu não me mexi. Nunca me perdoei por não ter me mexido."
+			},
+			{
+				"text": "Ao amanhecer voltei para casa pelas cinzas. Ao anoitecer os goblins vieram, como sempre. Tínhamos queimado as únicas pessoas que talvez soubessem por quê. Copiei muitos livros desde então. Nunca copio uma página sem pensar naquele pátio."
+			}
+		]
+	},
+	{
+		"id": "item:book_gilded_red",
+		"title": "Contagem dos Anos",
+		"byline": "Escrito para a Coroa por Aldous Penn, Guardião das Datas em Highcrown.",
+		"pages": [
+			{
+				"text": "Ano 0: a Primeira Noite, que os eruditos chamam de Rasgo, embora ninguém saiba dizer o que se rasgou. Dela contamos os nossos anos. Ano 1: os goblins voltam, e começam os muros e os sinos."
+			},
+			{
+				"text": "Ano 3: o Colégio foi queimado. Ano 10, ou perto disso: a pedra cinzenta é achada em Grimdelve. Ano 40, ou perto disso: a Carta da Guarda Noturna, e os Guardiões da Noite são erguidos. Onde os registros divergem, dou ambos e aviso."
+			},
+			{
+				"text": "Ano 60: diz-se que morreu o último erudito formado no Colégio. Ano 100: as bruxas de sebe, que só sabem acender uma vela, são tudo o que resta do dom. Ano 150: a Noite das Lanternas é celebrada em toda vila."
+			},
+			{
+				"text": "Ano 200: os eruditos de Highcrown começam a se perguntar em voz alta se as noites começaram com os antigos magos. O Guardião do Sino pediu que se perguntassem baixinho. Ano 251: as noites pioram. Este livro termina aqui, embora a história não."
+			}
+		]
+	},
+	{
+		"id": "item:book_star",
+		"title": "Motas para Iniciantes",
+		"byline": "Uma cartilha para alunos do primeiro ano do Colégio Astral, pelo mestre Ilbert Quane.",
+		"pages": [
+			{
+				"text": "Lição um. Uma mota é a menor parte do poder próprio do mundo, pequena demais para ser vista de dia. À noite, onde o ar é limpo, você pode ver algumas cintilarem. Olhe, e não estenda a mão. Uma mota que se busca com a mão não vem."
+			},
+			{
+				"text": "Lição dois. As motas se reúnem onde há quietude: nas pedras, nas árvores velhas, no anel de um círculo de pedras. Uma criança com o dom as sente como calor. Uma criança sem o dom sente frio. Nenhuma é melhor. Ambas são mestras."
+			},
+			{
+				"text": "Lição três. As motas respiram com o mundo, para dentro e para fora, suavemente, como um adormecido. Um aluno do primeiro ano que o esqueça as tratará como um poço a esvaziar. Lembre do adormecido. Não se sacode um adormecido para lhe pedir um favor."
+			},
+			{
+				"text": "Lição quatro, a última do período. Por que aprendemos isto? Para que você seja gentil com algo que não pode ver. Peça chá ao mestre. Escreva seu nome na lousa. O resto do curso começa quando você tiver aprendido a esperar."
+			}
+		]
+	},
+	{
+		"id": "item:book_locked",
+		"title": "A Estante Selada",
+		"byline": "Um catálogo de Hobb Lantry, escriba subalterno do Arquivo do Sino da Alvorada.",
+		"pages": [
+			{
+				"text": "A estante selada do Arquivo, como está neste ano. As entradas vão por número, não por título, por ordem do Guardião do Sino. Onde iria um título, anotei a largura da lombada, para reconhecer o livro de novo."
+			},
+			{
+				"text": "N.º 1: um registro dos mestres do Colégio, queimado nas bordas. N.º 2: cartas, atadas com uma fita cinzenta, em número de vinte e uma. N.º 3: três volumes de uma mesma mão, sobre o Véu. Toda leitura é com licença do Guardião do Sino."
+			},
+			{
+				"text": "N.º 4: um livro sem título que está morno ao toque no inverno. N.º 5: desenhos, dobrados pequenos, muito manuseados. N.º 6: um estojo trancado, chave perdida. N.º 7: nada. O lugar está vazio. No ano passado não estava."
+			},
+			{
+				"text": "Um escriba não deve adivinhar, e eu não adivinho. Apenas anoto que a poeira da estante está perturbada na forma de uma mão que não é a minha. Contei ao Guardião do Sino. O Guardião me agradeceu, e a estante foi trancada."
+			}
+		]
+	},
+	{
+		"id": "item:book_skull",
+		"title": "As Últimas Páginas do Explorador",
+		"byline": "Encontrado ao lado de um explorador que não voltou a subir. A tinta escorreu em dois pontos que não são chuva.",
+		"pages": [
+			{
+				"text": "Terceiro nível. Boa veia, cobre e um pouco de estanho. O teto aqui canta quando o vento muda. Acho que há um respiradouro em algum lugar. Marquei três rachaduras e não marquei a quarta. Esse é o erro. Anote."
+			},
+			{
+				"text": "Mais tarde. O teto caiu atrás de mim. A lamparina está boa. O ar está bom. Água para um dia. Ouço os outros cavando, acho, embora talvez seja meu eco. Gritar é desperdício. Guardarei o fôlego para a pedra e as mãos para a corda."
+			},
+			{
+				"text": "A lamparina enfraquece. Venho conversando com o escuro. É mais gentil do que eu esperava. Se lê isto, também é explorador, então ouça: marque cada rachadura. Vá em dupla. Diga a alguém o dia em que voltará. Não são regras. São pessoas."
+			}
+		]
+	},
+	{
+		"id": "item:book_chained",
+		"title": "Para Além do Véu",
+		"byline": "Um tratado de autoria incerta, encontrado acorrentado a uma estante do Colégio. Quem o acorrentou temia o livro, ou por ele.",
+		"pages": [
+			{
+				"text": "I. Supõe-se que o Véu seja uma muralha. Sustento que é uma pele, e que sob ela há algo quente, não maligno, que não sabe que nos toca. É a frase mais esperançosa do tratado."
+			},
+			{
+				"text": "II. As noites não são um ataque. O Crepúsculo, assim chamado, é o que as coisas quentes fazem ao contato de uma mão fria. Nós somos a mão fria. Escrevi esta frase onze vezes e não gosto de nenhuma versão."
+			},
+			{
+				"text": "III. Não deixei método algum. Não há nenhum a deixar, e quem diz tê-lo o está vendendo. O Véu só se toca deixando-o em paz. Feche este livro. Vá dar de comer a alguma coisa. Essa é toda a arte."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_wing",
+		"title": "Os Primeiros Sineiros",
+		"byline": "Breves vidas dos primeiros sineiros, pela irmã Odile Marrow da Ordem do Sino da Alvorada.",
+		"pages": [
+			{
+				"text": "A velha Ysolt tocou o primeiro sino do anoitecer no Riacho dos Cardos, no primeiro inverno. Não tinha sino, então bateu numa relha de arado com uma colher. Todos ouviram. Todos entraram. Disse depois que não era sagrado. Era barulhento."
+			},
+			{
+				"text": "O irmão Tolliver tocou em Grimdelve por quarenta anos e ficou surdo nos últimos dez. Continuou tocando por contagem, pelo pulso. Os mineiros dizem que o sino nunca se atrasou uma vez. Dizem que ele nunca o ouviu, e que por isso."
+			},
+			{
+				"text": "A irmã Perpetua tocou o Sino da Alvorada em Gullhaven durante a grande tempestade. A torre balançava e a corda lhe queimava as mãos. Tocou até o sol nascer. A frota de pesca, perdida no escuro, voltou para casa pelo som."
+			},
+			{
+				"text": "Um sino é só uma panela com língua. Mas conheci gente que não conseguia dormir até ouvir um. Foi isso que os sineiros nos deram: um som de que ter certeza. Que sejam lembrados, e que sejam bem alimentados."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_letter",
+		"title": "Highcrown a Pé",
+		"byline": "Um guia de caminhantes de Ilsa Brandt, que percorreu cada uma de suas ruas duas vezes.",
+		"pages": [
+			{
+				"text": "Entre pelo portão sul ao meio-dia, quando os guardas estão entediados. Adiante ergue-se a Grande Torre do Sino, cujo sino se ouve em todos os bairros. Fique uma vez debaixo dela ao anoitecer, se seus ouvidos aguentarem. Depois, nunca mais."
+			},
+			{
+				"text": "A fortaleza ergue-se na colina, onde vive a rainha Isolde, que raramente é vista. Seus Guardiões da Noite são vistos por toda parte, de capas cinzentas, e são educados se você for. Não lhes pergunte o caminho da fortaleza. Pensarão o pior."
+			},
+			{
+				"text": "Atrás da Torre do Sino fica o Arquivo do Sino da Alvorada. O visitante pode ver o saguão e a sala de chá dos escribas. As estantes além dependem de licença do Guardião do Sino, e a licença raramente é dada. Eu pedi."
+			},
+			{
+				"text": "Coma na praça do mercado, onde as tortas são boas. Durma dentro dos muros, atrás de uma janela fechada, antes do anoitecer. E cuidado com os telhados do bairro velho: os acendedores carregam varas compridas e pouca paciência."
+			}
+		]
+	},
+	{
+		"id": "item:book_first_volume",
+		"title": "A Cartilha do Sino",
+		"byline": "Para as crianças mais novas das escolas do Sino: contar, primeiras letras e regras da escola.",
+		"pages": [
+			{
+				"text": "Um sino acorda a manhã. Duas galinhas ciscam o quintal. Três lamparinas iluminam a janela. Quatro mãos seguram a carroça. Cinco pães esfriam na prateleira. Seis ovelhas descem da colina."
+			},
+			{
+				"text": "Sete janelas se fecham. Oito estrelas sobre o muro. Nove velas para a lareira. Dez para a guarda, bem de pé. Conte duas vezes e devagar, e nunca conte a escuridão."
+			},
+			{
+				"text": "Primeiras letras. Desenhe uma linha para o muro, uma corcova para a colina, uma laçada para o sino e um ponto para a lamparina. Assim a criança aprende a escrever: com as coisas que vê da janela."
+			},
+			{
+				"text": "Regras da escola. Lave as mãos. Pendure o casaco. Não corra no pátio depois do sino do anoitecer. Pergunte ao mestre o quê, e como, e quando. O porquê é para mais tarde, quando você for velho, e o mestre lhe dirá então."
+			}
+		]
+	},
+	{
+		"id": "item:book_green_eye",
+		"title": "Quarenta Palavras de Goblin",
+		"byline": "Reunidas em doze anos de comércio por Josep Ketch, que admite entender mais ou menos a metade.",
+		"pages": [
+			{
+				"text": "Primeiro, a palavra que usam para si mesmos: ruun. Disseram-me que significa a gente, ou nós, ou talvez os que cantam. Um goblin que diz ruun apontando o peito não está ameaçando você. Está se apresentando."
+			},
+			{
+				"text": "Ruunhal. O lugar. O lar deles, embora a palavra também seja usada ao apontar o céu, uma lareira e, uma vez, uma sopa muito boa. Não descobri o que as três coisas têm em comum. Tenho uma teoria sobre a sopa."
+			},
+			{
+				"text": "Sa significa sim, thu significa não, e um goblin que diz os dois juntos está sendo educado sobre algo. Lai é luz, ou lamparina, ou esperança, conforme como se cantarola. Cantarolam mais do que falam. Eu só tenho a fala."
+			},
+			{
+				"text": "O resto das minhas quarenta não anoto aqui, porque metade eu teria de adivinhar, e uma palavra errada dita à pessoa errada ao anoitecer é pior que o silêncio. Aprenda ruun, sa e lai. Diga-as com gentileza."
+			}
+		]
+	},
+	{
+		"id": "item:book_ember_script",
+		"title": "Vela sem Pederneira",
+		"byline": "Um folheto para curiosos de Bryony Tull, bruxa de sebe das Charnecas Altas, que diz ser sobre paciência, na maior parte.",
+		"pages": [
+			{
+				"text": "As pessoas me pedem que ensine. Digo: posso ensinar você a sentar. Depois, somos você e a vela. Nunca acendi uma do mesmo jeito duas vezes, e já acendi muitas."
+			},
+			{
+				"text": "O que posso dizer: fique aquecido. Fique alimentado. Não tente. Quanto mais a mão se estende, menos vem. Uma vela acesa por uma bruxa assustada é uma vela acesa com fósforo. Guardo fósforos para os dias de medo. Não há vergonha nisso."
+			},
+			{
+				"text": "Em algumas noites, perto das pedras da charneca, a vela acende antes de eu terminar de sentar. Não levo o crédito. O ar foi gentil naquela noite. Nessas noites digo obrigada em voz alta, a ninguém, e preparo o chá."
+			},
+			{
+				"text": "Isso é tudo o que sei, e não fingirei o contrário por um livro mais gordo. Se acender uma vela, me diga. Se acender duas, diga como, e eu direi que também não sei. Venha tomar chá. Traga pão."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_ring",
+		"title": "Cartas de uma Prima",
+		"byline": "Cartas de uma prima do outro lado da família, para quem cuida agora da fazenda.",
+		"pages": [
+			{
+				"text": "Casamos fora três gerações atrás, então sou uma Ashgrove só pelo queixo. Minha avó dizia que a família sempre teve jeito com as plantas. Eu disse que ela devia estar falando de repolhos. Ela disse que não."
+			},
+			{
+				"text": "Nossa horta vai estranhamente bem. Os feijões sobem antes de eu fincar as estacas. Pensei que fosse o solo. Meu marido diz que é lisonja. Tenho agradecido aos feijões, baixinho, por precaução."
+			},
+			{
+				"text": "Não pense que quero a fazenda. Quero uma visita de domingo, uma cadeira na cozinha e uma das tortas de Elsbeth, se a receita ainda estiver na família. Dizem que era uma bela casa nos velhos tempos. Dizem muitas coisas."
+			},
+			{
+				"text": "Entre nós corre uma história: alguém da família fez algo terrível uma vez, e por isso nos dispersamos. Não acredito. As famílias se dispersam porque as camas são pequenas e as estradas longas. Escreva de volta. Guardo minhas cartas."
+			}
+		]
+	},
+	{
+		"id": "item:book_rune",
+		"title": "Fragmentos da Estrela Cadente",
+		"byline": "Caderno de campo de Sable Wynn, caçadora de relíquias. Páginas manchadas de chá e de algo mais verde.",
+		"pages": [
+			{
+				"text": "Dia três no Rochedo. O chão é vítreo num anel de quarenta passos. O que caiu aqui caiu devagar, ou o chão seria uma cratera. Achado: um fragmento, morno como pão. Guardado. Não conte a ninguém."
+			},
+			{
+				"text": "Dia cinco. Marcado no mapa velho por um caçador anterior: onze quedas nos anos antes do Rasgo. Conto três ao alcance. As outras são pântano, lago ou a fortuna de alguém. Os fragmentos zumbem quando a lua sobe."
+			},
+			{
+				"text": "Dia seis. Um pensamento de que não gosto. Onze quedas, e então o céu se abriu. Disseram-me que as duas coisas não têm relação. Também me disseram muita coisa pessoas que me venderam mapas. Há fragmentos na minha mesa. Não durmo bem."
+			}
+		]
+	},
+	{
+		"id": "item:book_crystal",
+		"title": "As Pedras Eretas",
+		"byline": "Catálogo dos círculos de pedras de Ardenmere, por um antiquário que confia numa fita métrica.",
+		"pages": [
+			{
+				"text": "Ardenmere tem ao menos quarenta círculos. São mais antigos que a carta, que a Ordem e, creio, que quem quer que tenham sido os construtores. As pedras não são lavradas. São escolhidas. A mão sente a diferença."
+			},
+			{
+				"text": "Meus instrumentos nada dizem. Minha mão, na pedra ao entardecer, diz calor. O Colégio ensinava que os círculos reúnem motas. Não estão errados, mas creio que descrevem apenas a forma da tigela e não a sopa."
+			},
+			{
+				"text": "No maior círculo da Charneca Alta, a grama por dentro é de outro verde. Nenhuma ovelha a pasta. Nada está cercado. As ovelhas simplesmente recusam. Tenho isso como o melhor argumento que conheço para deixar um lugar em paz."
+			},
+			{
+				"text": "Termino com uma instrução simples. Contorne um círculo uma vez, a favor do sol, com a mão em cada pedra. Não diga nada. Não leve nada. Você saberá antes de terminar se é bem-vindo. Eu fui, quase sempre. Uma vez não, e voltei para casa."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_sigil",
+		"title": "O Registro do Colégio",
+		"byline": "O Registro dos Mestres do Colégio Astral, mantido pelo Guardião dos Nomes.",
+		"pages": [
+			{
+				"text": "Primeiro posto, por antiguidade: Ilbert Quane, Mestre dos Começos. Orsolya Marle, Mestra dos Poços. Lucan Thorne, Mestre da Dúvida. Cada um admitido por voto, instruído por três anos, inscrito aqui pela mão do Guardião."
+			},
+			{
+				"text": "Segundo posto: Wilmot Greve, Mestre das Lâmpadas. Dorothea Pask, Mestra do Tempo. Bertrand Sill, Mestre das Pedras. O arquimestre Valen Crane, que se senta acima dos postos e assina por todos, a mão firme e uniforme."
+			},
+			{
+				"text": "Terceiro posto. A última entrada do terceiro posto é um nome riscado com tanta força que a pena rasgou a página. Abaixo, na letra asseada do Guardião: Não se pronuncia nesta casa. O motivo não está registrado."
+			}
+		]
+	},
+	{
+		"id": "item:book_tattered_skull",
+		"title": "As Notas do Caçador de Perdidos",
+		"byline": "O caderno particular de Garrick Voss, que caçava perdidos do amanhecer para o intendente de uma vila de colina.",
+		"pages": [
+			{
+				"text": "Primeira temporada. Quatro pegos na pedreira, dois num celeiro. Todos pequenos, todos fracos de dia. O pagamento é três coroas por cabeça. O intendente diz que é trabalho honesto e acredito. Durmo bem. Anoto só para depois."
+			},
+			{
+				"text": "Terceira temporada. Um deles cantou. Não um grito. Uma melodia, baixa, as mesmas quatro notas. Cantou enquanto eu lhe amarrava as mãos. Pensei: não têm palavras, então cantam. Depois pensei: que coisa estranha de se pensar."
+			},
+			{
+				"text": "Quinta temporada. Um porão junto ao vau velho. Um pequeno, talvez uma criança, com a pata enfaixada onde se cortara em vidro. Alguém a enfaixara. Ninguém de nós. Guardei a corda. Disse ao intendente que o porão estava vazio."
+			},
+			{
+				"text": "Sétima temporada. Parei. Agora crio cabras. O intendente achou outro homem, mais barato e que dorme bem. Ainda ouço as quatro notas em algumas tardes, da colina. Não sei o que significam. Sei que não são para mim."
+			}
+		]
+	},
+	{
+		"id": "item:book_red_star",
+		"title": "Por Que o Dom se Apaga",
+		"byline": "Uma palestra do professor Lucan Thorne da Academia de Highcrown, anotada por seus alunos.",
+		"pages": [
+			{
+				"text": "Há três teorias. Primeira: o dom é uma semente, e as sementes enfraquecem quando plantadas por séculos no mesmo campo. O sangue se cansa. Segunda: é uma dívida e foi cobrada. Terceira, a minha, que é a chata."
+			},
+			{
+				"text": "A minha é esta. O dom é uma vela, e as noites são um vento. Uma vela num quarto parado arde por uma era. Uma vela numa corrente de ar vacila, e seus filhos vacilam, e assim por diante, até o quarto escurecer. Não posso lhes mostrar a corrente."
+			},
+			{
+				"text": "Um aluno pergunta: se as noites são o vento, quem abriu a janela? Respondo: é a pergunta que a Ordem me pediu para parar de fazer. Paro de fazê-la na sala de aula. Não afirmo parar de me perguntar na cama."
+			},
+			{
+				"text": "O dom se foi? Não. Hesta das Charnecas Altas acende uma vela com um pensamento, e eu vi. Um pavio, num quarto seco, num dia parado. Não é uma maravilha. É um pequeno e valente fato. Anotem."
+			}
+		]
+	},
+	{
+		"id": "item:book_green",
+		"title": "Fauna de Ardenmere",
+		"byline": "Guia de campo de um naturalista, escrito à luz do dia, com lacunas onde o autor se escondeu atrás de uma árvore.",
+		"pages": [
+			{
+				"text": "A raposa-vermelha é esperta e mantém distância. O cervo, no outono, não é nem uma coisa nem outra. As lebres boxeiam na primavera. Os ouriços cantarolam entre as folhas. O martim-pescador é a única criatura que vi envergonhada por ser flagrada em beleza."
+			},
+			{
+				"text": "Os sapos cantam nos lagos nas noites mornas, tão alto que se esquece quão pequeno é um sapo. As mariposas vêm aos lampiões. Os vaga-lumes vêm no verão e são a única luz que fiquei grato por achar numa sebe."
+			},
+			{
+				"text": "Algumas criaturas não incluí. As que se movem do outro lado do crepúsculo não têm lugar num guia de campo à luz do dia. Um naturalista deve conhecer a margem da sua página. Vi a margem. Fico deste lado."
+			},
+			{
+				"text": "Uma última nota sobre método. Para conhecer um animal, fique parado uma hora e depois outra. A maior parte do que vale ver em Ardenmere chega na segunda hora, depois que você parou de esperar."
+			}
+		]
+	},
+	{
+		"id": "item:book_night_eye",
+		"title": "A Canção do Porão",
+		"byline": "Escrito por Maribel Corrow, dona da estalagem Hob e Lareira, na noite da primeira geada.",
+		"pages": [
+			{
+				"text": "Ouvi primeiro pela porta do porão, depois do sino, com a casa trancada. Não era arranhão. Não era rosnado. Um cantarolar, fino e constante, como uma chaleira pensando em ferver. Sentei na escada com um atiçador."
+			},
+			{
+				"text": "Durou até a meia-noite. Uma melodia com fim, e então recomeçava. Nunca ouvi coisa tão paciente. Quando finalmente abri a porta, o porão estava vazio, salvo por um ovo de galinha que uma mão havia aquecido."
+			},
+			{
+				"text": "Não contei a ninguém, nem à guarda. Na noite seguinte deixei a porta do porão sem trava e uma tigela de mingau no terceiro degrau. De manhã a tigela estava vazia, lavada, e posta com cuidado ao lado do degrau."
+			},
+			{
+				"text": "Não sei o que cantou no meu porão. Sei que quem quer que fosse disse obrigado, da única maneira que um pano de prato não poderia. Se o porão cantarolar de novo neste inverno, deixarei a porta aberta. Não direi à capitã. Digo a você."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_script",
+		"title": "Um Viajante de Valcrest",
+		"byline": "Notas de um viajante de além das montanhas, que veio ver as famosas noites e ficou pela sopa.",
+		"pages": [
+			{
+				"text": "Em Valcrest temos as mesmas noites, mas as suportamos com mais gosto. Ardenmere as suporta com um lampião, um ensopado e total falta de drama, o que acho espantoso. Eles temem a escuridão e põem a chaleira no fogo. Nós a tememos e escrevemos poemas."
+			},
+			{
+				"text": "Seus costumes são pitorescos. Conversam com suas macieiras. Dão boa-noite às galinhas. Tratam um homenzinho nodoso com lampião como se fosse um ministro de Estado. Fiz anotações. Usarei em minhas memórias, com os nomes trocados."
+			},
+			{
+				"text": "Confesso que errei em uma coisa. Na terceira noite, um ataque chegou à estalagem. A estalajadeira pôs uma colher na minha mão e disse: Segure a porta. Segurei. Nunca fiquei tão assustado nem tão útil. Por favor, não conte a Valcrest."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_flower",
+		"title": "Herbário da Sebe",
+		"byline": "Por Aldith Fenn, que errou duas vezes com cogumelos e ficou mais sábia.",
+		"pages": [
+			{
+				"text": "A mil-folhas estanca um sangramento. A tansagem alivia uma picada. A confrei une o que está quebrado, mas devagar, e não junto de uma ferida ainda suja. A urtiga é sopa, fio e tônico, e a única planta que exige respeito."
+			},
+			{
+				"text": "Aprenda primeiro os venenos. A dedaleira parece amiga e age como ladra. A cicuta parece prima da cenoura. Se não tem certeza, não sabe. Se não sabe, não come. A sebe é generosa, mas não perdoa."
+			},
+			{
+				"text": "Colha pela manhã, depois do orvalho e antes do calor. Leve um terço, deixe dois. Agradeça à planta, em voz alta se quiser, em silêncio se precisar. Não é superstição. É como você garante que haverá sebe no ano que vem."
+			},
+			{
+				"text": "Por último, uma coisa pequena. Quando alguém está doente, a erva é um terço da cura. A chaleira, o cobertor e alguém sentado por perto são os outros dois terços. Nunca encontrei uma sebe onde isso cresça."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_tree",
+		"title": "Caminhando pelas Matas Antigas",
+		"byline": "Notas de um caminhante com mau senso de direção e bom senso de silêncio.",
+		"pages": [
+			{
+				"text": "As matas antigas são velhas como uma avó. Não assustam. Simplesmente têm certeza. Os carvalhos ficam a um braço de distância, e entre eles a luz desce verde e lenta. Caminhe com suavidade. Você é um convidado."
+			},
+			{
+				"text": "Achei uma trilha que não estava em mapa nenhum e a segui até uma clareira onde um círculo de cogumelos crescia em volta de uma pedra plana. Não entrei. Fui bem-educado. Sentei-me fora e comi meu pão e a pedra pareceu contente."
+			},
+			{
+				"text": "As matas não são seguras depois do anoitecer. Não digo isso para assustar. Digo porque as árvores têm suas próprias horas e as criaturas que andam sob elas têm outras. Esteja na borda da mata antes que a luz fique amarela."
+			},
+			{
+				"text": "No caminho de volta, uma raposa caminhou alguns passos à minha frente e olhava por cima do ombro de vez em quando, como para checar se eu vinha. Levou-me até o portão. Nunca fui escoltado com tanta cortesia. Deixei uma maçã no mourão."
+			}
+		]
+	},
+	{
+		"id": "item:book_staring",
+		"title": "Notas sobre a Fome",
+		"byline": "Anotações clínicas do doutor Imre Halloran, médico da enfermaria de Highcrown.",
+		"pages": [
+			{
+				"text": "Caso um. Um goblin trazido ao amanhecer com o braço quebrado. De dia, calmo e trêmulo. Ao anoitecer, selvagem. Rasgou a atadura e mordeu o enfermeiro. À meia-noite já não era paciente nenhum. Anoto: a mudança veio com a escuridão, não com a dor."
+			},
+			{
+				"text": "Caso quatro. O mesmo, mas naquela noite foi mantido no velho porão de pedra sob a capela. Ficou quieto. Dormiu. Perguntei aos pedreiros de que pedra é o porão. Não sabem. É fria e úmida ao toque."
+			},
+			{
+				"text": "Caso nove. Levado numa noite de Grande Brilho às pedras erguidas da charneca, onde o ar cintilava. O paciente, um frenético, acalmou-se entre as pedras e chorou. Registro o choro sem teoria que o explique."
+			},
+			{
+				"text": "Chamo a condição de Fome, por falta de coisa melhor. Não é malícia. Se tenho de dizer a que se parece, diria a um homem que ficou muito tempo sem pão. Não mostrei isto a ninguém, e a Ordem chamaria de sentimentalismo."
+			}
+		]
+	},
+	{
+		"id": "item:book_gold_blade",
+		"title": "Cartas de um Guardião da Noite",
+		"byline": "Cartas para casa de Pell Aldwin, recém-juramentado Guardião da Noite, para a mãe em Riacho dos Cardos.",
+		"pages": [
+			{
+				"text": "Querida mãe, me deram uma capa cinzenta e uma lança e disseram para eu não ser corajoso. Achei que tinha ouvido mal. Disseram que é sendo corajoso que se vai parar na tábua. Tenho de ser cuidadoso, e chato, e estar em casa ao amanhecer."
+			},
+			{
+				"text": "O sargento diz: seja chato. Uma noite chata é uma boa noite. Faz um mês que sou muito chato e o sargento diz que estou indo maravilhosamente. Também estou aprendendo a fazer chá para doze numa só panela."
+			},
+			{
+				"text": "Houve um ataque na quinta noite do mês. Resistimos. Não fugi. Tive medo o tempo todo e ninguém disse uma palavra a respeito, e entendi que aquilo era a gentileza. Depois, minhas mãos tremeram sobre o chá."
+			},
+			{
+				"text": "Mande meias. Diga ao pai que o muro de casa é mais grosso do que parece, e que ele pare de se preocupar com o telhado. Diga olá às galinhas por mim. Sei que você não vai dizer, mas gosto de imaginar você dizendo. Seu filho, Pell."
+			}
+		]
+	},
+	{
+		"id": "item:book_clasped",
+		"title": "A Pedra Cinzenta",
+		"byline": "Contado à Guilda dos Mineiros de Grimdelve pelo velho capataz Dunmar Kell.",
+		"pages": [
+			{
+				"text": "Abríamos uma nova galeria quando a picareta bateu numa veia de pedra cinzenta, fria como um poço. As lamparinas ardiam mais fracas perto dela. Meu avô disse que a pedra bebia a luz. Foi a primeira coisa que se soube sobre a Dampstone."
+			},
+			{
+				"text": "O resto nos ensinou um goblin perdido. O amanhecer o pegou em nosso poço, e ele rastejou até a veia e parou a um passo dela. Não quis chegar mais perto. Tremia como alguém diante de um vento frio. Depois fugiu galeria acima."
+			},
+			{
+				"text": "Naquele inverno erguemos um muro dessa pedra em volta do acampamento. Nenhum goblin o cruzou. Ninguém sabe dizer por quê. A Ordem chama de misericórdia. Os mineiros dizem que a pedra é só algo de que os goblins não gostam, como o gato não gosta de água."
+			},
+			{
+				"text": "Um conselho de velho capataz. A pedra é pesada, fria e úmida ao toque, e um mau telhado. Use-a para muros e lareiras. Não esculpa uma cama com ela, diga o que disserem os funileiros. Pergunte-me como sei."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_pink",
+		"title": "A Noite do Velho Pavio",
+		"byline": "Uma história de ninar para a Noite das Lanternas. Leia devagar e pare quando a criança dormir.",
+		"pages": [
+			{
+				"text": "Na noite mais longa do ano, quando a escuridão é mais espessa e as estrelas são pequenas, um velho de casaco vermelho caminha de vila em vila com uma tesoura de prata e o bolso cheio de fósforos."
+			},
+			{
+				"text": "Chamam-no de Velho Pavio, e ele apara cada lamparina do mundo, uma por uma, para que a luz queime limpa e as pessoas possam dormir. Não acorda os cães. Não acorda os bebês. Acorda só as lamparinas, e elas ficam felizes."
+			},
+			{
+				"text": "Certa vez um menino ficou acordado para vê-lo. O Velho Pavio entrou pelo buraco da fechadura, fino como um desejo, aparou a lamparina e sorriu. O menino disse: Mas você não é de verdade. O Velho Pavio disse: Não. Mas a lamparina é, e a noite, e você."
+			},
+			{
+				"text": "E de manhã o último pavio da rua estava um pouco comprido, e o menino soube. Nunca contou a ninguém. Cresceu, aparou lamparinas ele mesmo e deixou um pavio um pouco comprido para as crianças. É assim que a história se guarda. Boa noite."
+			}
+		]
+	},
+	{
+		"id": "item:book_smiling_orange",
+		"title": "A Cozinheira do Lar",
+		"byline": "Por Bess Quillfeather, da estalagem do Riacho dos Cardos. Cozinhar para seis, para doze ou para quem bater.",
+		"pages": [
+			{
+				"text": "Uma lareira também é conversa. Faça o fogo baixo e lento, com carvalho para o calor e macieira para a doçura. Uma panela que ferve em fogo brando o dia todo vale três que fervem uma hora. Salgue cedo, tempere tarde, prove sempre."
+			},
+			{
+				"text": "Ensopado: o que houver na adega, cebolas primeiro, um osso para o fundo, uma colher de vinagre para despertá-lo. Pão: veja Elsbeth, ela é melhor. Queijo: paciência. Sopa durante um ataque: grossa, quente, em canecas, para as mãos ficarem livres."
+			},
+			{
+				"text": "Uma cozinheira aprende duas coisas. As pessoas lembram mais de terem sido alimentadas do que do que foi dito. E ninguém nunca se arrependeu de ficar para mais uma tigela. Ponha um lugar a mais. Sempre há alguém que precisa."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_gem",
+		"title": "Curiosidades de Ostmark",
+		"byline": "Catálogo de um comerciante de raridades das Cidades Livres. Nada do que está listado funcionou. Tudo o que está listado é encantador.",
+		"pages": [
+			{
+				"text": "Lote um: uma caixa de face de vidro, que zumbe fracamente. Em Ostmark, dizem, aparece uma imagem no vidro. Aqui mostra apenas o dono, parecendo intrigado. Excelente para a lareira. Lote dois: uma cadeira de rodas que rola mas, ai, não vai a lugar nenhum."
+			},
+			{
+				"text": "Lote três: uma peça de porcelana branca com uma corrente, belíssima, de uso desconhecido. Coloquei-a no jardim e as rosas vão bem. Lote quatro: um armário que zumbe. Lá dentro faz frio. Guardamos o queijo ali e o queijo, admito, está perfeitamente contente."
+			},
+			{
+				"text": "Uma nota ao comprador. Ninguém em Ardenmere consegue fazer nenhuma destas coisas funcionar, e suspeito que ninguém em Ostmark também. Vendem-se na confiança, na beleza e no prazer de possuir um mistério. Nunca tive uma reclamação. Tive muitos convites para o chá."
+			}
+		]
+	},
+	{
+		"id": "item:book_watching",
+		"title": "O Boato de Lanternhold",
+		"byline": "Contado na estalagem Amurada Salgada por Nan Thessaly, marinheira, que jura ser verdade e jura há anos.",
+		"pages": [
+			{
+				"text": "O vendaval de outono nos empurrou para o norte, além da última rocha cartografada, e o mar ficou negro e liso como ardósia. Sem estrelas. Então, adiante, uma luz. Um lampião, depois três, depois cem, enfiados numa margem como contas."
+			},
+			{
+				"text": "Havia gente no cais. Acenaram para entrarmos, chamando numa língua como a nossa com os cantos gastos. Alguns tinham orelhas pontudas. Uma velha me deu chá numa xícara com uma galinha pintada. Era um bom chá."
+			},
+			{
+				"text": "Não quiseram dizer onde estavam. Disseram apenas que eram Lanternhold, e que mantinham as luzes acesas para quem delas precisasse, de um lado ou do outro. Achei estranho o modo de dizer. Pensei muitas coisas."
+			},
+			{
+				"text": "Ao amanhecer o navio estava em mar aberto, um dia ao sul de onde eu juraria ter estado. A tripulação diz que sonhei. A xícara está no meu baú de marinheira. A galinha está um pouco gasta. Bebo dela em toda Noite das Lanternas."
+			}
+		]
+	},
+	{
+		"id": "item:book_crown",
+		"title": "Os Anos da Carta",
+		"byline": "Um relatório à Coroa de Marta Pellam, primeira escriba dos Guardiões da Noite.",
+		"pages": [
+			{
+				"text": "Antes da Carta, cada vila mantinha a própria guarda, ou não mantinha. Alguns muros eram de pedra, outros eram sebes. Uma vila com um bom muro não perdia nada. Uma vila sem ele perdia os filhos. A Coroa não suportou isso."
+			},
+			{
+				"text": "A Carta fixou três regras. Toda vila mantém uma guarda. Toda guarda tem uma lâmpada, um sino e uma escala. Toda cidade paga uma guarda permanente, os Guardiões da Noite, que respondem à Coroa e não ao prefeito."
+			},
+			{
+				"text": "Os Guardiões da Noite foram odiados no começo. Levavam grão para o óleo das lâmpadas e homens para os muros. Então veio o primeiro inverno, e as vilas que tinham pago ainda estavam de pé. Depois disso foram agradecidos, um pouco, e quase sempre em particular."
+			},
+			{
+				"text": "Uma guarda não é coisa de heróis. É uma escala, uma garrafa de chá e alguém acordado quando você não consegue. Foi isso que a Carta construiu. É por isso que as vilas ainda estão de pé, e por isso mantenho a escala em ordem."
+			}
+		]
+	},
+	{
+		"id": "item:book_pale_mark",
+		"title": "Os Nomes no Muro",
+		"byline": "Um registro copiado por Ede Marrin, escriba do Riacho dos Cardos, dos nomes gravados na parede da capela.",
+		"pages": [
+			{
+				"text": "Por que um muro. Um livro pode se perder, uma tábua pode queimar. A pedra é lenta. Gravamos cada nome onde toda a vila passa a caminho do sino, para que ninguém diga que não sabia quem foi levado."
+			},
+			{
+				"text": "Os nomes antigos estão gastos. Orlan Ash, um lavrador, no primeiro inverno. As irmãs Garrow, que foram buscar água. Um bebê sem nome, gravado apenas como o filho dos Hale, porque a família não ficou para lhe dar um."
+			},
+			{
+				"text": "Os nomes mais novos são nítidos. Wat Hollin, trinta e um. Dory Pike, nove. Bett Corley, que saiu para achar o marido e que ninguém achou. Muitos não foram vistos partindo. Simplesmente não estavam no café da manhã."
+			},
+			{
+				"text": "Resta espaço no muro. Não gosto de saber disso. Todo ano o pedreiro pergunta se deve deixar lugar, e todo ano o intendente diz que sim, um pouco. Acrescento uma linha ao fim deste registro: que o espaço fique vazio."
+			}
+		]
+	},
+	{
+		"id": "item:book_heart",
+		"title": "Cartas entre Sinos",
+		"byline": "Cartas entre dois sineiros do Sino da Alvorada, guardadas por um deles numa fita.",
+		"pages": [
+			{
+				"text": "Primeira carta. A torre leste está fria. Suas mãos seriam mais quentes que as minhas na corda, mas estou aprendendo. Contei os toques esta manhã e perdi a conta em trinta, pensando em você. O sino não se importou. O sino é generoso."
+			},
+			{
+				"text": "Resposta. A torre oeste é mais fria, se é que você acredita. Uma pomba fez ninho na janela do sino e não tenho coração de movê-la. Toco em volta dela. Ela parece aprovar. O Guardião do Sino diz que não está nas regras. Eu digo que há lugar."
+			},
+			{
+				"text": "Mais tarde. Uma geada dura. Um ataque noturno, três ruas adiante. Tocamos o dobre longo, e pensei em cada mão em cada corda de Ardenmere, todos puxando rumo à mesma manhã. Você era uma delas. É um grande consolo no escuro."
+			},
+			{
+				"text": "Última carta. A primavera está chegando. Encontre-me ao pé da torre leste na primeira alvorada limpa, e tocaremos juntos, nós dois, o mais alto que a corda permitir. Traga pão. Eu levarei as desculpas da pomba."
+			}
+		]
+	},
+	{
+		"id": "item:book_black_eye",
+		"title": "O Aviso do Vidro-Cicatriz",
+		"byline": "Escrito por um sobrevivente e afixado em cada travessia das Terras Cicatriz. Leia antes de ir.",
+		"pages": [
+			{
+				"text": "O vidro é velho, afiado e morno ao toque. Retém motas mesmo de dia. Isso significa que as coisas que andam à noite, os ossos sobretudo, andam ali ao meio-dia. Não confie no sol nas Terras Cicatriz. Ele só decora."
+			},
+			{
+				"text": "Vá pela linha das árvores mortas, nunca pela cintilante. Leve água. Leve sal. Pise onde outros pisaram. Não pegue os cacos bonitos, eles zumbem e mordem. Não durma. Se ouvir seu nome, não é um amigo."
+			},
+			{
+				"text": "Entrei em quatro. Saíram dois. O terceiro está na parede da travessia e não o olho. O quarto eu carreguei e não carreguei bem o bastante. Conto isso para que acredite no resto."
+			},
+			{
+				"text": "Se precisar atravessar, atravesse na hora cinzenta antes do amanhecer, quando o vidro está mais frio. Atravesse rápido e em silêncio. E quando chegar ao outro lado, vire-se e agradeça ao chão. Ele não o levou. Isso é um favor."
+			}
+		]
+	},
+	{
+		"id": "item:book_long_watch",
+		"title": "A Longa Vigília",
+		"byline": "Uma história de Ardenmere para as escolas do Sino, escrita pela irmã Wenna Hale da Ordem do Sino da Alvorada.",
+		"pages": [
+			{
+				"text": "Há muito tempo, na Era das Motas, a magia era tão comum quanto o pão. Uma criança em cada vinte nascia com o dom. Os feiticeiros erguiam muros com uma palavra e curavam uma perna quebrada da noite para o dia. Sua grande escola ficava no Rochedo da Estrela Cadente: o Colégio Astral."
+			},
+			{
+				"text": "As antigas estradas, pontes e torres de vigia que hoje jazem em ruínas foram erguidas pelos senhores magos. Mas cada geração de feiticeiros era um pouco mais fraca que a anterior. Os sábios chamaram isso de tempo de escassez e esperaram que passasse. Não passou."
+			},
+			{
+				"text": "Então veio a Primeira Noite. Numa noite do fim do outono, goblins saíram da escuridão por todo o reino. Milhares se perderam, e muitos foram levados e nunca encontrados. Ao amanhecer, os goblins tinham sumido. Ao anoitecer, voltaram."
+			},
+			{
+				"text": "No ano seguinte, a Coroa ordenou que cada vila erguesse um muro e tocasse um sino ao anoitecer e ao amanhecer. Assim nasceu a nossa Ordem. No terceiro ano, o povo assustado culpou os magos e queimou o Colégio. Foi um ato cruel, e seus livros se perderam."
+			},
+			{
+				"text": "Alguns anos depois, os mineiros de Grimdelve encontraram a Dampstone, a pedra cinzenta que os goblins evitam. Nossas lareiras são feitas dela até hoje. Então a Carta da Guarda Noturna deu a cada vila a sua guarda, e a Coroa ergueu os Guardiões da Noite para proteger as cidades."
+			},
+			{
+				"text": "Por que vêm as noites? Alguns culpam a lua, outros, em sussurros, os antigos magos. A Ordem ensina que as noites são uma provação e que não nos cabe saber mais. O que sabemos é isto: toda noite termina, e o sino toca ao amanhecer."
+			},
+			{
+				"text": "Por isso mantenha a lanterna aparada e as janelas trancadas. Vigie o céu no Grande Brilho, quando as noites são piores. Acenda cada janela na Noite das Lanternas e vigiem juntos. Esteja em casa antes do sino da tarde. Semeie pelo sol, durma pelo sino."
+			},
+			{
+				"text": "Dentro da contracapa, em letras grandes de criança: Edwin Ashgrove, seu livro. Quando eu crescer, serei Guardião da Noite."
+			}
+		]
+	},
+	{
+		"id": "item:book_lantern_keeper",
+		"title": "O Guardião das Lanternas",
+		"byline": "Um manual para quem cuida dos lampiões da rua, por Wilmot Cray, acendedor de Highcrown.",
+		"pages": [
+			{
+				"text": "Apare o pavio toda tarde, curto e reto. Um pavio longo fumega, e um lampião que fumega é um lampião que morre às três da manhã, quando você dorme. Limpe o vidro com um pano seco. Nunca molhado."
+			},
+			{
+				"text": "Óleo. De colza no verão, de peixe nas cidades da costa, e nunca o barato no Grande Brilho. Nas noites em que o céu cintila, cada lamparina arde mais faminta. Encha-as até o gargalo e leve um frasco."
+			},
+			{
+				"text": "Noite das Lanternas. Toda janela está acesa, e assim cada lampião da rua importa menos, mas acenda o da esquina por último. Assim a rua nunca fica escura entre uma casa e a seguinte, nem por um instante."
+			},
+			{
+				"text": "As crianças dizem que o Velho Pavio apara os lampiões na Noite das Lanternas, de casaco vermelho. Deixo que digam. No último lampião deixo o pavio um pouco longo, para que de manhã a história seja verdadeira. Não me custa nada."
+			}
+		]
+	},
+	{
+		"id": "item:book_mortar_dampstone",
+		"title": "Argamassa e Dampstone",
+		"byline": "Regras para assentar Dampstone, pela mestra Brenna Flint, mestra pedreira de Grimdelve.",
+		"pages": [
+			{
+				"text": "Assente uma fiada de pedra cinzenta no pé e outra no topo, com pedra comum entre elas. Duas fiadas guardam o frio do muro. Uma terceira é para os muito assustados, e não há vergonha nisso."
+			},
+			{
+				"text": "Misture a argamassa com cascalho da própria pedra. Argamassa de outro lugar esfarela na umidade, e a primeira geada forte abre as juntas. Cascalho cinza, cal e água de um poço fundo. Nada de água de riacho. Nunca."
+			},
+			{
+				"text": "Não deixe nenhuma fresta, por pequena que seja. Goblins acham uma junta como a água acha. Se precisar deixar uma abertura, faça dela uma porta, pendure uma porta nela e tranque a porta. Uma fresta honesta é melhor que uma escondida."
+			},
+			{
+				"text": "As pedras da lareira são Dampstone, e é por isso que uma casa habitada guarda a sua soleira. Se você sabe assentar uma boa lareira, sabe assentar um muro. O resto é paciência e joelhos ruins. Os meus são péssimos. Os muros são ótimos."
+			}
+		]
+	},
+	{
+		"id": "item:book_watch_songs",
+		"title": "Canções da Guarda",
+		"byline": "Reunidas por Dabney Farrow, que fazia mal a guarda e cantava bem.",
+		"pages": [
+			{
+				"text": "A ronda do lampião. Ande pelo muro e cante devagar. Uma lamparina alta e uma baixa. Conte as pedras, conte as estrelas. Aqui nada há que não seja nosso. Volta e volta até a manhã chegar, volta e volta até o sol."
+			},
+			{
+				"text": "Chá às três. Ah, a chaleira está no fogo às três, e o muro ainda está de pé. Quem trouxe os biscoitos? Eu não. Eu não. Ah, a chaleira está no fogo às três, e ninguém dorme, e se alguém dorme, bem, não contaremos à capitã."
+			},
+			{
+				"text": "Segurem o muro. Segurem o muro, segurem o muro, uma mão e depois a outra. Segurem o muro, segurem o muro, eu seguro meu irmão. Quando a escuridão vier por cima da colina, vamos segurá-la quieta, vamos segurá-la quieta."
+			},
+			{
+				"text": "Canção de ninar para um novo vigia. Quieto agora, pequeno, o muro é alto. A lamparina está acesa e as estrelas estão perto. Se você tem medo, tudo bem. Todos tivemos medo na primeira noite. Durma um pouco. Acordamos você às três."
+			}
+		]
+	},
+	{
+		"id": "item:book_ashgrove_ledger",
+		"title": "O Livro-Caixa de Ashgrove",
+		"byline": "Mantido por Edwin Ashgrove, fazendeiro, em letra simples e humor mais simples ainda.",
+		"pages": [
+			{
+				"text": "Primavera. Cevada de semeadura, dois sacos. Óleo de lamparina, seis frascos, mais caro que no ano passado. Consertei a cerca norte, de novo. Paguei ao Sino da Alvorada o dízimo em ovos, o que o Guardião do Sino diz que não funciona assim."
+			},
+			{
+				"text": "Verão. Vendi quarenta ovos, um carneiro e uma carroça ruim. Comprei uma carroça boa. As galinhas põem bem. Vaca indisposta. Nota: a nova ovelha cinzenta não fica no cercado e tem opiniões sobre portões."
+			},
+			{
+				"text": "Outono. Feira da colheita. Contratei dois ajudantes por uma semana. Ataques: três, todos leves, todos depois do jantar. Gastei mais em venezianas do que em semente. O Guardião da Noite diz que é assim que uma fazenda continua sendo fazenda."
+			},
+			{
+				"text": "Inverno. O telhado aguentou. Contas pagas, por pouco. Ao pé desta página Elsbeth escreveu a lápis: E as macieiras? Não as anotei. Não custam nada. Vai continuar assim."
+			}
+		]
+	},
+	{
+		"id": "item:book_elsbeth_receipts",
+		"title": "As Receitas de Elsbeth",
+		"byline": "Elsbeth Ashgrove, cozinheira de fazenda. Para quem ficar depois neste fogão.",
+		"pages": [
+			{
+				"text": "Pão de aveia. Quatro xícaras de aveia, uma de farinha, água até parecer uma boa discussão, uma pitada de sal. Assar até a casca soar ao ser batida. Comer quente. O pão endurece no terceiro dia, então coma antes."
+			},
+			{
+				"text": "Torta de ovos e alho-poró. Seis ovos, três alhos-porós, um pouco de creme, massa só embaixo. Não pergunte por quê. Edwin gostava da massa em cima, eu embaixo, e a torta gostava de nós dois quando ficava quieta."
+			},
+			{
+				"text": "Manteiga de maçã. Maçãs caídas, descascadas, com sidra e cravo, uma tarde em fogo baixíssimo. Mexa pensando em outra coisa. Uma panela vigiada demais queima. Uma panela com quem se fala com jeito, não."
+			},
+			{
+				"text": "Última página. Em algumas noites faço sopa sem motivo e deixo no parapeito. De manhã a tigela está vazia. Não pergunto. Lavo a tigela. Se achar isto, pode fazer o mesmo, e mantenha a chaleira quente."
+			}
+		]
+	},
+	{
+		"id": "item:book_edwin_almanac",
+		"title": "O Almanaque de Edwin",
+		"byline": "Almanaque da fazenda de Edwin Ashgrove: ditados, datas e o que o tempo fez no ano passado.",
+		"pages": [
+			{
+				"text": "Semeie a cevada quando o abrunheiro florescer, não antes. Geada no espinho, geada na muda. Se as galinhas se acomodarem cedo ao entardecer, recolha a roupa. Se não se acomodarem de jeito nenhum, recolha tudo."
+			},
+			{
+				"text": "Chuva antes das sete, bom tempo às onze. Uma alvorada vermelha é mau presságio para a roupa e bom para a noite, pois os goblins preferem tempo cinzento. Uma longa estiagem pede uma prece e um balde, nessa ordem."
+			},
+			{
+				"text": "Nota para o herdeiro, se houver: as macieiras junto ao muro sul florescem dez dias atrasadas e dão a melhor fruta. Converse com elas. Não diga a ninguém que eu contei. Não é magia. É boa educação."
+			},
+			{
+				"text": "O ano gira com a primeira geada e a primeira noite dura. Anotei-as por onze anos e nunca caem no mesmo dia. Essa é a lição de um almanaque: ensina a olhar pela janela."
+			},
+			{
+				"text": "Plano para um canteiro curto, a oeste da porta: cenouras, repolhos, pepinos, vagens, beterraba e uma abóbora na ponta para fazer companhia. Não é a melhor terra. Tem a luz do entardecer. É lá que eu penso."
+			},
+			{
+				"text": "Sopa, parapeito, sino. Nessa ordem. Todo o resto deste livro pode esperar até de manhã."
+			}
+		]
+	},
+	{
+		"id": "item:book_seedsmans_year",
+		"title": "O Ano do Semeador",
+		"byline": "Por Hobb Bentwhistle, vendedor de sementes de três cidades de feira, para quem planta por ofício ou por amor.",
+		"pages": [
+			{
+				"text": "Primavera. Semeie o que o solo suporta, não o que o coração quer. Cenouras gostam de terra solta, repolhos de terra firme. Guarde a semente seca e no escuro, nunca num celeiro onde os ratos fazem reunião."
+			},
+			{
+				"text": "Verão. Regue ao entardecer, não ao meio-dia, e nunca tão tarde que as folhas durmam molhadas. Arranque as ervas daninhas ainda jovens, saem como dente mole. Deixe um feijão, uma abóbora e um girassol irem a semente para o ano que vem, por mais fome que tenha."
+			},
+			{
+				"text": "Outono. Colha a semente numa tarde seca e etiquete antes de achar que vai lembrar. Não vai. Inverno. Conserte ferramentas, conserte planos e releia este livro. Todo ano ele diz algo diferente. É o leitor que muda."
+			}
+		]
+	},
+	{
+		"id": "item:book_kind_to_hens",
+		"title": "Gentil com as Galinhas",
+		"byline": "Por Marta Pennywhistle, que cria galinhas há quarenta anos e foi bicada pela maioria delas.",
+		"pages": [
+			{
+				"text": "Uma galinha quer quatro coisas: palha seca, um poleiro alto, um banho de terra e ser deixada em paz. Dê isso e ela lhe dará um ovo por dia e, vez ou outra, uma opinião. Nunca persiga uma galinha. Ela se lembra."
+			},
+			{
+				"text": "Tranque-as ao entardecer, sempre, e conte duas vezes. Em estação dura, galinhas bem alimentadas põem melhor que assustadas. Galinhas que cantam no poleiro estão contentes. As que calam de repente dizem algo com o corpo todo."
+			},
+			{
+				"text": "Agora, a galinha de olhos vermelhos que chega do crepúsculo. Não a enxote. Não é uma galinha como a entendemos. Cerque-a, use luvas, dê-lhe grão, e ela porá ovos vermelhos e será mal-educada com você por anos. Acho um trato justo."
+			},
+			{
+				"text": "Último conselho. Converse com suas galinhas. Não por elas, por você. Uma fazenda é um negócio solitário e as galinhas são as únicas colegas que não discutem o preço. Agora vá. Está quase anoitecendo e alguma não foi contada."
+			}
+		]
+	},
+	{
+		"id": "item:book_herd_paddock",
+		"title": "Rebanho e Cercado",
+		"byline": "Notas de um pastor que nunca aprendeu a se apressar. Para quem cria uma vaca, uma cabra, algumas ovelhas, um porco e um cavalo.",
+		"pages": [
+			{
+				"text": "A vaca quer rotina mais que capim. Ordenhe-a na mesma hora e ela dará. A cabra quer uma cerca mais alta do que ela pensa. Ovelhas querem companhia. Uma ovelha sozinha é uma ovelha triste, e uma ovelha triste é uma ovelha perdida."
+			},
+			{
+				"text": "O porco é mais esperto do que parece, e parece esperto. Nunca mantenha um porco num chiqueiro que ele sabe abrir, e nunca lhe dê nome se pretende ser sensato. O cavalo lembra cada gentileza e cada cenoura. Dê as duas com generosidade."
+			},
+			{
+				"text": "A riqueza de uma fazenda é seu rebanho, e a riqueza de um rebanho é a sua atenção. Ao entardecer, recolha-os, conte-os e diga boa-noite em voz alta. O rebanho com quem se fala dorme melhor, e o pastor também, descobri."
+			}
+		]
+	},
+	{
+		"id": "item:book_skep_keeper",
+		"title": "O Guardião de Colmeias",
+		"byline": "Pelo velho Hale do campo de trevo, que deixa as abelhas falarem quase tudo.",
+		"pages": [
+			{
+				"text": "Uma cesta é um cesto trançado, uma colmeia é um lar. Ponha-a ao sol, longe do vento, com a porta virada para longe do caminho. Abelhas não gostam de ser encaradas. Aproxime-se devagar, de lado, com as mãos mornas e sem pressa."
+			},
+			{
+				"text": "Primavera: alimente-as se o frio foi longo. Verão: dê espaço, ou elas enxameiam. Se um enxame pender de um galho, não o amaldiçoe, é um presente à procura de endereço. Outono: tire só o que puderem ceder."
+			},
+			{
+				"text": "As abelhas obedecem ao dia. Ao entardecer voltam para casa, cerram fileiras e zumbem baixo a noite inteira. Sentei-me junto às colmeias durante um ataque e não ouvi nada pior que esse zumbido. Não digo que nos proteja. Digo que me faz companhia."
+			},
+			{
+				"text": "Se for lembrar de uma coisa só: o mel não é feito para nós. É feito para o inverno e temos direito a uma parte. Agradeça junto à colmeia e sinta de verdade. Elas sabem. Não me pergunte como. Parei de perguntar."
+			}
+		]
+	},
+	{
+		"id": "item:book_orchard_year",
+		"title": "O Ano do Pomar",
+		"byline": "Por Tamsin Orrel, fruticultora, que esperou muitos anos por muitas maçãs.",
+		"pages": [
+			{
+				"text": "Inverno: pode num dia seco, cortando para deixar entrar a luz e passar o vento. Uma árvore é uma conversa em câmera lenta. Corte demais e ela emburra um ano. Corte de menos e ela discute dois."
+			},
+			{
+				"text": "Primavera: floração, e prenda a respiração. Uma geada tardia pode levar o ano numa noite. Não queime nada, não deseje nada e traga as abelhas. Verão: desbaste a fruta. Dói. Uma árvore que carrega tudo não carrega nada bem."
+			},
+			{
+				"text": "Outono: colha quando a fruta se solta com um giro, não com um puxão. Guarde na palha, separadas, no fresco. As caídas, para o porco e o barril de sidra. Uma maçã machucada não é fracasso. É apenas a próxima receita."
+			},
+			{
+				"text": "Tenho uma árvore velha que não deu nada por nove anos e então, numa primavera, mais do que eu podia carregar. Não fiz nada diferente. Alguém me disse uma vez que uma árvore dá quando decide que você fica. Eu fiquei."
+			}
+		]
+	},
+	{
+		"id": "item:book_fishers_tides",
+		"title": "As Marés do Pescador",
+		"byline": "Por Jonas Saltmarsh de Gullhaven, com correções da esposa em outra tinta.",
+		"pages": [
+			{
+				"text": "A maré sobe duas vezes ao dia e atrasa cerca de uma hora a cada vez. Lembre-se disso e nunca se afogará num cais. Marés vivas depois da lua nova e cheia, mortas entre elas. Planeje o dia pela água, não pelo relógio."
+			},
+			{
+				"text": "Arenque na primavera, puxado para perto ao amanhecer, salgado e barrilado no mesmo dia. Enguia no outono, apanhada em armadilhas à luz de lamparina. Conserte as redes dentro de casa e conserte bem. Um buraco é uma promessa feita ao mar, e o mar cumpre as suas."
+			},
+			{
+				"text": "Ao entardecer, as escadas são recolhidas. Não discuta com o entardecer. O que encalha nas cavernas da maré não é da nossa conta, e uma lamparina não é isca. Os velhos dizem que goblins não vadeiam além do joelho. Testei uma vez. Uma."
+			},
+			{
+				"text": "A lápis, em outra letra: Ele não testou uma vez. Testou três, e eu o carreguei para casa duas. Venha jantar. Tem enguia. Venha antes de a maré virar, as tábuas são retiradas ao entardecer."
+			}
+		]
+	},
+	{
+		"id": "item:book_metals_forge",
+		"title": "Metais e a Forja",
+		"byline": "Por um ferreiro da forja do Riacho dos Cardos, que aprendeu com um ferreiro que aprendeu com um ferreiro.",
+		"pages": [
+			{
+				"text": "O cobre é macio e gentil e cede a uma má ideia. O ferro é honesto e segura um fio se você o mantiver no fogo com paciência. O bronze, cobre e estanho, é para quem valoriza o toque de um sino. O aço é ferro a quem disseram o que ser."
+			},
+			{
+				"text": "Aqueça até a cor de um damasco maduro, nunca até o branco. Martele com regularidade, girando, e tempere em óleo, não em água, a menos que queira rachá-la. Uma lâmina se tempera uma vez. Um erro nesse momento vive para sempre na parede."
+			},
+			{
+				"text": "Ferramentas duram mais que espadas. Uma boa enxada vale mais que uma espada, porque alimenta uma casa por quarenta anos. Faça o cabo para a mão que o segurará. Uma ferramenta que serve não é notada. Essa é toda a arte."
+			},
+			{
+				"text": "Por último. A dampstone aceita um bom fio e mau gênio, e não domino nenhum dos dois. Use um avental de couro e deixe um balde junto à porta. Ferreiros não morrem de velhice. Morrem de um avental esquecido no gancho."
+			}
+		]
+	},
+	{
+		"id": "item:book_tide_caves",
+		"title": "Cavernas da Maré",
+		"byline": "Lições da frota pesqueira de Gullhaven, aprendidas do jeito frio, para quem acha que uma caverna é só uma caverna.",
+		"pages": [
+			{
+				"text": "As cavernas ao norte do porto são ricas em caranguejos e pobres em sorte. Enchem pelos fundos, não pela frente, então a água que o prende vem de trás. Entre na vazante. Saia na metade. Leve uma corda e um amigo."
+			},
+			{
+				"text": "Nas câmaras secas do fundo você pode achar coisas que o mar guardou. Cordas, tábuas, uma lamparina, uma bota. Deixe a bota. Nas poças há algas luminosas, bonitas e péssimas para o estômago."
+			},
+			{
+				"text": "Ao anoitecer as cavernas pertencem ao que o amanhecer deixou para trás. Goblins encalhados se amontoam ali, molhados, emburrados e não tão perigosos quanto parecem, mas eu não apostaria um dedo. Se a luz ficar alaranjada, você está atrasado."
+			},
+			{
+				"text": "Meu avô chegou aos noventa neste ofício com três regras. Conheça a maré. Conheça a saída. E nunca vá a uma caverna porque outro voltou dela com uma história. É o único homem que conheço que nunca contou uma."
+			}
+		]
+	},
+	{
+		"id": "item:book_capybara_tale",
+		"title": "O Conto da Capivara",
+		"byline": "Um conto para os ouvintes menores, sobre uma capivara, um goblin e uma lagoa bem quentinha.",
+		"pages": [
+			{
+				"text": "Era uma vez uma capivara que vivia na lagoa da fazenda e nunca se apressara na vida. Os sapos se apressavam. Os patos se apressavam. O fazendeiro, mais que todos. A capivara ficava na água de olhos entreabertos e pensava: Para quê?"
+			},
+			{
+				"text": "Certo entardecer, um pequeno goblin saiu rastejando dos juncos. Estava molhado, zangado e muito faminto. Os sapos fugiram. Os patos fugiram. A capivara não fugiu. Só se afastou um pouco, para abrir espaço."
+			},
+			{
+				"text": "O goblin sentou-se na água morna. Nunca tinha estado aquecido. Esqueceu de ficar bravo. Esqueceu de ter fome. Fechou os olhos. E quando o céu ficou rosa, a capivara não tinha sido mordida nem uma vez."
+			},
+			{
+				"text": "Ao amanhecer o goblin tinha ido embora, mas um pouco adiante na margem havia uma pedra lisa e cinzenta, deixada como um obrigado. A capivara empurrou-a para a lagoa. Ela ainda está lá. A pedra também. Não se apresse. Por nada."
+			}
+		]
+	},
+	{
+		"id": "item:book_gloam_hen_fable",
+		"title": "A Fábula da Galinha do Crepúsculo",
+		"byline": "Uma fábula contada na Charneca Alta, geralmente quando alguém está sendo ganancioso.",
+		"pages": [
+			{
+				"text": "Um fazendeiro encontrou uma galinha de olhos vermelhos no portão num entardecer e a levou para dentro. De manhã ela pôs um ovo vermelho, muito bonito. O fazendeiro disse: Ponha dois. A galinha não disse nada. Só olhou para ele com um olho vermelho."
+			},
+			{
+				"text": "No dia seguinte pôs dois. O fazendeiro disse: Ponha quatro. No dia seguinte pôs quatro, e o celeiro esfriou. O fazendeiro disse: Ponha dez. A galinha pôs dez e eles começaram a zumbir, os dez, um som baixo, baixíssimo, como se algo distante estivesse sendo acordado."
+			},
+			{
+				"text": "Naquela noite o lampião do fazendeiro apagou sozinho. Algo estava na porta do celeiro, alto, magro e muito paciente. A galinha, no poleiro, olhou para o fazendeiro. Depois olhou para a porta. Disse: Só ponho o que me pedem."
+			},
+			{
+				"text": "Dizem que o fazendeiro nunca foi encontrado. Dizem que a galinha saiu ao amanhecer, de olhos vermelhos fechados, e o celeiro estava vazio e limpo. A moral, crianças, é: peçam um ovo por dia e digam obrigado. A galinha já ouviu."
+			}
+		]
+	},
+	{
+		"id": "item:book_inn_tales",
+		"title": "Contos e Rumores de Estalagem",
+		"byline": "Reunido de muitas tavernas por um ouvinte paciente. O autor não garante nada.",
+		"pages": [
+			{
+				"text": "Dizem que um homem do Riacho dos Cardos vendeu ao padeiro um pão assombrado e o padeiro o comeu mesmo assim. Dizem que foi o melhor que ele já fez. Dizem que agora o padeiro o ouve cantarolar na despensa e acha isso relaxante."
+			},
+			{
+				"text": "Dizem que a Guarda Noturna tem um fantasma na folha de pagamento. Dizem que um guardião da noite de Highcrown não dorme desde o Rasgo e tem uma barba muito boa. Dizem que os mercadores piscam um para o outro na praça quando acham que ninguém vê, e essa eu acredito."
+			},
+			{
+				"text": "Dizem que há um buraco no mundo ao norte de Presa Cinzenta aonde os goblins vão contar as estrelas. Dizem que uma mulher entrou montada numa cabra, pediu ensopado e saiu sem pagar, e que a estalajadeira diz que foi a melhor noite do ano."
+			},
+			{
+				"text": "Foi tudo o que ouvi. Se puder desmentir alguma coisa, pague uma rodada à mesa e diga como. Se não puder, pague assim mesmo. As tavernas são a biblioteca mais antiga que temos e a única que serve cerveja."
+			}
+		]
+	},
+	{
+		"id": "item:book_hedge_robber_ballads",
+		"title": "Baladas do Bandoleiro da Sebe",
+		"byline": "Canções da estrada, como as cantam os carroceiros e nunca a Coroa. Cante alto e guarde a bolsa por perto.",
+		"pages": [
+			{
+				"text": "Ó, Hobby do Espinheiro, roubava com reverência e perguntava: Posso pegar sua moeda emprestada? Levava só metade, deixava o resto, e uma torta para a estrada, se quiser vir."
+			},
+			{
+				"text": "Então veio o Guardião da Noite, de lampião e cenho franzido, e disse: Você é Hobby, creio. Disse Hobby: Sou, e o senhor também, se quiser, pois ambos andamos pela estrada quando escurece."
+			},
+			{
+				"text": "E desde aquela noite, dizem, na estrada onde cresce o espinheiro, há um lampião aceso, uma bolsa esquecida e uma torta, embora ninguém saiba quem a assa. Cante hey, cante ho, pela sebe."
+			}
+		]
+	},
+	{
+		"id": "item:book_riddles",
+		"title": "Adivinhas para a Longa Escuridão",
+		"byline": "Adivinhas reunidas pelas Escolas do Sino para crianças que não conseguem dormir. As respostas estão impressas de cabeça para baixo na última página.",
+		"pages": [
+			{
+				"text": "Um: Acendem-me ao entardecer e aparam-me de noite, não guardo segredos mas guardo a luz. Dois: Não tenho boca, mas toco. Não tenho mãos, mas chamo. Não tenho pés, mas ao amanhecer todos vêm."
+			},
+			{
+				"text": "Três: Sou branco na adega, verde no campo, e é de mim que se vive quando o inverno endurece. Quatro: Sete venezianas, uma a uma, fecham o sol poente. Conte-me e não estou aqui. Conte-me duas vezes e apareço."
+			},
+			{
+				"text": "Cinco: O que anda à noite, foge da pedra e tem medo de ficar sozinho? Respostas, de cabeça para baixo: uma vela. Um sino. Uma batata. A escuridão que você contou duas vezes. Ninguém sabe a última, e é por isso que é uma adivinha. Durma agora."
+			}
+		]
+	},
+	{
+		"id": "item:book_corwin_diary",
+		"title": "Diário de Corwin",
+		"byline": "Livro de C. Ashgrove. Particular, exceto para a família.",
+		"pages": [
+			{
+				"text": "Se você achou isto, ou é da família ou é um rato. Se for um rato, os últimos capítulos são melhores. Se for da família: sou Corwin Ashgrove, converso com árvores e estão me dizendo que estou atrasado para o jantar.",
+				"kind": "plain"
+			},
+			{
+				"text": "Outono. Elsbeth riu de mim hoje por eu conversar com as macieiras. Eu disse que estava escutando. Ela disse que era pior. Nossa primeira colheita juntos, e o porão está cheio. Nunca estive tão contente, e nunca tive tanto medo de perder alguma coisa.",
+				"kind": "plain"
+			},
+			{
+				"text": "Eu tinha nove anos quando me mandaram para o Collegium, com uma camisa limpa e um queijo. Os mestres perguntaram o que eu sabia fazer. Acendi todas as velas do salão, e depois a toalha. Ficaram comigo por causa das velas.",
+				"kind": "plain"
+			},
+			{
+				"text": "Antes ela era de todos, e li que as pessoas eram felizes. Agora pertence a algumas centenas de nós numa torre, e temos orgulho disso. Eu tenho vergonha.",
+				"kind": "plain"
+			},
+			{
+				"text": "Elsbeth não tem o dom e não aceita pena por isso. Mandei a lanterna flutuando até ela pelo quintal. Ela a apanhou, pendurou no prego e disse que o prego faz o mesmo serviço e nunca pede jantar.",
+				"kind": "plain"
+			},
+			{
+				"text": "Inverno. Está tudo consertado, e não me deixam mais chegar perto da cerca. Em vez disso, leio para ela. Neve no telhado, duas xícaras, o fogo. Se alguém me perguntasse para que serve a magia, eu mostraria esta sala.",
+				"kind": "plain"
+			},
+			{
+				"text": "Primavera. Plantei macieiras junto ao muro sul, e agora a cevada ali brota com dez dias de atraso. Elsbeth culpa minhas árvores. Eu digo que a cevada está pensando. Concordamos que um de nós está certo.",
+				"kind": "plain"
+			},
+			{
+				"text": "Um menino caminhou dois dias até o nosso portão para perguntar se tinha o dom. Segurei as mãos dele por muito tempo. Não havia nada. Ele me agradeceu e voltou para casa. Quero devolvê-lo, todo, a todos. Ainda não sei como.",
+				"kind": "plain"
+			},
+			{
+				"text": "Mais uma criança examinada hoje, sem nenhum traço do dom. A quarta este ano. O conselho diz que é uma década fraca. Não é uma década fraca. É um pôr do sol. Se a luz está se apagando deste lado, vou descobrir de onde ela vem.",
+				"kind": "night"
+			},
+			{
+				"text": "Eu não durmo. Eu conto. Elsbeth deixa a lamparina acesa para mim e não pergunta. Escrevo isto com uma tinta que só os nossos conseguem ver, e só no escuro. Não é que eu não confie nela. É que ela teria razão.",
+				"kind": "night"
+			},
+			{
+				"text": "Doze crianças este ano, em quatro aldeias. Segurei as mãos delas, sorri e não deixei ninguém me ver anotar o número. Uma delas perguntou se tinha feito algo errado. Eu disse que não. Desde então não paro de pensar nisso.",
+				"kind": "night"
+			},
+			{
+				"text": "Arranquei oito folhas deste livro, com uma régua, para ficar bem feito. Elas não devem ficar numa casa onde há uma criança. Coloquei-as onde fui feliz. É um jeito ruim de esconder uma coisa.",
+				"kind": "night"
+			},
+			{
+				"text": "(um desenho: um anel de pedras, com cobre enrolado entre elas) Ele não cria motas. Ninguém consegue. Ele as puxa, como uma bomba puxa água. O que deixa a questão do poço.",
+				"kind": "found"
+			},
+			{
+				"text": "(o mesmo anel, maior, com um vão do tamanho de uma porta no meio) Fui um tolo. Procurei a fonte debaixo da terra, e depois no céu. Não está em nenhum dos dois. Está bem ao lado.",
+				"kind": "found"
+			},
+			{
+				"text": "(o anel, terminado; o vão foi deixado em branco) Esta noite ele aguentou o tempo de um fôlego, e eu vi através. Então é de lá que vem a magia. O Outro Lado é claro, e acho que está vazio.",
+				"kind": "found"
+			},
+			{
+				"text": "(um mapa em miniatura: uma estrada sem nome e uma cruz onde ela termina) O conselho proibiu. Então irei aonde não há conselho, nem vila, nem ninguém para acordar. Se eu estiver errado, errarei sozinho.",
+				"kind": "found"
+			},
+			{
+				"text": "Pediram que eu pusesse por escrito, e assim fiz: a luz pode ser buscada. Nove mestres leram, e nove mestres proibiram. Nenhum deles disse que eu estava enganado.",
+				"kind": "found"
+			},
+			{
+				"text": "Perguntei o que diríamos às crianças. Ninguém respondeu. Depois alguém comentou que já estava quase na hora do jantar. Arrumei minhas ferramentas.",
+				"kind": "found"
+			},
+			{
+				"text": "(o último desenho da máquina: um olho de vidro e linhas que entram nele de todos os lados) Nenhuma linha volta a sair. Vi-o hoje. É coisa pouca e pode esperar por outro esboço.",
+				"kind": "found"
+			},
+			{
+				"text": "Ouço cantar no aparelho. Quatro notas e uma pausa, como se alguém esperasse resposta. A Elsbeth diz que não ouve nada. Fechei a porta e escutei até a lamparina se apagar.",
+				"kind": "found"
+			},
+			{
+				"text": "Disse a mim mesmo que é o vento. Nenhuma janela está aberta. Escrevi vento três vezes na margem, com letra firme, para amanhã acreditar no homem que o escreveu.",
+				"kind": "found"
+			},
+			{
+				"text": "Amanhã. Crane proibiu duas vezes e acredita em mim. Disse a Elsbeth que é só uma longa noite de trabalho. Conferi cada número. Tobias não dormia, e cantei para ele. Se aguentar, haverá luz em toda janela de Ardenmere. Não consigo pensar no que deixei passar.",
+				"kind": "found"
+			},
+			{
+				"text": "Funcionou. Por uma hora, funcionou. Todas as lâmpadas da casa acesas, e eu não toquei em nenhuma. Elsbeth ria.\n\nEntão algo caiu do céu sobre o nosso muro, e era uma criança. Não era das nossas. Era, com toda a certeza, a criança de alguém.",
+				"kind": "found"
+			},
+			{
+				"text": "Há gente lá. Sempre houve gente lá. Ouvi-os cantar no aparelho e disse a mim mesmo que era o vento.\n\nFiz algo que não se pode desfazer. Não. Não devo escrever isso. Tem de ser desfeito, e tem de ser por mim, ou pelos meus.",
+				"kind": "found"
+			},
+			{
+				"text": "Elsbeth, me perdoe. Esconda isto. Que esqueçam meu nome até que alguém do meu sangue tenha força bastante para precisar dele.",
+				"kind": "found"
+			},
+			{
+				"text": "A quem ler isto: aqui está a minha metade, e dela tenho certeza.\nO que era um sopro, fiz ferida.\nO que era um dom, eu tomei.\nAbro a minha mão.\n\nPrecisa de outra voz. Acho que ela diria...",
+				"kind": "found"
+			},
+			{
+				"text": "Fiz para eles uma estrofe. Diz que a Mão de Cinzas fez isto, e dá meu nome inteiro e o do meu pai. Que não precisem abrandá-la ao cantar. Que seja pesada. É a única coisa minha que pesa o que deve.",
+				"kind": "found"
+			}
+		]
+	}
+]

@@ -1,0 +1,3772 @@
+[
+	{
+		"id": "mq01_letter",
+		"line": "main",
+		"chapter": 1,
+		"number": 0,
+		"title": "手紙と鍵",
+		"people": [],
+		"steps": [
+			{
+				"text": "ここへ来るきっかけになった手紙を読む。",
+				"goals": []
+			},
+			{
+				"text": "門のところで誰かが待っている。",
+				"goals": []
+			},
+			{
+				"text": "農場を見て回る。",
+				"goals": [
+					{
+						"text": "家の戸口",
+						"count": 1
+					},
+					{
+						"text": "お墓",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"item": {
+					"text": "パン",
+					"link": "item:bread"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "緑のスープ",
+					"link": "item:soup"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "農場はもうあなたのもの。戸口の上に掛かっていたエドウィンの剣は、かばんの中にある。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "mq02_farmers_day",
+		"line": "main",
+		"chapter": 2,
+		"number": 0,
+		"title": "農夫の一日",
+		"people": [],
+		"steps": [
+			{
+				"text": "エドウィンの暦がテーブルに開いたままになっている。「スープ、窓辺、鐘。この順で」。日が暮れる前にやることがある。",
+				"goals": [
+					{
+						"text": "種をまく",
+						"count": 6
+					},
+					{
+						"text": "土に水をやる",
+						"count": 6
+					},
+					{
+						"text": "何か食べる",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [],
+		"endings": [
+			{
+				"text": "農場で過ごす最初の一日が終わった。"
+			}
+		],
+		"requires": [
+			"mq01_letter"
+		]
+	},
+	{
+		"id": "mq03_first_night",
+		"line": "main",
+		"chapter": 3,
+		"number": 0,
+		"title": "最初の夜",
+		"people": [],
+		"steps": [
+			{
+				"text": "農場で夜を待つ。",
+				"goals": []
+			},
+			{
+				"text": "夜を乗り切る。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 20,
+				"xp": 30
+			}
+		],
+		"endings": [
+			{
+				"text": "夜にゴブリンが来た。朝には消えていた。"
+			}
+		],
+		"requires": [
+			"mq02_farmers_day"
+		]
+	},
+	{
+		"id": "mq04_what_everyone_knows",
+		"line": "main",
+		"chapter": 4,
+		"number": 0,
+		"title": "誰もが知っていること",
+		"people": [
+			{
+				"key": "bram",
+				"text": "ブラム・ホロウェイ隊長",
+				"link": "people:bram",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "dora",
+				"text": "ドーラ・フィンチ",
+				"link": "people:dora",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "ivo",
+				"text": "イーヴォ修道士",
+				"link": "people:ivo",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "child",
+				"town": "シスルブルック",
+				"child": true
+			},
+			{
+				"key": "old_mother",
+				"text": "老婆さん",
+				"link": "people:old_mother",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "hesta",
+				"text": "ヘスタ・モス",
+				"link": "people:hesta",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "シスルブルックで危険を知らせよう。",
+				"goals": [
+					{
+						"text": "ブラム隊長に知らせる",
+						"count": 1
+					},
+					{
+						"text": "ドーラ・フィンチに知らせる",
+						"count": 1
+					},
+					{
+						"text": "イーヴォ修道士に知らせる",
+						"count": 1
+					},
+					{
+						"text": "子どもと話す",
+						"count": 1
+					},
+					{
+						"text": "老婆さんと話す",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "ヘスタ・モスに会いに行こう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 40
+			}
+		],
+		"endings": [
+			{
+				"text": "シスルブルックには毎晩ゴブリンが来る。ゴブリンのいない夜がどんなものか、尋ねたのはヘスタだけだった。"
+			}
+		],
+		"requires": [
+			"mq03_first_night"
+		]
+	},
+	{
+		"id": "mq05_good_hammer",
+		"line": "main",
+		"chapter": 5,
+		"number": 0,
+		"title": "良い金づち",
+		"people": [
+			{
+				"key": "bram",
+				"text": "ブラム・ホロウェイ隊長",
+				"link": "people:bram",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "柵の直し方をブラム隊長に聞こう。",
+				"goals": []
+			},
+			{
+				"text": "手紙が届いた。昼のうちに家の戸口へ行こう。",
+				"goals": []
+			},
+			{
+				"text": "屋根裏に上って、エドウィンの金づちを取ろう。",
+				"goals": []
+			},
+			{
+				"text": "柵を直そう。金づちで修理するか新しく立てて、2つ分。",
+				"goals": []
+			},
+			{
+				"text": "金づちが載っていた鉄の箱を開けよう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 30,
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "柵は立ち直り、屋根裏からはコーウィンの日記が出てきた。"
+			}
+		],
+		"requires": [
+			"mq04_what_everyone_knows"
+		]
+	},
+	{
+		"id": "mq06_plain_pages",
+		"line": "main",
+		"chapter": 6,
+		"number": 0,
+		"title": "普通のページ",
+		"people": [
+			{
+				"key": "hesta",
+				"text": "ヘスタ・モス",
+				"link": "people:hesta",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "コーウィンの日記を三ページ読もう。なくした場合は、屋根裏の鉄の箱にもう一冊ある。",
+				"goals": []
+			},
+			{
+				"text": "日記にある名前をヘスタ・モスに見せよう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 50
+			}
+		],
+		"endings": [
+			{
+				"text": "家族には魔法使いがいた。その日記のページは半分が白紙だ。"
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "mq07_stray",
+		"line": "main",
+		"chapter": 7,
+		"number": 0,
+		"title": "迷い子",
+		"people": [],
+		"steps": [
+			{
+				"text": "もう遅くなってきた。朝を待ってみよう。",
+				"goals": []
+			},
+			{
+				"text": "昼間の農場で、何かが鼻歌を歌っている。音のするほうへ行こう。",
+				"goals": []
+			},
+			{
+				"text": "小さなゴブリンをどうするか、みんなで決めよう。日差しを避けて隠れているので、そこにいるのは昼だけだ。",
+				"goals": []
+			},
+			{
+				"text": "小さなゴブリンにスープかシチューを持っていこう。そこにいるのは昼だけだ。",
+				"goals": []
+			},
+			{
+				"text": "スープが気に入るか見てみよう。",
+				"goals": []
+			},
+			{
+				"text": "夕暮れを待とう。",
+				"goals": [],
+				"outcome": "fed"
+			},
+			{
+				"text": "夕暮れを待とう。",
+				"goals": [],
+				"outcome": "left"
+			},
+			{
+				"text": "小さなゴブリンを追い出そう。",
+				"goals": []
+			},
+			{
+				"text": "夕暮れを待とう。",
+				"goals": [],
+				"outcome": "driven"
+			}
+		],
+		"rewards": [
+			{
+				"coins": 25,
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "暗くなる頃には、小さなゴブリンはいなくなっていた。バケツは釘に掛かっていた。"
+			}
+		],
+		"requires": [
+			"mq06_plain_pages"
+		]
+	},
+	{
+		"id": "mq08_in_the_blood",
+		"line": "main",
+		"chapter": 8,
+		"number": 0,
+		"title": "血の中の何か",
+		"people": [
+			{
+				"key": "hesta",
+				"text": "ヘスタ・モス",
+				"link": "people:hesta",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "夜になると、あなたの中で何かがざわめく。古い言い伝えでは、レベル5で、黒ネコがすぐ後ろをついてくるとき、それは目覚めるという。",
+				"goals": []
+			},
+			{
+				"text": "ハイシャインの夜が始まるとき、才を目覚めさせた状態で空の下にいよう。次がいつ来るかは、ヘスタ・モスが知っている。",
+				"goals": []
+			},
+			{
+				"text": "ヘスタ・モスに手を見せよう。",
+				"goals": []
+			},
+			{
+				"text": "呪文をひとつ覚えよう。大きな町の学校の先生は、古い型を知っている。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 30,
+				"xp": 80
+			}
+		],
+		"endings": [
+			{
+				"text": "ハイシャインの夜、光の粒はあなたの手に入っていき、ヘスタは泣くほど笑った。魔法は血筋にある。"
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "mq09_night_ink",
+		"line": "main",
+		"chapter": 9,
+		"number": 0,
+		"title": "夜に目覚めるインク",
+		"people": [],
+		"steps": [
+			{
+				"text": "日記のいくつかのページは白いままだ。あなたの中の何かを待っているようだ。",
+				"goals": []
+			},
+			{
+				"text": "暗くなってから、緑の文字で書かれたページを四ページ読もう。成長するほど、さらに多くの文字が目覚める。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 100
+			}
+		],
+		"endings": [
+			{
+				"text": "夜の日記は別の話を語る。彼は才のない子供たちを数え、眠らなかった。八枚の紙が、定規を当てて破り取られている。"
+			}
+		],
+		"requires": [
+			"mq08_in_the_blood"
+		]
+	},
+	{
+		"id": "mq10_man_at_graves",
+		"line": "main",
+		"chapter": 10,
+		"number": 0,
+		"title": "墓のそばの男",
+		"people": [],
+		"steps": [
+			{
+				"text": "夜になると家の墓から誰かが呼んでいる。かすかすぎて聞き取れない。",
+				"goals": []
+			},
+			{
+				"text": "暗くなったら、家の墓のそばにいる男と彼の日記について話そう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 120
+			}
+		],
+		"endings": [
+			{
+				"text": "コーウィン・アッシュグローブは夜、墓のそばに立つ。エルスベスのことも、紙を破り取ったことも覚えているが、理由は覚えていない。"
+			}
+		],
+		"requires": [
+			"mq09_night_ink"
+		]
+	},
+	{
+		"id": "mq11_torn_leaves",
+		"line": "main",
+		"chapter": 11,
+		"number": 0,
+		"title": "破られたページ",
+		"people": [],
+		"steps": [
+			{
+				"text": "コーウィンは古の森の崩れた壁が好きだった。そこの廃墟を調べよう。",
+				"goals": []
+			},
+			{
+				"text": "昼のうちに、高地の荒野の古い石を見に行こう。",
+				"goals": []
+			},
+			{
+				"text": "二枚目はセーブル・ウィンが持っている。金を払うか、とびきりの夕食を持っていくか、頼みを聞こう。",
+				"goals": []
+			},
+			{
+				"text": "セーブルのために、廃墟や鉱山や塔の古い場所を調べよう。",
+				"goals": []
+			},
+			{
+				"text": "昼のうちに、見つけたことをセーブル・ウィンに伝えよう。",
+				"goals": []
+			},
+			{
+				"text": "コーウィンは塩沼の岸の古い舟のことを話していた。そこを調べよう。",
+				"goals": []
+			},
+			{
+				"text": "コーウィンの日記の三枚を読もう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 50,
+				"xp": 130
+			}
+		],
+		"endings": [
+			{
+				"text": "八枚のうち三枚が日記に戻った。そこには機械と、彼が「向こう側」と呼んだ場所が記されている。"
+			}
+		],
+		"requires": [
+			"mq10_man_at_graves"
+		]
+	},
+	{
+		"id": "mq12_starfall_tor",
+		"line": "main",
+		"chapter": 12,
+		"number": 0,
+		"title": "星降りの岩山",
+		"people": [],
+		"steps": [
+			{
+				"text": "コーウィンの学び舎、アストラル学院は星降りの岩山にあった。今は焼けた塔が残るだけだ。しっかり武装して行こう。レベル12あると安心だ。",
+				"goals": []
+			},
+			{
+				"text": "塔の1階の上げ蓋から下り、火が何を残したか確かめよう。",
+				"goals": [
+					{
+						"text": "教室",
+						"count": 1
+					},
+					{
+						"text": "記録庫",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "岩山の一番下、宝物庫の箱を開けよう。",
+				"goals": []
+			},
+			{
+				"text": "コーウィンの日記の四枚目と、暗号で書かれた2ページを読もう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "四枚目の地図は傷跡の地で終わっている。彼はそこへ向かった。そこで何をしたかは、書かれていない。"
+			}
+		],
+		"requires": [
+			"mq11_torn_leaves"
+		]
+	},
+	{
+		"id": "mq13_long_dark",
+		"line": "main",
+		"chapter": 13,
+		"number": 0,
+		"title": "長い闇",
+		"people": [
+			{
+				"key": "bram",
+				"text": "ブラム・ホロウェイ隊長",
+				"link": "people:bram",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "一年で一番長い夜の前に、ブラム・ホロウェイ隊長が話をしたがっている。",
+				"goals": []
+			},
+			{
+				"text": "農場を十人の客に備えよう。食べ物と寝具は家の戸口の箱に入れる。",
+				"goals": [
+					{
+						"text": "柵を立てる",
+						"count": 10
+					},
+					{
+						"text": "外に灯りを四つ",
+						"count": 1
+					},
+					{
+						"text": "料理",
+						"count": 10
+					},
+					{
+						"text": "羊毛、布、干し草の束かベッド",
+						"count": 6
+					}
+				]
+			},
+			{
+				"text": "冬の14日、ランタンの夜の日暮れに庭にいよう。過ぎてしまったら、その後のハイシャインか冬の最後の夜でもいい。",
+				"goals": []
+			},
+			{
+				"text": "夜明けまで農場を守り抜こう。波が過ぎるたびに、戸口にスープがある。",
+				"goals": []
+			},
+			{
+				"text": "空が白んできた。庭に出よう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 250
+			}
+		],
+		"endings": [
+			{
+				"text": "村はあなたたちをご近所と呼ぶ。コーウィンがどこへ行ったかは分かった。何をしたのかは、まだ分からない。"
+			}
+		],
+		"requires": [
+			"mq12_starfall_tor"
+		]
+	},
+	{
+		"id": "mq14_falling",
+		"line": "main",
+		"chapter": 14,
+		"number": 0,
+		"title": "墜落",
+		"people": [],
+		"steps": [
+			{
+				"text": "家の戸口にリネットからの手紙が届いている。昼のうちに読もう。",
+				"goals": []
+			},
+			{
+				"text": "地図が示すのは、傷跡の地にあるガラスの野。行って確かめよう。",
+				"goals": []
+			},
+			{
+				"text": "ガラスの上の空気が裂けている。ハイシャインの日の夕暮れ以降に、才の目覚めた者がひとり、そこに立とう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "潮に呑まれた。落ちた先は、緑の空の下の沼地だった。"
+			}
+		],
+		"requires": [
+			"mq13_long_dark"
+		]
+	},
+	{
+		"id": "mq15_bright_country",
+		"line": "main",
+		"chapter": 15,
+		"number": 0,
+		"title": "明るい国",
+		"people": [
+			{
+				"key": "skrit",
+				"text": "スクリット",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "暗くなることのない空の下、沼地で目を覚ます。",
+				"goals": []
+			},
+			{
+				"text": "ゴブリンのランプを灯そう。手に持てば灯る。",
+				"goals": []
+			},
+			{
+				"text": "村の入り口でスクリットを探そう。ランプは灯したまま、ほかには何も持たずに。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 160
+			}
+		],
+		"endings": [
+			{
+				"text": "ランプを灯していれば、村は中へ入れてくれる。ランプを持つよそ者は、客人なのだ。"
+			}
+		],
+		"requires": [
+			"mq14_falling"
+		]
+	},
+	{
+		"id": "mq16_other_farm",
+		"line": "main",
+		"chapter": 16,
+		"number": 0,
+		"title": "もうひとつの農場",
+		"people": [
+			{
+				"key": "father",
+				"text": "スクリットの父",
+				"link": "people:skrit_father"
+			},
+			{
+				"key": "mother",
+				"text": "スクリットの母",
+				"link": "people:skrit_mother"
+			},
+			{
+				"key": "skrit",
+				"text": "スクリット",
+				"link": "people:skrit_known"
+			},
+			{
+				"key": "tolly",
+				"text": "トリー",
+				"link": "people:tolly"
+			},
+			{
+				"key": "pedlar",
+				"text": "行商ゴブリン",
+				"link": "people:ruun_pedlar"
+			}
+		],
+		"steps": [
+			{
+				"text": "家の戸口でスクリットの父に会う。",
+				"goals": []
+			},
+			{
+				"text": "キノコの列を四つ耕す。",
+				"goals": []
+			},
+			{
+				"text": "戸口にいるスクリットの母のところへ行く。",
+				"goals": []
+			},
+			{
+				"text": "戸のそばにいる。",
+				"goals": []
+			},
+			{
+				"text": "スクリットと話す。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 200
+			}
+		],
+		"endings": [
+			{
+				"text": "あれは攻めて来るのではない。落ちて来るのだ。"
+			}
+		],
+		"requires": [
+			"mq15_bright_country"
+		]
+	},
+	{
+		"id": "mq17_lanternhold",
+		"line": "main",
+		"chapter": 17,
+		"number": 0,
+		"title": "ランタンホールド",
+		"people": [
+			{
+				"key": "maren",
+				"text": "マレン",
+				"link": "people:maren",
+				"town": "ランタンホールド"
+			},
+			{
+				"key": "skrit",
+				"text": "スクリット",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "人間が住む町を探す。道はスクリットが知っている。",
+				"goals": []
+			},
+			{
+				"text": "町を守るマレンと話す。",
+				"goals": []
+			},
+			{
+				"text": "名前の壁を読む。",
+				"goals": []
+			},
+			{
+				"text": "マレンのもとへ戻る。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 200
+			}
+		],
+		"endings": [
+			{
+				"text": "彼らは灯りをともしておく。どちら側のためにも。"
+			}
+		],
+		"requires": [
+			"mq16_other_farm"
+		]
+	},
+	{
+		"id": "mq18_ash_hand",
+		"line": "main",
+		"chapter": 18,
+		"number": 0,
+		"title": "灰の手の歌",
+		"people": [
+			{
+				"key": "ruuk",
+				"text": "ルーク母さん",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "singer",
+				"text": "若い歌い手",
+				"link": "people:hollow_keeper"
+			},
+			{
+				"key": "tolly",
+				"text": "トリー",
+				"link": "people:tolly"
+			}
+		],
+		"steps": [
+			{
+				"text": "うろ木の町ホロウルートへ歩いて行こう。そこでルーク母さんが歌っている。",
+				"goals": []
+			},
+			{
+				"text": "話を聞いてもらおう。灯を三つ手入れするか、ルーク母さんにスープか故郷のきのこ三本を届ける。",
+				"goals": [
+					{
+						"text": "ルーク母さんの頼むものを届ける",
+						"count": 1
+					},
+					{
+						"text": "または灯を手入れする",
+						"count": 3
+					}
+				]
+			},
+			{
+				"text": "ルーク母さんのそばに立って、耳を傾けよう。",
+				"goals": []
+			},
+			{
+				"text": "家へ帰ろう。裂け目の石はもう歌に応える。",
+				"goals": []
+			},
+			{
+				"text": "納屋で誰かがいびきをかいている。",
+				"goals": []
+			},
+			{
+				"text": "トリーをゴブリン村の我が家の戸口まで送り届けよう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "調べの下の調べを覚え、トリーは家に帰った。"
+			}
+		],
+		"requires": [
+			"mq17_lanternhold"
+		]
+	},
+	{
+		"id": "mq19_two_worlds",
+		"line": "main",
+		"chapter": 19,
+		"number": 0,
+		"title": "ふたつの世界",
+		"people": [
+			{
+				"key": "father",
+				"text": "スクリットの父",
+				"link": "people:skrit_father"
+			},
+			{
+				"key": "maren",
+				"text": "マレン",
+				"link": "people:maren",
+				"town": "ランタンホールド"
+			},
+			{
+				"key": "ruuk",
+				"text": "ルーク母さん",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "keeper",
+				"text": "石の番人",
+				"link": "people:downs_keeper"
+			}
+		],
+		"steps": [
+			{
+				"text": "農家の戸口にリネットの手紙が届いている。",
+				"goals": []
+			},
+			{
+				"text": "ランタンホールドのマレンに、見てきたことを伝えよう。",
+				"goals": []
+			},
+			{
+				"text": "三つのゴブリン氏族のうち、二つの信頼を得よう。急ぐことはない。",
+				"goals": [
+					{
+						"text": "沼地：スクリットの父にビーツを5個",
+						"item": {
+							"text": "ビーツ",
+							"link": "item:beetroot"
+						},
+						"count": 5
+					},
+					{
+						"text": "ホロウルート：ルーク母さんに笛を聞かせる",
+						"count": 1
+					},
+					{
+						"text": "ホロウルート：ルーク母さんと話す",
+						"count": 1
+					},
+					{
+						"text": "丘陵：三つの歌う石に触れる",
+						"count": 3
+					},
+					{
+						"text": "丘陵：石の番人と話す",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "コーウィンの日記の新しい三枚を読もう。",
+				"goals": [
+					{
+						"text": "三枚のうちの一枚目",
+						"count": 1
+					},
+					{
+						"text": "二枚目",
+						"count": 1
+					},
+					{
+						"text": "三枚目",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"coins": 100,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "二つのゴブリン氏族が、あなたの家族を信じてくれた。"
+			}
+		],
+		"requires": [
+			"mq18_ash_hand"
+		]
+	},
+	{
+		"id": "mq20_sealed_shelf",
+		"line": "main",
+		"chapter": 20,
+		"number": 0,
+		"title": "封じられた棚",
+		"people": [
+			{
+				"key": "ivo",
+				"text": "イーヴォ修道士",
+				"link": "people:ivo",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "ostric",
+				"text": "大鐘守オストリック",
+				"link": "people:ostric",
+				"town": "大きな町"
+			},
+			{
+				"key": "sable",
+				"text": "セーブル・ウィン",
+				"link": "people:sable"
+			}
+		],
+		"steps": [
+			{
+				"text": "最後の一葉についてイーヴォ修道士に尋ねる",
+				"goals": []
+			},
+			{
+				"text": "ハイクラウンの文書館に入る方法を見つける",
+				"goals": []
+			},
+			{
+				"text": "礼拝堂の脇の文書館に入る",
+				"goals": []
+			},
+			{
+				"text": "コーウィンの日記の八枚目を読む",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 80,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "八枚すべてが家に戻った。"
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "mq21_graths_war",
+		"line": "main",
+		"chapter": 21,
+		"number": 0,
+		"title": "グラスの戦",
+		"people": [
+			{
+				"key": "bram",
+				"text": "ブラム・ホロウェイ隊長",
+				"link": "people:bram",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "skrit",
+				"text": "スクリット",
+				"link": "people:skrit_known"
+			},
+			{
+				"key": "grath",
+				"text": "鉄顎のグラス",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "柵の向こうに焚き火がいくつも燃えている。ブラムに聞き、ゴブリンの村のスクリットに誰の火か尋ねよう。",
+				"goals": [
+					{
+						"text": "ブラムと話す",
+						"count": 1
+					},
+					{
+						"text": "ゴブリンの村でスクリットに尋ねる",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "スクリットが戸口で待っている。グラスをどう迎えるか、みんなで決めよう。",
+				"goals": []
+			},
+			{
+				"text": "灯ったゴブリンのランプを手に持ち、スープを携えて、夕暮れか夜に家の戸口から歩いていこう。",
+				"goals": []
+			},
+			{
+				"text": "グラスが手勢のすべてを率いてやって来る。朝まで農場を守り抜こう。",
+				"goals": []
+			},
+			{
+				"text": "グラスが農場の柵で待っている。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 120,
+				"xp": 400
+			}
+		],
+		"endings": [
+			{
+				"text": "二つの民が、同じ答えを待っている。"
+			}
+		],
+		"requires": [
+			"mq20_sealed_shelf"
+		]
+	},
+	{
+		"id": "mq22_last_entry",
+		"line": "main",
+		"chapter": 22,
+		"number": 0,
+		"title": "最後の記述",
+		"people": [],
+		"steps": [
+			{
+				"text": "八枚の紙片がすべて日記に戻り、最後のページはもう白紙ではない。夜、農場で読もう。",
+				"goals": []
+			},
+			{
+				"text": "夜、墓へ行こう。思い出したのは、あなただけではない。彼を呼び出すには力が要る。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "夜も、さらわれた人々も、すべてアシュグローヴのしたことだった。コーウィンは思い出し、あなたも知った。"
+			}
+		],
+		"requires": [
+			"mq21_graths_war"
+		]
+	},
+	{
+		"id": "mq23_what_you_tell",
+		"line": "main",
+		"chapter": 23,
+		"number": 0,
+		"title": "何を打ち明けるか",
+		"people": [],
+		"steps": [
+			{
+				"text": "誰にも話さなくてもいい。でも彼らはあなたの家畜に餌をやってくれた。話したい相手に話そう。シスルブルックで一人以上、薄暮で一人以上。",
+				"goals": [
+					{
+						"text": "ブラム、ヘスタ、イーヴォ修道士のいずれかに話す",
+						"count": 1
+					},
+					{
+						"text": "マレン、ルーク母さん、スクリットのいずれかに話す",
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "両側の世界で、言葉にされた。ほかの人にもまだ話せる。"
+			}
+		],
+		"requires": [
+			"mq22_last_entry"
+		]
+	},
+	{
+		"id": "mq24_faded_page",
+		"line": "main",
+		"chapter": 24,
+		"number": 0,
+		"title": "色あせたページ",
+		"people": [
+			{
+				"key": "ruuk",
+				"text": "ルーク母さん",
+				"link": "people:ruuk"
+			}
+		],
+		"steps": [
+			{
+				"text": "告白の下には続きがある。夜、農場で読もう。",
+				"goals": []
+			},
+			{
+				"text": "ページは途中で途切れている。夜、墓でコーウィンに尋ねよう。",
+				"goals": []
+			},
+			{
+				"text": "続きを聞いた者がいないか、ルーク母さんに尋ねよう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "灰の手には、色の尽きる地へ移り住んだ弟子がいた。強くなって行け（レベル20が目安）、灯りを持て、とルークは言う。"
+			}
+		],
+		"requires": [
+			"mq23_what_you_tell"
+		]
+	},
+	{
+		"id": "mq25_colour_ends",
+		"line": "main",
+		"chapter": 25,
+		"number": 0,
+		"title": "色の尽きる地",
+		"people": [
+			{
+				"key": "grath",
+				"text": "鉄顎のグラス",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "道は灰色の地へ続く。最初の灯りを見つけよう。ゴブリンの灯りを持って行くこと。",
+				"goals": []
+			},
+			{
+				"text": "自分の灯りの火で、道の灯りをひとつずつ灯そう。",
+				"goals": [
+					{
+						"text": "灯した道の灯り",
+						"count": 9
+					}
+				]
+			},
+			{
+				"text": "道は灯った。その果てに、明かりのついた窓がひとつある。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 80,
+				"xp": 400
+			}
+		],
+		"endings": [
+			{
+				"text": "灰色の地を九つの灯りが貫いている。果てには一軒の家があり、窓に明かり、前にはリンゴの木。"
+			}
+		],
+		"requires": [
+			"mq24_faded_page"
+		]
+	},
+	{
+		"id": "mq26_house_in_grey",
+		"line": "main",
+		"chapter": 26,
+		"number": 0,
+		"title": "灰色の中の家",
+		"people": [
+			{
+				"key": "izzik",
+				"text": "イジック",
+				"link": "people:izzik"
+			}
+		],
+		"steps": [
+			{
+				"text": "灯りのついた家で夕食の席につく。",
+				"goals": []
+			},
+			{
+				"text": "イジックの話を聞く。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "夕食は終わった。呪文が半分あるのは、前より多い。"
+			}
+		],
+		"requires": [
+			"mq25_colour_ends"
+		]
+	},
+	{
+		"id": "mq27_grandad",
+		"line": "main",
+		"chapter": 27,
+		"number": 0,
+		"title": "じいちゃん",
+		"people": [
+			{
+				"key": "edwin",
+				"text": "エドウィン・アッシュグローブ",
+				"link": "people:edwin"
+			}
+		],
+		"steps": [
+			{
+				"text": "ここは暖かい。急ぐことはない。",
+				"goals": []
+			},
+			{
+				"text": "好きなだけ話をする。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "誰かさんは鶏のことを気にしている。"
+			}
+		],
+		"requires": [
+			"mq26_house_in_grey"
+		]
+	},
+	{
+		"id": "mq28_one_who_held",
+		"line": "main",
+		"chapter": 28,
+		"number": 0,
+		"title": "支えつづけた者",
+		"people": [
+			{
+				"key": "corwin_echo",
+				"text": "コーウィン",
+				"link": "people:corwin_echo"
+			}
+		],
+		"steps": [
+			{
+				"text": "家の裏の廃墟へ行く。",
+				"goals": []
+			},
+			{
+				"text": "廃墟にいる男と話す。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "彼はあなたたちが誰か知っている。"
+			}
+		],
+		"requires": [
+			"mq27_grandad"
+		]
+	},
+	{
+		"id": "mq29_choice",
+		"line": "main",
+		"chapter": 29,
+		"number": 0,
+		"title": "選択",
+		"people": [
+			{
+				"key": "izzik",
+				"text": "イジック",
+				"link": "people:izzik"
+			},
+			{
+				"key": "skrit",
+				"text": "スクリット",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "二つの半分で何ができるのか、イジックに尋ねる。",
+				"goals": []
+			},
+			{
+				"text": "家に手紙が届いている。",
+				"goals": []
+			},
+			{
+				"text": "心が決まったら選ぼう。スクリットは日暮れに一族の墓へ来る。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 60,
+				"xp": 300
+			}
+		],
+		"endings": [
+			{
+				"text": "一族は選んだ。"
+			},
+			{
+				"outcome": "mend",
+				"text": "選んだのは「ともに」。ヴェールを癒やすこと。"
+			},
+			{
+				"outcome": "seal",
+				"text": "選んだのは「別々に」。閉ざすこと。"
+			}
+		],
+		"requires": [
+			"mq28_one_who_held"
+		]
+	},
+	{
+		"id": "mq30_reading",
+		"line": "main",
+		"chapter": 30,
+		"number": 0,
+		"title": "読み上げ",
+		"people": [
+			{
+				"key": "edwin",
+				"text": "エドウィン・アッシュグローブ",
+				"link": "people:edwin"
+			},
+			{
+				"key": "bram",
+				"text": "ブラム・ホロウェイ隊長",
+				"link": "people:bram",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "日暮れに一族の墓で呪文を読み上げる。",
+				"goals": []
+			},
+			{
+				"text": "日暮れに一族の墓で呪文を読み上げる。",
+				"goals": []
+			},
+			{
+				"text": "朝を待つ。",
+				"goals": []
+			},
+			{
+				"text": "朝を待つ。",
+				"goals": []
+			},
+			{
+				"text": "家で「おはよう」を言いに行く。",
+				"goals": []
+			},
+			{
+				"text": "家で「おはよう」を言いに行く。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 200,
+				"xp": 600
+			}
+		],
+		"endings": [
+			{
+				"text": "呪文は読み上げられた。"
+			}
+		],
+		"requires": [
+			"mq29_choice"
+		]
+	},
+	{
+		"id": "s01_gerald",
+		"line": "side",
+		"chapter": 0,
+		"number": 1,
+		"title": "ジェラルド",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "witness",
+				"text": "農夫",
+				"link": "people:farmer",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "ジェラルドは茶色で堂々としていて、行方不明。シスルブルックの誰かが、出ていくのを見たかもしれない。",
+				"goals": []
+			},
+			{
+				"text": "最後に見られたのは、うちへの道を歩いているところ。納屋の裏を探そう。",
+				"goals": []
+			},
+			{
+				"text": "卵が十一個。家族に知らせてあげないと。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 5,
+				"xp": 20,
+				"item": {
+					"text": "エドウィンの暦",
+					"link": "item:book_edwin_almanac"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "ここにいていい。あの子には計画がある。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s02_mayors_hat",
+		"line": "side",
+		"chapter": 0,
+		"number": 2,
+		"title": "町長の帽子",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "goblin",
+				"text": "帽子のゴブリン",
+				"link": "people:hat_goblin"
+			}
+		],
+		"steps": [
+			{
+				"text": "シスルブルックでパイのくずをたどる。",
+				"goals": []
+			},
+			{
+				"text": "皿にアップルパイを置く。",
+				"goals": []
+			},
+			{
+				"text": "夜を待って、通りを見張る。",
+				"goals": []
+			},
+			{
+				"text": "明るくなったら皿を見る。",
+				"goals": []
+			},
+			{
+				"text": "帽子を誰が持つか伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "アップルパイ",
+					"link": "item:apple_pie"
+				},
+				"count": 2
+			},
+			{
+				"item": {
+					"text": "町長の帽子",
+					"link": "item:mayors_hat"
+				},
+				"count": 1,
+				"outcome": "returned"
+			}
+		],
+		"endings": [
+			{
+				"outcome": "returned",
+				"text": "町長は帽子を取り戻した。町長はそれを新しいほうと呼んでいる。"
+			},
+			{
+				"outcome": "kept",
+				"text": "町長は新しい帽子を買った。町長はそれを古いほうと呼んでいる。"
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "s03_scarecrow",
+		"line": "side",
+		"chapter": 0,
+		"number": 3,
+		"title": "かかしを動かすのは誰",
+		"people": [
+			{
+				"key": "giver",
+				"text": "農夫エルム",
+				"link": "people:elm",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "son",
+				"text": "エルムの息子",
+				"link": "people:elm_son",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "夜9時以降にシスルブルックのエルムの畑を見張る。",
+				"goals": []
+			},
+			{
+				"text": "かかしを持っている人を追う。",
+				"goals": []
+			},
+			{
+				"text": "エルムか息子に伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "かかし",
+					"link": "item:scarecrow"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "ジャガイモの種",
+					"link": "item:potato_seeds"
+				},
+				"count": 10
+			}
+		],
+		"endings": [
+			{
+				"text": "かかしはエルムが置いた場所に立っている。話を聞く相手がいる。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s04_place_table",
+		"line": "side",
+		"chapter": 0,
+		"number": 4,
+		"title": "食卓の席",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "スープを一杯届ける。",
+				"goals": [
+					{
+						"item": {
+							"text": "緑のスープ",
+							"link": "item:soup"
+						},
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "夕方18時から22時に、一緒に座る。",
+				"goals": []
+			},
+			{
+				"text": "話を聞く。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "兄弟のスプーン",
+					"link": "item:spoon"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "席は三つ、どれにも誰かがいる。彼のスプーンを渡された。あなたは皆より遠くまで歩くから。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s05_large_key",
+		"line": "side",
+		"chapter": 0,
+		"number": 5,
+		"title": "とても大きな鍵",
+		"people": [
+			{
+				"key": "giver",
+				"text": "ブラム・ホロウェイ隊長",
+				"link": "people:bram",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "mayor",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "鍵を手に持ち、町の扉の前に立って試そう。",
+				"goals": []
+			},
+			{
+				"text": "扉を五つ試して、どれにも合わない。窓から見ていた誰かが青ざめた。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "瓶もの",
+					"link": "item:drink_bottle_wine"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "町長のワイン蔵の鍵だった。知らないことにする約束だ。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s06_cellar_song",
+		"line": "side",
+		"chapter": 0,
+		"number": 6,
+		"title": "地下室で歌っていたもの",
+		"people": [
+			{
+				"key": "giver",
+				"text": "マリベル・コロウ",
+				"link": "people:maribel",
+				"town": "大きな町"
+			},
+			{
+				"key": "listener",
+				"text": "地下室の誰か",
+				"link": "people:cellar_ruun"
+			}
+		],
+		"steps": [
+			{
+				"text": "日が暮れたら、マリベルの宿の地下への階段にお粥を置く。",
+				"goals": []
+			},
+			{
+				"text": "朝まで耳を澄ますか、笛で応える。",
+				"goals": []
+			},
+			{
+				"text": "上がってくる。",
+				"goals": []
+			},
+			{
+				"text": "マリベルに伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "お椀は洗ってあった。マリベルはもう宿代を受け取らない。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s07_names_wall",
+		"line": "side",
+		"chapter": 0,
+		"number": 7,
+		"title": "壁の名前",
+		"people": [
+			{
+				"key": "giver",
+				"text": "イード・マリン",
+				"link": "people:ede",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "hale",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "壁の古い名前をきれいにする。",
+				"goals": []
+			},
+			{
+				"text": "ヘイル家に子どものことを尋ねる。",
+				"goals": []
+			},
+			{
+				"text": "刻む名前をイードに伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "壁の名前",
+					"link": "item:book_pale_mark"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "石工は晴れた日に来た。ヘイル家はそばに立って見ていた。"
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "s08_halt",
+		"line": "side",
+		"chapter": 0,
+		"number": 8,
+		"title": "止まれ",
+		"people": [
+			{
+				"key": "giver",
+				"text": "メリン隊長",
+				"link": "people:merrin",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "夜、大きな町の三つの持ち場を回る。",
+				"goals": []
+			},
+			{
+				"text": "朝を待つ。",
+				"goals": []
+			},
+			{
+				"text": "1時から4時の間、最初の持ち場に立つ。",
+				"goals": []
+			},
+			{
+				"text": "朝を待つ。",
+				"goals": []
+			},
+			{
+				"text": "夜、三つ目の持ち場で何かが動いている。止める。",
+				"goals": []
+			},
+			{
+				"text": "メリン隊長に報告する。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "鉄の灯り",
+					"link": "item:iron_lantern_grey"
+				},
+				"count": 1
+			},
+			{
+				"coins": 60
+			}
+		],
+		"endings": [
+			{
+				"text": "見張りはいつでもしていい。掲示板が払う。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s09_wrens_sword",
+		"line": "side",
+		"chapter": 0,
+		"number": 9,
+		"title": "レンの剣",
+		"people": [
+			{
+				"key": "giver",
+				"text": "レン・フィンチ",
+				"link": "people:wren",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "レンに柵を見せる。二区画立てる。",
+				"goals": []
+			},
+			{
+				"text": "レンにパンの焼き方を見せる。",
+				"goals": []
+			},
+			{
+				"text": "窓辺の器を満たす。",
+				"goals": []
+			},
+			{
+				"text": "レンと話す。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "レンの絵",
+					"link": "item:wren_drawing"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "sword",
+				"text": "レンは農場の絵を描いた。柵がいちばん大きい。それでも答えは「剣」だ。"
+			},
+			{
+				"outcome": "lamp",
+				"text": "レンは農場の絵を描いた。柵がいちばん大きい。その上にはランプが描いてある。"
+			}
+		],
+		"requires": [
+			"mq05_good_hammer"
+		]
+	},
+	{
+		"id": "s10_hen_feud",
+		"line": "side",
+		"chapter": 0,
+		"number": 10,
+		"title": "二羽の雌鶏と根に持つ話",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "other",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "お隣に、雌鶏は泥棒だと伝えよう。言葉は選んでいい。",
+				"goals": []
+			},
+			{
+				"text": "返事を持ち帰ろう。味と豆についての話だ。",
+				"goals": []
+			},
+			{
+				"text": "今度は塀を建てるそうだ。なんとか伝えに行こう。",
+				"goals": []
+			},
+			{
+				"text": "ゴブリンまで出てきた。好きなだけ小さくして伝えよう。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "木の柵",
+					"link": "item:fence_wood"
+				},
+				"count": 20
+			}
+		],
+		"endings": [
+			{
+				"text": "垣根があり、両側に一羽ずつ雌鶏がいて、平和がある。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s11_edwins_rows",
+		"line": "side",
+		"chapter": 0,
+		"number": 11,
+		"title": "エドウィンの畝",
+		"people": [],
+		"steps": [
+			{
+				"text": "エドウィンが描いた場所、戸口の西の短い畝で、計画の六つの作物を育てよう。",
+				"goals": [
+					{
+						"text": "ニンジン",
+						"count": 1
+					},
+					{
+						"text": "キャベツ",
+						"count": 1
+					},
+					{
+						"text": "キュウリ",
+						"count": 1
+					},
+					{
+						"text": "サヤインゲン",
+						"count": 1
+					},
+					{
+						"text": "ビーツ",
+						"count": 1
+					},
+					{
+						"text": "カボチャ",
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "畝は育った。彼はここで、夕暮れの光の中で考えごとをしていた。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "日時計",
+					"link": "item:sundial"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "ありふれた野菜の列。彼が夕日を眺めて立っていた、まさにその場所だ。最後の土の中から、鋤が日時計を掘り当てた。"
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "エドウィンの暦",
+			"link": "item:book_edwin_almanac"
+		}
+	},
+	{
+		"id": "s12_grandmothers_pie",
+		"line": "side",
+		"chapter": 0,
+		"number": 12,
+		"title": "おばあちゃんのパイ",
+		"people": [
+			{
+				"key": "cousin",
+				"text": "いとこのタンジー",
+				"link": "people:cousin"
+			}
+		],
+		"steps": [
+			{
+				"text": "アップルパイを二つ焼く。皮が上のものと、下のもの。",
+				"goals": []
+			},
+			{
+				"text": "シスルブルックのポストからパイを一つ送る。",
+				"goals": []
+			},
+			{
+				"text": "日曜日を待つ。7日、14日、21日、28日。",
+				"goals": []
+			},
+			{
+				"text": "母屋の戸口でいとこを迎える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "ベリーケーキ",
+					"link": "item:cake_berry"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "椅子",
+					"link": "item:chair_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "いとこのタンジーは台所に椅子を手に入れた。ずっと自分のだったと言っている。"
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "従姉妹の手紙",
+			"link": "item:book_gold_ring"
+		}
+	},
+	{
+		"id": "s13_haunted_cart",
+		"line": "side",
+		"chapter": 0,
+		"number": 13,
+		"title": "ちょっと取り憑かれた荷車",
+		"people": [
+			{
+				"key": "giver",
+				"text": "鍛冶屋のトブ",
+				"link": "people:tobb",
+				"town": "大きな町"
+			},
+			{
+				"key": "cart",
+				"text": "荷車",
+				"link": "people:haunted_cart"
+			}
+		],
+		"steps": [
+			{
+				"text": "夜9時以降、トブの鍛冶屋から荷車を追う。",
+				"goals": []
+			},
+			{
+				"text": "墓に石を置くか、荷車と話してそのままにする。",
+				"goals": []
+			},
+			{
+				"text": "御者の墓に石が立ったとトブに伝える。",
+				"goals": [],
+				"outcome": "silent"
+			},
+			{
+				"text": "墓はそのままにするとトブに伝える。",
+				"goals": [],
+				"outcome": "voice"
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80
+			},
+			{
+				"item": {
+					"text": "手押し車",
+					"link": "item:handcart"
+				},
+				"count": 1,
+				"outcome": "silent"
+			},
+			{
+				"item": {
+					"text": "手押し車",
+					"link": "item:handcart_haunted"
+				},
+				"count": 1,
+				"outcome": "voice"
+			}
+		],
+		"endings": [
+			{
+				"outcome": "silent",
+				"text": "御者には墓石が立った。荷車はそれきり一言もしゃべらない。少し物足りない。"
+			},
+			{
+				"outcome": "voice",
+				"text": "墓はそのままだ。荷車は「左」と言う。たいてい正しい。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s14_three_rules",
+		"line": "side",
+		"chapter": 0,
+		"number": 14,
+		"title": "三つの掟",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "5時から9時の間に海辺の岩棚を調べる。干潮は早い。",
+				"goals": []
+			},
+			{
+				"text": "何があったか伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "鉄の釣り竿",
+					"link": "item:fishing_rod_iron"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "サンゴ"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"text": "一度も物語などしない人だった。つまりあれがそうだ。あれが物語だった。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s15_goat_hunter",
+		"line": "side",
+		"chapter": 0,
+		"number": 15,
+		"title": "ヤギを飼う狩人",
+		"people": [
+			{
+				"key": "giver",
+				"text": "ギャリック・ヴォス",
+				"link": "people:voss",
+				"town": "大きな町"
+			},
+			{
+				"key": "old",
+				"text": "老婆さん",
+				"link": "people:old_mother",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "夕方18時から22時に、ヴォスの戸口へ行く。",
+				"goals": []
+			},
+			{
+				"text": "シスルブルックの老婆に、四つの音のことを尋ねる。",
+				"goals": []
+			},
+			{
+				"text": "ヴォスに彼女の言葉を伝える。あるいは伝えない。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "蔓の縄",
+					"link": "item:vine_rope"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "ヤギのチーズ",
+					"link": "item:cheese_goat"
+				},
+				"count": 6
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "では、あれは呼んでいたのだ。彼はもうそれを知っている。"
+			},
+			{
+				"outcome": "spared",
+				"text": "彼は二度と尋ねず、ヤギの世話をしに行った。"
+			}
+		],
+		"requires": [
+			"mq13_long_dark"
+		]
+	},
+	{
+		"id": "s16_delvers_pack",
+		"line": "side",
+		"chapter": 0,
+		"number": 16,
+		"title": "坑夫の最後の一頁",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager"
+			}
+		],
+		"steps": [
+			{
+				"text": "タムは灰牙の地下へ下りて、戻らなかった。行方知れずの坑夫の鞄は、鉱山の三階より下に残っている。",
+				"goals": []
+			},
+			{
+				"text": "肩紐に「T」の焼き印がある鞄。待っている人のもとへ持ち帰ろう。",
+				"goals": [
+					{
+						"item": {
+							"text": "坑夫の鞄",
+							"link": "item:delver_pack"
+						},
+						"count": 1
+					}
+				]
+			}
+		],
+		"rewards": [
+			{
+				"xp": 120,
+				"item": {
+					"text": "鉄鉱石",
+					"link": "item:ore_iron"
+				},
+				"count": 10
+			},
+			{
+				"item": {
+					"text": "鉄のつるはし",
+					"link": "item:pickaxe_iron"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "手紙の半分は愛のこと、半分は長靴のことだった。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s17_boy_glows",
+		"line": "side",
+		"chapter": 0,
+		"number": 17,
+		"title": "光る男の子",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			},
+			{
+				"key": "oswin",
+				"text": "オズウィン",
+				"link": "people:oswin",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "夜、戸口の前でオズウィンに会う。",
+				"goals": []
+			},
+			{
+				"text": "オズウィンの近くで守りの術を使うか、似合っていると伝える。",
+				"goals": []
+			},
+			{
+				"text": "おばに、眠ったと伝える。",
+				"goals": []
+			},
+			{
+				"text": "おばに、本人は気に入っていると伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "はちみつ",
+					"link": "item:honey"
+				},
+				"count": 3
+			},
+			{
+				"item": {
+					"text": "飾りランプ",
+					"link": "item:fancy_lamp_toadstool"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "sleeps",
+				"text": "今は暗い中で眠っている。おばはそれでも覗きに行く。"
+			},
+			{
+				"outcome": "glows",
+				"text": "ときどき夜、自分の光で声に出して本を読む。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s18_old_wick",
+		"line": "side",
+		"chapter": 0,
+		"number": 18,
+		"title": "灯芯じいさん",
+		"people": [
+			{
+				"key": "giver",
+				"text": "ハートリー",
+				"link": "people:hartley",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "一番長い夜にシスルブルックにいる。",
+				"goals": []
+			},
+			{
+				"text": "最初のランプの釘に赤いコートが掛かっている。",
+				"goals": []
+			},
+			{
+				"text": "名前の一覧がある。",
+				"goals": []
+			},
+			{
+				"text": "残りのランプの芯を切りそろえる。",
+				"goals": []
+			},
+			{
+				"text": "昼のうちにハートリーに伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "赤いコート",
+					"link": "item:coat_red"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "ハートリーは笑いすぎて座り込んだ。誰にも話していない。"
+			},
+			{
+				"outcome": "kept",
+				"text": "ハートリーはまた青い顔をして、とても幸せそうだ。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s19_hobs_bargain",
+		"line": "side",
+		"chapter": 0,
+		"number": 19,
+		"title": "ホブの取り引き",
+		"people": [
+			{
+				"key": "giver",
+				"text": "ブラム・ホロウェイ隊長",
+				"link": "people:bram",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "hob",
+				"text": "ホブ",
+				"link": "people:hob"
+			}
+		],
+		"steps": [
+			{
+				"text": "昼間、古い森の追いはぎに会う。",
+				"goals": []
+			},
+			{
+				"text": "ブラム隊長に口添えする。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 80
+			},
+			{
+				"item": {
+					"text": "パン",
+					"link": "item:bread"
+				},
+				"count": 4
+			}
+		],
+		"endings": [
+			{
+				"text": "ホブはシスルブルックに居場所を得た。あれから門はきしまない。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s20_last_swarm",
+		"line": "side",
+		"chapter": 0,
+		"number": 20,
+		"title": "主のいないミツバチ",
+		"people": [],
+		"steps": [
+			{
+				"text": "高原の四つの藁の巣箱を調べる。",
+				"goals": []
+			},
+			{
+				"text": "みんなが巣に戻る夕暮れに群れを迎えに行く（18時から真夜中まで）。",
+				"goals": []
+			},
+			{
+				"text": "農場の母屋のそばの空いた畝に巣箱を置く。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "はちみつ",
+					"link": "item:honey"
+				},
+				"count": 6
+			},
+			{
+				"item": {
+					"text": "ミツバチの巣箱",
+					"link": "item:beehive_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "巣箱に向かってお礼を言った。そうするものらしい。"
+			}
+		],
+		"requires": [],
+		"startsWith": {
+			"text": "蜂籠の番人",
+			"link": "item:book_skep_keeper"
+		}
+	},
+	{
+		"id": "s21_case_ten",
+		"line": "side",
+		"chapter": 0,
+		"number": 21,
+		"title": "症例十",
+		"people": [
+			{
+				"key": "giver",
+				"text": "イムレ・ハロラン医師",
+				"link": "people:halloran",
+				"town": "大きな町"
+			},
+			{
+				"key": "case",
+				"text": "症例十",
+				"link": "people:case_ten"
+			}
+		],
+		"steps": [
+			{
+				"text": "ハロラン医師にトリュフ一つと蜂蜜二瓶を届ける。",
+				"goals": [
+					{
+						"item": {
+							"text": "トリュフ",
+							"link": "item:truffle"
+						},
+						"count": 1
+					},
+					{
+						"item": {
+							"text": "はちみつ",
+							"link": "item:honey"
+						},
+						"count": 2
+					}
+				]
+			},
+			{
+				"text": "夜、大きな町で症例十に椀を置く。",
+				"goals": []
+			},
+			{
+				"text": "1時から4時の間、そばに座る。",
+				"goals": []
+			},
+			{
+				"text": "ハロラン医師に伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "飢えについての覚え書き",
+					"link": "item:book_staring"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "緑のスープ",
+					"link": "item:soup"
+				},
+				"count": 3
+			}
+		],
+		"endings": [
+			{
+				"text": "食べて、それから眠った。医師はそれを書き留めた。"
+			}
+		],
+		"requires": [
+			"mq07_stray"
+		]
+	},
+	{
+		"id": "s22_late_bell",
+		"line": "side",
+		"chapter": 0,
+		"number": 22,
+		"title": "遅れた鐘",
+		"people": [
+			{
+				"key": "giver",
+				"text": "イーヴォ修道士",
+				"link": "people:ivo",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "ringer",
+				"text": "ヨーラム",
+				"link": "people:jorum",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "夕方、鐘のところへ行くのが誰か確かめる。",
+				"goals": []
+			},
+			{
+				"text": "ヨーラムと話す。",
+				"goals": []
+			},
+			{
+				"text": "18時から21時の間に、いっしょに鐘をつく。",
+				"goals": []
+			},
+			{
+				"text": "アイヴォ修道士に伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "リボンの鈴",
+					"link": "item:ribbon_bell_gold"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "アイヴォ修道士は今、毎夕鐘つきのそばに立って数を数えている。"
+			},
+			{
+				"outcome": "kept",
+				"text": "アイヴォ修道士は、太陽の声を聞き違えたことにした。"
+			}
+		],
+		"requires": [
+			"mq04_what_everyone_knows"
+		]
+	},
+	{
+		"id": "s23_moth_herding",
+		"line": "side",
+		"chapter": 0,
+		"number": 23,
+		"title": "蛾追い",
+		"people": [
+			{
+				"key": "giver",
+				"text": "スクリット",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "灯のともったゴブリンのランプで、葦の中の迷子の光塵蛾を三匹見つける。",
+				"goals": []
+			},
+			{
+				"text": "村の蛾の柱まで連れていく。",
+				"goals": []
+			},
+			{
+				"text": "スクリットに知らせる。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80
+			}
+		],
+		"endings": [
+			{
+				"text": "蛾たちは柱に戻った。一匹は農家の戸口に住みついた。"
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s24_turnip_diplomacy",
+		"line": "side",
+		"chapter": 0,
+		"number": 24,
+		"title": "かぶ外交",
+		"people": [
+			{
+				"key": "giver",
+				"text": "スクリットの母",
+				"link": "people:skrit_mother"
+			}
+		],
+		"steps": [
+			{
+				"text": "村の三つの畝に人参の種をまく。",
+				"goals": []
+			},
+			{
+				"text": "夜を待つ。",
+				"goals": []
+			},
+			{
+				"text": "朝を待つ。",
+				"goals": []
+			},
+			{
+				"text": "人参を三本抜く。",
+				"goals": []
+			},
+			{
+				"text": "人参の葬式に出る。",
+				"goals": []
+			},
+			{
+				"text": "スクリットの母と話す。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "光る芽の鉢",
+					"link": "item:gloam_pot"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "村は橙色の野菜をひとつ知った。そして懐かしんでいる。"
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s25_ropes",
+		"line": "side",
+		"chapter": 0,
+		"number": 25,
+		"title": "小さい子の縄",
+		"people": [
+			{
+				"key": "giver",
+				"text": "スクリットの父",
+				"link": "people:skrit_father"
+			}
+		],
+		"steps": [
+			{
+				"text": "スクリットの父に石を届ける。人間の炉に使う、灰色の石を。",
+				"goals": [
+					{
+						"item": {
+							"text": "石",
+							"link": "item:stone"
+						},
+						"count": 20
+					}
+				]
+			},
+			{
+				"text": "村に石を三つ置く。",
+				"goals": []
+			},
+			{
+				"text": "夕暮れに村にいる。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "夕暮れの角笛",
+					"link": "item:ruun_horn"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "縄のかわりに石。誰もいなくならなかった、はじめての夕暮れ。"
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s26_true_name",
+		"line": "side",
+		"chapter": 0,
+		"number": 26,
+		"title": "歌える名前",
+		"people": [
+			{
+				"key": "giver",
+				"text": "ルーク母さん",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "skrit",
+				"text": "スクリット",
+				"link": "people:skrit_known"
+			}
+		],
+		"steps": [
+			{
+				"text": "ルーク母のそばで笛を吹き、四つの音を覚える。",
+				"goals": []
+			},
+			{
+				"text": "ルーク母と話す。",
+				"goals": []
+			},
+			{
+				"text": "スクリットが葦の向こうから呼んでいる。笛で答える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90
+			}
+		],
+		"endings": [
+			{
+				"text": "四つの音、最後は上がる。どの村でも、それが自分の名。"
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s27_heavy_song",
+		"line": "side",
+		"chapter": 0,
+		"number": 27,
+		"title": "重い歌",
+		"people": [
+			{
+				"key": "giver",
+				"text": "若い歌い手",
+				"link": "people:hollow_keeper"
+			},
+			{
+				"key": "ruuk",
+				"text": "ルーク母さん",
+				"link": "people:ruuk"
+			},
+			{
+				"key": "maren",
+				"text": "マレン",
+				"link": "people:maren",
+				"town": "ランタンホールド"
+			}
+		],
+		"steps": [
+			{
+				"text": "最後の節を誰が作ったか、ルーク母に聞く。",
+				"goals": []
+			},
+			{
+				"text": "ランタンホールドのマレンに聞く。",
+				"goals": []
+			},
+			{
+				"text": "若い歌い手に答えを届ける。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90
+			}
+		],
+		"endings": [
+			{
+				"outcome": "kept",
+				"text": "あの節は、彼が自分のことを書いたもの。今も歌われている。"
+			},
+			{
+				"outcome": "dropped",
+				"text": "あの節は、彼が自分のことを書いたもの。歌は一節早く終わるようになった。"
+			}
+		],
+		"requires": [
+			"mq22_last_entry"
+		]
+	},
+	{
+		"id": "s28_stones_remember",
+		"line": "side",
+		"chapter": 0,
+		"number": 28,
+		"title": "覚えている石",
+		"people": [
+			{
+				"key": "giver",
+				"text": "石の番人",
+				"link": "people:downs_keeper"
+			}
+		],
+		"steps": [
+			{
+				"text": "丘の、調子の外れた石を三つ直す。",
+				"goals": []
+			},
+			{
+				"text": "石守に笛を聞かせる。",
+				"goals": []
+			},
+			{
+				"text": "石守と話す。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 90,
+				"item": {
+					"text": "石の風鈴",
+					"link": "item:stone_chime"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "石は澄んだ音を出し、骨は眠っている。"
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s29_upside_down_ship",
+		"line": "side",
+		"chapter": 0,
+		"number": 29,
+		"title": "さかさまの船",
+		"people": [
+			{
+				"key": "giver",
+				"text": "マレン",
+				"link": "people:maren",
+				"town": "ランタンホールド"
+			},
+			{
+				"key": "nan",
+				"text": "ナン・テッサリー",
+				"link": "people:thessaly",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "大きな町の宿にいるナン・テッサリーに、マレンの話を届ける。彼女は宿を「塩の手すり亭」と呼ぶ。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"coins": 40,
+				"xp": 60,
+				"item": {
+					"text": "めんどりの茶碗",
+					"link": "item:teacup_hen"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "ナンの言うとおりだった。店じゅうがもう知っている。"
+			}
+		],
+		"requires": [
+			"mq19_two_worlds"
+		]
+	},
+	{
+		"id": "s30_what_grath_kept",
+		"line": "side",
+		"chapter": 0,
+		"number": 30,
+		"title": "グラスが残したもの",
+		"people": [
+			{
+				"key": "giver",
+				"text": "鉄顎のグラス",
+				"link": "people:grath"
+			}
+		],
+		"steps": [
+			{
+				"text": "墓のそばに林檎を植える。",
+				"goals": []
+			},
+			{
+				"text": "その根元に小さな兜を四つ置く。",
+				"goals": []
+			},
+			{
+				"text": "夕暮れに木のそばに立つ。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100
+			}
+		],
+		"endings": [
+			{
+				"text": "兜は空の手が届かない場所にある。あの谷の戦の一団は、前ほど襲ってこなくなった。"
+			}
+		],
+		"requires": [
+			"mq21_graths_war"
+		]
+	},
+	{
+		"id": "s31_name_cow",
+		"line": "side",
+		"chapter": 0,
+		"number": 31,
+		"title": "牛の名付け親",
+		"people": [
+			{
+				"key": "giver",
+				"text": "農夫",
+				"link": "people:farmer",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "hesta",
+				"text": "ヘスタ・モス",
+				"link": "people:hesta",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "dora",
+				"text": "ドーラ・フィンチ",
+				"link": "people:dora",
+				"town": "シスルブルック"
+			},
+			{
+				"key": "old",
+				"text": "老婆さん",
+				"link": "people:old_mother",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "ヘスタ、ドーラ、老婆に牛の名前を尋ねる。",
+				"goals": []
+			},
+			{
+				"text": "名前を選ぶ。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "バター",
+					"link": "item:butter"
+				},
+				"count": 2
+			},
+			{
+				"item": {
+					"text": "牛乳（大）",
+					"link": "item:milk_cow_large"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"outcome": "buttercup",
+				"text": "名前はバターカップ。ヘスタは驚かなかった。"
+			},
+			{
+				"outcome": "duchess",
+				"text": "名前は公爵夫人。それ以来、手に負えない。"
+			},
+			{
+				"outcome": "cow",
+				"text": "「ザ・ウシ」。大文字で。本人は満足そうだ。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s32_under_bed",
+		"line": "side",
+		"chapter": 0,
+		"number": 32,
+		"title": "ベッドの下",
+		"people": [
+			{
+				"key": "giver",
+				"text": "アンセルム",
+				"link": "people:anselm",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "夜、通りに置かれたベッドの下を覗く。",
+				"goals": []
+			},
+			{
+				"text": "アンセルムに何があったか伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "祝いの靴下",
+					"link": "item:holiday_stocking_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "glove",
+				"text": "アンセルムの手袋は両方そろった。必要以上に長く、その一組を見つめている。"
+			},
+			{
+				"outcome": "nest",
+				"text": "アンセルムはよく眠る。あれもまた。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s33_not_sad_one",
+		"line": "side",
+		"chapter": 0,
+		"number": 33,
+		"title": "悲しい曲じゃなくて",
+		"people": [
+			{
+				"key": "giver",
+				"text": "シスター・オーラ",
+				"link": "people:orla",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "18時から22時に、シスター・オーラに笛で軽快な曲を吹く。",
+				"goals": []
+			},
+			{
+				"text": "オーラに感想を聞く。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "提琴",
+					"link": "item:violin_wood"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "それでも彼女は悲しい曲を口ずさんでいる。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s34_ladder",
+		"line": "side",
+		"chapter": 0,
+		"number": 34,
+		"title": "はしご",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			},
+			{
+				"key": "first",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			},
+			{
+				"key": "second",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			},
+			{
+				"key": "third",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "最初にはしごを借りた人に聞く。",
+				"goals": []
+			},
+			{
+				"text": "次に借りた人に聞く。",
+				"goals": []
+			},
+			{
+				"text": "三人目に聞く。",
+				"goals": []
+			},
+			{
+				"text": "持ち主に、はしごの場所を伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "木材",
+					"link": "item:timber"
+				},
+				"count": 10
+			}
+		],
+		"endings": [
+			{
+				"outcome": "back",
+				"text": "はしごは帰った。どこかの屋根は、とても慎重にしている。"
+			},
+			{
+				"outcome": "lent",
+				"text": "いいはしごだ。いい屋根になってもいい。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s35_free_pig",
+		"line": "side",
+		"chapter": 0,
+		"number": 35,
+		"title": "行方不明の豚",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "古の森で最後の豚を見つける。",
+				"goals": []
+			},
+			{
+				"text": "豚のことを報告する。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 60,
+				"item": {
+					"text": "トリュフ",
+					"link": "item:truffle"
+				},
+				"count": 2
+			}
+		],
+		"endings": [
+			{
+				"outcome": "home",
+				"text": "豚は帳簿に戻った。勘定されたことは許していない。"
+			},
+			{
+				"outcome": "free",
+				"text": "楽しく暮らしているものと推定。「確認済み」と記録。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s36_empty_jar",
+		"line": "side",
+		"chapter": 0,
+		"number": 36,
+		"title": "ホタルの瓶（空）",
+		"people": [
+			{
+				"key": "giver",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "また虫が出る季節を待つ。",
+				"goals": []
+			},
+			{
+				"text": "虫取り網で瓶に入れるものを捕まえる。",
+				"goals": []
+			},
+			{
+				"text": "18時から4時の間に瓶を開ける。",
+				"goals": []
+			},
+			{
+				"text": "子どもに話す。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "蜜のしずく",
+					"link": "item:honey_drop"
+				},
+				"count": 3
+			}
+		],
+		"endings": [
+			{
+				"text": "みんな空へ上がった。一匹だけ、のぞきに戻ってきた。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s37_water_plants",
+		"line": "side",
+		"chapter": 0,
+		"number": 37,
+		"title": "親切な方を求む",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "三つの鉢に水をやる。",
+				"goals": []
+			},
+			{
+				"text": "夜を待つ。",
+				"goals": []
+			},
+			{
+				"text": "歯のある鉢に生の牛肉をやる。",
+				"goals": []
+			},
+			{
+				"text": "頼んだ人に知らせる。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 40,
+				"item": {
+					"text": "鉢植えの若葉",
+					"link": "item:leaf_pot_sprout"
+				},
+				"count": 1
+			},
+			{
+				"item": {
+					"text": "満開の鉢植え",
+					"link": "item:bloom_pot_sunflower"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "植物にしては、行儀がいい。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s38_nervous_bride",
+		"line": "side",
+		"chapter": 0,
+		"number": 38,
+		"title": "不安な花嫁",
+		"people": [
+			{
+				"key": "giver",
+				"text": "アンセルム",
+				"link": "people:anselm",
+				"town": "大きな町"
+			},
+			{
+				"key": "bride",
+				"text": "ロザムンド",
+				"link": "people:rosamund",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "アンセルムにベリーケーキを届ける。",
+				"goals": [
+					{
+						"item": {
+							"text": "ベリーケーキ",
+							"link": "item:cake_berry"
+						},
+						"count": 1
+					}
+				]
+			},
+			{
+				"text": "夕方17時から21時にロザムンドを探す。",
+				"goals": []
+			},
+			{
+				"text": "翌日を待つ。",
+				"goals": []
+			},
+			{
+				"text": "9時から17時の間に結婚式へ行く。",
+				"goals": []
+			},
+			{
+				"text": "アンセルムにお祝いを言う。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "飾りケーキ",
+					"link": "item:party_cake_cream"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"text": "花嫁は落ち着いていた。花婿はそわそわしていた。二人とも、とてもいい帽子をかぶっていた。"
+			}
+		],
+		"requires": [
+			"s32_under_bed"
+		]
+	},
+	{
+		"id": "s39_moon_moved",
+		"line": "side",
+		"chapter": 0,
+		"number": 39,
+		"title": "月が動いた",
+		"people": [
+			{
+				"key": "giver",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "大きな町"
+			}
+		],
+		"steps": [
+			{
+				"text": "夜、椅子から月を測る。",
+				"goals": []
+			},
+			{
+				"text": "夜、荒野の石のところから月を見る。",
+				"goals": []
+			},
+			{
+				"text": "もう一度、椅子から測る。椅子は通りの先へ運ばれた。",
+				"goals": []
+			},
+			{
+				"text": "観測している人に報告する。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 80,
+				"item": {
+					"text": "星の椅子",
+					"link": "item:chair_star_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "told",
+				"text": "月は元の場所にある。原因は椅子だ。"
+			},
+			{
+				"outcome": "kept",
+				"text": "月は動いた。公式に。"
+			}
+		],
+		"requires": []
+	},
+	{
+		"id": "s40_biscuit",
+		"line": "side",
+		"chapter": 0,
+		"number": 40,
+		"title": "晩ごはん",
+		"people": [
+			{
+				"key": "giver",
+				"text": "夜警団",
+				"link": "people:watch",
+				"town": "大きな町"
+			},
+			{
+				"key": "neighbour",
+				"text": "村人",
+				"link": "people:villager",
+				"town": "シスルブルック"
+			}
+		],
+		"steps": [
+			{
+				"text": "17時から21時に、道ばたの犬に焼いた牛肉を持っていく。",
+				"goals": []
+			},
+			{
+				"text": "20時から22時に、そばに座る。",
+				"goals": []
+			},
+			{
+				"text": "首輪を見る。",
+				"goals": []
+			},
+			{
+				"text": "シスルブルックで、ホリンという名を尋ねる。",
+				"goals": []
+			},
+			{
+				"text": "わかったことを夜警に伝える。",
+				"goals": []
+			}
+		],
+		"rewards": [
+			{
+				"xp": 100,
+				"item": {
+					"text": "えさ皿",
+					"link": "item:food_bowl_blue"
+				},
+				"count": 1
+			}
+		],
+		"endings": [
+			{
+				"outcome": "hollin",
+				"text": "今はシスルブルックで暮らし、夕方には眠っている。"
+			},
+			{
+				"outcome": "watch",
+				"text": "夜警隊のもとに残り、夕方には眠っている。"
+			}
+		],
+		"requires": []
+	}
+]

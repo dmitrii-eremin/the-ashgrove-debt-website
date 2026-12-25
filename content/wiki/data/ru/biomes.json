@@ -1,0 +1,283 @@
+[
+	{
+		"id": "farm",
+		"name": "Ферма",
+		"creatures": [
+			"creature:hen",
+			"creature:hen_gloam",
+			"creature:hen_nightshine",
+			"creature:gerald",
+			"creature:cow",
+			"creature:bull",
+			"creature:highland_cow",
+			"creature:highland_bull",
+			"creature:goat",
+			"creature:billy",
+			"creature:sheep",
+			"creature:ram",
+			"creature:pig",
+			"creature:duck",
+			"creature:ostrich",
+			"creature:horse",
+			"creature:rabbit",
+			"creature:deer",
+			"creature:stag",
+			"creature:fox",
+			"creature:crow",
+			"creature:frog",
+			"creature:turtle",
+			"creature:capybara",
+			"creature:black_cat",
+			"creature:cat",
+			"creature:dog",
+			"creature:slime",
+			"creature:golden_slime",
+			"creature:sprout_slime",
+			"creature:myconid",
+			"creature:spike",
+			"creature:venom_bloom",
+			"creature:goblin_spear",
+			"creature:goblin_archer",
+			"creature:goblin_bomb"
+		],
+		"plants": [
+			"plant:flower_marigold",
+			"plant:flower_lavender",
+			"plant:flower_marsh_lily",
+			"plant:flower_frostbell",
+			"plant:mushroom_bluecap",
+			"plant:mushroom_palecap",
+			"plant:mushroom_field",
+			"plant:mushroom_chanterelle",
+			"plant:flower_water_lily",
+			"plant:flower_lotus",
+			"plant:cattail",
+			"plant:reeds"
+		],
+		"items": []
+	},
+	{
+		"id": "old_woods",
+		"name": "Старые леса",
+		"creatures": [
+			"creature:rabbit",
+			"creature:deer",
+			"creature:stag",
+			"creature:fox",
+			"creature:crow",
+			"creature:frog",
+			"creature:turtle",
+			"creature:capybara",
+			"creature:slime",
+			"creature:golden_slime",
+			"creature:sprout_slime",
+			"creature:myconid",
+			"creature:spike",
+			"creature:goblin_spear",
+			"creature:goblin_archer",
+			"creature:goblin_bomb",
+			"creature:robber",
+			"creature:sporeling",
+			"creature:bat",
+			"creature:spider"
+		],
+		"plants": [
+			"plant:flower_foxglove",
+			"plant:flower_frostbell",
+			"plant:mushroom_bluecap",
+			"plant:mushroom_inkcap",
+			"plant:mushroom_palecap",
+			"plant:mushroom_bolete",
+			"plant:mushroom_chanterelle",
+			"plant:flower_water_lily",
+			"plant:flower_lotus",
+			"plant:cattail",
+			"plant:reeds"
+		],
+		"items": []
+	},
+	{
+		"id": "highmoors",
+		"name": "Высокие пустоши",
+		"creatures": [
+			"creature:rabbit",
+			"creature:deer",
+			"creature:stag",
+			"creature:fox",
+			"creature:crow",
+			"creature:frog",
+			"creature:slime",
+			"creature:golden_slime",
+			"creature:sprout_slime",
+			"creature:spike",
+			"creature:goblin_spear",
+			"creature:goblin_archer",
+			"creature:goblin_bomb",
+			"creature:robber",
+			"creature:skeleton",
+			"creature:skeleton_sword",
+			"creature:skeleton_shield",
+			"creature:skeleton_archer",
+			"creature:ghost",
+			"creature:bat",
+			"creature:wolf"
+		],
+		"plants": [
+			"plant:flower_lavender",
+			"plant:flower_foxglove",
+			"plant:flower_frostbell",
+			"plant:mushroom_field",
+			"plant:flower_lotus",
+			"plant:cattail",
+			"plant:reeds"
+		],
+		"items": []
+	},
+	{
+		"id": "saltmarsh",
+		"name": "Солончаки",
+		"creatures": [
+			"creature:rabbit",
+			"creature:fox",
+			"creature:crow",
+			"creature:frog",
+			"creature:turtle",
+			"creature:capybara",
+			"creature:slime",
+			"creature:golden_slime",
+			"creature:sprout_slime",
+			"creature:goblin_spear",
+			"creature:goblin_archer",
+			"creature:goblin_bomb",
+			"creature:robber",
+			"creature:bat",
+			"creature:rat"
+		],
+		"plants": [
+			"plant:flower_marigold",
+			"plant:flower_marsh_lily",
+			"plant:flower_frostbell",
+			"plant:mushroom_inkcap",
+			"plant:flower_water_lily",
+			"plant:reeds",
+			"plant:seaweed",
+			"plant:coral"
+		],
+		"items": []
+	},
+	{
+		"id": "greyfang",
+		"name": "Серый Клык",
+		"creatures": [
+			"creature:rabbit",
+			"creature:deer",
+			"creature:stag",
+			"creature:fox",
+			"creature:crow",
+			"creature:slime",
+			"creature:golden_slime",
+			"creature:sprout_slime",
+			"creature:goblin_spear",
+			"creature:goblin_archer",
+			"creature:goblin_bomb",
+			"creature:robber",
+			"creature:skeleton",
+			"creature:skeleton_sword",
+			"creature:skeleton_shield",
+			"creature:skeleton_archer",
+			"creature:bat",
+			"creature:wolf",
+			"creature:golem"
+		],
+		"plants": [
+			"plant:flower_foxglove",
+			"plant:flower_frostbell",
+			"plant:mushroom_bluecap",
+			"plant:mushroom_inkcap",
+			"plant:mushroom_palecap",
+			"plant:mushroom_bolete"
+		],
+		"items": []
+	},
+	{
+		"id": "scarlands",
+		"name": "Шрамовые земли",
+		"creatures": [
+			"creature:crow",
+			"creature:slime",
+			"creature:spike",
+			"creature:goblin_spear",
+			"creature:goblin_archer",
+			"creature:goblin_bomb",
+			"creature:skeleton",
+			"creature:skeleton_sword",
+			"creature:skeleton_shield",
+			"creature:skeleton_archer",
+			"creature:ghost",
+			"creature:bat",
+			"creature:golem"
+		],
+		"plants": [
+			"plant:flower_ember_lily"
+		],
+		"items": []
+	},
+	{
+		"id": "gloam_fens",
+		"name": "Светящиеся топи",
+		"creatures": [
+			"creature:slime",
+			"creature:myconid",
+			"creature:spike",
+			"creature:warband",
+			"creature:ruun_forager",
+			"creature:sporeling",
+			"creature:bat",
+			"creature:spider"
+		],
+		"plants": [],
+		"items": []
+	},
+	{
+		"id": "gloam_woods",
+		"name": "Светящийся лес",
+		"creatures": [
+			"creature:slime",
+			"creature:myconid",
+			"creature:spike",
+			"creature:warband",
+			"creature:ruun_forager",
+			"creature:sporeling",
+			"creature:bat",
+			"creature:spider"
+		],
+		"plants": [],
+		"items": []
+	},
+	{
+		"id": "gloam_town",
+		"name": "Деревня гоблинов",
+		"creatures": [],
+		"plants": [],
+		"items": []
+	},
+	{
+		"id": "gloam_grey",
+		"name": "Серые земли",
+		"creatures": [
+			"creature:warband",
+			"creature:grey_husk"
+		],
+		"plants": [],
+		"items": []
+	},
+	{
+		"id": "gloam_rift",
+		"name": "Разлом",
+		"creatures": [
+			"creature:grey_husk"
+		],
+		"plants": [],
+		"items": []
+	}
+]

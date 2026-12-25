@@ -1,0 +1,841 @@
+{
+ "source": "46a0a02045",
+ "name": "The Ashgrove Debt -wiki",
+ "ui": {
+  "wiki": "Wiki",
+  "kindsCount": "(lajeja: {count})",
+  "bookSummary": "{title}, luettava kirja pelissä The Ashgrove Debt.",
+  "range": "{min}–{max}",
+  "colon": ": ",
+  "stop": ". ",
+  "listSep": ", ",
+  "language": "Kieli",
+  "allPages": "Kaikki sivut",
+  "allPagesDescription": "The Ashgrove Debt -wikin kaikki sivut aakkosjärjestyksessä.",
+  "wikiMenu": "Wikin osiot",
+  "search": "Hae wikistä",
+  "noResults": "Sivuja ei löytynyt.",
+  "hiddenResults": "Juonipaljastussivut jätetään pois, kun juonipaljastukset ovat pois päältä.",
+  "showSpoilers": "Näytä juonipaljastukset",
+  "spoiler": "Juonipaljastus",
+  "spoilerPage": "Juonipaljastussivu",
+  "spoilerSection": "Juonipaljastus: myöhempi tarina",
+  "showPage": "Näytä tämä sivu",
+  "spoilerBanner": "Tämä sivu kertoo osia myöhemmästä tarinasta.",
+  "spoilerDescription": "The Ashgrove Debt -wikin juonipaljastussivu. Se kertoo osia myöhemmästä tarinasta.",
+  "spoilerPages": "Juonipaljastussivut",
+  "spoilerListNote": "Nämä sivut kertovat osia myöhemmästä tarinasta. Niiden nimet näkyvät, kun juonipaljastukset ovat päällä.",
+  "showAll": "Näytä kaikki ({count})",
+  "journalSource": "Pelin muistikirjasta",
+  "contents": "Sisällys",
+  "seeAlso": "Katso myös",
+  "infobox": "Perustiedot",
+  "didYouKnow": "Tiesitkö",
+  "relatedPages": "Aiheeseen liittyvät sivut",
+  "explore": "Tutki",
+  "randomPage": "Satunnainen sivu",
+  "categories": "Luokat",
+  "categoryKind": "Luokka",
+  "subcategories": "Alaluokat",
+  "pageCount": "Sivuja: {count}",
+  "startHere": "Aloita tästä",
+  "featured": "Valittu artikkeli",
+  "creatures": "Olennot",
+  "spellsBox": "Loitsut",
+  "storyWarning": "Tarina",
+  "quests": "Tehtävät",
+  "quest": "Tehtävä",
+  "variants": "Lajit",
+  "name": "Nimi",
+  "note": "Muistikirja",
+  "plainVariant": "tavallinen",
+  "groupLead": "Tälle sivulle on koottu {noun} (yhteensä {count}).",
+  "bookLead": "on kirja, jonka voi lukea pelissä The Ashgrove Debt.",
+  "bookText": "Teksti",
+  "diary": {
+   "plain": "Tavalliset sivut",
+   "night": "Yöllä näkyvät sivut",
+   "found": "Myöhemmin löydetyt sivut"
+  },
+  "questType": "Tyyppi",
+  "mainQuest": "Päätehtävä",
+  "sideQuest": "Sivutehtävä",
+  "chapter": "Luku",
+  "act": "Näytös",
+  "number": "Nro",
+  "givenBy": "Antaja",
+  "also": "Mukana myös",
+  "startsWith": "Alkaa",
+  "requires": "Edellyttää",
+  "someone": "Joku",
+  "aChild": "Lapsi",
+  "objectives": "Tavoitteet",
+  "endings": "Loppuratkaisut",
+  "rewards": "Palkkiot",
+  "coins": "{count} kruunua",
+  "xp": "{count} kokemusta",
+  "previous": "Edellinen",
+  "next": "Seuraava",
+  "spell": "Loitsu",
+  "effect": "Muistikirja",
+  "creaturesHere": "Täältä löytyvät olennot",
+  "plantsHere": "Täältä löytyvät kasvit",
+  "itemsHere": "Täältä löytyvät esineet",
+  "wanted": "Tarvitaan",
+  "amount": "Määrä",
+  "level": "Tasosta alkaen",
+  "pay": "Palkka kruunuina",
+  "seasons": "Vuodenajat",
+  "allYear": "Ympäri vuoden",
+  "jobTitles": "Ilmoituksen otsikot",
+  "related": "Aiheeseen liittyvät"
+ },
+ "categories": {
+  "Story": {
+   "name": "Tarina",
+   "text": "Päätarina, sen näytökset ja sen keskellä oleva suku."
+  },
+  "World": {
+   "name": "Maailma",
+   "text": "Ardenmeren kuningaskunta, sen paikat, kalenteri ja yöt."
+  },
+  "Characters": {
+   "name": "Henkilöt",
+   "text": "Pelissä tavattavat ihmiset ja muutama, jotka tunnetaan vain suvun historiasta."
+  },
+  "Creatures": {
+   "name": "Olennot",
+   "text": "Kaikki, mikä kävelee, lentää tai ryömii: kotieläimet, villieläimet ja yöllä liikkuvat."
+  },
+  "Farm animals": {
+   "name": "Kotieläimet",
+   "text": "Maatiloilla pidettävät eläimet."
+  },
+  "Wild animals": {
+   "name": "Villieläimet",
+   "text": "Erämaiden eläimet."
+  },
+  "Night creatures": {
+   "name": "Yön olennot",
+   "text": "Mitä yö tuo esiin."
+  },
+  "Insects": {
+   "name": "Hyönteiset",
+   "text": "Päiväperhosia, yöperhosia ja muita pikkuisia hyönteishaaviin."
+  },
+  "Pets": {
+   "name": "Lemmikit",
+   "text": "Kulkurit, joille voi antaa kodin."
+  },
+  "Plants": {
+   "name": "Kasvit",
+   "text": "Viljelykasvit, hedelmäpuut ja luonnonkasvit."
+  },
+  "Crops": {
+   "name": "Viljelykasvit",
+   "text": "Kuokittuun maahan kylvettävät kasvit."
+  },
+  "Fruit trees": {
+   "name": "Hedelmäpuut",
+   "text": "Taimista istutettavat puut, jotka kantavat hedelmää yhä uudelleen."
+  },
+  "Wild plants": {
+   "name": "Luonnonkasvit",
+   "text": "Itsestään kasvavat sienet, kukat ja vesikasvit."
+  },
+  "Items": {
+   "name": "Esineet",
+   "text": "Kaikki, mitä voi kantaa, pukea, asettaa paikalleen, syödä tai myydä."
+  },
+  "Weapons": {
+   "name": "Aseet",
+   "text": "Miekat, jouset ja nuolet."
+  },
+  "Tools": {
+   "name": "Työkalut",
+   "text": "Tilan ja kaivoksen työkalut."
+  },
+  "Armour": {
+   "name": "Panssarit",
+   "text": "Puettavat panssarit."
+  },
+  "Accessories": {
+   "name": "Asusteet",
+   "text": "Sormukset, amuletit ja muut pienet puettavat."
+  },
+  "Potions": {
+   "name": "Juomat",
+   "text": "Pulloja terveydelle, kestävyydelle ja manalle sekä myrkkyjä."
+  },
+  "Food": {
+   "name": "Ruoka",
+   "text": "Syötävää ja ruoanlaittoon."
+  },
+  "Materials": {
+   "name": "Materiaalit",
+   "text": "Se, mistä muut esineet tehdään."
+  },
+  "Seeds and saplings": {
+   "name": "Siemenet ja taimet",
+   "text": "Se, mitä tilalle istutetaan."
+  },
+  "Animals and eggs": {
+   "name": "Eläimet ja munat",
+   "text": "Kannettavat eläimet, niiden munat ja maito."
+  },
+  "Furniture": {
+   "name": "Huonekalut",
+   "text": "Huoneeseen asetettavat kalusteet."
+  },
+  "Decorations": {
+   "name": "Koristeet",
+   "text": "Pikkuesineet, joilla paikasta tulee omannäköinen."
+  },
+  "Wall pieces": {
+   "name": "Seinäkoristeet",
+   "text": "Seinälle ripustettavat esineet."
+  },
+  "Rugs": {
+   "name": "Matot",
+   "text": "Lattialle levitettävät matot."
+  },
+  "Festive things": {
+   "name": "Juhlakoristeet",
+   "text": "Koristeita juhlapäiviin."
+  },
+  "Toys": {
+   "name": "Lelut",
+   "text": "Leluja."
+  },
+  "Curios": {
+   "name": "Kummallisuudet",
+   "text": "Erikoisuuksia, joita kukaan ei oikein ymmärrä."
+  },
+  "Odds and ends": {
+   "name": "Sekalaiset",
+   "text": "Kaikki, mikä ei sovi muualle."
+  },
+  "Building pieces": {
+   "name": "Rakennuspalat",
+   "text": "Aidat, portit, raiteet ja muut rakennuspalat."
+  },
+  "Magic": {
+   "name": "Taikuus",
+   "text": "Hiukkaset, lahja ja mitä sillä voi tehdä."
+  },
+  "Spells": {
+   "name": "Loitsut",
+   "text": "Loitsut, joita herännyt lahja voi langettaa."
+  },
+  "Quests": {
+   "name": "Tehtävät",
+   "text": "Tarinan kolmekymmentä lukua ja neljäkymmentä sivutehtävää."
+  },
+  "Main quests": {
+   "name": "Päätehtävät",
+   "text": "Tarinan luvut järjestyksessä."
+  },
+  "Side quests": {
+   "name": "Sivutehtävät",
+   "text": "Pienempiä tarinoita, jotka eivät koskaan estä päätarinaa."
+  },
+  "Books": {
+   "name": "Kirjat",
+   "text": "Pelissä luettavat kirjat."
+  },
+  "Guides": {
+   "name": "Oppaat",
+   "text": "Miten asiat tehdään: viljely, taistelu, kaupankäynti ja muu."
+  }
+ },
+ "nouns": {
+  "items/furniture": [
+   "huonekalu",
+   "huonekalut"
+  ],
+  "items/food": [
+   "ruoka",
+   "ruoat"
+  ],
+  "items/decoration": [
+   "koriste",
+   "koristeet"
+  ],
+  "items/curio": [
+   "kummallisuus",
+   "kummallisuudet"
+  ],
+  "items/wall": [
+   "seinäkoriste",
+   "seinäkoristeet"
+  ],
+  "items/misc": [
+   "esine",
+   "esineet"
+  ],
+  "items/animal": [
+   "eläinesine",
+   "eläimet ja munat"
+  ],
+  "items/tool": [
+   "työkalu",
+   "työkalut"
+  ],
+  "items/material": [
+   "materiaali",
+   "materiaalit"
+  ],
+  "items/festive": [
+   "juhlakoriste",
+   "juhlakoristeet"
+  ],
+  "items/rug": [
+   "matto",
+   "matot"
+  ],
+  "items/armour": [
+   "panssarin osa",
+   "panssarin osat"
+  ],
+  "items/seed": [
+   "siemen tai taimi",
+   "siemenet ja taimet"
+  ],
+  "items/potion": [
+   "juoma",
+   "juomat"
+  ],
+  "items/weapon": [
+   "ase",
+   "aseet"
+  ],
+  "items/accessory": [
+   "asuste",
+   "asusteet"
+  ],
+  "items/toy": [
+   "lelu",
+   "lelut"
+  ],
+  "items/building": [
+   "rakennuspala",
+   "rakennuspalat"
+  ],
+  "people/story": [
+   "henkilöhahmo",
+   "henkilöhahmot"
+  ],
+  "people/trader": [
+   "kauppias",
+   "kauppiaat"
+  ],
+  "people/townsfolk": [
+   "kaupunkilainen",
+   "kaupunkilaiset"
+  ],
+  "people/family": [
+   "suvun jäsen",
+   "suvun jäsenet"
+  ],
+  "creatures/insect": [
+   "hyönteinen",
+   "hyönteiset"
+  ],
+  "creatures/night": [
+   "yön olento",
+   "yön olennot"
+  ],
+  "creatures/farm": [
+   "kotieläin",
+   "kotieläimet"
+  ],
+  "creatures/wild": [
+   "villieläin",
+   "villieläimet"
+  ],
+  "creatures/pet": [
+   "lemmikki",
+   "lemmikit"
+  ],
+  "plants/crop": [
+   "viljelykasvi",
+   "viljelykasvit"
+  ],
+  "plants/wild_plant": [
+   "luonnonkasvi",
+   "luonnonkasvit"
+  ],
+  "plants/fruit_tree": [
+   "hedelmäpuu",
+   "hedelmäpuut"
+  ],
+  "magic/taught": [
+   "kellokouluissa opetettava loitsu",
+   "loitsut"
+  ],
+  "magic/found": [
+   "revityltä päiväkirjan sivulta opittava loitsu",
+   "loitsut"
+  ],
+  "topics/work": [
+   "muistikirjan aihe",
+   "aiheet"
+  ],
+  "topics/danger": [
+   "muistikirjan aihe",
+   "aiheet"
+  ],
+  "topics/survival": [
+   "muistikirjan aihe",
+   "aiheet"
+  ],
+  "topics/money": [
+   "muistikirjan aihe",
+   "aiheet"
+  ],
+  "topics/magic": [
+   "muistikirjan aihe",
+   "aiheet"
+  ],
+  "topics/farming": [
+   "muistikirjan aihe",
+   "aiheet"
+  ],
+  "topics/coop": [
+   "muistikirjan aihe",
+   "aiheet"
+  ]
+ },
+ "groupTitles": {
+  "item:sword_wood": "Miekat",
+  "item:bow_wood": "Jouset",
+  "item:arrow_wood": "Nuolet",
+  "item:helmet_leather": "Kypärät",
+  "item:chestplate_leather": "Rintapanssarit",
+  "item:leggings_leather": "Säärystimet",
+  "item:boots_leather": "Saappaat",
+  "item:gloves_leather": "Käsineet",
+  "item:amulet_wood": "Amuletit",
+  "item:ring_wood": "Sormukset",
+  "item:hoe_wood": "Kuokat",
+  "item:axe_wood": "Kirveet",
+  "item:pickaxe_wood": "Hakut",
+  "item:shovel_wood": "Lapiot",
+  "item:sickle_wood": "Sirpit",
+  "item:watering_can_wood": "Kastelukannut",
+  "item:fishing_rod_shadow": "Onget",
+  "item:asparagus_seeds": "Viljelykasvien siemenet",
+  "item:apple_sapling": "Hedelmäpuiden taimet",
+  "creature:highland_cow": "Ylämaankarja",
+  "creature:goat": "Vuohet",
+  "creature:sheep": "Lampaat",
+  "creature:deer": "Peurat",
+  "creature:skeleton": "Luurangot"
+ },
+ "jobKinds": {
+  "bake": "Leipominen",
+  "bring": "Materiaalien toimitus",
+  "camp": "Leirin raivaaminen",
+  "catch": "Pyydystäminen",
+  "deliver": "Paketin toimitus",
+  "harvest": "Satotilaukset",
+  "hunt": "Metsästys",
+  "look": "Vanhojen paikkojen tutkiminen",
+  "mend": "Korjaustarvikkeet",
+  "watch": "Vartiointi"
+ },
+ "acts": [
+  "Näytös I: Kylvä auringolla",
+  "Näytös II: Päiväkirja",
+  "Näytös III: Yön tuolla puolen",
+  "Näytös IV: Velka"
+ ],
+ "outcomes": {
+  "mq07_stray": {
+   "fed": "Jos ruokit sen",
+   "left": "Jos annoit sen olla",
+   "driven": "Jos ajoit sen pois"
+  },
+  "mq29_choice": {
+   "mend": "Parantaminen",
+   "seal": "Sinetöinti"
+  },
+  "s02_mayors_hat": {
+   "returned": "Hattu palautetaan",
+   "kept": "Hattu jää"
+  },
+  "s09_wrens_sword": {
+   "sword": "Miekka",
+   "lamp": "Lamppu"
+  },
+  "s13_haunted_cart": {
+   "silent": "Kiven kanssa",
+   "voice": "Paljaaksi jätetty"
+  },
+  "s15_goat_hunter": {
+   "told": "Vossille kerrotaan",
+   "spared": "Vossia säästetään"
+  },
+  "s17_boy_glows": {
+   "sleeps": "Hän nukkuu",
+   "glows": "Hän pitää siitä"
+  },
+  "s18_old_wick": {
+   "told": "Hartleylle kerrotaan",
+   "kept": "Salaisuus säilyy"
+  },
+  "s22_late_bell": {
+   "told": "Ivolle kerrotaan",
+   "kept": "Salaisuus säilyy"
+  },
+  "s27_heavy_song": {
+   "kept": "Säkeistö jää",
+   "dropped": "Säkeistö jätetään pois"
+  },
+  "s31_name_cow": {
+   "buttercup": "Leinikki",
+   "duchess": "Herttuatar",
+   "cow": "Lehmä"
+  },
+  "s32_under_bed": {
+   "glove": "Hansikas",
+   "nest": "Pesä"
+  },
+  "s34_ladder": {
+   "back": "Tikkaat palaavat",
+   "lent": "Tikkaat jäävät"
+  },
+  "s35_free_pig": {
+   "home": "Sika palaa kotiin",
+   "free": "Sika jää vapaaksi"
+  },
+  "s39_moon_moved": {
+   "told": "Totuus",
+   "kept": "Virallinen versio"
+  },
+  "s40_biscuit": {
+   "hollin": "Hollin",
+   "watch": "Yövartio"
+  }
+ },
+ "familyTree": {
+  "name": "Corwin Ashgrove",
+  "note": "Taikuri. Meni naimisiin Elsbeth Marlowen kanssa.",
+  "children": [
+   {
+    "name": "[[Tobias Ashgrove|Tobias]]",
+    "note": "Kasvatettiin maanviljelijäksi.",
+    "children": [
+     {
+      "name": "[[Mara Ashgrove|Mara]]",
+      "children": [
+       {
+        "name": "[[Edwin Ashgrove]]",
+        "note": "Meni naimisiin Elsbeth nuoremman kanssa.",
+        "children": [
+         {
+          "name": "[[Linnet Ashgrove|Linnet]]",
+          "note": "Lähti Corrawayhin.",
+          "children": [
+           {
+            "name": "[[The siblings|Sisarukset]]",
+            "note": "Perilliset, joina pelaat sinä ja ystäväsi."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "menu": {
+  "Story": "Tarina",
+  "World": "Maailma",
+  "Characters": "Henkilöt",
+  "Creatures": "Olennot",
+  "Items": "Esineet",
+  "Magic": "Taikuus",
+  "Quests": "Tehtävät",
+  "Guides": "Oppaat"
+ },
+ "front": {
+  "title": "Tervetuloa The Ashgrove Debt -wikiin",
+  "description": "Opas peliin The Ashgrove Debt, 2D-fantasiatoimintaroolipeliin leppoisalla otteella: sen tarina, ihmiset, olennot, esineet, loitsut ja tehtävät.",
+  "welcome": [
+   "*The Ashgrove Debt* on ylhäältä kuvattu 2D-toimintaroolipeli, jossa viljellään, rakennetaan ja selvitään vaarallisista öistä. Sinä ja sisaruksesi peritte isoisänne maatilan [[Ardenmere|Ardenmeressä]], jossa peikot tulevat pimeydestä joka yö eikä kukaan pidä sitä outona.",
+   "Tähän wikiin on koottu se, mitä pelistä tiedetään: [[The story|tarina]], [[Characters|ihmiset]], olennot, muistikirjan jokainen esine, [[Spells|loitsut]] ja [[Quests|tehtävät]]. Wiki on vain luettavissa, ja sen ovat kirjoittaneet pelin tekijät."
+  ],
+  "storyWarning": "Tarinasta kertovat sivut alkavat varovasti ja menevät pitkälle. Juonta paljastavat kohdat on taitettu piiloon, kunnes kytket juonipaljastukset päälle. Aloita sivuista [[The story|Tarina]] ja [[The Ashgrove family|Ashgroven suku]]."
+ },
+ "didYouKnow": [
+  "Edwinin almanakassa on illasta yksi rivi: keitto, ikkunalauta, kello. Siinä järjestyksessä.",
+  "[[The black cat|Musta kissa]] ja taso 5 herättävät lahjan.",
+  "Kukaan ei kaada ikivanhoja puita tai riko pystykiveä: työkalut eivät pure niihin.",
+  "Mana palautuu vain yöllä, ja nopeammin siellä, missä hiukkaset ovat tiheässä.",
+  "Takkakivi on [[Dampstone|Dampstonea]], joten peikot eivät ylitä asuttua kynnystä.",
+  "Perilliset kasvoivat [[Corraway|Corrawayssa]], kuuden viikon laivamatkan päässä Ardenmeresta, missä yöt ovat vain pimeitä.",
+  "Koteja voi ostaa: seiso ovella ja kysy.",
+  "Sade kastelee viljelmäsi puolestasi ja uuvuttaa sinut, jos kuljet siinä ilman sateenvarjoa.",
+  "Kaupunkilaiset sanovat: kylvä auringolla, nuku kellon mukaan.",
+  "Villiä hunajaa saa vanhoista olkipesistä, ja päivisin mehiläiset puolustavat sitä hieman."
+ ],
+ "variantWords": {
+  "apples": "omenat",
+  "apricot": "aprikoosinvärinen",
+  "arched": "kaareva",
+  "beans": "pavut",
+  "beetroots": "punajuuret",
+  "beige": "beige",
+  "bell": "kello",
+  "berries": "marjat",
+  "berry": "marja",
+  "berry board": "marjatarjotin",
+  "black": "musta",
+  "black 2": "musta 2",
+  "blackberries": "karhunvatukat",
+  "blooming": "kukkiva",
+  "blossom": "kukinto",
+  "blue": "sininen",
+  "blue 2": "sininen 2",
+  "blue bow": "sininen rusetti",
+  "blue sand": "sininen hiekka",
+  "blue stripes": "siniraidat",
+  "blueberries": "mustikat",
+  "blush": "puuteriroosa",
+  "books": "kirjat",
+  "bottles": "pullot",
+  "bow": "rusetti",
+  "bread": "leipä",
+  "breakfast": "aamiainen",
+  "brick": "tiili",
+  "broad": "leveä",
+  "broccoli": "parsakaali",
+  "brown": "ruskea",
+  "brown 2": "ruskea 2",
+  "cabbages": "kaalit",
+  "capped": "lakillinen",
+  "carrots": "porkkanat",
+  "cat": "kissa",
+  "cauliflowers": "kukkakaalit",
+  "chalked": "liidulla merkitty",
+  "checkered": "ruudullinen",
+  "cherries": "kirsikat",
+  "cherry": "kirsikka",
+  "clean": "puhdas",
+  "clock": "kellotaulu",
+  "closed": "suljettu",
+  "clouds": "pilvet",
+  "coral": "koralli",
+  "coral bow": "korallirusetti",
+  "corn": "maissi",
+  "cream": "kermanvalkoinen",
+  "cream tall": "kermanvalkoinen, korkea",
+  "crimson": "karmiininpunainen",
+  "cucumbers": "kurkut",
+  "daisy": "päivänkakkara",
+  "doily": "pitsiliina",
+  "doily tulip": "pitsiliina ja tulppaani",
+  "dressed": "puettu",
+  "duck": "ankka",
+  "egg": "muna",
+  "eggplants": "munakoisot",
+  "eggs": "munat",
+  "eight pane": "kahdeksan ruutua",
+  "empty": "tyhjä",
+  "flat": "litteä",
+  "floral": "kukallinen",
+  "fork": "haarukka",
+  "four": "neljä",
+  "four pane": "neljä ruutua",
+  "framed": "kehystetty",
+  "frosted": "kuorrutettu",
+  "gingham": "pikkuruutuinen",
+  "gold": "kulta",
+  "golden": "kultainen",
+  "grapes": "viinirypäleet",
+  "green": "vihreä",
+  "green 2": "vihreä 2",
+  "green bow": "vihreä rusetti",
+  "green flower": "vihreä kukka",
+  "green sand": "vihreä hiekka",
+  "greens": "vihannekset",
+  "grey": "harmaa",
+  "grey stripes": "harmaat raidat",
+  "hand": "käsi",
+  "health": "terveys",
+  "herb": "yrtti",
+  "ivory": "norsunluunvärinen",
+  "kitten": "kissanpentu",
+  "knife": "veitsi",
+  "large": "suuri",
+  "lattice": "ristikko",
+  "lavender": "laventeli",
+  "leafy": "lehtevä",
+  "leaning": "kallellaan",
+  "light": "vaalea",
+  "lilac": "liila",
+  "long": "pitkä",
+  "low": "matala",
+  "low two pane": "matala, kaksi ruutua",
+  "magenta": "magenta",
+  "maroon": "viininpunainen",
+  "mirror": "peili",
+  "mixed": "sekalainen",
+  "mushroom": "sieni",
+  "music": "musiikki",
+  "narrow": "kapea",
+  "night": "yö",
+  "notebook": "vihko",
+  "notes": "laput",
+  "nuts": "pähkinät",
+  "onions": "sipulit",
+  "open": "avoin",
+  "orange": "oranssi",
+  "orange 2": "oranssi 2",
+  "orange lidded": "oranssikantinen",
+  "oranges": "appelsiinit",
+  "pair": "pari",
+  "parsnips": "palsternakat",
+  "peach": "persikanvärinen",
+  "peaches": "persikat",
+  "peppers": "paprikat",
+  "petal": "terälehti",
+  "pile": "pino",
+  "pink": "vaaleanpunainen",
+  "pink 2": "vaaleanpunainen 2",
+  "pink flower": "vaaleanpunainen kukka",
+  "pink sand": "vaaleanpunainen hiekka",
+  "piping bag": "pursotinpussi",
+  "plain": "tavallinen",
+  "plain board": "tavallinen lauta",
+  "planter": "istutuslaatikko",
+  "porridge": "puuro",
+  "pretzels": "rinkelit",
+  "pumpkins": "kurpitsat",
+  "purple": "violetti",
+  "quill": "sulkakynä",
+  "quilted": "tikattu",
+  "radish": "retiisi",
+  "radishes": "retiisit",
+  "red": "punainen",
+  "red 2": "punainen 2",
+  "red bow": "punainen rusetti",
+  "red check": "punaruutuinen",
+  "red lidded": "punakantinen",
+  "red sand": "punainen hiekka",
+  "red toe": "punakärki",
+  "rolled": "rullattu",
+  "rolling pin": "kaulin",
+  "rose": "ruusu",
+  "rosy": "ruusunpunainen",
+  "rounded": "pyöristetty",
+  "salad": "salaatti",
+  "sand": "hiekka",
+  "sausages": "makkarat",
+  "short": "lyhyt",
+  "silver": "hopea",
+  "single": "yksittäinen",
+  "slate": "liuskekivi",
+  "sleeve": "hiha",
+  "small": "pieni",
+  "speckled": "pilkullinen",
+  "sprig": "oksa",
+  "sprout": "verso",
+  "square": "neliö",
+  "star": "tähti",
+  "starry": "tähdikäs",
+  "stick": "keppi",
+  "sticks": "kepit",
+  "stocking": "sukka",
+  "stone": "kivi",
+  "strawberries": "mansikat",
+  "strawberry": "mansikka",
+  "striped": "raidallinen",
+  "stripes": "raidat",
+  "stub": "tynkä",
+  "sunflower": "auringonkukka",
+  "sunflowers": "auringonkukat",
+  "sword axe": "miekka ja kirves",
+  "swords": "miekat",
+  "tall": "korkea",
+  "tan": "vaaleanruskea",
+  "teal": "sinivihreä",
+  "teal 2": "sinivihreä 2",
+  "three": "kolme",
+  "tiny": "pikkuruinen",
+  "toadstool": "kärpässieni",
+  "tomatoes": "tomaatit",
+  "tonic set": "tonikkisarja",
+  "tools": "työkalut",
+  "towel": "pyyhe",
+  "tulip": "tulppaani",
+  "twelve pane": "kaksitoista ruutua",
+  "two": "kaksi",
+  "two pane": "kaksi ruutua",
+  "upright": "pysty",
+  "vials": "pikkupullot",
+  "violet": "orvokinsininen",
+  "violet 2": "orvokinsininen 2",
+  "water": "vesi",
+  "water jug": "vesikannu",
+  "wheat": "vehnä",
+  "white": "valkoinen",
+  "white 2": "valkoinen 2",
+  "white flower": "valkoinen kukka",
+  "white flowers": "valkoiset kukat",
+  "white tall": "valkoinen, korkea",
+  "wine": "viini",
+  "wood": "puu",
+  "wood 2": "puu 2",
+  "yellow": "keltainen"
+ },
+ "guardWords": [
+  "Izzik",
+  "Ruunhal",
+  "Ruunie",
+  "Ruunit",
+  "Alkulähteen kone",
+  "Lähdekon",
+  "Tuhkakä",
+  "Skrit",
+  "Tolly",
+  "Lanternhold",
+  "Hämäränmaa",
+  "Hämärämaa",
+  "Hollowroot",
+  "Lumen",
+  "Kaikuvat kummut",
+  "Kaikuvien kumpu",
+  "Kaikuvilla kummu",
+  "Alasyvä",
+  "Hukkunut ranta",
+  "Hukkuneen ranna",
+  "Hukkuneella ranna",
+  "Maren",
+  "Äiti Ruuk",
+  "Grath",
+  "Hammaskiristäj",
+  "Suuri putoami",
+  "Suuren putoami",
+  "Hohtavat suot",
+  "Hohtavien soiden",
+  "Hohtavilla soi",
+  "Hohtavat metsät",
+  "Hohtavien metsie",
+  "Hohtavissa metsi",
+  "Peikkokylä",
+  "Peikkojen kylä",
+  "Harmaa maa",
+  "Harmaan maan",
+  "Harmaaseen maahan",
+  "Harmaassa maassa",
+  "Edwin elää",
+  "Edwin on elossa",
+  "Edwin on yhä elossa",
+  "putosi syksyllä",
+  "syksyllä pudon"
+ ]
+}

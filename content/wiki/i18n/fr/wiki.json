@@ -1,0 +1,846 @@
+{
+ "source": "46a0a02045",
+ "name": "Wiki de The Ashgrove Debt",
+ "ui": {
+  "wiki": "Wiki",
+  "kindsCount": "(sortes : {count})",
+  "bookSummary": "{title}, un livre à lire dans The Ashgrove Debt.",
+  "range": "de {min} à {max}",
+  "colon": " : ",
+  "stop": ". ",
+  "listSep": ", ",
+  "language": "Langue",
+  "allPages": "Toutes les pages",
+  "allPagesDescription": "Toutes les pages du wiki de The Ashgrove Debt, par ordre alphabétique.",
+  "wikiMenu": "Rubriques du wiki",
+  "search": "Rechercher dans le wiki",
+  "noResults": "Aucune page trouvée.",
+  "hiddenResults": "Les pages qui divulguent l'intrigue sont exclues tant que les spoilers sont masqués.",
+  "showSpoilers": "Afficher les spoilers",
+  "spoiler": "Spoiler",
+  "spoilerPage": "Page avec spoilers",
+  "spoilerSection": "Spoiler : la suite de l'histoire",
+  "showPage": "Afficher cette page",
+  "spoilerBanner": "Cette page raconte une partie de la suite de l'histoire.",
+  "spoilerDescription": "Une page avec spoilers du wiki de The Ashgrove Debt. Elle raconte une partie de la suite de l'histoire.",
+  "spoilerPages": "Pages avec spoilers",
+  "spoilerListNote": "Ces pages racontent une partie de la suite de l'histoire. Leurs noms s'affichent quand les spoilers sont activés.",
+  "showAll": "Tout afficher ({count})",
+  "journalSource": "Tiré du carnet en jeu",
+  "contents": "Sommaire",
+  "seeAlso": "Voir aussi",
+  "infobox": "En bref",
+  "didYouKnow": "Le saviez-vous ?",
+  "relatedPages": "Pages liées",
+  "explore": "Explorer",
+  "randomPage": "Page au hasard",
+  "categories": "Catégories",
+  "categoryKind": "Catégorie",
+  "subcategories": "Sous-catégories",
+  "pageCount": "Pages : {count}",
+  "startHere": "Pour commencer",
+  "featured": "Article à la une",
+  "creatures": "Créatures",
+  "spellsBox": "Sorts",
+  "storyWarning": "L'histoire",
+  "quests": "Quêtes",
+  "quest": "Quête",
+  "variants": "Sortes",
+  "name": "Nom",
+  "note": "Carnet",
+  "plainVariant": "simple",
+  "groupLead": "Cette page regroupe {count} {noun}.",
+  "bookLead": "est un livre que l'on peut lire dans The Ashgrove Debt.",
+  "bookText": "Texte",
+  "diary": {
+   "plain": "Les pages ordinaires",
+   "night": "Les pages qui apparaissent la nuit",
+   "found": "Pages retrouvées plus tard"
+  },
+  "questType": "Type",
+  "mainQuest": "Quête principale",
+  "sideQuest": "Quête secondaire",
+  "chapter": "Chapitre",
+  "act": "Acte",
+  "number": "N°",
+  "givenBy": "Confiée par",
+  "also": "Concerne aussi",
+  "startsWith": "Commence par",
+  "requires": "Après",
+  "someone": "Quelqu'un",
+  "aChild": "Un enfant",
+  "objectives": "Objectifs",
+  "endings": "Dénouements",
+  "rewards": "Récompenses",
+  "coins": "Couronnes : {count}",
+  "xp": "Expérience : {count}",
+  "previous": "Précédent",
+  "next": "Suivant",
+  "spell": "Sort",
+  "effect": "Carnet",
+  "creaturesHere": "Créatures qu'on trouve ici",
+  "plantsHere": "Plantes qu'on trouve ici",
+  "itemsHere": "Objets qu'on trouve ici",
+  "wanted": "Demandé",
+  "amount": "Quantité",
+  "level": "À partir du niveau",
+  "pay": "Paie en couronnes",
+  "seasons": "Saisons",
+  "allYear": "Toute l'année",
+  "jobTitles": "Affiché sous le titre",
+  "related": "Liens"
+ },
+ "categories": {
+  "Story": {
+   "name": "Histoire",
+   "text": "L'histoire principale, ses actes et la famille qui en est le cœur."
+  },
+  "World": {
+   "name": "Monde",
+   "text": "Le royaume d'Ardenmere, ses lieux, son calendrier et ses nuits."
+  },
+  "Characters": {
+   "name": "Personnages",
+   "text": "Les gens que l'on rencontre dans le jeu, et quelques-uns connus seulement par l'histoire familiale."
+  },
+  "Creatures": {
+   "name": "Créatures",
+   "text": "Tout ce qui marche, vole ou rampe : animaux de ferme, faune sauvage et ce qui sort la nuit."
+  },
+  "Farm animals": {
+   "name": "Animaux de ferme",
+   "text": "Les animaux élevés dans les fermes."
+  },
+  "Wild animals": {
+   "name": "Animaux sauvages",
+   "text": "Les animaux des terres sauvages."
+  },
+  "Night creatures": {
+   "name": "Créatures de la nuit",
+   "text": "Ce que la nuit fait sortir."
+  },
+  "Insects": {
+   "name": "Insectes",
+   "text": "Papillons, phalènes et autres petites bêtes pour un filet à insectes."
+  },
+  "Pets": {
+   "name": "Animaux de compagnie",
+   "text": "Des animaux errants à qui l'on peut offrir un foyer."
+  },
+  "Plants": {
+   "name": "Plantes",
+   "text": "Cultures, arbres fruitiers et plantes sauvages."
+  },
+  "Crops": {
+   "name": "Cultures",
+   "text": "Les plantes semées en terre binée."
+  },
+  "Fruit trees": {
+   "name": "Arbres fruitiers",
+   "text": "Des arbres issus de jeunes plants, qui donnent des fruits encore et encore."
+  },
+  "Wild plants": {
+   "name": "Plantes sauvages",
+   "text": "Champignons, fleurs et plantes aquatiques qui poussent tout seuls."
+  },
+  "Items": {
+   "name": "Objets",
+   "text": "Tout ce qui peut être transporté, porté, posé, mangé ou vendu."
+  },
+  "Weapons": {
+   "name": "Armes",
+   "text": "Épées, arcs et flèches."
+  },
+  "Tools": {
+   "name": "Outils",
+   "text": "Les outils de la ferme et de la mine."
+  },
+  "Armour": {
+   "name": "Armures",
+   "text": "Les armures à porter."
+  },
+  "Accessories": {
+   "name": "Accessoires",
+   "text": "Bagues, amulettes et autres petites choses à porter."
+  },
+  "Potions": {
+   "name": "Potions",
+   "text": "Fioles de santé, d'endurance et de mana, et poisons."
+  },
+  "Food": {
+   "name": "Nourriture",
+   "text": "Ce qui se mange et se cuisine."
+  },
+  "Materials": {
+   "name": "Matériaux",
+   "text": "Ce avec quoi on fabrique le reste."
+  },
+  "Seeds and saplings": {
+   "name": "Graines et plants",
+   "text": "Ce que l'on plante à la ferme."
+  },
+  "Animals and eggs": {
+   "name": "Animaux et œufs",
+   "text": "Les animaux que l'on peut transporter, leurs œufs et leur lait."
+  },
+  "Furniture": {
+   "name": "Meubles",
+   "text": "Des pièces à poser dans une chambre ou une salle."
+  },
+  "Decorations": {
+   "name": "Décorations",
+   "text": "De petites choses pour rendre un lieu à votre image."
+  },
+  "Wall pieces": {
+   "name": "Objets muraux",
+   "text": "Des choses à accrocher au mur."
+  },
+  "Rugs": {
+   "name": "Tapis",
+   "text": "Des choses à étendre sur le sol."
+  },
+  "Festive things": {
+   "name": "Objets de fête",
+   "text": "Les décorations des jours de fête."
+  },
+  "Toys": {
+   "name": "Jouets",
+   "text": "Des jouets."
+  },
+  "Curios": {
+   "name": "Curiosités",
+   "text": "Des bizarreries que personne ne comprend tout à fait."
+  },
+  "Odds and ends": {
+   "name": "Bric-à-brac",
+   "text": "Tout ce qui ne rentre nulle part ailleurs."
+  },
+  "Building pieces": {
+   "name": "Éléments de construction",
+   "text": "Clôtures, portillons, rails et autres éléments pour bâtir."
+  },
+  "Magic": {
+   "name": "Magie",
+   "text": "Les motes, le don et ce que l'on peut en faire."
+  },
+  "Spells": {
+   "name": "Sorts",
+   "text": "Les sorts qu'un don éveillé peut lancer."
+  },
+  "Quests": {
+   "name": "Quêtes",
+   "text": "Les trente chapitres de l'histoire et les quarante quêtes secondaires."
+  },
+  "Main quests": {
+   "name": "Quêtes principales",
+   "text": "Les chapitres de l'histoire, dans l'ordre."
+  },
+  "Side quests": {
+   "name": "Quêtes secondaires",
+   "text": "De petites histoires qui ne bloquent jamais la principale."
+  },
+  "Books": {
+   "name": "Livres",
+   "text": "Les livres que l'on peut lire dans le jeu."
+  },
+  "Guides": {
+   "name": "Guides",
+   "text": "Comment s'y prendre : cultiver, combattre, commercer et le reste."
+  }
+ },
+ "nouns": {
+  "items/furniture": [
+   "un meuble",
+   "meubles"
+  ],
+  "items/food": [
+   "un aliment",
+   "aliments"
+  ],
+  "items/decoration": [
+   "une décoration",
+   "décorations"
+  ],
+  "items/curio": [
+   "une curiosité",
+   "curiosités"
+  ],
+  "items/wall": [
+   "un objet mural",
+   "objets muraux"
+  ],
+  "items/misc": [
+   "un objet",
+   "objets"
+  ],
+  "items/animal": [
+   "un objet lié aux animaux",
+   "animaux et œufs"
+  ],
+  "items/tool": [
+   "un outil",
+   "outils"
+  ],
+  "items/material": [
+   "un matériau",
+   "matériaux"
+  ],
+  "items/festive": [
+   "une décoration de fête",
+   "décorations de fête"
+  ],
+  "items/rug": [
+   "un tapis",
+   "tapis"
+  ],
+  "items/armour": [
+   "une pièce d'armure",
+   "pièces d'armure"
+  ],
+  "items/seed": [
+   "une sorte de graine ou de plant",
+   "graines et plants"
+  ],
+  "items/potion": [
+   "une potion",
+   "potions"
+  ],
+  "items/weapon": [
+   "une arme",
+   "armes"
+  ],
+  "items/accessory": [
+   "un accessoire",
+   "accessoires"
+  ],
+  "items/toy": [
+   "un jouet",
+   "jouets"
+  ],
+  "items/building": [
+   "un élément de construction",
+   "éléments de construction"
+  ],
+  "people/story": [
+   "un personnage",
+   "personnages"
+  ],
+  "people/trader": [
+   "un marchand",
+   "marchands"
+  ],
+  "people/townsfolk": [
+   "un des gens du bourg",
+   "gens du bourg"
+  ],
+  "people/family": [
+   "un membre de la famille",
+   "membres de la famille"
+  ],
+  "creatures/insect": [
+   "un insecte",
+   "insectes"
+  ],
+  "creatures/night": [
+   "une créature de la nuit",
+   "créatures de la nuit"
+  ],
+  "creatures/farm": [
+   "un animal de ferme",
+   "animaux de ferme"
+  ],
+  "creatures/wild": [
+   "un animal sauvage",
+   "animaux sauvages"
+  ],
+  "creatures/pet": [
+   "un animal de compagnie",
+   "animaux de compagnie"
+  ],
+  "plants/crop": [
+   "une culture",
+   "cultures"
+  ],
+  "plants/wild_plant": [
+   "une plante sauvage",
+   "plantes sauvages"
+  ],
+  "plants/fruit_tree": [
+   "un arbre fruitier",
+   "arbres fruitiers"
+  ],
+  "magic/taught": [
+   "un sort enseigné dans les écoles de la Cloche",
+   "sorts"
+  ],
+  "magic/found": [
+   "un sort appris sur un feuillet arraché du journal",
+   "sorts"
+  ],
+  "topics/work": [
+   "un sujet du carnet",
+   "sujets"
+  ],
+  "topics/danger": [
+   "un sujet du carnet",
+   "sujets"
+  ],
+  "topics/survival": [
+   "un sujet du carnet",
+   "sujets"
+  ],
+  "topics/money": [
+   "un sujet du carnet",
+   "sujets"
+  ],
+  "topics/magic": [
+   "un sujet du carnet",
+   "sujets"
+  ],
+  "topics/farming": [
+   "un sujet du carnet",
+   "sujets"
+  ],
+  "topics/coop": [
+   "un sujet du carnet",
+   "sujets"
+  ]
+ },
+ "groupTitles": {
+  "item:sword_wood": "Épées",
+  "item:bow_wood": "Arcs",
+  "item:arrow_wood": "Flèches",
+  "item:helmet_leather": "Casques",
+  "item:chestplate_leather": "Plastrons",
+  "item:leggings_leather": "Jambières",
+  "item:boots_leather": "Bottes",
+  "item:gloves_leather": "Gants",
+  "item:amulet_wood": "Amulettes",
+  "item:ring_wood": "Bagues",
+  "item:hoe_wood": "Houes",
+  "item:axe_wood": "Haches",
+  "item:pickaxe_wood": "Pioches",
+  "item:shovel_wood": "Pelles",
+  "item:sickle_wood": "Faucilles",
+  "item:watering_can_wood": "Arrosoirs",
+  "item:fishing_rod_shadow": "Cannes à pêche",
+  "item:asparagus_seeds": "Graines de culture",
+  "item:apple_sapling": "Plants d'arbres fruitiers",
+  "creature:highland_cow": "Bovins Highland",
+  "creature:goat": "Chèvres",
+  "creature:sheep": "Moutons",
+  "creature:deer": "Cervidés",
+  "creature:skeleton": "Squelettes"
+ },
+ "jobKinds": {
+  "bake": "Cuisson",
+  "bring": "Matériaux à apporter",
+  "camp": "Nettoyer un camp",
+  "catch": "Capture",
+  "deliver": "Livrer un colis",
+  "harvest": "Commandes de récolte",
+  "hunt": "Chasse",
+  "look": "Fouiller de vieux lieux",
+  "mend": "Fournitures pour les réparations",
+  "watch": "Monter la garde"
+ },
+ "acts": [
+  "Acte I : Sème au soleil",
+  "Acte II : Le journal",
+  "Acte III : Au-delà de la nuit",
+  "Acte IV : La dette"
+ ],
+ "outcomes": {
+  "mq07_stray": {
+   "fed": "Si vous l'avez nourri",
+   "left": "Si vous l'avez laissé tranquille",
+   "driven": "Si vous l'avez chassé"
+  },
+  "mq29_choice": {
+   "mend": "Guérir",
+   "seal": "Sceller"
+  },
+  "s02_mayors_hat": {
+   "returned": "Le chapeau est rendu",
+   "kept": "Le chapeau reste"
+  },
+  "s09_wrens_sword": {
+   "sword": "Épée",
+   "lamp": "Lampe"
+  },
+  "s13_haunted_cart": {
+   "silent": "Avec une pierre",
+   "voice": "Laissée nue"
+  },
+  "s15_goat_hunter": {
+   "told": "Voss est prévenu",
+   "spared": "Voss est épargné"
+  },
+  "s17_boy_glows": {
+   "sleeps": "Il dort",
+   "glows": "Ça lui plaît"
+  },
+  "s18_old_wick": {
+   "told": "Hartley est au courant",
+   "kept": "Le secret est gardé"
+  },
+  "s22_late_bell": {
+   "told": "Ivo est au courant",
+   "kept": "Le secret est gardé"
+  },
+  "s27_heavy_song": {
+   "kept": "Le couplet reste",
+   "dropped": "Le couplet est retiré"
+  },
+  "s31_name_cow": {
+   "buttercup": "Bouton-d'Or",
+   "duchess": "Duchesse",
+   "cow": "La Vache"
+  },
+  "s32_under_bed": {
+   "glove": "Un gant",
+   "nest": "Un nid"
+  },
+  "s34_ladder": {
+   "back": "L'échelle revient",
+   "lent": "L'échelle reste"
+  },
+  "s35_free_pig": {
+   "home": "Le cochon rentre",
+   "free": "Le cochon reste libre"
+  },
+  "s39_moon_moved": {
+   "told": "La vérité",
+   "kept": "La version officielle"
+  },
+  "s40_biscuit": {
+   "hollin": "Hollin",
+   "watch": "Le Guet de nuit"
+  }
+ },
+ "familyTree": {
+  "name": "Corwin Ashgrove",
+  "note": "Magicien. A épousé Elsbeth Marlowe.",
+  "children": [
+   {
+    "name": "[[Tobias Ashgrove|Tobias]]",
+    "note": "A été élevé en fermier.",
+    "children": [
+     {
+      "name": "[[Mara Ashgrove|Mara]]",
+      "children": [
+       {
+        "name": "[[Edwin Ashgrove|Edwin Ashgrove]]",
+        "note": "A épousé Elsbeth la jeune.",
+        "children": [
+         {
+          "name": "[[Linnet Ashgrove|Linnet]]",
+          "note": "Partie pour Corraway.",
+          "children": [
+           {
+            "name": "[[The siblings|La fratrie]]",
+            "note": "Les héritiers, incarnés par vous et vos amis."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "menu": {
+  "Story": "Histoire",
+  "World": "Monde",
+  "Characters": "Personnages",
+  "Creatures": "Créatures",
+  "Items": "Objets",
+  "Magic": "Magie",
+  "Quests": "Quêtes",
+  "Guides": "Guides"
+ },
+ "front": {
+  "title": "Bienvenue sur le wiki de The Ashgrove Debt",
+  "description": "Un guide de The Ashgrove Debt, un action-RPG 2D de fantasy chaleureuse : son histoire, ses habitants, ses créatures, ses objets, ses sorts et ses quêtes.",
+  "welcome": [
+   "*The Ashgrove Debt* est un action-RPG 2D en vue de dessus, fait d'agriculture, de construction et de nuits dangereuses. Vous héritez avec vos frères et sœurs de la ferme de votre grand-père en [[Ardenmere|Ardenmere]], où les gobelins sortent de l'obscurité chaque nuit sans que personne ne trouve cela étrange.",
+   "Ce wiki rassemble ce que l'on sait du jeu : [[The story|l'histoire]], [[Characters|les habitants]], les créatures, tous les objets du carnet, [[Spells|les sorts]] et [[Quests|les quêtes]]. Il est en lecture seule et rédigé par les créateurs du jeu."
+  ],
+  "storyWarning": "Les pages consacrées à l'histoire commencent en douceur et vont très loin. Ce qui dévoile l'intrigue est replié et caché tant que vous n'activez pas les spoilers. Commencez par [[The story|L'histoire]] et [[The Ashgrove family|La famille Ashgrove]]."
+ },
+ "didYouKnow": [
+  "L'almanach d'Edwin consacre une seule ligne au soir : la soupe, le rebord, la cloche. Dans cet ordre.",
+  "[[The black cat|Un chat noir]] et le niveau 5 : voilà ce qui éveille le don.",
+  "Personne n'abat les arbres anciens ni ne brise une pierre dressée : les outils n'y mordent pas.",
+  "La mana ne revient que la nuit, et plus vite là où les motes abondent.",
+  "Une pierre de foyer est en [[Dampstone|Dampstone]] : les gobelins ne franchissent donc pas un seuil habité.",
+  "Les héritiers ont grandi à [[Corraway|Corraway]], à six semaines de bateau d'Ardenmere, où les nuits sont seulement sombres.",
+  "Les maisons s'achètent : placez-vous devant la porte et demandez.",
+  "La pluie arrose vos cultures à votre place, et vous épuise si vous marchez dessous sans parapluie.",
+  "Les gens du bourg disent : sème au soleil, dors à la cloche.",
+  "On peut prendre du miel sauvage dans les vieilles ruches de paille, et de jour les abeilles les défendent un peu."
+ ],
+ "variantWords": {
+  "apples": "pommes",
+  "apricot": "abricot",
+  "arched": "cintré",
+  "beans": "haricots",
+  "beetroots": "betteraves",
+  "beige": "beige",
+  "bell": "cloche",
+  "berries": "baies",
+  "berry": "baie",
+  "berry board": "planche à baies",
+  "black": "noir",
+  "black 2": "noir 2",
+  "blackberries": "mûres",
+  "blooming": "en fleurs",
+  "blossom": "fleurs",
+  "blue": "bleu",
+  "blue 2": "bleu 2",
+  "blue bow": "nœud bleu",
+  "blue sand": "sable bleu",
+  "blue stripes": "rayures bleues",
+  "blueberries": "myrtilles",
+  "blush": "rose poudré",
+  "books": "livres",
+  "bottles": "bouteilles",
+  "bow": "nœud",
+  "bread": "pain",
+  "breakfast": "petit-déjeuner",
+  "brick": "brique",
+  "broad": "large",
+  "broccoli": "brocoli",
+  "brown": "brun",
+  "brown 2": "brun 2",
+  "cabbages": "choux",
+  "capped": "à capuchon",
+  "carrots": "carottes",
+  "cat": "chat",
+  "cauliflowers": "choux-fleurs",
+  "chalked": "à la craie",
+  "checkered": "à carreaux",
+  "cherries": "cerises",
+  "cherry": "cerise",
+  "clean": "propre",
+  "clock": "horloge",
+  "closed": "fermé",
+  "clouds": "nuages",
+  "coral": "corail",
+  "coral bow": "nœud corail",
+  "corn": "maïs",
+  "cream": "crème",
+  "cream tall": "crème haut",
+  "crimson": "cramoisi",
+  "cucumbers": "concombres",
+  "daisy": "marguerite",
+  "doily": "napperon",
+  "doily tulip": "napperon à tulipe",
+  "dressed": "habillé",
+  "duck": "canard",
+  "egg": "œuf",
+  "eggplants": "aubergines",
+  "eggs": "œufs",
+  "eight pane": "huit carreaux",
+  "empty": "vide",
+  "flat": "plat",
+  "floral": "fleuri",
+  "fork": "fourchette",
+  "four": "quatre",
+  "four pane": "quatre carreaux",
+  "framed": "encadré",
+  "frosted": "givré",
+  "gingham": "vichy",
+  "gold": "or",
+  "golden": "doré",
+  "grapes": "raisins",
+  "green": "vert",
+  "green 2": "vert 2",
+  "green bow": "nœud vert",
+  "green flower": "fleur verte",
+  "green sand": "sable vert",
+  "greens": "verdure",
+  "grey": "gris",
+  "grey stripes": "rayures grises",
+  "hand": "main",
+  "health": "santé",
+  "herb": "herbe aromatique",
+  "ivory": "ivoire",
+  "kitten": "chaton",
+  "knife": "couteau",
+  "large": "grand",
+  "lattice": "treillis",
+  "lavender": "lavande",
+  "leafy": "feuillu",
+  "leaning": "penché",
+  "light": "clair",
+  "lilac": "lilas",
+  "long": "long",
+  "low": "bas",
+  "low two pane": "bas à deux carreaux",
+  "magenta": "magenta",
+  "maroon": "bordeaux",
+  "mirror": "miroir",
+  "mixed": "mélange",
+  "mushroom": "champignon",
+  "music": "musique",
+  "narrow": "étroit",
+  "night": "nuit",
+  "notebook": "carnet",
+  "notes": "notes",
+  "nuts": "noix",
+  "onions": "oignons",
+  "open": "ouvert",
+  "orange": "orange",
+  "orange 2": "orange 2",
+  "orange lidded": "couvercle orange",
+  "oranges": "oranges",
+  "pair": "paire",
+  "parsnips": "panais",
+  "peach": "pêche",
+  "peaches": "pêches",
+  "peppers": "poivrons",
+  "petal": "pétale",
+  "pile": "tas",
+  "pink": "rose",
+  "pink 2": "rose 2",
+  "pink flower": "fleur rose",
+  "pink sand": "sable rose",
+  "piping bag": "poche à douille",
+  "plain": "simple",
+  "plain board": "planche simple",
+  "planter": "jardinière",
+  "porridge": "porridge",
+  "pretzels": "bretzels",
+  "pumpkins": "citrouilles",
+  "purple": "violet",
+  "quill": "plume",
+  "quilted": "matelassé",
+  "radish": "radis",
+  "radishes": "botte de radis",
+  "red": "rouge",
+  "red 2": "rouge 2",
+  "red bow": "nœud rouge",
+  "red check": "carreaux rouges",
+  "red lidded": "couvercle rouge",
+  "red sand": "sable rouge",
+  "red toe": "bout rouge",
+  "rolled": "roulé",
+  "rolling pin": "rouleau à pâtisserie",
+  "rose": "rose ancien",
+  "rosy": "rosé",
+  "rounded": "arrondi",
+  "salad": "salade",
+  "sand": "sable",
+  "sausages": "saucisses",
+  "short": "court",
+  "silver": "argent",
+  "single": "unique",
+  "slate": "ardoise",
+  "sleeve": "manchon",
+  "small": "petit",
+  "speckled": "moucheté",
+  "sprig": "brin",
+  "sprout": "pousse",
+  "square": "carré",
+  "star": "étoile",
+  "starry": "étoilé",
+  "stick": "bâton",
+  "sticks": "bâtons",
+  "stocking": "chaussette",
+  "stone": "pierre",
+  "strawberries": "fraises",
+  "strawberry": "fraise",
+  "striped": "rayé",
+  "stripes": "rayures",
+  "stub": "moignon",
+  "sunflower": "tournesol",
+  "sunflowers": "tournesols",
+  "sword axe": "hache-épée",
+  "swords": "épées",
+  "tall": "haut",
+  "tan": "fauve",
+  "teal": "sarcelle",
+  "teal 2": "sarcelle 2",
+  "three": "trois",
+  "tiny": "minuscule",
+  "toadstool": "champignon vénéneux",
+  "tomatoes": "tomates",
+  "tonic set": "service à toniques",
+  "tools": "outils",
+  "towel": "serviette",
+  "tulip": "tulipe",
+  "twelve pane": "douze carreaux",
+  "two": "deux",
+  "two pane": "deux carreaux",
+  "upright": "droit",
+  "vials": "fioles",
+  "violet": "violette",
+  "violet 2": "violette 2",
+  "water": "eau",
+  "water jug": "cruche d'eau",
+  "wheat": "blé",
+  "white": "blanc",
+  "white 2": "blanc 2",
+  "white flower": "fleur blanche",
+  "white flowers": "fleurs blanches",
+  "white tall": "blanc haut",
+  "wine": "vin",
+  "wood": "bois",
+  "wood 2": "bois 2",
+  "yellow": "jaune"
+ },
+ "guardWords": [
+  "Izzik",
+  "Ruun",
+  "machine de la Source",
+  "Machine de la Source",
+  "Main de cendre",
+  "Main-de-cendre",
+  "Skrit",
+  "Tolly",
+  "Lanternhold",
+  "le Crépuscule",
+  "Le Crépuscule",
+  "du Crépuscule",
+  "Du Crépuscule",
+  "au Crépuscule",
+  "Au Crépuscule",
+  "Hollowroot",
+  "Marais de Lumen",
+  "marais de Lumen",
+  "Collines de l'Écho",
+  "collines de l'Écho",
+  "les Profondeurs",
+  "Les Profondeurs",
+  "Rive engloutie",
+  "rive engloutie",
+  "Maren",
+  "Grath",
+  "Croqueur",
+  "Grande Chute",
+  "grande Chute",
+  "Marais luisants",
+  "marais luisants",
+  "Bois luisants",
+  "bois luisants",
+  "Village gobelin",
+  "village gobelin",
+  "Terre Grise",
+  "Terre grise",
+  "terre grise",
+  "la Machine",
+  "La Machine",
+  "Edwin vit",
+  "Edwin est vivant",
+  "Edwin est en vie",
+  "Edwin est toujours en vie",
+  "Edwin n'est pas mort",
+  "Edwin n’est pas mort",
+  "tombé à l'automne",
+  "tombé en automne",
+  "tombé à l’automne"
+ ]
+}

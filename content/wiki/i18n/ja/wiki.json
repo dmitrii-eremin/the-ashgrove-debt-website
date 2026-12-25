@@ -1,0 +1,837 @@
+{
+ "source": "46a0a02045",
+ "name": "The Ashgrove Debt ウィキ",
+ "ui": {
+  "wiki": "ウィキ",
+  "kindsCount": "（{count}種類）",
+  "bookSummary": "{title}は、The Ashgrove Debt の中で読める本です。",
+  "range": "{min}～{max}",
+  "colon": "：",
+  "stop": "。",
+  "listSep": "、",
+  "language": "言語",
+  "allPages": "全ページ",
+  "allPagesDescription": "The Ashgrove Debt ウィキの全ページ（タイトル順）。",
+  "wikiMenu": "ウィキの項目",
+  "search": "ウィキ内を検索",
+  "noResults": "ページが見つかりません。",
+  "hiddenResults": "ネタバレ表示がオフの間、ネタバレページは表示されません。",
+  "showSpoilers": "ネタバレを表示",
+  "spoiler": "ネタバレ",
+  "spoilerPage": "ネタバレページ",
+  "spoilerSection": "ネタバレ：物語の後半",
+  "showPage": "このページを表示",
+  "spoilerBanner": "このページには物語の後半の内容が含まれます。",
+  "spoilerDescription": "The Ashgrove Debt ウィキのネタバレページです。物語の後半の内容が含まれます。",
+  "spoilerPages": "ネタバレページ",
+  "spoilerListNote": "これらのページには物語の後半の内容が含まれます。ページ名はネタバレ表示をオンにすると表示されます。",
+  "showAll": "すべて表示（{count}件）",
+  "journalSource": "ゲーム内の手帳より",
+  "contents": "目次",
+  "seeAlso": "関連項目",
+  "infobox": "基本情報",
+  "didYouKnow": "豆知識",
+  "relatedPages": "関連ページ",
+  "explore": "見て回る",
+  "randomPage": "ランダムなページ",
+  "categories": "カテゴリー",
+  "categoryKind": "カテゴリー",
+  "subcategories": "サブカテゴリー",
+  "pageCount": "{count}ページ",
+  "startHere": "まずはここから",
+  "featured": "おすすめ記事",
+  "creatures": "生き物",
+  "spellsBox": "呪文",
+  "storyWarning": "物語",
+  "quests": "クエスト",
+  "quest": "クエスト",
+  "variants": "種類",
+  "name": "名前",
+  "note": "手帳",
+  "plainVariant": "無地",
+  "groupLead": "このページで扱う{noun}：{count}件。",
+  "bookLead": "は、The Ashgrove Debt の中で読める本です。",
+  "bookText": "本文",
+  "diary": {
+   "plain": "普通のページ",
+   "night": "夜に現れるページ",
+   "found": "後で見つかるページ"
+  },
+  "questType": "区分",
+  "mainQuest": "メインクエスト",
+  "sideQuest": "サイドクエスト",
+  "chapter": "章",
+  "act": "幕",
+  "number": "番号",
+  "givenBy": "依頼主",
+  "also": "その他の関係者",
+  "startsWith": "開始条件",
+  "requires": "前提",
+  "someone": "誰か",
+  "aChild": "子ども",
+  "objectives": "目標",
+  "endings": "結末",
+  "rewards": "報酬",
+  "coins": "{count}クラウン",
+  "xp": "経験値{count}",
+  "previous": "前",
+  "next": "次",
+  "spell": "呪文",
+  "effect": "手帳",
+  "creaturesHere": "ここで見つかる生き物",
+  "plantsHere": "ここで見つかる植物",
+  "itemsHere": "ここで見つかるアイテム",
+  "wanted": "依頼品",
+  "amount": "数量",
+  "level": "必要レベル",
+  "pay": "報酬（クラウン）",
+  "seasons": "季節",
+  "allYear": "通年",
+  "jobTitles": "掲示の見出し",
+  "related": "関連"
+ },
+ "categories": {
+  "Story": {
+   "name": "物語",
+   "text": "本編の物語、その各幕と、中心となる一家。"
+  },
+  "World": {
+   "name": "世界",
+   "text": "アーデンミア王国と、その土地、暦、夜。"
+  },
+  "Characters": {
+   "name": "人物",
+   "text": "ゲーム内で出会う人々と、家の歴史の中だけで知られる人々。"
+  },
+  "Creatures": {
+   "name": "生き物",
+   "text": "歩くもの、飛ぶもの、這うもの。家畜、野生動物、そして夜に出てくるもの。"
+  },
+  "Farm animals": {
+   "name": "家畜",
+   "text": "農場で飼う動物。"
+  },
+  "Wild animals": {
+   "name": "野生動物",
+   "text": "野に生きる動物。"
+  },
+  "Night creatures": {
+   "name": "夜の生き物",
+   "text": "夜が連れてくるもの。"
+  },
+  "Insects": {
+   "name": "虫",
+   "text": "虫取り網でつかまえる蝶や蛾などの小さな生き物。"
+  },
+  "Pets": {
+   "name": "ペット",
+   "text": "家に迎えられる迷い子たち。"
+  },
+  "Plants": {
+   "name": "植物",
+   "text": "作物、果樹、野生の植物。"
+  },
+  "Crops": {
+   "name": "作物",
+   "text": "耕した土に種を蒔いて育てる植物。"
+  },
+  "Fruit trees": {
+   "name": "果樹",
+   "text": "苗木から植え、何度も実をつける木。"
+  },
+  "Wild plants": {
+   "name": "野生の植物",
+   "text": "ひとりでに育つキノコ、花、水辺の植物。"
+  },
+  "Items": {
+   "name": "アイテム",
+   "text": "持ち運んだり、身に着けたり、置いたり、食べたり、売ったりできるものすべて。"
+  },
+  "Weapons": {
+   "name": "武器",
+   "text": "剣、弓、矢。"
+  },
+  "Tools": {
+   "name": "道具類",
+   "text": "農場や鉱山で使う道具。"
+  },
+  "Armour": {
+   "name": "防具",
+   "text": "身に着ける防具。"
+  },
+  "Accessories": {
+   "name": "装飾品",
+   "text": "指輪や首飾りなど、身に着ける小物。"
+  },
+  "Potions": {
+   "name": "薬",
+   "text": "体力、スタミナ、マナの薬と毒薬。"
+  },
+  "Food": {
+   "name": "食べ物",
+   "text": "食べたり料理したりするもの。"
+  },
+  "Materials": {
+   "name": "素材",
+   "text": "ほかのものの材料になるもの。"
+  },
+  "Seeds and saplings": {
+   "name": "種と苗木",
+   "text": "農場に植えるもの。"
+  },
+  "Animals and eggs": {
+   "name": "動物と卵",
+   "text": "持ち運べる動物と、その卵やミルク。"
+  },
+  "Furniture": {
+   "name": "家具",
+   "text": "部屋に置くもの。"
+  },
+  "Decorations": {
+   "name": "飾り",
+   "text": "自分らしい場所を作る小物。"
+  },
+  "Wall pieces": {
+   "name": "壁掛け",
+   "text": "壁に掛けるもの。"
+  },
+  "Rugs": {
+   "name": "敷物",
+   "text": "床に敷くもの。"
+  },
+  "Festive things": {
+   "name": "祭りの飾り",
+   "text": "祝祭日の飾り。"
+  },
+  "Toys": {
+   "name": "おもちゃ",
+   "text": "おもちゃ。"
+  },
+  "Curios": {
+   "name": "骨董品",
+   "text": "誰にもよく分からない珍品。"
+  },
+  "Odds and ends": {
+   "name": "その他の品",
+   "text": "どこにも当てはまらないものすべて。"
+  },
+  "Building pieces": {
+   "name": "建材",
+   "text": "柵、門、レールなど、建築に使う部品。"
+  },
+  "Magic": {
+   "name": "魔法",
+   "text": "光の粒と才能、そしてそれでできること。"
+  },
+  "Spells": {
+   "name": "呪文",
+   "text": "目覚めた才能で唱えられる呪文。"
+  },
+  "Quests": {
+   "name": "クエスト",
+   "text": "物語の三十の章と、四十のサイドクエスト。"
+  },
+  "Main quests": {
+   "name": "メインクエスト",
+   "text": "物語の章を順に。"
+  },
+  "Side quests": {
+   "name": "サイドクエスト",
+   "text": "本編の進行を妨げない小さな物語。"
+  },
+  "Books": {
+   "name": "本",
+   "text": "ゲーム内で読める本。"
+  },
+  "Guides": {
+   "name": "ガイド",
+   "text": "農作業、戦い、取引などのやり方。"
+  }
+ },
+ "nouns": {
+  "items/furniture": [
+   "家具",
+   "家具"
+  ],
+  "items/food": [
+   "食べ物",
+   "食べ物"
+  ],
+  "items/decoration": [
+   "飾り",
+   "飾り"
+  ],
+  "items/curio": [
+   "骨董品",
+   "骨董品"
+  ],
+  "items/wall": [
+   "壁掛け",
+   "壁掛け"
+  ],
+  "items/misc": [
+   "アイテム",
+   "アイテム"
+  ],
+  "items/animal": [
+   "動物のアイテム",
+   "動物と卵"
+  ],
+  "items/tool": [
+   "道具",
+   "道具"
+  ],
+  "items/material": [
+   "素材",
+   "素材"
+  ],
+  "items/festive": [
+   "祭りの飾り",
+   "祭りの飾り"
+  ],
+  "items/rug": [
+   "敷物",
+   "敷物"
+  ],
+  "items/armour": [
+   "防具",
+   "防具"
+  ],
+  "items/seed": [
+   "種や苗木",
+   "種と苗木"
+  ],
+  "items/potion": [
+   "薬",
+   "薬"
+  ],
+  "items/weapon": [
+   "武器",
+   "武器"
+  ],
+  "items/accessory": [
+   "装飾品",
+   "装飾品"
+  ],
+  "items/toy": [
+   "おもちゃ",
+   "おもちゃ"
+  ],
+  "items/building": [
+   "建材",
+   "建材"
+  ],
+  "people/story": [
+   "登場人物",
+   "登場人物"
+  ],
+  "people/trader": [
+   "商人",
+   "商人"
+  ],
+  "people/townsfolk": [
+   "町の人",
+   "町の人々"
+  ],
+  "people/family": [
+   "一家の一人",
+   "一家の人々"
+  ],
+  "creatures/insect": [
+   "虫",
+   "虫"
+  ],
+  "creatures/night": [
+   "夜の生き物",
+   "夜の生き物"
+  ],
+  "creatures/farm": [
+   "家畜",
+   "家畜"
+  ],
+  "creatures/wild": [
+   "野生動物",
+   "野生動物"
+  ],
+  "creatures/pet": [
+   "ペット",
+   "ペット"
+  ],
+  "plants/crop": [
+   "作物",
+   "作物"
+  ],
+  "plants/wild_plant": [
+   "野生の植物",
+   "野生の植物"
+  ],
+  "plants/fruit_tree": [
+   "果樹",
+   "果樹"
+  ],
+  "magic/taught": [
+   "鐘の学校で教わる呪文",
+   "呪文"
+  ],
+  "magic/found": [
+   "日記の破れたページから学ぶ呪文",
+   "呪文"
+  ],
+  "topics/work": [
+   "手帳の項目",
+   "項目"
+  ],
+  "topics/danger": [
+   "手帳の項目",
+   "項目"
+  ],
+  "topics/survival": [
+   "手帳の項目",
+   "項目"
+  ],
+  "topics/money": [
+   "手帳の項目",
+   "項目"
+  ],
+  "topics/magic": [
+   "手帳の項目",
+   "項目"
+  ],
+  "topics/farming": [
+   "手帳の項目",
+   "項目"
+  ],
+  "topics/coop": [
+   "手帳の項目",
+   "項目"
+  ]
+ },
+ "groupTitles": {
+  "item:sword_wood": "剣",
+  "item:bow_wood": "弓",
+  "item:arrow_wood": "矢",
+  "item:helmet_leather": "兜",
+  "item:chestplate_leather": "胸当て",
+  "item:leggings_leather": "脚当て",
+  "item:boots_leather": "長靴",
+  "item:gloves_leather": "手袋",
+  "item:amulet_wood": "首飾り",
+  "item:ring_wood": "指輪",
+  "item:hoe_wood": "鍬",
+  "item:axe_wood": "斧",
+  "item:pickaxe_wood": "つるはし",
+  "item:shovel_wood": "シャベル",
+  "item:sickle_wood": "鎌",
+  "item:watering_can_wood": "じょうろ",
+  "item:fishing_rod_shadow": "釣り竿",
+  "item:asparagus_seeds": "作物の種",
+  "item:apple_sapling": "果樹の苗木",
+  "creature:highland_cow": "ハイランド牛",
+  "creature:goat": "ヤギ",
+  "creature:sheep": "ヒツジ",
+  "creature:deer": "シカ",
+  "creature:skeleton": "骸骨"
+ },
+ "jobKinds": {
+  "bake": "パン焼き・焼き菓子",
+  "bring": "素材の納品",
+  "camp": "野営地の掃討",
+  "catch": "虫取り",
+  "deliver": "荷物の配達",
+  "harvest": "収穫の注文",
+  "hunt": "狩り",
+  "look": "古い場所の探索",
+  "mend": "繕い物の品",
+  "watch": "見張り番"
+ },
+ "acts": [
+  "第一幕：日のあるうちに種を蒔け",
+  "第二幕：日記",
+  "第三幕：夜の向こう",
+  "第四幕：借り"
+ ],
+ "outcomes": {
+  "mq07_stray": {
+   "fed": "餌をやった場合",
+   "left": "そっとしておいた場合",
+   "driven": "追い払った場合"
+  },
+  "mq29_choice": {
+   "mend": "修復",
+   "seal": "封印"
+  },
+  "s02_mayors_hat": {
+   "returned": "帽子を返す",
+   "kept": "帽子はそのまま"
+  },
+  "s09_wrens_sword": {
+   "sword": "剣",
+   "lamp": "ランプ"
+  },
+  "s13_haunted_cart": {
+   "silent": "石を置く",
+   "voice": "そのままにする"
+  },
+  "s15_goat_hunter": {
+   "told": "ヴォスに話す",
+   "spared": "ヴォスには伏せる"
+  },
+  "s17_boy_glows": {
+   "sleeps": "眠れるようになる",
+   "glows": "光るのが気に入る"
+  },
+  "s18_old_wick": {
+   "told": "ハートリーに話す",
+   "kept": "秘密を守る"
+  },
+  "s22_late_bell": {
+   "told": "イーヴォに話す",
+   "kept": "秘密を守る"
+  },
+  "s27_heavy_song": {
+   "kept": "その一節を残す",
+   "dropped": "その一節を削る"
+  },
+  "s31_name_cow": {
+   "buttercup": "バターカップ",
+   "duchess": "公爵夫人",
+   "cow": "「ウシ」"
+  },
+  "s32_under_bed": {
+   "glove": "手袋",
+   "nest": "巣"
+  },
+  "s34_ladder": {
+   "back": "はしごが戻る",
+   "lent": "はしごはそのまま"
+  },
+  "s35_free_pig": {
+   "home": "ブタは家に帰る",
+   "free": "ブタは自由のまま"
+  },
+  "s39_moon_moved": {
+   "told": "真実",
+   "kept": "公式の説明"
+  },
+  "s40_biscuit": {
+   "hollin": "ホリン一家",
+   "watch": "夜警団"
+  }
+ },
+ "familyTree": {
+  "name": "コーウィン・アッシュグローブ",
+  "note": "魔法使い。エルスベス・マーロウと結婚。",
+  "children": [
+   {
+    "name": "[[Tobias Ashgrove|トビアス]]",
+    "note": "農夫として育てられた。",
+    "children": [
+     {
+      "name": "[[Mara Ashgrove|マーラ]]",
+      "children": [
+       {
+        "name": "[[Edwin Ashgrove|エドウィン・アッシュグローブ]]",
+        "note": "若いほうのエルスベスと結婚。",
+        "children": [
+         {
+          "name": "[[Linnet Ashgrove|リネット]]",
+          "note": "コラウェイへ移った。",
+          "children": [
+           {
+            "name": "[[The siblings|きょうだいたち]]",
+            "note": "相続人。あなたと友人たちが演じる。"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "menu": {
+  "Story": "物語",
+  "World": "世界",
+  "Characters": "人物",
+  "Creatures": "生き物",
+  "Items": "アイテム",
+  "Magic": "魔法",
+  "Quests": "クエスト",
+  "Guides": "ガイド"
+ },
+ "front": {
+  "title": "The Ashgrove Debt ウィキへようこそ",
+  "description": "2Dのほのぼのファンタジー・アクションRPG「The Ashgrove Debt」のガイド。物語、人々、生き物、アイテム、呪文、クエストを紹介します。",
+  "welcome": [
+   "*The Ashgrove Debt* は、農業と建築、そして危険な夜を描く見下ろし型の2DアクションRPGです。あなたときょうだいたちは、[[Ardenmere|アーデンミア]]にある祖父の農場を受け継ぎます。そこでは毎晩、闇の中からゴブリンが現れ、誰もそれを不思議に思いません。",
+   "このウィキには、ゲームについて分かっていることがまとめられています。[[The story|物語]]、[[Characters|人々]]、生き物、手帳に載る全アイテム、[[Spells|呪文]]、そして[[Quests|クエスト]]です。閲覧専用で、ゲームの制作者が書いています。"
+  ],
+  "storyWarning": "物語のページは穏やかに始まり、ずっと先まで続きます。物語の核心に触れる部分は折りたたまれ、ネタバレ表示をオンにするまで隠されています。まずは[[The story|物語]]と[[The Ashgrove family|アッシュグローブ家]]からどうぞ。"
+ },
+ "didYouKnow": [
+  "エドウィンの暦には、夕べについての一行があります。「スープ、窓辺、鐘」。この順番です。",
+  "才能を目覚めさせるのは、[[The black cat|黒ネコ]]とレベル5です。",
+  "古代樹は誰も切らず、立ち石も誰も壊しません。道具の刃が立たないのです。",
+  "マナは夜にしか回復せず、光の粒が濃い場所ほど早く戻ります。",
+  "炉石は[[Dampstone|ダンプストーン]]なので、ゴブリンは人の暮らす家の敷居をまたぎません。",
+  "相続人たちは、アーデンミアから船で六週間の[[Corraway|コラウェイ]]で育ちました。そこの夜は、ただ暗いだけです。",
+  "家は買えます。戸口に立って尋ねてみましょう。",
+  "雨は代わりに作物へ水をやってくれますが、傘なしで歩くと体力を消耗します。",
+  "町の人々はこう言います。日のあるうちに種を蒔き、鐘が鳴れば眠れ。",
+  "古い巣箱からは野生のはちみつが採れます。昼の間は、ミツバチが少しばかり守っています。"
+ ],
+ "variantWords": {
+  "apples": "りんご",
+  "apricot": "アンズ",
+  "arched": "アーチ形",
+  "beans": "豆",
+  "beetroots": "ビーツ",
+  "beige": "ベージュ",
+  "bell": "鐘",
+  "berries": "ベリー",
+  "berry": "ベリー",
+  "berry board": "ベリーの板",
+  "black": "黒",
+  "black 2": "黒2",
+  "blackberries": "ブラックベリー",
+  "blooming": "花盛り",
+  "blossom": "花",
+  "blue": "青",
+  "blue 2": "青2",
+  "blue bow": "青いリボン",
+  "blue sand": "青い砂",
+  "blue stripes": "青の縞",
+  "blueberries": "ブルーベリー",
+  "blush": "薄紅",
+  "books": "本",
+  "bottles": "瓶",
+  "bow": "リボン",
+  "bread": "パン",
+  "breakfast": "朝食",
+  "brick": "れんが",
+  "broad": "幅広",
+  "broccoli": "ブロッコリー",
+  "brown": "茶",
+  "brown 2": "茶2",
+  "cabbages": "キャベツ",
+  "capped": "ふた付き",
+  "carrots": "ニンジン",
+  "cat": "ネコ",
+  "cauliflowers": "カリフラワー",
+  "chalked": "チョーク書き",
+  "checkered": "市松模様",
+  "cherries": "さくらんぼ",
+  "cherry": "チェリー",
+  "clean": "きれい",
+  "clock": "時計",
+  "closed": "閉じた形",
+  "clouds": "雲",
+  "coral": "珊瑚色",
+  "coral bow": "珊瑚色のリボン",
+  "corn": "トウモロコシ",
+  "cream": "クリーム色",
+  "cream tall": "クリーム色の背高",
+  "crimson": "深紅",
+  "cucumbers": "キュウリ",
+  "daisy": "ヒナギク",
+  "doily": "ドイリー",
+  "doily tulip": "ドイリーとチューリップ",
+  "dressed": "盛り付け済み",
+  "duck": "アヒル",
+  "egg": "卵",
+  "eggplants": "ナス",
+  "eggs": "卵",
+  "eight pane": "八枚ガラス",
+  "empty": "空",
+  "flat": "平ら",
+  "floral": "花柄",
+  "fork": "フォーク",
+  "four": "四つ",
+  "four pane": "四枚ガラス",
+  "framed": "額入り",
+  "frosted": "すりガラス",
+  "gingham": "ギンガム",
+  "gold": "金",
+  "golden": "黄金色",
+  "grapes": "ぶどう",
+  "green": "緑",
+  "green 2": "緑2",
+  "green bow": "緑のリボン",
+  "green flower": "緑の花",
+  "green sand": "緑の砂",
+  "greens": "青菜",
+  "grey": "灰色",
+  "grey stripes": "灰色の縞",
+  "hand": "手",
+  "health": "体力",
+  "herb": "香草",
+  "ivory": "象牙色",
+  "kitten": "子ネコ",
+  "knife": "ナイフ",
+  "large": "大",
+  "lattice": "格子",
+  "lavender": "ラベンダー",
+  "leafy": "葉物",
+  "leaning": "傾き",
+  "light": "明るい色",
+  "lilac": "薄紫",
+  "long": "長い",
+  "low": "低い",
+  "low two pane": "低い二枚ガラス",
+  "magenta": "赤紫",
+  "maroon": "えび茶",
+  "mirror": "鏡",
+  "mixed": "詰め合わせ",
+  "mushroom": "キノコ",
+  "music": "音楽",
+  "narrow": "細身",
+  "night": "夜",
+  "notebook": "ノート",
+  "notes": "メモ",
+  "nuts": "木の実",
+  "onions": "玉ねぎ",
+  "open": "開いた形",
+  "orange": "オレンジ色",
+  "orange 2": "オレンジ色2",
+  "orange lidded": "オレンジ色のふた",
+  "oranges": "オレンジ",
+  "pair": "一対",
+  "parsnips": "パースニップ",
+  "peach": "桃色",
+  "peaches": "桃",
+  "peppers": "ピーマン",
+  "petal": "花びら",
+  "pile": "山積み",
+  "pink": "ピンク",
+  "pink 2": "ピンク2",
+  "pink flower": "ピンクの花",
+  "pink sand": "ピンクの砂",
+  "piping bag": "絞り袋",
+  "plain": "無地",
+  "plain board": "無地の板",
+  "planter": "プランター",
+  "porridge": "おかゆ",
+  "pretzels": "プレッツェル",
+  "pumpkins": "かぼちゃ",
+  "purple": "紫",
+  "quill": "羽根ペン",
+  "quilted": "キルト",
+  "radish": "ラディッシュ",
+  "radishes": "ラディッシュ",
+  "red": "赤",
+  "red 2": "赤2",
+  "red bow": "赤いリボン",
+  "red check": "赤のチェック",
+  "red lidded": "赤いふた",
+  "red sand": "赤の砂",
+  "red toe": "赤いつま先",
+  "rolled": "巻いた形",
+  "rolling pin": "めん棒",
+  "rose": "バラ色",
+  "rosy": "ばら色",
+  "rounded": "丸形",
+  "salad": "サラダ",
+  "sand": "砂色",
+  "sausages": "ソーセージ",
+  "short": "短い",
+  "silver": "銀",
+  "single": "単品",
+  "slate": "石板色",
+  "sleeve": "袖",
+  "small": "小",
+  "speckled": "まだら",
+  "sprig": "小枝",
+  "sprout": "若芽",
+  "square": "四角",
+  "star": "星",
+  "starry": "星空",
+  "stick": "棒",
+  "sticks": "棒数本",
+  "stocking": "靴下",
+  "stone": "石",
+  "strawberries": "いちご",
+  "strawberry": "いちご",
+  "striped": "縞模様",
+  "stripes": "縞",
+  "stub": "切り株",
+  "sunflower": "ひまわり",
+  "sunflowers": "ひまわり",
+  "sword axe": "剣と斧",
+  "swords": "剣",
+  "tall": "背高",
+  "tan": "黄褐色",
+  "teal": "青緑",
+  "teal 2": "青緑2",
+  "three": "三つ",
+  "tiny": "極小",
+  "toadstool": "毒キノコ",
+  "tomatoes": "トマト",
+  "tonic set": "強壮薬セット",
+  "tools": "道具",
+  "towel": "タオル",
+  "tulip": "チューリップ",
+  "twelve pane": "十二枚ガラス",
+  "two": "二つ",
+  "two pane": "二枚ガラス",
+  "upright": "直立",
+  "vials": "小瓶",
+  "violet": "すみれ色",
+  "violet 2": "すみれ色2",
+  "water": "水",
+  "water jug": "水差し",
+  "wheat": "小麦",
+  "white": "白",
+  "white 2": "白2",
+  "white flower": "白い花",
+  "white flowers": "白い花束",
+  "white tall": "白の背高",
+  "wine": "ワイン",
+  "wood": "木",
+  "wood 2": "木2",
+  "yellow": "黄色"
+ },
+ "guardWords": [
+  "イジック",
+  "ルーン族",
+  "Ruun",
+  "ruun",
+  "源泉機関",
+  "灰の手",
+  "スクリット",
+  "小さなトリー",
+  "弟のトリー",
+  "弟トリー",
+  "のトリー",
+  "とトリー",
+  "ランタンホールド",
+  "薄暮へ",
+  "薄暮で",
+  "薄暮に",
+  "薄暮は",
+  "薄暮と",
+  "薄暮の世界",
+  "ホロウルート",
+  "ルーメン沼",
+  "こだまの丘陵",
+  "地底深層",
+  "沈んだ岸辺",
+  "マレン",
+  "ルーク母さん",
+  "グラスの戦",
+  "鉄顎のグラス",
+  "噛み砕き氏族",
+  "大墜落",
+  "光る沼",
+  "光る森",
+  "ゴブリンの村",
+  "ゴブリン村",
+  "灰色の地",
+  "エドウィンは生きて",
+  "エドウィンが生きて",
+  "生きているエドウィン",
+  "エドウィンは存命",
+  "秋に落ち"
+ ]
+}
