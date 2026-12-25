@@ -36,7 +36,7 @@ README = """The Ashgrove Debt - press kit
 Peikko Labs, Helsinki
 
 A 2D top-down cozy-fantasy action RPG with farming, building and night defense.
-In early development. Free test build: https://peikko-labs.itch.io/the-ashgrove-debt
+In early development. Test build: https://peikko-labs.itch.io/the-ashgrove-debt
 Trailer: https://youtu.be/QQRgQyikdvk
 Contact: peikko.labs@gmail.com
 
