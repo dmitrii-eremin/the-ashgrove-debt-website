@@ -33,6 +33,7 @@ node tools/gen.mjs        # zero dependencies
 | [content/site.json](content/site.json) | External URLs, trailer/video IDs, which screenshots appear, roadmap structure, the language list |
 | `content/<lang>.json` | All user-facing copy, including alt text and ARIA labels |
 | [tools/template.html](tools/template.html) | Page structure and markup |
+| [tools/cta.html](tools/cta.html) | The download section, shown at the top and near the bottom |
 | [static/site.css](static/site.css), [static/site.js](static/site.js) | Styling and behaviour (referenced directly, never generated) |
 
 All ten `content/<lang>.json` files must carry an identical key structure; `en` is the

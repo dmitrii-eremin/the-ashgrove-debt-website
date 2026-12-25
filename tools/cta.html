@@ -1,0 +1,14 @@
+  {{#if hasItch}}<section class="cta%MOD%" aria-labelledby="%ID%">
+    <div class="wrap cta__inner">
+      <h2 id="%ID%">{{t.cta.heading}}</h2>
+      <p class="cta__text">{{t.cta.text}}</p>
+      <div class="cta__actions">
+        <a class="btn btn--primary btn--lg" href="{{itchUrl}}" target="_blank" rel="noopener">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M11 3h2v10.2l3.6-3.6L18 11l-6 6-6-6 1.4-1.4 3.6 3.6V3ZM5 19h14v2H5v-2Z"/></svg>
+          <span>{{t.cta.button}}</span>
+        </a>
+      </div>
+      {{#if hasItchWidget}}<iframe class="cta__widget" src="{{itchWidgetUrl}}" title="The Ashgrove Debt — itch.io" width="554" height="169"%LOADING% frameborder="0"><a href="{{itchUrl}}">The Ashgrove Debt by Peikko Labs</a></iframe>{{/if}}
+      <p class="cta__note">{{t.cta.note}}</p>
+    </div>
+  </section>{{/if}}

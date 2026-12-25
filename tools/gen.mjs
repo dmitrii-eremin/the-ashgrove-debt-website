@@ -19,7 +19,15 @@ const read = (p) => readFileSync(join(ROOT, p), "utf8");
 const readJson = (p) => JSON.parse(read(p));
 
 const site = readJson("content/site.json");
-const template = read("tools/template.html");
+// The download section appears twice, at the top and near the bottom, from one partial.
+const ctaPartial = read("tools/cta.html").trimEnd();
+const ctaVariants = {
+  top: { "%MOD%": " cta--top", "%ID%": "ctaTopHeading", "%LOADING%": "" },
+  bottom: { "%MOD%": "", "%ID%": "ctaHeading", "%LOADING%": ' loading="lazy"' },
+};
+const template = read("tools/template.html").replace(/\{\{> cta (\w+)\}\}/g, (m, variant) =>
+  ctaPartial.replace(/%\w+%/g, (token) => ctaVariants[variant][token]),
+);
 
 const escapeHtml = (s) =>
   String(s).replace(

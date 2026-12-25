@@ -716,6 +716,11 @@ a {
     font-size: 36px;
   }
 }
+.cta--top {
+  padding: 1.5rem 0;
+  border-top: 0;
+  border-bottom: 2px solid var(--line);
+}
 .cta__text {
   max-width: 48ch;
   margin: 0 auto 1.5rem;
