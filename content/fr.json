@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Votre famille vous a légué plus qu’une ferme",
-    "description": "Un action-RPG 2D de fantasy chaleureuse avec agriculture, construction et défense nocturne, en solo ou en coopération de 1 à 4 joueurs. En début de développement ; version de test gratuite sur itch.io.",
+    "description": "Un action-RPG 2D de fantasy chaleureuse avec agriculture, construction et défense nocturne, en solo ou en coopération de 1 à 4 joueurs. En début de développement ; version de test sur itch.io.",
     "ogAlt": "Un marché d’hiver plein d’étals dans The Ashgrove Debt"
   },
   "langName": "Français",
@@ -24,7 +24,7 @@
     "tagline": "Votre famille vous a légué plus qu’une ferme.",
     "lede": "Depuis 250 ans, des gobelins sortent de l’obscurité chaque nuit, et personne ne sait pourquoi. Vous êtes un fermier qui découvre le journal d’un arrière-arrière-grand-père, autrefois un puissant sorcier. Cultivez et bâtissez le jour, tenez vos murs la nuit et découvrez ce que le journal ne vous dit pas.",
     "download": "Télécharger",
-    "downloadBuild": "Télécharger la version de test gratuite",
+    "downloadBuild": "Télécharger la version de test",
     "wishlist": "Ajouter à la liste de souhaits Steam",
     "status": "En début de développement. Versions de test pour Windows, macOS, Linux et Android. Il manque des éléments et tout n’est pas encore poli."
   },
@@ -97,14 +97,13 @@
   },
   "roadmap": {
     "heading": "Feuille de route",
-    "lede": "Ce qui est jouable aujourd’hui et ce qui reste à venir. Pas encore de dates.",
+    "lede": "Ce qui est jouable aujourd’hui. La suite arrive, sans dates pour l’instant.",
     "done": "Fait",
     "wip": "En cours",
     "planned": "Prévu",
     "statusLegend": "État",
     "groups": {
-      "now": "Déjà dans le jeu",
-      "next": "À venir"
+      "now": "Déjà dans le jeu"
     },
     "items": {
       "farming": "Cultures et arbres fruitiers",
@@ -123,7 +122,7 @@
   },
   "cta": {
     "heading": "Essayez la version anticipée",
-    "text": "La version de test est gratuite. Essayez-la et dites-nous ce qui casse.",
+    "text": "La version de test coûte 6 $ sur itch.io. Essayez-la et dites-nous ce qui casse.",
     "button": "Télécharger sur itch.io",
     "note": "Pour Windows, macOS, Linux et Android."
   },

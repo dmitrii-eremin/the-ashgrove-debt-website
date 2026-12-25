@@ -61,15 +61,10 @@
         { "id": "seasons", "status": "done" },
         { "id": "coop", "status": "done" },
         { "id": "controls", "status": "done" },
-        { "id": "languages", "status": "done" }
-      ]
-    },
-    {
-      "id": "next",
-      "items": [
-        { "id": "raids", "status": "planned" },
-        { "id": "magic", "status": "planned" },
-        { "id": "story", "status": "planned" }
+        { "id": "languages", "status": "done" },
+        { "id": "raids", "status": "done" },
+        { "id": "magic", "status": "done" },
+        { "id": "story", "status": "done" }
       ]
     }
   ]

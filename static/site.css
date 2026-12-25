@@ -678,6 +678,18 @@ a {
 .rm:last-child {
   border-bottom: 0;
 }
+.roadmap__col:only-child {
+  grid-column: 1 / -1;
+}
+@media (min-width: 46em) {
+  .roadmap__col:only-child ul {
+    columns: 2;
+    column-gap: var(--gap);
+  }
+  .roadmap__col:only-child .rm {
+    break-inside: avoid;
+  }
+}
 .rm__mark {
   flex: none;
   width: 1.2em;

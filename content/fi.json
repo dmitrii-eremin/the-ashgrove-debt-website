@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Perheesi jätti sinulle enemmän kuin maatilan",
-    "description": "Kodikas 2D-fantasiaroolipeli, jossa viljellään, rakennetaan ja puolustaudutaan öisin, yksin tai 1–4 pelaajan yhteistyössä. Varhaisessa kehityksessä; ilmainen testiversio itch.iossa.",
+    "description": "Kodikas 2D-fantasiaroolipeli, jossa viljellään, rakennetaan ja puolustaudutaan öisin, yksin tai 1–4 pelaajan yhteistyössä. Varhaisessa kehityksessä; testiversio itch.iossa.",
     "ogAlt": "Talvinen tori täynnä kojuja pelissä The Ashgrove Debt"
   },
   "langName": "Suomi",
@@ -24,7 +24,7 @@
     "tagline": "Perheesi jätti sinulle enemmän kuin maatilan.",
     "lede": "250 vuoden ajan peikkoja on tullut pimeydestä joka yö, eikä kukaan tiedä miksi. Olet maanviljelijä, joka löytää isoisoisoisänsä päiväkirjan. Hän oli aikoinaan mahtava velho. Viljele ja rakenna päivisin, puolusta muurejasi öisin ja selvitä, mitä päiväkirja jättää kertomatta.",
     "download": "Lataa",
-    "downloadBuild": "Lataa ilmainen testiversio",
+    "downloadBuild": "Lataa testiversio",
     "wishlist": "Lisää Steam-toivelistalle",
     "status": "Varhaisessa kehityksessä. Testiversiot Windowsille, macOS:lle, Linuxille ja Androidille. Osia puuttuu vielä, ja särmiä löytyy."
   },
@@ -97,14 +97,13 @@
   },
   "roadmap": {
     "heading": "Tiekartta",
-    "lede": "Mitä voi pelata jo nyt ja mitä on vielä tulossa. Päivämääriä ei vielä ole.",
+    "lede": "Mitä voi pelata jo nyt. Lisää on tulossa, mutta päivämääriä ei vielä ole.",
     "done": "Valmis",
     "wip": "Työn alla",
     "planned": "Suunnitteilla",
     "statusLegend": "Tila",
     "groups": {
-      "now": "Pelissä nyt",
-      "next": "Vielä tulossa"
+      "now": "Pelissä nyt"
     },
     "items": {
       "farming": "Viljelykasvit ja hedelmäpuut",
@@ -123,7 +122,7 @@
   },
   "cta": {
     "heading": "Kokeile varhaista versiota",
-    "text": "Testiversio on ilmainen. Kokeile ja kerro, mikä hajoaa.",
+    "text": "Testiversio maksaa itch.iossa 6 $. Kokeile ja kerro, mikä hajoaa.",
     "button": "Lataa itch.iosta",
     "note": "Windowsille, macOS:lle, Linuxille ja Androidille."
   },

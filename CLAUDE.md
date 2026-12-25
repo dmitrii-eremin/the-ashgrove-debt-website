@@ -7,8 +7,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **The Ashgrove Debt** game site, served by GitHub Pages from the repository root of the
 default branch. [CNAME](CNAME) points it at `ashgrove.peikkolabs.com`.
 
-It is a ten-language marketing page, plus an English game wiki under `wiki/`. The marketing page's primary conversion is a download of the free test
-build from itch.io. The studio's own site (`peikkolabs.com`) lives in a separate repository,
+It is a ten-language marketing page, plus an English game wiki under `wiki/`. The marketing page's primary conversion is a download of the test
+build from itch.io (paid: never call it free). The studio's own site (`peikkolabs.com`) lives in a separate repository,
 `peikko-labs-website`; the footer's "Made by Peikko Labs" block links to the studio page in
 the same language. The game itself is in a private repository.
 
