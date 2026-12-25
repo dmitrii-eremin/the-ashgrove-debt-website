@@ -221,6 +221,8 @@ function buildContext(lang) {
     hasSteam: Boolean(site.steamUrl),
     hasItch: Boolean(site.itchUrl),
     itchUrl: site.itchUrl,
+    hasItchWidget: Boolean(site.itchWidgetUrl),
+    itchWidgetUrl: site.itchWidgetUrl,
     hasTrailer: Boolean(site.trailerId),
     trailer: videos.find((v) => v.featured),
     moreVideos: videos.filter((v) => !v.featured),

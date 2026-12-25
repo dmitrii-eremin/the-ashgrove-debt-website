@@ -726,6 +726,12 @@ a {
   justify-content: center;
   gap: 0.75rem;
 }
+.cta__widget {
+  display: block;
+  max-width: 100%;
+  margin: 1.5rem auto 0;
+  border: 0;
+}
 .cta__note {
   margin: 1.25rem 0 0;
   font-size: 0.9rem;
