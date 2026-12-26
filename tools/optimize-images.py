@@ -37,7 +37,7 @@ Peikko Labs, Helsinki
 
 A 2D top-down cozy-fantasy action RPG with farming, building and night defense.
 In early development. Test build: https://peikko-labs.itch.io/the-ashgrove-debt
-Trailer: https://youtu.be/QQRgQyikdvk
+Trailer: https://youtu.be/sis1mfMuRk4
 Contact: peikko.labs@gmail.com
 
 screenshots/  captured in the game
