@@ -10,6 +10,7 @@
     "game": "Spiel",
     "features": "Features",
     "screenshots": "Screenshots",
+    "videos": "Videos",
     "development": "Fahrplan",
     "links": "Links",
     "menu": "Menü",
@@ -59,6 +60,23 @@
       "title": "Spiel, wie du willst",
       "text": "Allein oder im Online-Koop für 1–4 Spieler, wobei einer als Host dient. Tastatur und Maus, Touchpad, Gamepad oder Touchscreen. 10 Sprachen: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
     }
+  },
+  "clips": {
+    "heading": "Kurzvideos",
+    "lede": "Kleine Momente aus dem Spiel, jeweils etwa 20 Sekunden. Die Texte in den Videos sind auf Englisch.",
+    "showAll": "Alle {count} Videos zeigen",
+    "showLess": "Weniger zeigen",
+    "play": "Video abspielen: {title}",
+    "close": "Schließen",
+    "prev": "Vorheriges Video",
+    "next": "Nächstes Video",
+    "counter": "Video {current} von {total}",
+    "label": "Videoplayer"
+  },
+  "wikiPromo": {
+    "heading": "Hinter der Farm liegt eine ganze Welt",
+    "text": "Welt und Hintergrundgeschichte von The Ashgrove Debt sind ziemlich weitläufig: Menschen, Orte, Wesen, Zauber, Bücher und alte Geschichten. Im Wiki lernst du sie kennen.",
+    "button": "Zum Wiki"
   },
   "screenshots": {
     "heading": "Screenshots",

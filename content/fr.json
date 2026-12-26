@@ -10,6 +10,7 @@
     "game": "Jeu",
     "features": "Fonctionnalités",
     "screenshots": "Captures",
+    "videos": "Vidéos",
     "development": "Feuille de route",
     "links": "Liens",
     "menu": "Menu",
@@ -59,6 +60,23 @@
       "title": "Jouez à votre façon",
       "text": "En solo ou en coopération en ligne de 1 à 4 joueurs, l’un d’eux faisant office d’hôte. Clavier et souris, pavé tactile, manette ou écran tactile. 10 langues : English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
     }
+  },
+  "clips": {
+    "heading": "Vidéos courtes",
+    "lede": "De petits moments du jeu, d'environ 20 secondes chacun. Les textes des vidéos sont en anglais.",
+    "showAll": "Voir les {count} vidéos",
+    "showLess": "Voir moins",
+    "play": "Lire la vidéo : {title}",
+    "close": "Fermer",
+    "prev": "Vidéo précédente",
+    "next": "Vidéo suivante",
+    "counter": "Vidéo {current} sur {total}",
+    "label": "Lecteur vidéo"
+  },
+  "wikiPromo": {
+    "heading": "Derrière la ferme, tout un monde",
+    "text": "Le monde et l'histoire de The Ashgrove Debt sont assez vastes : personnages, lieux, créatures, sorts, livres et vieux récits. Lisez le wiki pour les découvrir.",
+    "button": "Lire le wiki"
   },
   "screenshots": {
     "heading": "Captures d’écran",

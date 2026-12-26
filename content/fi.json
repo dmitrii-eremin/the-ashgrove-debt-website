@@ -10,6 +10,7 @@
     "game": "Peli",
     "features": "Ominaisuudet",
     "screenshots": "Kuvakaappaukset",
+    "videos": "Videot",
     "development": "Tiekartta",
     "links": "Linkit",
     "menu": "Valikko",
@@ -59,6 +60,23 @@
       "title": "Pelaa omalla tavallasi",
       "text": "Yksin tai 1–4 pelaajan verkkoyhteistyössä, jossa yksi pelaajista toimii isäntänä. Näppäimistö ja hiiri, kosketuslevy, peliohjain tai kosketusnäyttö. 10 kieltä: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
     }
+  },
+  "clips": {
+    "heading": "Lyhytvideot",
+    "lede": "Pieniä hetkiä pelistä, kukin noin 20 sekuntia. Videoiden tekstit ovat englanniksi.",
+    "showAll": "Näytä kaikki videot ({count})",
+    "showLess": "Näytä vähemmän",
+    "play": "Toista video: {title}",
+    "close": "Sulje",
+    "prev": "Edellinen video",
+    "next": "Seuraava video",
+    "counter": "Video {current}/{total}",
+    "label": "Videosoitin"
+  },
+  "wikiPromo": {
+    "heading": "Maatilan takana on kokonainen maailma",
+    "text": "The Ashgrove Debtin maailma ja tarusto ovat varsin laajat: ihmisiä, paikkoja, olentoja, loitsuja, kirjoja ja vanhoja tarinoita. Tutustu niihin wikissä.",
+    "button": "Lue wikiä"
   },
   "screenshots": {
     "heading": "Kuvakaappaukset",

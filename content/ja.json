@@ -10,6 +10,7 @@
     "game": "ゲーム",
     "features": "特徴",
     "screenshots": "スクリーンショット",
+    "videos": "動画",
     "development": "ロードマップ",
     "links": "リンク",
     "menu": "メニュー",
@@ -59,6 +60,23 @@
       "title": "好きなスタイルで",
       "text": "一人でも、一人がホストになる1〜4人のオンライン協力プレイでも。キーボードとマウス、タッチパッド、ゲームパッド、タッチ画面に対応。10言語：English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano。"
     }
+  },
+  "clips": {
+    "heading": "ショート動画",
+    "lede": "ゲームの小さなひとコマを、各20秒ほどで。動画内の文字は英語です。",
+    "showAll": "動画{count}本をすべて表示",
+    "showLess": "一部だけ表示",
+    "play": "動画を再生：{title}",
+    "close": "閉じる",
+    "prev": "前の動画",
+    "next": "次の動画",
+    "counter": "動画 {current}／{total}",
+    "label": "動画プレーヤー"
+  },
+  "wikiPromo": {
+    "heading": "農場の向こうに広がる世界",
+    "text": "The Ashgrove Debtの世界と伝承はとても奥深いものです。人々、土地、生き物、呪文、本、そして古い物語。ぜひWikiを読んでみてください。",
+    "button": "Wikiを読む"
   },
   "screenshots": {
     "heading": "スクリーンショット",

@@ -165,6 +165,14 @@ const pictures = galleryData.pictures.flatMap((p) => {
   return [{ ...p, hero: Boolean(p.hero), featured: Boolean(p.featured), w, h, tw, th }];
 });
 
+// --- short videos ------------------------------------------------------------------
+
+/** content/videos.json, without the videos tools/videos.mjs has not built yet. */
+const clipData = readJson("content/videos.json").videos.filter((v) => {
+  for (const l of site.languages) if (!v.title[l.code]) throw new Error(`video ${v.file}: no ${l.code} title`);
+  return ["mp4", "webp"].every((ext) => existsSync(join(ROOT, `static/videos/${v.file}.${ext}`)));
+});
+
 // --- build the per-language context ------------------------------------------------
 
 const langs = site.languages;
@@ -226,8 +234,17 @@ function buildContext(lang) {
     thumbAlt: fmt(t.media.thumbAlt, { title: v.title }),
   }));
 
+  const clips = clipData.map((v) => ({
+    file: v.file,
+    title: v.title[lang.code],
+    playLabel: fmt(t.clips.play, { title: v.title[lang.code] }),
+  }));
+
   return {
     t,
+    clips,
+    hasClips: clips.length > 0,
+    showAllClipsLabel: fmt(t.clips.showAll, { count: clips.length }),
     site,
     base,
     lang: lang.code,

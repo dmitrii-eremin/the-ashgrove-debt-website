@@ -10,6 +10,7 @@
     "game": "Gra",
     "features": "Funkcje",
     "screenshots": "Zrzuty ekranu",
+    "videos": "Filmy",
     "development": "Plany",
     "links": "Linki",
     "menu": "Menu",
@@ -59,6 +60,23 @@
       "title": "Graj po swojemu",
       "text": "Solo lub w kooperacji online dla 1–4 graczy, z jednym graczem jako hostem. Klawiatura i mysz, touchpad, gamepad albo ekran dotykowy. 10 języków: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
     }
+  },
+  "clips": {
+    "heading": "Krótkie filmy",
+    "lede": "Małe chwile z gry, każda po około 20 sekund. Napisy na filmach są po angielsku.",
+    "showAll": "Pokaż wszystkie filmy ({count})",
+    "showLess": "Pokaż mniej",
+    "play": "Odtwórz film: {title}",
+    "close": "Zamknij",
+    "prev": "Poprzedni film",
+    "next": "Następny film",
+    "counter": "Film {current} z {total}",
+    "label": "Odtwarzacz"
+  },
+  "wikiPromo": {
+    "heading": "Za farmą kryje się cały świat",
+    "text": "Świat i historia The Ashgrove Debt są dość rozległe: ludzie, miejsca, stworzenia, zaklęcia, księgi i dawne opowieści. Zajrzyj na wiki, żeby je poznać.",
+    "button": "Czytaj wiki"
   },
   "screenshots": {
     "heading": "Zrzuty ekranu",

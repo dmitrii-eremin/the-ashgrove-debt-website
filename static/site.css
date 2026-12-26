@@ -466,6 +466,7 @@ a {
 
 .features,
 .shots,
+.clips,
 .roadmap,
 .media,
 .links {
@@ -853,6 +854,118 @@ a {
   margin-top: 0.6rem;
   font-size: 0.92rem;
   color: var(--text-soft);
+}
+
+/* ---------- short videos ---------- */
+
+.clips__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 0.6rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 40em) {
+  .clips__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 60em) {
+  .clips__grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.clip {
+  min-width: 0;
+}
+.clip[hidden] {
+  display: none;
+}
+.clip__link {
+  display: block;
+  color: var(--text);
+  text-decoration: none;
+}
+.clip__frame {
+  position: relative;
+  display: block;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--sub);
+  overflow: hidden;
+}
+.clip__link:hover .clip__frame,
+.clip__link:focus-visible .clip__frame {
+  border-color: var(--gold);
+}
+.clip__link:hover .video__play {
+  background: var(--rust-light);
+}
+.clip__frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+}
+.clip__frame .video__play {
+  width: 3.2rem;
+  height: 2.3rem;
+}
+.clip__title {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: var(--text-soft);
+}
+.clips__more {
+  display: none;
+  justify-content: center;
+  margin: 1.5rem 0 0;
+}
+.is-enhanced .clips__more {
+  display: flex;
+}
+.clips__more[hidden] {
+  display: none;
+}
+.lb__video {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+/* ---------- wiki callout ---------- */
+
+.wikipromo {
+  padding: var(--gap) 0 var(--section-y);
+}
+.wikipromo__box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap);
+  padding: var(--gap);
+  border: 2px solid var(--gold);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.wikipromo__box > div {
+  flex: 1 1 28rem;
+}
+.wikipromo__title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--gold);
+}
+.wikipromo__box p {
+  margin: 0;
+  max-width: var(--prose);
 }
 
 /* ---------- roadmap ---------- */

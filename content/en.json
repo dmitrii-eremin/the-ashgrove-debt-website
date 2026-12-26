@@ -10,6 +10,7 @@
     "game": "Game",
     "features": "Features",
     "screenshots": "Screenshots",
+    "videos": "Videos",
     "development": "Roadmap",
     "links": "Links",
     "menu": "Menu",
@@ -59,6 +60,23 @@
       "title": "Play your way",
       "text": "Solo, or 1–4 player online co-op with one player hosting. Keyboard and mouse, touchpad, gamepad or touch screen. 10 languages: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano."
     }
+  },
+  "clips": {
+    "heading": "Short videos",
+    "lede": "Little moments from the game, about 20 seconds each. On-screen text is in English.",
+    "showAll": "Show all {count} videos",
+    "showLess": "Show fewer",
+    "play": "Play video: {title}",
+    "close": "Close",
+    "prev": "Previous video",
+    "next": "Next video",
+    "counter": "Video {current} of {total}",
+    "label": "Video player"
+  },
+  "wikiPromo": {
+    "heading": "There is a whole world behind the farm",
+    "text": "The world and lore of The Ashgrove Debt are quite wide: people, places, creatures, spells, books and old stories. Read the wiki to get to know them.",
+    "button": "Read the wiki"
   },
   "screenshots": {
     "heading": "Screenshots",

@@ -55,6 +55,7 @@
         <a href="#game">{{t.nav.game}}</a>
         <a href="#features">{{t.nav.features}}</a>
         <a href="#screenshots">{{t.nav.screenshots}}</a>
+        {{#if hasClips}}<a href="#videos">{{t.nav.videos}}</a>{{/if}}
         <a href="#development">{{t.nav.development}}</a>
         <a href="wiki/">{{t.nav.wiki}}</a>
         {{#if hasLinks}}<a href="#links">{{t.nav.links}}</a>{{/if}}
@@ -112,6 +113,18 @@
       </figure>{{/if}}
     </div>
   </section>
+
+  <aside class="wikipromo" aria-labelledby="wikiPromoHeading">
+    <div class="wrap">
+      <div class="wikipromo__box">
+        <div>
+          <h2 class="wikipromo__title" id="wikiPromoHeading">{{t.wikiPromo.heading}}</h2>
+          <p>{{t.wikiPromo.text}}</p>
+        </div>
+        <a class="btn btn--primary btn--lg" href="wiki/">{{t.wikiPromo.button}}</a>
+      </div>
+    </div>
+  </aside>
 
   <section class="features" id="features" aria-labelledby="featuresHeading">
     <div class="wrap">
@@ -174,6 +187,27 @@
 
       <p class="shots__more">
         <button type="button" class="btn btn--ghost" data-show-all="{{showAllLabel}}" data-show-less="{{t.screenshots.showLess}}" aria-controls="mosaic" aria-expanded="false">{{showAllLabel}}</button>
+      </p>
+    </div>
+  </section>{{/if}}
+
+  {{#if hasClips}}<section class="clips" id="videos" aria-labelledby="clipsHeading">
+    <div class="wrap" data-clips>
+      <h2 class="section__title" id="clipsHeading">{{t.clips.heading}}</h2>
+      <p class="section__lede">{{t.clips.lede}}</p>
+      <ul class="clips__grid" id="clipsGrid">
+{{#each clips}}        <li class="clip">
+          <a class="clip__link" href="{{base}}static/videos/{{file}}.mp4" aria-label="{{playLabel}}">
+            <span class="clip__frame">
+              <img src="{{base}}static/videos/{{file}}.webp" alt="" width="360" height="640" loading="lazy" decoding="async">
+              <span class="video__play" aria-hidden="true"></span>
+            </span>
+            <span class="clip__title">{{title}}</span>
+          </a>
+        </li>
+{{/each}}      </ul>
+      <p class="clips__more">
+        <button type="button" class="btn btn--ghost" data-clips-all="{{showAllClipsLabel}}" data-clips-less="{{t.clips.showLess}}" aria-controls="clipsGrid" aria-expanded="false">{{showAllClipsLabel}}</button>
       </p>
     </div>
   </section>{{/if}}
@@ -266,6 +300,21 @@
     <button type="button" class="lb__btn lb__next" aria-label="{{t.lightbox.next}}"></button>
   </div>
   <button type="button" class="lb__btn lb__close" aria-label="{{t.lightbox.close}}"></button>
+</dialog>
+
+<dialog class="lb" id="player" aria-label="{{t.clips.label}}">
+  <div class="lb__stage">
+    <video class="lb__video" controls playsinline></video>
+  </div>
+  <div class="lb__bar">
+    <button type="button" class="lb__btn lb__prev" aria-label="{{t.clips.prev}}"></button>
+    <div class="lb__text" aria-live="polite">
+      <p class="lb__caption"></p>
+      <p class="lb__counter" data-counter-template="{{t.clips.counter}}"></p>
+    </div>
+    <button type="button" class="lb__btn lb__next" aria-label="{{t.clips.next}}"></button>
+  </div>
+  <button type="button" class="lb__btn lb__close" aria-label="{{t.clips.close}}"></button>
 </dialog>
 
 <template id="langBannerTemplate">

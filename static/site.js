@@ -434,6 +434,102 @@
     );
   })();
 
+  /* ---------- short videos ---------- */
+
+  (function clips() {
+    var root = document.querySelector("[data-clips]");
+    if (!root) return;
+
+    var SHOWN = 10;
+    var items = Array.prototype.slice.call(root.querySelectorAll(".clip"));
+    var links = items.map(function (item) {
+      return item.querySelector("a");
+    });
+    var more = root.querySelector("[data-clips-all]");
+    var showAll = false;
+
+    function apply() {
+      items.forEach(function (item, i) {
+        item.hidden = !showAll && i >= SHOWN;
+      });
+      more.textContent = showAll ? more.dataset.clipsLess : more.dataset.clipsAll;
+      more.setAttribute("aria-expanded", String(showAll));
+    }
+
+    root.classList.add("is-enhanced");
+    more.parentNode.hidden = items.length <= SHOWN;
+    more.addEventListener("click", function () {
+      showAll = !showAll;
+      apply();
+      if (!showAll) more.scrollIntoView({ block: "center" });
+    });
+    apply();
+
+    // Without <dialog> the links simply open the video.
+    var dialog = document.getElementById("player");
+    if (!dialog || typeof dialog.showModal !== "function") return;
+
+    var video = dialog.querySelector("video");
+    var caption = dialog.querySelector(".lb__caption");
+    var counter = dialog.querySelector(".lb__counter");
+    var index = 0;
+    var opener = null;
+
+    function view(i) {
+      index = (i + links.length) % links.length;
+      var link = links[index];
+      var title = link.querySelector(".clip__title").textContent;
+      video.poster = link.querySelector("img").src;
+      video.src = link.href;
+      video.setAttribute("aria-label", title);
+      caption.textContent = title;
+      counter.textContent = counter.dataset.counterTemplate
+        .replace("{current}", String(index + 1))
+        .replace("{total}", String(links.length));
+      // A browser may refuse to start with sound: the controls are there.
+      var playing = video.play();
+      if (playing) playing.catch(function () {});
+    }
+
+    links.forEach(function (link, i) {
+      link.addEventListener("click", function (e) {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        opener = link;
+        dialog.showModal();
+        html.classList.add("is-viewing");
+        view(i);
+        dialog.querySelector(".lb__close").focus();
+      });
+    });
+
+    dialog.querySelector(".lb__prev").addEventListener("click", function () {
+      view(index - 1);
+    });
+    dialog.querySelector(".lb__next").addEventListener("click", function () {
+      view(index + 1);
+    });
+    dialog.querySelector(".lb__close").addEventListener("click", function () {
+      dialog.close();
+    });
+    dialog.addEventListener("keydown", function (e) {
+      // On the video itself the arrows seek.
+      if (e.target === video || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+      e.preventDefault();
+      view(index + (e.key === "ArrowLeft" ? -1 : 1));
+    });
+    dialog.querySelector(".lb__stage").addEventListener("click", function (e) {
+      if (e.target !== video) dialog.close();
+    });
+    dialog.addEventListener("close", function () {
+      html.classList.remove("is-viewing");
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+      if (opener) opener.focus();
+    });
+  })();
+
   /* ---------- lazy YouTube ---------- */
 
   document.querySelectorAll("[data-video]").forEach(function (facade) {

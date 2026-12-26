@@ -56,6 +56,19 @@ node tools/gen.mjs
 It needs ImageMagick and `cwebp`, only reads the source folder, and never takes a `*_spoiler_*` file.
 The marketing page stays spoiler-free: look at every new picture and its caption before publishing.
 
+## Short videos
+
+`content/videos.json` lists the Short videos section: `file` (the number in the source folder name),
+array order, and a title in all ten languages. Videos nobody has built are left out of the pages.
+
+```
+node tools/videos.mjs ../evernight/output/videos   # static/videos/<file>.mp4 and .webp
+node tools/gen.mjs
+```
+
+It needs ffmpeg and `cwebp` and only reads the source folder. The marketing page stays spoiler-free:
+watch every new video and read its title before publishing.
+
 ## Wiki
 
 A read-only wiki in all ten languages (English under `wiki/`, the others under `<lang>/wiki/`), built by [tools/gen-wiki.mjs](tools/gen-wiki.mjs),
