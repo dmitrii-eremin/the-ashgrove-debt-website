@@ -212,141 +212,464 @@
   </section>
 
   <section class="shots" id="screenshots" aria-labelledby="shotsHeading">
-    <div class="wrap">
+    <div class="wrap" data-gallery>
       <h2 class="section__title" id="shotsHeading">Скриншоты</h2>
       <p class="section__lede">Все кадры сняты в игре.</p>
-      <ul class="shots__grid" data-gallery>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="0"
-                  data-full="../static/img/town-market.webp"
-                  data-caption="Зимний рыночный день"
-                  aria-label="Увеличить скриншот: Зимний рыночный день">
-            <img src="../static/img/town-market-thumb.webp" alt="Зимний рыночный день" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Зимний рыночный день</span>
-          </button>
+
+      <div class="show" data-slideshow role="group" aria-label="Избранные картинки">
+        <div class="show__stage">
+          <a class="show__slide is-on" href="../static/shots/01-1920.webp" data-shot="01">
+            <img src="../static/shots/01-960.webp" alt="Сбор тыкв в золотой час" width="1920" height="1080"
+                 srcset="../static/shots/01-960.webp 960w, ../static/shots/01-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Сбор тыкв в золотой час</span>
+          </a>
+          <a class="show__slide" href="../static/shots/11-1920.webp" data-shot="11">
+            <img src="../static/shots/11-960.webp" alt="Гоблины в ночном набеге" width="1920" height="1080"
+                 srcset="../static/shots/11-960.webp 960w, ../static/shots/11-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Гоблины в ночном набеге</span>
+          </a>
+          <a class="show__slide" href="../static/shots/22-1920.webp" data-shot="22">
+            <img src="../static/shots/22-960.webp" alt="Галопом между двух морей" width="1920" height="1080"
+                 srcset="../static/shots/22-960.webp 960w, ../static/shots/22-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Галопом между двух морей</span>
+          </a>
+          <a class="show__slide" href="../static/shots/48-1920.webp" data-shot="48">
+            <img src="../static/shots/48-960.webp" alt="Флейта под грибом-великаном в ночь Высокого сияния" width="1920" height="1080"
+                 srcset="../static/shots/48-960.webp 960w, ../static/shots/48-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Флейта под грибом-великаном в ночь Высокого сияния</span>
+          </a>
+          <a class="show__slide" href="../static/shots/33-1920.webp" data-shot="33">
+            <img src="../static/shots/33-960.webp" alt="Летний рынок в самый разгар" width="1920" height="1080"
+                 srcset="../static/shots/33-960.webp 960w, ../static/shots/33-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Летний рынок в самый разгар</span>
+          </a>
+        </div>
+        <div class="show__bar">
+          <button type="button" class="show__pause" data-pause="Остановить слайд-шоу" data-play="Запустить слайд-шоу" aria-label="Остановить слайд-шоу"></button>
+          <div class="show__strip">
+            <button type="button" class="show__dot" aria-label="Показать картинку 1: Сбор тыкв в золотой час">
+              <img src="../static/shots/01-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Показать картинку 2: Гоблины в ночном набеге">
+              <img src="../static/shots/11-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Показать картинку 3: Галопом между двух морей">
+              <img src="../static/shots/22-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Показать картинку 4: Флейта под грибом-великаном в ночь Высокого сияния">
+              <img src="../static/shots/48-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Показать картинку 5: Летний рынок в самый разгар">
+              <img src="../static/shots/33-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips" role="group" aria-label="Фильтр скриншотов">
+        <button type="button" class="chip" data-filter="highlights" aria-pressed="true">Избранное</button>
+        <button type="button" class="chip" data-filter="farm" aria-pressed="false">Ферма и дом</button>
+        <button type="button" class="chip" data-filter="night" aria-pressed="false">Ночь и магия</button>
+        <button type="button" class="chip" data-filter="world" aria-pressed="false">Большой мир</button>
+        <button type="button" class="chip" data-filter="town" aria-pressed="false">Города и люди</button>
+        <button type="button" class="chip" data-filter="story" aria-pressed="false">Сюжет</button>
+      </div>
+
+      <ul class="mosaic" id="mosaic">
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/01-1920.webp" data-shot="01">
+            <img src="../static/shots/01-480.webp" alt="Сбор тыкв в золотой час" width="480" height="270"
+                 srcset="../static/shots/01-480.webp 480w, ../static/shots/01-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Сбор тыкв в золотой час</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="1"
-                  data-full="../static/img/night-orchard.webp"
-                  data-caption="Ночная ферма: сад и загон"
-                  aria-label="Увеличить скриншот: Ночная ферма: сад и загон">
-            <img src="../static/img/night-orchard-thumb.webp" alt="Ночная ферма: сад и загон" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Ночная ферма: сад и загон</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/11-1920.webp" data-shot="11">
+            <img src="../static/shots/11-480.webp" alt="Гоблины в ночном набеге" width="480" height="270"
+                 srcset="../static/shots/11-480.webp 480w, ../static/shots/11-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Гоблины в ночном набеге</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="2"
-                  data-full="../static/img/autumn-ride.webp"
-                  data-caption="Осенняя прогулка верхом"
-                  aria-label="Увеличить скриншот: Осенняя прогулка верхом">
-            <img src="../static/img/autumn-ride-thumb.webp" alt="Осенняя прогулка верхом" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Осенняя прогулка верхом</span>
-          </button>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/22-1920.webp" data-shot="22">
+            <img src="../static/shots/22-480.webp" alt="Галопом между двух морей" width="480" height="270"
+                 srcset="../static/shots/22-480.webp 480w, ../static/shots/22-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Галопом между двух морей</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="3"
-                  data-full="../static/img/coast-ship.webp"
-                  data-caption="Корабль у берега"
-                  aria-label="Увеличить скриншот: Корабль у берега">
-            <img src="../static/img/coast-ship-thumb.webp" alt="Корабль у берега" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Корабль у берега</span>
-          </button>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="../static/shots/48-1920.webp" data-shot="48">
+            <img src="../static/shots/48-480.webp" alt="Флейта под грибом-великаном в ночь Высокого сияния" width="480" height="270"
+                 srcset="../static/shots/48-480.webp 480w, ../static/shots/48-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Флейта под грибом-великаном в ночь Высокого сияния</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="4"
-                  data-full="../static/img/mine-entrance.webp"
-                  data-caption="Вход в шахту под присмотром волков"
-                  aria-label="Увеличить скриншот: Вход в шахту под присмотром волков">
-            <img src="../static/img/mine-entrance-thumb.webp" alt="Вход в шахту под присмотром волков" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Вход в шахту под присмотром волков</span>
-          </button>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/33-1920.webp" data-shot="33">
+            <img src="../static/shots/33-480.webp" alt="Летний рынок в самый разгар" width="480" height="270"
+                 srcset="../static/shots/33-480.webp 480w, ../static/shots/33-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Летний рынок в самый разгар</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="5"
-                  data-full="../static/img/mine-tunnels.webp"
-                  data-caption="Свет фонаря в шахте"
-                  aria-label="Увеличить скриншот: Свет фонаря в шахте">
-            <img src="../static/img/mine-tunnels-thumb.webp" alt="Свет фонаря в шахте" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Свет фонаря в шахте</span>
-          </button>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="../static/shots/07-1920.webp" data-shot="07">
+            <img src="../static/shots/07-480.webp" alt="Ласка для кошки у огня" width="480" height="270"
+                 srcset="../static/shots/07-480.webp 480w, ../static/shots/07-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Ласка для кошки у огня</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="6"
-                  data-full="../static/img/home-interior.webp"
-                  data-caption="Дома у огня"
-                  aria-label="Увеличить скриншот: Дома у огня">
-            <img src="../static/img/home-interior-thumb.webp" alt="Дома у огня" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Дома у огня</span>
-          </button>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/05-1920.webp" data-shot="05">
+            <img src="../static/shots/05-480.webp" alt="Сад, ломящийся от плодов" width="480" height="270"
+                 srcset="../static/shots/05-480.webp 480w, ../static/shots/05-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Сад, ломящийся от плодов</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="7"
-                  data-full="../static/img/meadow-fight.webp"
-                  data-caption="Потасовка на весеннем лугу"
-                  aria-label="Увеличить скриншот: Потасовка на весеннем лугу">
-            <img src="../static/img/meadow-fight-thumb.webp" alt="Потасовка на весеннем лугу" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Потасовка на весеннем лугу</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/19-1920.webp" data-shot="19">
+            <img src="../static/shots/19-480.webp" alt="Оборона двора в грозу" width="480" height="270"
+                 srcset="../static/shots/19-480.webp 480w, ../static/shots/19-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Оборона двора в грозу</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="8"
-                  data-full="../static/img/shore-fishing.webp"
-                  data-caption="Рыбалка с берега"
-                  aria-label="Увеличить скриншот: Рыбалка с берега">
-            <img src="../static/img/shore-fishing-thumb.webp" alt="Рыбалка с берега" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Рыбалка с берега</span>
-          </button>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/34-1920.webp" data-shot="34">
+            <img src="../static/shots/34-480.webp" alt="Заснеженный рынок ясным зимним днём" width="480" height="270"
+                 srcset="../static/shots/34-480.webp 480w, ../static/shots/34-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Заснеженный рынок ясным зимним днём</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="9"
-                  data-full="../static/img/fishmonger.webp"
-                  data-caption="Покупки у торговца рыбой"
-                  aria-label="Увеличить скриншот: Покупки у торговца рыбой">
-            <img src="../static/img/fishmonger-thumb.webp" alt="Покупки у торговца рыбой" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Покупки у торговца рыбой</span>
-          </button>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/23-1920.webp" data-shot="23">
+            <img src="../static/shots/23-480.webp" alt="Мимо павшего великана в Старых лесах" width="480" height="270"
+                 srcset="../static/shots/23-480.webp 480w, ../static/shots/23-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Мимо павшего великана в Старых лесах</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="10"
-                  data-full="../static/img/night-goblins.webp"
-                  data-caption="Гоблины под дождём"
-                  aria-label="Увеличить скриншот: Гоблины под дождём">
-            <img src="../static/img/night-goblins-thumb.webp" alt="Гоблины под дождём" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Гоблины под дождём</span>
-          </button>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="../static/shots/04-1920.webp" data-shot="04">
+            <img src="../static/shots/04-480.webp" alt="Мелодия у огня среди зимних подарков" width="480" height="270"
+                 srcset="../static/shots/04-480.webp 480w, ../static/shots/04-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Мелодия у огня среди зимних подарков</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="11"
-                  data-full="../static/img/workbench.webp"
-                  data-caption="Рецепты на верстаке"
-                  aria-label="Увеличить скриншот: Рецепты на верстаке">
-            <img src="../static/img/workbench-thumb.webp" alt="Рецепты на верстаке" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Рецепты на верстаке</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/12-1920.webp" data-shot="12">
+            <img src="../static/shots/12-480.webp" alt="Взмах меча в кольце гоблинов" width="480" height="270"
+                 srcset="../static/shots/12-480.webp 480w, ../static/shots/12-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Взмах меча в кольце гоблинов</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="12"
-                  data-full="../static/img/journal.webp"
-                  data-caption="Глоссарий в вашем журнале"
-                  aria-label="Увеличить скриншот: Глоссарий в вашем журнале">
-            <img src="../static/img/journal-thumb.webp" alt="Глоссарий в вашем журнале" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Глоссарий в вашем журнале</span>
-          </button>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/24-1920.webp" data-shot="24">
+            <img src="../static/shots/24-480.webp" alt="Рыбалка с пирса на закате" width="480" height="270"
+                 srcset="../static/shots/24-480.webp 480w, ../static/shots/24-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Рыбалка с пирса на закате</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="../static/shots/46-1920.webp" data-shot="46">
+            <img src="../static/shots/46-480.webp" alt="Первая ночь: гости у ограды" width="480" height="270"
+                 srcset="../static/shots/46-480.webp 480w, ../static/shots/46-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Первая ночь: гости у ограды</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story" data-featured>
+          <a class="tile__link" href="../static/shots/45-1920.webp" data-shot="45">
+            <img src="../static/shots/45-480.webp" alt="Капитан Брам у ворот" width="480" height="270"
+                 srcset="../static/shots/45-480.webp 480w, ../static/shots/45-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Капитан Брам у ворот</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/15-1920.webp" data-shot="15">
+            <img src="../static/shots/15-480.webp" alt="Чёрная кошка среди светящихся искр" width="480" height="270"
+                 srcset="../static/shots/15-480.webp 480w, ../static/shots/15-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Чёрная кошка среди светящихся искр</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/30-1920.webp" data-shot="30">
+            <img src="../static/shots/30-480.webp" alt="У дверей сторожевой башни" width="480" height="270"
+                 srcset="../static/shots/30-480.webp 480w, ../static/shots/30-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">У дверей сторожевой башни</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town" data-featured>
+          <a class="tile__link" href="../static/shots/35-1920.webp" data-shot="35">
+            <img src="../static/shots/35-480.webp" alt="Мелодия на флейте для горожан" width="480" height="270"
+                 srcset="../static/shots/35-480.webp 480w, ../static/shots/35-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Мелодия на флейте для горожан</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/02-1920.webp" data-shot="02">
+            <img src="../static/shots/02-480.webp" alt="Полив весеннего поля" width="480" height="270"
+                 srcset="../static/shots/02-480.webp 480w, ../static/shots/02-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Полив весеннего поля</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/17-1920.webp" data-shot="17">
+            <img src="../static/shots/17-480.webp" alt="Призванный белый лис вступает в бой" width="480" height="270"
+                 srcset="../static/shots/17-480.webp 480w, ../static/shots/17-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Призванный белый лис вступает в бой</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="../static/shots/08-1920.webp" data-shot="08">
+            <img src="../static/shots/08-480.webp" alt="В вагонетке вокруг поля" width="480" height="270"
+                 srcset="../static/shots/08-480.webp 480w, ../static/shots/08-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">В вагонетке вокруг поля</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/03-1920.webp" data-shot="03">
+            <img src="../static/shots/03-480.webp" alt="Жатва осенней пшеницы" width="480" height="270"
+                 srcset="../static/shots/03-480.webp 480w, ../static/shots/03-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Жатва осенней пшеницы</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night" data-featured>
+          <a class="tile__link" href="../static/shots/13-1920.webp" data-shot="13">
+            <img src="../static/shots/13-480.webp" alt="Стрела гоблинам, лезущим в пролом" width="480" height="270"
+                 srcset="../static/shots/13-480.webp 480w, ../static/shots/13-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Стрела гоблинам, лезущим в пролом</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/25-1920.webp" data-shot="25">
+            <img src="../static/shots/25-480.webp" alt="Флейта среди стоячих камней на Высоких пустошах" width="480" height="270"
+                 srcset="../static/shots/25-480.webp 480w, ../static/shots/25-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Флейта среди стоячих камней на Высоких пустошах</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town" data-featured>
+          <a class="tile__link" href="../static/shots/36-1920.webp" data-shot="36">
+            <img src="../static/shots/36-480.webp" alt="Торговля за своим прилавком" width="480" height="270"
+                 srcset="../static/shots/36-480.webp 480w, ../static/shots/36-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Торговля за своим прилавком</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="../static/shots/44-1920.webp" data-shot="44">
+            <img src="../static/shots/44-480.webp" alt="Ночь фонарей: соседи собрались на снегу" width="480" height="270"
+                 srcset="../static/shots/44-480.webp 480w, ../static/shots/44-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Ночь фонарей: соседи собрались на снегу</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/06-1920.webp" data-shot="06">
+            <img src="../static/shots/06-480.webp" alt="Двор, полный скотины" width="480" height="270"
+                 srcset="../static/shots/06-480.webp 480w, ../static/shots/06-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Двор, полный скотины</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/14-1920.webp" data-shot="14">
+            <img src="../static/shots/14-480.webp" alt="У ограды рвётся гоблинская бомба" width="480" height="270"
+                 srcset="../static/shots/14-480.webp 480w, ../static/shots/14-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">У ограды рвётся гоблинская бомба</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/26-1920.webp" data-shot="26">
+            <img src="../static/shots/26-480.webp" alt="Скелеты у разлома в Шрамовых землях" width="480" height="270"
+                 srcset="../static/shots/26-480.webp 480w, ../static/shots/26-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Скелеты у разлома в Шрамовых землях</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/37-1920.webp" data-shot="37">
+            <img src="../static/shots/37-480.webp" alt="Семейный вечер у огня" width="480" height="270"
+                 srcset="../static/shots/37-480.webp 480w, ../static/shots/37-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Семейный вечер у огня</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story" data-featured>
+          <a class="tile__link" href="../static/shots/47-1920.webp" data-shot="47">
+            <img src="../static/shots/47-480.webp" alt="Корвин у могил" width="480" height="270"
+                 srcset="../static/shots/47-480.webp 480w, ../static/shots/47-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Корвин у могил</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/09-1920.webp" data-shot="09">
+            <img src="../static/shots/09-480.webp" alt="Рассвет после долгой ночи рядом с верным псом" width="480" height="270"
+                 srcset="../static/shots/09-480.webp 480w, ../static/shots/09-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Рассвет после долгой ночи рядом с верным псом</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/16-1920.webp" data-shot="16">
+            <img src="../static/shots/16-480.webp" alt="Искровая стрела во тьме" width="480" height="270"
+                 srcset="../static/shots/16-480.webp 480w, ../static/shots/16-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Искровая стрела во тьме</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/27-1920.webp" data-shot="27">
+            <img src="../static/shots/27-480.webp" alt="Волки у шахты в предгорьях Серого Клыка" width="480" height="270"
+                 srcset="../static/shots/27-480.webp 480w, ../static/shots/27-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Волки у шахты в предгорьях Серого Клыка</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/38-1920.webp" data-shot="38">
+            <img src="../static/shots/38-480.webp" alt="Взлом замка под носом у стражи" width="480" height="270"
+                 srcset="../static/shots/38-480.webp 480w, ../static/shots/38-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Взлом замка под носом у стражи</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/10-1920.webp" data-shot="10">
+            <img src="../static/shots/10-480.webp" alt="Дождь, зонтик и цыплята гуськом" width="480" height="270"
+                 srcset="../static/shots/10-480.webp 480w, ../static/shots/10-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Дождь, зонтик и цыплята гуськом</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/18-1920.webp" data-shot="18">
+            <img src="../static/shots/18-480.webp" alt="Гоблины, превращённые в зверушек" width="480" height="270"
+                 srcset="../static/shots/18-480.webp 480w, ../static/shots/18-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Гоблины, превращённые в зверушек</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/28-1920.webp" data-shot="28">
+            <img src="../static/shots/28-480.webp" alt="Песня у осеннего костра странников" width="480" height="270"
+                 srcset="../static/shots/28-480.webp 480w, ../static/shots/28-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Песня у осеннего костра странников</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/39-1920.webp" data-shot="39">
+            <img src="../static/shots/39-480.webp" alt="Беседа с торговкой в базарный день" width="480" height="270"
+                 srcset="../static/shots/39-480.webp 480w, ../static/shots/39-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Беседа с торговкой в базарный день</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/20-1920.webp" data-shot="20">
+            <img src="../static/shots/20-480.webp" alt="Вдвоём: спина к спине против гоблинов" width="480" height="270"
+                 srcset="../static/shots/20-480.webp 480w, ../static/shots/20-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Вдвоём: спина к спине против гоблинов</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/29-1920.webp" data-shot="29">
+            <img src="../static/shots/29-480.webp" alt="Руда и свет фонарей в глубине шахты" width="480" height="270"
+                 srcset="../static/shots/29-480.webp 480w, ../static/shots/29-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Руда и свет фонарей в глубине шахты</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/40-1920.webp" data-shot="40">
+            <img src="../static/shots/40-480.webp" alt="Страница о тыкве в вашем журнале" width="480" height="270"
+                 srcset="../static/shots/40-480.webp 480w, ../static/shots/40-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Страница о тыкве в вашем журнале</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/21-1920.webp" data-shot="21">
+            <img src="../static/shots/21-480.webp" alt="Вдвоём: два героя врываются в набег" width="480" height="270"
+                 srcset="../static/shots/21-480.webp 480w, ../static/shots/21-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Вдвоём: два героя врываются в набег</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/31-1920.webp" data-shot="31">
+            <img src="../static/shots/31-480.webp" alt="Клинок к клинку со стражем башни" width="480" height="270"
+                 srcset="../static/shots/31-480.webp 480w, ../static/shots/31-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Клинок к клинку со стражем башни</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/41-1920.webp" data-shot="41">
+            <img src="../static/shots/41-480.webp" alt="Выбор меча у верстака" width="480" height="270"
+                 srcset="../static/shots/41-480.webp 480w, ../static/shots/41-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Выбор меча у верстака</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/32-1920.webp" data-shot="32">
+            <img src="../static/shots/32-480.webp" alt="Скелеты встают на заснеженном кладбище" width="480" height="270"
+                 srcset="../static/shots/32-480.webp 480w, ../static/shots/32-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Скелеты встают на заснеженном кладбище</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/42-1920.webp" data-shot="42">
+            <img src="../static/shots/42-480.webp" alt="Карта города со всеми лавками" width="480" height="270"
+                 srcset="../static/shots/42-480.webp 480w, ../static/shots/42-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Карта города со всеми лавками</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/43-1920.webp" data-shot="43">
+            <img src="../static/shots/43-480.webp" alt="Вечерняя стычка: пёс гоняет гоблинов" width="480" height="270"
+                 srcset="../static/shots/43-480.webp 480w, ../static/shots/43-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Вечерняя стычка: пёс гоняет гоблинов</span>
+          </a>
         </li>
       </ul>
+
+      <p class="shots__more">
+        <button type="button" class="btn btn--ghost" data-show-all="Показать все скриншоты (48)" data-show-less="Показать только избранное" aria-controls="mosaic" aria-expanded="false">Показать все скриншоты (48)</button>
+      </p>
     </div>
   </section>
 
@@ -488,14 +811,18 @@
 </footer>
 
 <dialog class="lb" id="lightbox" aria-label="Просмотр скриншотов">
-  <div class="lb__inner">
-    <img class="lb__img" alt="">
-    <p class="lb__caption"></p>
-    <p class="lb__counter" data-counter-template="Скриншот {current} из {total}"></p>
-    <button type="button" class="lb__btn lb__prev" aria-label="Предыдущий скриншот"></button>
-    <button type="button" class="lb__btn lb__next" aria-label="Следующий скриншот"></button>
-    <button type="button" class="lb__btn lb__close" aria-label="Закрыть"></button>
+  <div class="lb__stage">
+    <img class="lb__img" alt="" width="1920" height="1080">
   </div>
+  <div class="lb__bar">
+    <button type="button" class="lb__btn lb__prev" aria-label="Предыдущий скриншот"></button>
+    <div class="lb__text" aria-live="polite">
+      <p class="lb__caption"></p>
+      <p class="lb__counter" data-counter-template="Скриншот {current} из {total}"></p>
+    </div>
+    <button type="button" class="lb__btn lb__next" aria-label="Следующий скриншот"></button>
+  </div>
+  <button type="button" class="lb__btn lb__close" aria-label="Закрыть"></button>
 </dialog>
 
 <template id="langBannerTemplate">

@@ -1,5 +1,5 @@
 {
-  "_comment": "Language-independent configuration. Translated copy lives in content/<lang>.json. Any link with an empty url is omitted from the generated pages, along with any section left with nothing to show. Fill these in and re-run: node tools/gen.mjs  NOTE: steamUrl stays empty until the game has a Steam store page; setting it shows the Steam buttons.",
+  "_comment": "Language-independent configuration. Translated copy lives in content/<lang>.json. Any link with an empty url is omitted from the generated pages, along with any section left with nothing to show. Fill these in and re-run: node tools/gen.mjs  NOTE: steamUrl stays empty until the game has a Steam store page; setting it shows the Steam buttons. 'gallery' lists only the older captures in static/img/ that the feature bands and the wiki use; the Screenshots section is content/gallery.json.",
   "origin": "https://ashgrove.peikkolabs.com",
   "defaultLang": "en",
   "languages": [

@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "Schermate",
     "lede": "Tutte le immagini sono catturate nel gioco.",
-    "captions": {
-      "town-market": "Giorno di mercato in inverno",
-      "night-orchard": "La fattoria di notte: frutteto e recinto",
-      "autumn-ride": "A cavallo in autunno",
-      "coast-ship": "Una nave ormeggiata al largo della spiaggia",
-      "mine-entrance": "L’ingresso della miniera, sorvegliato dai lupi",
-      "mine-tunnels": "Luce di lanterna nella miniera",
-      "home-interior": "A casa, accanto al fuoco",
-      "meadow-fight": "Una zuffa in un prato di primavera",
-      "shore-fishing": "A pesca dalla riva",
-      "fishmonger": "Acquisti dal pescivendolo",
-      "night-goblins": "Goblin sotto la pioggia",
-      "workbench": "Le ricette al banco da lavoro",
-      "journal": "Il glossario nel tuo taccuino"
-    }
+    "filterLabel": "Filtra le schermate",
+    "highlights": "In evidenza",
+    "farm": "Fattoria e casa",
+    "night": "Notte e magia",
+    "world": "Il vasto mondo",
+    "town": "Paesi e persone",
+    "story": "La storia",
+    "showAll": "Mostra tutte le {count} schermate",
+    "showLess": "Mostra solo quelle in evidenza",
+    "pause": "Metti in pausa la presentazione",
+    "play": "Avvia la presentazione",
+    "slide": "Mostra l'immagine {number}",
+    "slides": "Immagini in evidenza"
   },
   "lightbox": {
     "open": "Ingrandisci la schermata",

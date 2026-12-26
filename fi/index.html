@@ -212,141 +212,464 @@
   </section>
 
   <section class="shots" id="screenshots" aria-labelledby="shotsHeading">
-    <div class="wrap">
+    <div class="wrap" data-gallery>
       <h2 class="section__title" id="shotsHeading">Kuvakaappaukset</h2>
       <p class="section__lede">Kaikki kuvat on otettu pelistä.</p>
-      <ul class="shots__grid" data-gallery>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="0"
-                  data-full="../static/img/town-market.webp"
-                  data-caption="Talvinen toripäivä"
-                  aria-label="Suurenna kuvakaappaus: Talvinen toripäivä">
-            <img src="../static/img/town-market-thumb.webp" alt="Talvinen toripäivä" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Talvinen toripäivä</span>
-          </button>
+
+      <div class="show" data-slideshow role="group" aria-label="Valitut kuvat">
+        <div class="show__stage">
+          <a class="show__slide is-on" href="../static/shots/01-1920.webp" data-shot="01">
+            <img src="../static/shots/01-960.webp" alt="Kurpitsasato iltaruskossa" width="1920" height="1080"
+                 srcset="../static/shots/01-960.webp 960w, ../static/shots/01-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Kurpitsasato iltaruskossa</span>
+          </a>
+          <a class="show__slide" href="../static/shots/11-1920.webp" data-shot="11">
+            <img src="../static/shots/11-960.webp" alt="Peikot yöllisessä hyökkäyksessä" width="1920" height="1080"
+                 srcset="../static/shots/11-960.webp 960w, ../static/shots/11-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Peikot yöllisessä hyökkäyksessä</span>
+          </a>
+          <a class="show__slide" href="../static/shots/22-1920.webp" data-shot="22">
+            <img src="../static/shots/22-960.webp" alt="Laukka kahden meren välissä" width="1920" height="1080"
+                 srcset="../static/shots/22-960.webp 960w, ../static/shots/22-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Laukka kahden meren välissä</span>
+          </a>
+          <a class="show__slide" href="../static/shots/48-1920.webp" data-shot="48">
+            <img src="../static/shots/48-960.webp" alt="Huilu jättisienen alla Suurhohteen yönä" width="1920" height="1080"
+                 srcset="../static/shots/48-960.webp 960w, ../static/shots/48-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Huilu jättisienen alla Suurhohteen yönä</span>
+          </a>
+          <a class="show__slide" href="../static/shots/33-1920.webp" data-shot="33">
+            <img src="../static/shots/33-960.webp" alt="Kesätori täydessä vilskeessä" width="1920" height="1080"
+                 srcset="../static/shots/33-960.webp 960w, ../static/shots/33-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Kesätori täydessä vilskeessä</span>
+          </a>
+        </div>
+        <div class="show__bar">
+          <button type="button" class="show__pause" data-pause="Keskeytä diaesitys" data-play="Käynnistä diaesitys" aria-label="Keskeytä diaesitys"></button>
+          <div class="show__strip">
+            <button type="button" class="show__dot" aria-label="Näytä kuva 1: Kurpitsasato iltaruskossa">
+              <img src="../static/shots/01-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Näytä kuva 2: Peikot yöllisessä hyökkäyksessä">
+              <img src="../static/shots/11-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Näytä kuva 3: Laukka kahden meren välissä">
+              <img src="../static/shots/22-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Näytä kuva 4: Huilu jättisienen alla Suurhohteen yönä">
+              <img src="../static/shots/48-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Näytä kuva 5: Kesätori täydessä vilskeessä">
+              <img src="../static/shots/33-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips" role="group" aria-label="Suodata kuvakaappauksia">
+        <button type="button" class="chip" data-filter="highlights" aria-pressed="true">Kohokohdat</button>
+        <button type="button" class="chip" data-filter="farm" aria-pressed="false">Maatila ja koti</button>
+        <button type="button" class="chip" data-filter="night" aria-pressed="false">Yö ja taikuus</button>
+        <button type="button" class="chip" data-filter="world" aria-pressed="false">Avara maailma</button>
+        <button type="button" class="chip" data-filter="town" aria-pressed="false">Kylät ja ihmiset</button>
+        <button type="button" class="chip" data-filter="story" aria-pressed="false">Tarina</button>
+      </div>
+
+      <ul class="mosaic" id="mosaic">
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/01-1920.webp" data-shot="01">
+            <img src="../static/shots/01-480.webp" alt="Kurpitsasato iltaruskossa" width="480" height="270"
+                 srcset="../static/shots/01-480.webp 480w, ../static/shots/01-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kurpitsasato iltaruskossa</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="1"
-                  data-full="../static/img/night-orchard.webp"
-                  data-caption="Maatila yöllä: tarha ja eläinaitaus"
-                  aria-label="Suurenna kuvakaappaus: Maatila yöllä: tarha ja eläinaitaus">
-            <img src="../static/img/night-orchard-thumb.webp" alt="Maatila yöllä: tarha ja eläinaitaus" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Maatila yöllä: tarha ja eläinaitaus</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/11-1920.webp" data-shot="11">
+            <img src="../static/shots/11-480.webp" alt="Peikot yöllisessä hyökkäyksessä" width="480" height="270"
+                 srcset="../static/shots/11-480.webp 480w, ../static/shots/11-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Peikot yöllisessä hyökkäyksessä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="2"
-                  data-full="../static/img/autumn-ride.webp"
-                  data-caption="Syksyinen ratsastus"
-                  aria-label="Suurenna kuvakaappaus: Syksyinen ratsastus">
-            <img src="../static/img/autumn-ride-thumb.webp" alt="Syksyinen ratsastus" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Syksyinen ratsastus</span>
-          </button>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/22-1920.webp" data-shot="22">
+            <img src="../static/shots/22-480.webp" alt="Laukka kahden meren välissä" width="480" height="270"
+                 srcset="../static/shots/22-480.webp 480w, ../static/shots/22-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Laukka kahden meren välissä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="3"
-                  data-full="../static/img/coast-ship.webp"
-                  data-caption="Laiva ankkurissa rannan edustalla"
-                  aria-label="Suurenna kuvakaappaus: Laiva ankkurissa rannan edustalla">
-            <img src="../static/img/coast-ship-thumb.webp" alt="Laiva ankkurissa rannan edustalla" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Laiva ankkurissa rannan edustalla</span>
-          </button>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="../static/shots/48-1920.webp" data-shot="48">
+            <img src="../static/shots/48-480.webp" alt="Huilu jättisienen alla Suurhohteen yönä" width="480" height="270"
+                 srcset="../static/shots/48-480.webp 480w, ../static/shots/48-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Huilu jättisienen alla Suurhohteen yönä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="4"
-                  data-full="../static/img/mine-entrance.webp"
-                  data-caption="Kaivoksen suu susien vartioimana"
-                  aria-label="Suurenna kuvakaappaus: Kaivoksen suu susien vartioimana">
-            <img src="../static/img/mine-entrance-thumb.webp" alt="Kaivoksen suu susien vartioimana" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Kaivoksen suu susien vartioimana</span>
-          </button>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/33-1920.webp" data-shot="33">
+            <img src="../static/shots/33-480.webp" alt="Kesätori täydessä vilskeessä" width="480" height="270"
+                 srcset="../static/shots/33-480.webp 480w, ../static/shots/33-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kesätori täydessä vilskeessä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="5"
-                  data-full="../static/img/mine-tunnels.webp"
-                  data-caption="Lyhdyn valo kaivoksessa"
-                  aria-label="Suurenna kuvakaappaus: Lyhdyn valo kaivoksessa">
-            <img src="../static/img/mine-tunnels-thumb.webp" alt="Lyhdyn valo kaivoksessa" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Lyhdyn valo kaivoksessa</span>
-          </button>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="../static/shots/07-1920.webp" data-shot="07">
+            <img src="../static/shots/07-480.webp" alt="Kissan silittelyä takan ääressä" width="480" height="270"
+                 srcset="../static/shots/07-480.webp 480w, ../static/shots/07-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kissan silittelyä takan ääressä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="6"
-                  data-full="../static/img/home-interior.webp"
-                  data-caption="Kotona takan ääressä"
-                  aria-label="Suurenna kuvakaappaus: Kotona takan ääressä">
-            <img src="../static/img/home-interior-thumb.webp" alt="Kotona takan ääressä" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Kotona takan ääressä</span>
-          </button>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/05-1920.webp" data-shot="05">
+            <img src="../static/shots/05-480.webp" alt="Hedelmistä notkuva puutarha" width="480" height="270"
+                 srcset="../static/shots/05-480.webp 480w, ../static/shots/05-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Hedelmistä notkuva puutarha</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="7"
-                  data-full="../static/img/meadow-fight.webp"
-                  data-caption="Kahakka keväisellä niityllä"
-                  aria-label="Suurenna kuvakaappaus: Kahakka keväisellä niityllä">
-            <img src="../static/img/meadow-fight-thumb.webp" alt="Kahakka keväisellä niityllä" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Kahakka keväisellä niityllä</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/19-1920.webp" data-shot="19">
+            <img src="../static/shots/19-480.webp" alt="Pihan puolustusta myrskyssä" width="480" height="270"
+                 srcset="../static/shots/19-480.webp 480w, ../static/shots/19-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Pihan puolustusta myrskyssä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="8"
-                  data-full="../static/img/shore-fishing.webp"
-                  data-caption="Kalastusta rannalta"
-                  aria-label="Suurenna kuvakaappaus: Kalastusta rannalta">
-            <img src="../static/img/shore-fishing-thumb.webp" alt="Kalastusta rannalta" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Kalastusta rannalta</span>
-          </button>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/34-1920.webp" data-shot="34">
+            <img src="../static/shots/34-480.webp" alt="Luminen tori kirkkaana talvi-iltapäivänä" width="480" height="270"
+                 srcset="../static/shots/34-480.webp 480w, ../static/shots/34-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Luminen tori kirkkaana talvi-iltapäivänä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="9"
-                  data-full="../static/img/fishmonger.webp"
-                  data-caption="Ostoksilla kalakauppiaalla"
-                  aria-label="Suurenna kuvakaappaus: Ostoksilla kalakauppiaalla">
-            <img src="../static/img/fishmonger-thumb.webp" alt="Ostoksilla kalakauppiaalla" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Ostoksilla kalakauppiaalla</span>
-          </button>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/23-1920.webp" data-shot="23">
+            <img src="../static/shots/23-480.webp" alt="Kaatuneen jättiläisen ohi Vanhoissa metsissä" width="480" height="270"
+                 srcset="../static/shots/23-480.webp 480w, ../static/shots/23-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kaatuneen jättiläisen ohi Vanhoissa metsissä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="10"
-                  data-full="../static/img/night-goblins.webp"
-                  data-caption="Peikkoja sateessa"
-                  aria-label="Suurenna kuvakaappaus: Peikkoja sateessa">
-            <img src="../static/img/night-goblins-thumb.webp" alt="Peikkoja sateessa" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Peikkoja sateessa</span>
-          </button>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="../static/shots/04-1920.webp" data-shot="04">
+            <img src="../static/shots/04-480.webp" alt="Sävel tulen äärellä talvilahjojen keskellä" width="480" height="270"
+                 srcset="../static/shots/04-480.webp 480w, ../static/shots/04-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Sävel tulen äärellä talvilahjojen keskellä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="11"
-                  data-full="../static/img/workbench.webp"
-                  data-caption="Reseptit työpöydällä"
-                  aria-label="Suurenna kuvakaappaus: Reseptit työpöydällä">
-            <img src="../static/img/workbench-thumb.webp" alt="Reseptit työpöydällä" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Reseptit työpöydällä</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/12-1920.webp" data-shot="12">
+            <img src="../static/shots/12-480.webp" alt="Miekanisku peikkojen keskellä" width="480" height="270"
+                 srcset="../static/shots/12-480.webp 480w, ../static/shots/12-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Miekanisku peikkojen keskellä</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="12"
-                  data-full="../static/img/journal.webp"
-                  data-caption="Muistikirjan sanasto"
-                  aria-label="Suurenna kuvakaappaus: Muistikirjan sanasto">
-            <img src="../static/img/journal-thumb.webp" alt="Muistikirjan sanasto" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Muistikirjan sanasto</span>
-          </button>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/24-1920.webp" data-shot="24">
+            <img src="../static/shots/24-480.webp" alt="Kalastusta laiturilta auringonlaskussa" width="480" height="270"
+                 srcset="../static/shots/24-480.webp 480w, ../static/shots/24-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kalastusta laiturilta auringonlaskussa</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="../static/shots/46-1920.webp" data-shot="46">
+            <img src="../static/shots/46-480.webp" alt="Ensimmäinen yö: vieraita aidan takana" width="480" height="270"
+                 srcset="../static/shots/46-480.webp 480w, ../static/shots/46-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Ensimmäinen yö: vieraita aidan takana</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story" data-featured>
+          <a class="tile__link" href="../static/shots/45-1920.webp" data-shot="45">
+            <img src="../static/shots/45-480.webp" alt="Kapteeni Bram portilla" width="480" height="270"
+                 srcset="../static/shots/45-480.webp 480w, ../static/shots/45-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kapteeni Bram portilla</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/15-1920.webp" data-shot="15">
+            <img src="../static/shots/15-480.webp" alt="Musta kissa hehkuvien hiukkasten keskellä" width="480" height="270"
+                 srcset="../static/shots/15-480.webp 480w, ../static/shots/15-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Musta kissa hehkuvien hiukkasten keskellä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/30-1920.webp" data-shot="30">
+            <img src="../static/shots/30-480.webp" alt="Vartiotornin ovella" width="480" height="270"
+                 srcset="../static/shots/30-480.webp 480w, ../static/shots/30-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Vartiotornin ovella</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town" data-featured>
+          <a class="tile__link" href="../static/shots/35-1920.webp" data-shot="35">
+            <img src="../static/shots/35-480.webp" alt="Huilusävel kyläläisille" width="480" height="270"
+                 srcset="../static/shots/35-480.webp 480w, ../static/shots/35-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Huilusävel kyläläisille</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/02-1920.webp" data-shot="02">
+            <img src="../static/shots/02-480.webp" alt="Kevätpellon kastelua" width="480" height="270"
+                 srcset="../static/shots/02-480.webp 480w, ../static/shots/02-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kevätpellon kastelua</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/17-1920.webp" data-shot="17">
+            <img src="../static/shots/17-480.webp" alt="Loihdittu valkoinen kettu liittyy taisteluun" width="480" height="270"
+                 srcset="../static/shots/17-480.webp 480w, ../static/shots/17-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Loihdittu valkoinen kettu liittyy taisteluun</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="../static/shots/08-1920.webp" data-shot="08">
+            <img src="../static/shots/08-480.webp" alt="Kaivosvaunulla pellon ympäri" width="480" height="270"
+                 srcset="../static/shots/08-480.webp 480w, ../static/shots/08-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kaivosvaunulla pellon ympäri</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/03-1920.webp" data-shot="03">
+            <img src="../static/shots/03-480.webp" alt="Syysvehnän korjuu" width="480" height="270"
+                 srcset="../static/shots/03-480.webp 480w, ../static/shots/03-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Syysvehnän korjuu</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night" data-featured>
+          <a class="tile__link" href="../static/shots/13-1920.webp" data-shot="13">
+            <img src="../static/shots/13-480.webp" alt="Nuoli aukosta tuleville peikoille" width="480" height="270"
+                 srcset="../static/shots/13-480.webp 480w, ../static/shots/13-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Nuoli aukosta tuleville peikoille</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/25-1920.webp" data-shot="25">
+            <img src="../static/shots/25-480.webp" alt="Huilu soi Ylänummien kivipaasien keskellä" width="480" height="270"
+                 srcset="../static/shots/25-480.webp 480w, ../static/shots/25-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Huilu soi Ylänummien kivipaasien keskellä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town" data-featured>
+          <a class="tile__link" href="../static/shots/36-1920.webp" data-shot="36">
+            <img src="../static/shots/36-480.webp" alt="Myyntiä omalla kojulla" width="480" height="270"
+                 srcset="../static/shots/36-480.webp 480w, ../static/shots/36-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Myyntiä omalla kojulla</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="../static/shots/44-1920.webp" data-shot="44">
+            <img src="../static/shots/44-480.webp" alt="Lyhtyyö: naapurit koolla lumisella pihalla" width="480" height="270"
+                 srcset="../static/shots/44-480.webp 480w, ../static/shots/44-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Lyhtyyö: naapurit koolla lumisella pihalla</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/06-1920.webp" data-shot="06">
+            <img src="../static/shots/06-480.webp" alt="Eläimiä täynnä oleva piha" width="480" height="270"
+                 srcset="../static/shots/06-480.webp 480w, ../static/shots/06-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Eläimiä täynnä oleva piha</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/14-1920.webp" data-shot="14">
+            <img src="../static/shots/14-480.webp" alt="Peikon pommi räjähtää aidalla" width="480" height="270"
+                 srcset="../static/shots/14-480.webp 480w, ../static/shots/14-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Peikon pommi räjähtää aidalla</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/26-1920.webp" data-shot="26">
+            <img src="../static/shots/26-480.webp" alt="Luurankoja repeämän luona Arpimailla" width="480" height="270"
+                 srcset="../static/shots/26-480.webp 480w, ../static/shots/26-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Luurankoja repeämän luona Arpimailla</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/37-1920.webp" data-shot="37">
+            <img src="../static/shots/37-480.webp" alt="Perheen ilta takkatulen ääressä" width="480" height="270"
+                 srcset="../static/shots/37-480.webp 480w, ../static/shots/37-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Perheen ilta takkatulen ääressä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story" data-featured>
+          <a class="tile__link" href="../static/shots/47-1920.webp" data-shot="47">
+            <img src="../static/shots/47-480.webp" alt="Corwin hautojen luona" width="480" height="270"
+                 srcset="../static/shots/47-480.webp 480w, ../static/shots/47-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Corwin hautojen luona</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/09-1920.webp" data-shot="09">
+            <img src="../static/shots/09-480.webp" alt="Aamunkoitto pitkän yön jälkeen, hyvä koira vierellä" width="480" height="270"
+                 srcset="../static/shots/09-480.webp 480w, ../static/shots/09-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Aamunkoitto pitkän yön jälkeen, hyvä koira vierellä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/16-1920.webp" data-shot="16">
+            <img src="../static/shots/16-480.webp" alt="Hiukkasnuoli pimeässä" width="480" height="270"
+                 srcset="../static/shots/16-480.webp 480w, ../static/shots/16-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Hiukkasnuoli pimeässä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/27-1920.webp" data-shot="27">
+            <img src="../static/shots/27-480.webp" alt="Susia kaivoksella Harmaahampaan juurella" width="480" height="270"
+                 srcset="../static/shots/27-480.webp 480w, ../static/shots/27-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Susia kaivoksella Harmaahampaan juurella</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/38-1920.webp" data-shot="38">
+            <img src="../static/shots/38-480.webp" alt="Tiirikointia vartijan lähellä" width="480" height="270"
+                 srcset="../static/shots/38-480.webp 480w, ../static/shots/38-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Tiirikointia vartijan lähellä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="../static/shots/10-1920.webp" data-shot="10">
+            <img src="../static/shots/10-480.webp" alt="Sadetta, sateenvarjo ja tiput jonossa" width="480" height="270"
+                 srcset="../static/shots/10-480.webp 480w, ../static/shots/10-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Sadetta, sateenvarjo ja tiput jonossa</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/18-1920.webp" data-shot="18">
+            <img src="../static/shots/18-480.webp" alt="Pikkueläimiksi muutetut peikot" width="480" height="270"
+                 srcset="../static/shots/18-480.webp 480w, ../static/shots/18-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Pikkueläimiksi muutetut peikot</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/28-1920.webp" data-shot="28">
+            <img src="../static/shots/28-480.webp" alt="Laulu kulkijoiden syysnuotiolla" width="480" height="270"
+                 srcset="../static/shots/28-480.webp 480w, ../static/shots/28-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Laulu kulkijoiden syysnuotiolla</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/39-1920.webp" data-shot="39">
+            <img src="../static/shots/39-480.webp" alt="Juttutuokio kauppiaan kanssa toripäivänä" width="480" height="270"
+                 srcset="../static/shots/39-480.webp 480w, ../static/shots/39-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Juttutuokio kauppiaan kanssa toripäivänä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/20-1920.webp" data-shot="20">
+            <img src="../static/shots/20-480.webp" alt="Yhteispeli: selkä selkää vasten peikkoja vastaan" width="480" height="270"
+                 srcset="../static/shots/20-480.webp 480w, ../static/shots/20-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Yhteispeli: selkä selkää vasten peikkoja vastaan</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="../static/shots/29-1920.webp" data-shot="29">
+            <img src="../static/shots/29-480.webp" alt="Malmia ja lyhdyn valoa syvällä kaivoksessa" width="480" height="270"
+                 srcset="../static/shots/29-480.webp 480w, ../static/shots/29-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Malmia ja lyhdyn valoa syvällä kaivoksessa</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/40-1920.webp" data-shot="40">
+            <img src="../static/shots/40-480.webp" alt="Kurpitsan sivu muistikirjassasi" width="480" height="270"
+                 srcset="../static/shots/40-480.webp 480w, ../static/shots/40-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kurpitsan sivu muistikirjassasi</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="../static/shots/21-1920.webp" data-shot="21">
+            <img src="../static/shots/21-480.webp" alt="Yhteispeli: kaksi sankaria rynnäköi hyökkääjiin" width="480" height="270"
+                 srcset="../static/shots/21-480.webp 480w, ../static/shots/21-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Yhteispeli: kaksi sankaria rynnäköi hyökkääjiin</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/31-1920.webp" data-shot="31">
+            <img src="../static/shots/31-480.webp" alt="Miekka miekkaa vastaan tornin vartijan kanssa" width="480" height="270"
+                 srcset="../static/shots/31-480.webp 480w, ../static/shots/31-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Miekka miekkaa vastaan tornin vartijan kanssa</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/41-1920.webp" data-shot="41">
+            <img src="../static/shots/41-480.webp" alt="Miekan valintaa työpöydän ääressä" width="480" height="270"
+                 srcset="../static/shots/41-480.webp 480w, ../static/shots/41-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Miekan valintaa työpöydän ääressä</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="../static/shots/32-1920.webp" data-shot="32">
+            <img src="../static/shots/32-480.webp" alt="Luurankoja nousee lumiselta hautausmaalta" width="480" height="270"
+                 srcset="../static/shots/32-480.webp 480w, ../static/shots/32-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Luurankoja nousee lumiselta hautausmaalta</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/42-1920.webp" data-shot="42">
+            <img src="../static/shots/42-480.webp" alt="Kylän kartta, jossa kaikki puodit näkyvät" width="480" height="270"
+                 srcset="../static/shots/42-480.webp 480w, ../static/shots/42-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Kylän kartta, jossa kaikki puodit näkyvät</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="../static/shots/43-1920.webp" data-shot="43">
+            <img src="../static/shots/43-480.webp" alt="Iltakahakka, koira ajaa peikkoja" width="480" height="270"
+                 srcset="../static/shots/43-480.webp 480w, ../static/shots/43-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Iltakahakka, koira ajaa peikkoja</span>
+          </a>
         </li>
       </ul>
+
+      <p class="shots__more">
+        <button type="button" class="btn btn--ghost" data-show-all="Näytä kaikki kuvakaappaukset (48)" data-show-less="Näytä vain kohokohdat" aria-controls="mosaic" aria-expanded="false">Näytä kaikki kuvakaappaukset (48)</button>
+      </p>
     </div>
   </section>
 
@@ -488,14 +811,18 @@
 </footer>
 
 <dialog class="lb" id="lightbox" aria-label="Kuvakaappausten katselin">
-  <div class="lb__inner">
-    <img class="lb__img" alt="">
-    <p class="lb__caption"></p>
-    <p class="lb__counter" data-counter-template="Kuvakaappaus {current}/{total}"></p>
-    <button type="button" class="lb__btn lb__prev" aria-label="Edellinen kuvakaappaus"></button>
-    <button type="button" class="lb__btn lb__next" aria-label="Seuraava kuvakaappaus"></button>
-    <button type="button" class="lb__btn lb__close" aria-label="Sulje"></button>
+  <div class="lb__stage">
+    <img class="lb__img" alt="" width="1920" height="1080">
   </div>
+  <div class="lb__bar">
+    <button type="button" class="lb__btn lb__prev" aria-label="Edellinen kuvakaappaus"></button>
+    <div class="lb__text" aria-live="polite">
+      <p class="lb__caption"></p>
+      <p class="lb__counter" data-counter-template="Kuvakaappaus {current}/{total}"></p>
+    </div>
+    <button type="button" class="lb__btn lb__next" aria-label="Seuraava kuvakaappaus"></button>
+  </div>
+  <button type="button" class="lb__btn lb__close" aria-label="Sulje"></button>
 </dialog>
 
 <template id="langBannerTemplate">

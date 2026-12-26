@@ -1,0 +1,726 @@
+{
+  "_comment": "The one list of pictures in the Screenshots section. Array order is display order. file: the number that starts the source PNG's name (01 matches 01_anything.png). theme: one of themes. hero: in the slideshow. featured: a tile in the highlights; the rest show under a theme filter or 'show all'. caption: all languages. An entry whose picture is not built is left out. Pictures: node tools/gallery.mjs <folder>, then node tools/gen.mjs. The pages stay spoiler-free: never list a spoiler picture.",
+  "themes": ["farm", "night", "world", "town", "story"],
+  "pictures": [
+    {
+      "file": "01", "theme": "farm", "hero": true,
+      "caption": {
+        "en": "Pumpkin harvest at golden hour",
+        "ru": "Сбор тыкв в золотой час",
+        "fi": "Kurpitsasato iltaruskossa",
+        "es": "Cosecha de calabazas al atardecer",
+        "de": "Kürbisernte im Abendlicht",
+        "ja": "夕日に染まるカボチャの収穫",
+        "fr": "Récolte des citrouilles à l'heure dorée",
+        "pt-BR": "Colheita de abóboras ao entardecer",
+        "pl": "Zbiór dyń o złotej godzinie",
+        "it": "La raccolta delle zucche al tramonto"
+      }
+    },
+    {
+      "file": "11", "theme": "night", "hero": true,
+      "caption": {
+        "en": "Goblins in the night raid",
+        "ru": "Гоблины в ночном набеге",
+        "fi": "Peikot yöllisessä hyökkäyksessä",
+        "es": "Goblins en el asalto nocturno",
+        "de": "Goblins beim nächtlichen Überfall",
+        "ja": "夜襲に押し寄せるゴブリン",
+        "fr": "Les gobelins à l'assaut dans la nuit",
+        "pt-BR": "Goblins no ataque noturno",
+        "pl": "Gobliny podczas nocnego najazdu",
+        "it": "I goblin all'assalto nella notte"
+      }
+    },
+    {
+      "file": "22", "theme": "world", "hero": true,
+      "caption": {
+        "en": "A gallop between two seas",
+        "ru": "Галопом между двух морей",
+        "fi": "Laukka kahden meren välissä",
+        "es": "Al galope entre dos mares",
+        "de": "Galopp zwischen zwei Meeren",
+        "ja": "二つの海のあいだを駆ける",
+        "fr": "Au galop entre deux mers",
+        "pt-BR": "A galope entre dois mares",
+        "pl": "Galopem między dwoma morzami",
+        "it": "Al galoppo tra due mari"
+      }
+    },
+    {
+      "file": "48", "theme": "story", "hero": true,
+      "caption": {
+        "en": "A flute under a giant mushroom on a Highshine night",
+        "ru": "Флейта под грибом-великаном в ночь Высокого сияния",
+        "fi": "Huilu jättisienen alla Suurhohteen yönä",
+        "es": "Una flauta bajo una seta gigante en noche de Gran Resplandor",
+        "de": "Flötenspiel unterm Riesenpilz in einer Hochschein-Nacht",
+        "ja": "ハイシャインの夜、大きなキノコの下で笛を吹く",
+        "fr": "Un air de flûte sous un champignon géant, nuit de Hauteclarté",
+        "pt-BR": "Uma flauta sob um cogumelo gigante em noite de Grande Brilho",
+        "pl": "Flet pod grzybem olbrzymem w noc Wielkiego Blasku",
+        "it": "Un flauto sotto un fungo gigante in una notte di Grande Bagliore"
+      }
+    },
+    {
+      "file": "33", "theme": "town", "hero": true,
+      "caption": {
+        "en": "Summer market in full bustle",
+        "ru": "Летний рынок в самый разгар",
+        "fi": "Kesätori täydessä vilskeessä",
+        "es": "El mercado de verano en plena animación",
+        "de": "Sommermarkt in vollem Trubel",
+        "ja": "にぎわう夏の市場",
+        "fr": "Le marché d'été en pleine effervescence",
+        "pt-BR": "A feira de verão no maior movimento",
+        "pl": "Letni targ w pełnym gwarze",
+        "it": "Il mercato estivo in pieno fermento"
+      }
+    },
+    {
+      "file": "07", "theme": "farm", "featured": true,
+      "caption": {
+        "en": "A cuddle for the cat by the fire",
+        "ru": "Ласка для кошки у огня",
+        "fi": "Kissan silittelyä takan ääressä",
+        "es": "Mimos para el gato junto al fuego",
+        "de": "Streicheleinheiten für die Katze am Kamin",
+        "ja": "暖炉のそばで猫をなでるひととき",
+        "fr": "Un câlin au chat au coin du feu",
+        "pt-BR": "Um carinho no gato junto à lareira",
+        "pl": "Pieszczoty dla kota przy kominku",
+        "it": "Coccole al gatto accanto al fuoco"
+      }
+    },
+    {
+      "file": "05", "theme": "farm",
+      "caption": {
+        "en": "The orchard heavy with fruit",
+        "ru": "Сад, ломящийся от плодов",
+        "fi": "Hedelmistä notkuva puutarha",
+        "es": "El huerto cargado de fruta",
+        "de": "Der Obstgarten voller Früchte",
+        "ja": "実りいっぱいの果樹園",
+        "fr": "Le verger chargé de fruits",
+        "pt-BR": "O pomar carregado de frutas",
+        "pl": "Sad uginający się od owoców",
+        "it": "Il frutteto carico di frutti"
+      }
+    },
+    {
+      "file": "19", "theme": "night",
+      "caption": {
+        "en": "Holding the yard through a storm",
+        "ru": "Оборона двора в грозу",
+        "fi": "Pihan puolustusta myrskyssä",
+        "es": "Defendiendo el patio en plena tormenta",
+        "de": "Den Hof halten, während der Sturm tobt",
+        "ja": "嵐の中で庭を守る",
+        "fr": "Défendre la cour sous l'orage",
+        "pt-BR": "Defendendo o quintal no meio da tempestade",
+        "pl": "Obrona podwórza w czasie burzy",
+        "it": "A difesa del cortile sotto il temporale"
+      }
+    },
+    {
+      "file": "34", "theme": "town",
+      "caption": {
+        "en": "A snowy market on a bright winter afternoon",
+        "ru": "Заснеженный рынок ясным зимним днём",
+        "fi": "Luminen tori kirkkaana talvi-iltapäivänä",
+        "es": "Un mercado nevado en una clara tarde de invierno",
+        "de": "Verschneiter Markt an einem hellen Winternachmittag",
+        "ja": "晴れた冬の午後、雪の市場",
+        "fr": "Un marché enneigé par un clair après-midi d'hiver",
+        "pt-BR": "Uma feira na neve numa tarde clara de inverno",
+        "pl": "Ośnieżony targ w jasne zimowe popołudnie",
+        "it": "Un mercato innevato in un limpido pomeriggio d'inverno"
+      }
+    },
+    {
+      "file": "23", "theme": "world", "featured": true,
+      "caption": {
+        "en": "Past a fallen giant in the Old Woods",
+        "ru": "Мимо павшего великана в Старых лесах",
+        "fi": "Kaatuneen jättiläisen ohi Vanhoissa metsissä",
+        "es": "Junto a un gigante caído en los Bosques Antiguos",
+        "de": "Vorbei an einem gefallenen Riesen in den Alten Wäldern",
+        "ja": "古の森の倒れた大樹のそばを行く",
+        "fr": "Près d'un géant abattu dans les Bois anciens",
+        "pt-BR": "Junto a um gigante caído nos Bosques Antigos",
+        "pl": "Obok powalonego olbrzyma w Starych Lasach",
+        "it": "Accanto a un gigante caduto nei Boschi Antichi"
+      }
+    },
+    {
+      "file": "04", "theme": "farm", "featured": true,
+      "caption": {
+        "en": "A tune by the fire among the winter presents",
+        "ru": "Мелодия у огня среди зимних подарков",
+        "fi": "Sävel tulen äärellä talvilahjojen keskellä",
+        "es": "Una melodía junto al fuego entre regalos de invierno",
+        "de": "Ein Lied am Feuer zwischen Wintergeschenken",
+        "ja": "冬の贈り物に囲まれて、焚き火のそばで一曲",
+        "fr": "Un air au coin du feu parmi les cadeaux d'hiver",
+        "pt-BR": "Uma melodia junto ao fogo entre os presentes de inverno",
+        "pl": "Melodia przy ogniu wśród zimowych prezentów",
+        "it": "Una melodia accanto al fuoco tra i regali d'inverno"
+      }
+    },
+    {
+      "file": "12", "theme": "night",
+      "caption": {
+        "en": "A sword swing in a ring of goblins",
+        "ru": "Взмах меча в кольце гоблинов",
+        "fi": "Miekanisku peikkojen keskellä",
+        "es": "Un tajo de espada rodeado de goblins",
+        "de": "Schwerthieb inmitten von Goblins",
+        "ja": "ゴブリンに囲まれての一閃",
+        "fr": "Un coup d'épée au milieu des gobelins",
+        "pt-BR": "Um golpe de espada cercado de goblins",
+        "pl": "Cięcie miecza w kręgu goblinów",
+        "it": "Un colpo di spada in un cerchio di goblin"
+      }
+    },
+    {
+      "file": "24", "theme": "world",
+      "caption": {
+        "en": "Fishing from the pier at sunset",
+        "ru": "Рыбалка с пирса на закате",
+        "fi": "Kalastusta laiturilta auringonlaskussa",
+        "es": "Pescando desde el muelle al atardecer",
+        "de": "Angeln am Steg bei Sonnenuntergang",
+        "ja": "夕暮れの桟橋で釣り",
+        "fr": "Pêche depuis la jetée au coucher du soleil",
+        "pt-BR": "Pescando no píer ao pôr do sol",
+        "pl": "Wędkowanie z pomostu o zachodzie słońca",
+        "it": "A pesca dal molo al tramonto"
+      }
+    },
+    {
+      "file": "46", "theme": "story",
+      "caption": {
+        "en": "The first night: visitors at the fence",
+        "ru": "Первая ночь: гости у ограды",
+        "fi": "Ensimmäinen yö: vieraita aidan takana",
+        "es": "La primera noche: visitas al otro lado de la valla",
+        "de": "Die erste Nacht: Besuch am Zaun",
+        "ja": "最初の夜、柵の前に現れた客",
+        "fr": "La première nuit : des visiteurs à la clôture",
+        "pt-BR": "A primeira noite: visitas junto à cerca",
+        "pl": "Pierwsza noc: goście za płotem",
+        "it": "La prima notte: visite alla staccionata"
+      }
+    },
+    {
+      "file": "45", "theme": "story", "featured": true,
+      "caption": {
+        "en": "Captain Bram at the gate",
+        "ru": "Капитан Брам у ворот",
+        "fi": "Kapteeni Bram portilla",
+        "es": "El capitán Bram en la puerta",
+        "de": "Hauptmann Bram am Tor",
+        "ja": "門の前のブラム隊長",
+        "fr": "Le capitaine Bram au portail",
+        "pt-BR": "O capitão Bram no portão",
+        "pl": "Kapitan Bram u bramy",
+        "it": "Il capitano Bram al cancello"
+      }
+    },
+    {
+      "file": "15", "theme": "night",
+      "caption": {
+        "en": "The black cat among glowing motes",
+        "ru": "Чёрная кошка среди светящихся искр",
+        "fi": "Musta kissa hehkuvien hiukkasten keskellä",
+        "es": "El gato negro entre motas brillantes",
+        "de": "Die schwarze Katze zwischen leuchtenden Motes",
+        "ja": "光の粒に包まれた黒猫",
+        "fr": "Le chat noir parmi les motes luisantes",
+        "pt-BR": "O gato preto entre motas brilhantes",
+        "pl": "Czarny kot wśród świecących drobin",
+        "it": "Il gatto nero tra le mote luminose"
+      }
+    },
+    {
+      "file": "30", "theme": "world", "featured": true,
+      "caption": {
+        "en": "At the door of the watchtower",
+        "ru": "У дверей сторожевой башни",
+        "fi": "Vartiotornin ovella",
+        "es": "A la puerta de la atalaya",
+        "de": "An der Tür des Wachturms",
+        "ja": "見張り塔の入り口で",
+        "fr": "À la porte de la tour de guet",
+        "pt-BR": "À porta da torre de vigia",
+        "pl": "U drzwi strażnicy",
+        "it": "Alla porta della torre di guardia"
+      }
+    },
+    {
+      "file": "35", "theme": "town", "featured": true,
+      "caption": {
+        "en": "A tune on the flute for the townsfolk",
+        "ru": "Мелодия на флейте для горожан",
+        "fi": "Huilusävel kyläläisille",
+        "es": "Una melodía de flauta para el pueblo",
+        "de": "Ein Flötenlied für die Leute im Ort",
+        "ja": "町の人々に聞かせる笛の音",
+        "fr": "Un air de flûte pour les habitants",
+        "pt-BR": "Uma melodia de flauta para o povo",
+        "pl": "Melodia na flecie dla mieszkańców",
+        "it": "Una melodia di flauto per la gente del paese"
+      }
+    },
+    {
+      "file": "02", "theme": "farm",
+      "caption": {
+        "en": "Watering the spring field",
+        "ru": "Полив весеннего поля",
+        "fi": "Kevätpellon kastelua",
+        "es": "Regando el campo en primavera",
+        "de": "Das Frühlingsfeld wird gegossen",
+        "ja": "春の畑に水やり",
+        "fr": "Arrosage du champ au printemps",
+        "pt-BR": "Regando o campo na primavera",
+        "pl": "Podlewanie wiosennego pola",
+        "it": "Annaffiando il campo in primavera"
+      }
+    },
+    {
+      "file": "17", "theme": "night",
+      "caption": {
+        "en": "A summoned white fox joins the fight",
+        "ru": "Призванный белый лис вступает в бой",
+        "fi": "Loihdittu valkoinen kettu liittyy taisteluun",
+        "es": "Un zorro blanco invocado se une al combate",
+        "de": "Ein beschworener weißer Fuchs kämpft mit",
+        "ja": "呼び出した白ギツネの加勢",
+        "fr": "Un renard blanc invoqué rejoint le combat",
+        "pt-BR": "Uma raposa branca invocada entra na luta",
+        "pl": "Przywołany biały lis włącza się do walki",
+        "it": "Una volpe bianca evocata si unisce alla lotta"
+      }
+    },
+    {
+      "file": "08", "theme": "farm", "featured": true,
+      "caption": {
+        "en": "Riding the minecart round the field",
+        "ru": "В вагонетке вокруг поля",
+        "fi": "Kaivosvaunulla pellon ympäri",
+        "es": "En vagoneta alrededor del campo",
+        "de": "Mit der Lore rund ums Feld",
+        "ja": "トロッコで畑をひと回り",
+        "fr": "Le tour du champ en wagonnet",
+        "pt-BR": "De vagonete em volta da plantação",
+        "pl": "Wagonikiem dookoła pola",
+        "it": "Sul carrello tutt'intorno al campo"
+      }
+    },
+    {
+      "file": "03", "theme": "farm",
+      "caption": {
+        "en": "Reaping the autumn wheat",
+        "ru": "Жатва осенней пшеницы",
+        "fi": "Syysvehnän korjuu",
+        "es": "Segando el trigo de otoño",
+        "de": "Die Ernte des Herbstweizens",
+        "ja": "秋の小麦の刈り入れ",
+        "fr": "La moisson du blé d'automne",
+        "pt-BR": "Ceifando o trigo de outono",
+        "pl": "Żniwa jesiennej pszenicy",
+        "it": "La mietitura del grano d'autunno"
+      }
+    },
+    {
+      "file": "13", "theme": "night", "featured": true,
+      "caption": {
+        "en": "An arrow for the goblins at the gap",
+        "ru": "Стрела гоблинам, лезущим в пролом",
+        "fi": "Nuoli aukosta tuleville peikoille",
+        "es": "Una flecha para los goblins de la brecha",
+        "de": "Ein Pfeil für die Goblins in der Lücke",
+        "ja": "柵の切れ目のゴブリンに矢を放つ",
+        "fr": "Une flèche pour les gobelins dans la brèche",
+        "pt-BR": "Uma flecha para os goblins na brecha",
+        "pl": "Strzała dla goblinów w wyłomie",
+        "it": "Una freccia per i goblin al varco"
+      }
+    },
+    {
+      "file": "25", "theme": "world",
+      "caption": {
+        "en": "A flute among the standing stones of the Highmoors",
+        "ru": "Флейта среди стоячих камней на Высоких пустошах",
+        "fi": "Huilu soi Ylänummien kivipaasien keskellä",
+        "es": "Una flauta entre las piedras erguidas de los Páramos Altos",
+        "de": "Flötenklang zwischen den Menhiren der Hochmoore",
+        "ja": "高地の荒野の立石に響く笛",
+        "fr": "Un air de flûte parmi les pierres levées des Hautes landes",
+        "pt-BR": "Uma flauta entre as pedras erguidas das Charnecas Altas",
+        "pl": "Flet wśród stojących kamieni Wysokich Wrzosowisk",
+        "it": "Un flauto tra le pietre erette delle Alte brughiere"
+      }
+    },
+    {
+      "file": "36", "theme": "town", "featured": true,
+      "caption": {
+        "en": "Selling at your own stall",
+        "ru": "Торговля за своим прилавком",
+        "fi": "Myyntiä omalla kojulla",
+        "es": "Vendiendo en tu propio puesto",
+        "de": "Verkauf am eigenen Stand",
+        "ja": "自分の屋台で商売",
+        "fr": "Vente à son propre étal",
+        "pt-BR": "Vendendo na própria barraca",
+        "pl": "Sprzedaż na własnym straganie",
+        "it": "Vendite alla propria bancarella"
+      }
+    },
+    {
+      "file": "44", "theme": "story",
+      "caption": {
+        "en": "Lantern Night: neighbours gathered in the snow",
+        "ru": "Ночь фонарей: соседи собрались на снегу",
+        "fi": "Lyhtyyö: naapurit koolla lumisella pihalla",
+        "es": "Noche de los Faroles: los vecinos reunidos en la nieve",
+        "de": "Laternennacht: Die Nachbarn treffen sich im Schnee",
+        "ja": "ランタンの夜、雪の庭に集うご近所さん",
+        "fr": "Nuit des lanternes : les voisins réunis dans la neige",
+        "pt-BR": "Noite das Lanternas: os vizinhos reunidos na neve",
+        "pl": "Noc Latarni: sąsiedzi zebrani na śniegu",
+        "it": "Notte delle Lanterne: i vicini riuniti nella neve"
+      }
+    },
+    {
+      "file": "06", "theme": "farm",
+      "caption": {
+        "en": "A farmyard full of animals",
+        "ru": "Двор, полный скотины",
+        "fi": "Eläimiä täynnä oleva piha",
+        "es": "Un corral lleno de animales",
+        "de": "Ein Hof voller Tiere",
+        "ja": "動物でいっぱいの農場",
+        "fr": "Une basse-cour pleine d'animaux",
+        "pt-BR": "Um terreiro cheio de animais",
+        "pl": "Zagroda pełna zwierząt",
+        "it": "Un'aia piena di animali"
+      }
+    },
+    {
+      "file": "14", "theme": "night",
+      "caption": {
+        "en": "A goblin bomb bursts at the fence",
+        "ru": "У ограды рвётся гоблинская бомба",
+        "fi": "Peikon pommi räjähtää aidalla",
+        "es": "Una bomba goblin estalla junto a la valla",
+        "de": "Eine Goblinbombe zerplatzt am Zaun",
+        "ja": "柵の前で炸裂するゴブリンの爆弾",
+        "fr": "Une bombe gobeline éclate à la clôture",
+        "pt-BR": "Uma bomba goblin estoura na cerca",
+        "pl": "Goblińska bomba wybucha przy płocie",
+        "it": "Una bomba goblin scoppia alla staccionata"
+      }
+    },
+    {
+      "file": "26", "theme": "world",
+      "caption": {
+        "en": "Skeletons at a rift in the Scarlands",
+        "ru": "Скелеты у разлома в Шрамовых землях",
+        "fi": "Luurankoja repeämän luona Arpimailla",
+        "es": "Esqueletos junto a una grieta en las Tierras Cicatriz",
+        "de": "Skelette an einem Riss in den Narbenlanden",
+        "ja": "傷跡の地の裂け目にうごめくガイコツ",
+        "fr": "Des squelettes près d'une faille des Terres balafrées",
+        "pt-BR": "Esqueletos junto a uma fenda nas Terras Cicatrizadas",
+        "pl": "Szkielety przy rozdarciu na Ziemiach Blizn",
+        "it": "Scheletri presso uno squarcio nelle Terre Sfregiate"
+      }
+    },
+    {
+      "file": "37", "theme": "town",
+      "caption": {
+        "en": "A family evening by the fire",
+        "ru": "Семейный вечер у огня",
+        "fi": "Perheen ilta takkatulen ääressä",
+        "es": "Una velada en familia junto al fuego",
+        "de": "Ein Familienabend am Kamin",
+        "ja": "暖炉を囲む家族の夜",
+        "fr": "Une soirée en famille au coin du feu",
+        "pt-BR": "Uma noite em família junto à lareira",
+        "pl": "Rodzinny wieczór przy kominku",
+        "it": "Una serata in famiglia davanti al fuoco"
+      }
+    },
+    {
+      "file": "47", "theme": "story", "featured": true,
+      "caption": {
+        "en": "Corwin by the graves",
+        "ru": "Корвин у могил",
+        "fi": "Corwin hautojen luona",
+        "es": "Corwin junto a las tumbas",
+        "de": "Corwin bei den Gräbern",
+        "ja": "墓のそばのコーウィン",
+        "fr": "Corwin près des tombes",
+        "pt-BR": "Corwin junto aos túmulos",
+        "pl": "Corwin przy grobach",
+        "it": "Corwin accanto alle tombe"
+      }
+    },
+    {
+      "file": "09", "theme": "farm",
+      "caption": {
+        "en": "Dawn after a long night, with a good dog",
+        "ru": "Рассвет после долгой ночи рядом с верным псом",
+        "fi": "Aamunkoitto pitkän yön jälkeen, hyvä koira vierellä",
+        "es": "El amanecer tras una larga noche, con un buen perro",
+        "de": "Morgengrauen nach langer Nacht, mit einem guten Hund",
+        "ja": "長い夜が明けて、頼れる愛犬と",
+        "fr": "L'aube après une longue nuit, avec un bon chien",
+        "pt-BR": "O amanhecer depois de uma longa noite, com um bom cachorro",
+        "pl": "Świt po długiej nocy u boku dobrego psa",
+        "it": "L'alba dopo una lunga notte, con un bravo cane"
+      }
+    },
+    {
+      "file": "16", "theme": "night",
+      "caption": {
+        "en": "A mote bolt in the dark",
+        "ru": "Искровая стрела во тьме",
+        "fi": "Hiukkasnuoli pimeässä",
+        "es": "Un dardo de motas en la oscuridad",
+        "de": "Ein Motepfeil im Dunkeln",
+        "ja": "闇を裂く光の粒の矢",
+        "fr": "Un trait de motes dans le noir",
+        "pt-BR": "Um dardo de motas no escuro",
+        "pl": "Pocisk drobin w ciemności",
+        "it": "Un dardo di mote nel buio"
+      }
+    },
+    {
+      "file": "27", "theme": "world", "featured": true,
+      "caption": {
+        "en": "Wolves at the mine in the Greyfang foothills",
+        "ru": "Волки у шахты в предгорьях Серого Клыка",
+        "fi": "Susia kaivoksella Harmaahampaan juurella",
+        "es": "Lobos junto a la mina, al pie del Colmillo Gris",
+        "de": "Wölfe an der Mine am Fuß des Graufangs",
+        "ja": "灰牙のふもと、坑道の狼",
+        "fr": "Des loups près de la mine au pied du Croc-Gris",
+        "pt-BR": "Lobos junto à mina ao pé da Presa Cinzenta",
+        "pl": "Wilki przy kopalni u stóp Szarego Kła",
+        "it": "Lupi alla miniera ai piedi della Zanna Grigia"
+      }
+    },
+    {
+      "file": "38", "theme": "town",
+      "caption": {
+        "en": "Picking a lock while the watch is near",
+        "ru": "Взлом замка под носом у стражи",
+        "fi": "Tiirikointia vartijan lähellä",
+        "es": "Forzando una cerradura con la ronda cerca",
+        "de": "Schloss knacken, während die Wache naht",
+        "ja": "見回りのそばで鍵開け",
+        "fr": "Crochetage à deux pas du guet",
+        "pt-BR": "Arrombando a fechadura com o vigia por perto",
+        "pl": "Otwieranie zamka tuż obok straży",
+        "it": "Scasso di una serratura con la ronda vicina"
+      }
+    },
+    {
+      "file": "10", "theme": "farm",
+      "caption": {
+        "en": "Rain, an umbrella and a line of chicks",
+        "ru": "Дождь, зонтик и цыплята гуськом",
+        "fi": "Sadetta, sateenvarjo ja tiput jonossa",
+        "es": "Lluvia, un paraguas y los pollitos en fila",
+        "de": "Regen, ein Schirm und Küken im Gänsemarsch",
+        "ja": "雨と傘と、一列に並ぶひよこ",
+        "fr": "La pluie, un parapluie et des poussins à la file",
+        "pt-BR": "Chuva, um guarda-chuva e os pintinhos em fila",
+        "pl": "Deszcz, parasol i kurczęta gęsiego",
+        "it": "Pioggia, un ombrello e i pulcini in fila"
+      }
+    },
+    {
+      "file": "18", "theme": "night",
+      "caption": {
+        "en": "Goblins turned into small animals",
+        "ru": "Гоблины, превращённые в зверушек",
+        "fi": "Pikkueläimiksi muutetut peikot",
+        "es": "Goblins convertidos en animalitos",
+        "de": "In kleine Tiere verwandelte Goblins",
+        "ja": "小動物に変えられたゴブリン",
+        "fr": "Des gobelins changés en petites bêtes",
+        "pt-BR": "Goblins transformados em bichinhos",
+        "pl": "Gobliny zamienione w zwierzątka",
+        "it": "Goblin trasformati in bestiole"
+      }
+    },
+    {
+      "file": "28", "theme": "world",
+      "caption": {
+        "en": "A song at the wayfarers' autumn campfire",
+        "ru": "Песня у осеннего костра странников",
+        "fi": "Laulu kulkijoiden syysnuotiolla",
+        "es": "Una canción en la hoguera otoñal de los caminantes",
+        "de": "Ein Lied am herbstlichen Lagerfeuer der Wanderer",
+        "ja": "秋の森、流れの旅人の焚き火で一曲",
+        "fr": "Un air au feu de camp d'automne des chemineaux",
+        "pt-BR": "Uma canção na fogueira de outono dos andarilhos",
+        "pl": "Piosenka przy jesiennym ognisku wędrowców",
+        "it": "Una canzone al fuoco autunnale dei viandanti"
+      }
+    },
+    {
+      "file": "39", "theme": "town",
+      "caption": {
+        "en": "A chat with a trader on market day",
+        "ru": "Беседа с торговкой в базарный день",
+        "fi": "Juttutuokio kauppiaan kanssa toripäivänä",
+        "es": "Charla con una vendedora en día de mercado",
+        "de": "Ein Schwatz mit der Händlerin am Markttag",
+        "ja": "市の日に商人とおしゃべり",
+        "fr": "Causette avec une marchande, jour de marché",
+        "pt-BR": "Uma prosa com a comerciante em dia de feira",
+        "pl": "Pogawędka z kupcową w dzień targowy",
+        "it": "Due chiacchiere con la mercante nel giorno di mercato"
+      }
+    },
+    {
+      "file": "20", "theme": "night",
+      "caption": {
+        "en": "Co-op: back to back against the goblins",
+        "ru": "Вдвоём: спина к спине против гоблинов",
+        "fi": "Yhteispeli: selkä selkää vasten peikkoja vastaan",
+        "es": "Cooperativo: espalda contra espalda ante los goblins",
+        "de": "Koop: Rücken an Rücken gegen die Goblins",
+        "ja": "協力プレイ：背中合わせでゴブリンに立ち向かう",
+        "fr": "Coop : dos à dos contre les gobelins",
+        "pt-BR": "Cooperativo: de costas um para o outro contra os goblins",
+        "pl": "Kooperacja: plecami do siebie przeciw goblinom",
+        "it": "Co-op: schiena contro schiena contro i goblin"
+      }
+    },
+    {
+      "file": "29", "theme": "world",
+      "caption": {
+        "en": "Ore and lantern light deep in the mine",
+        "ru": "Руда и свет фонарей в глубине шахты",
+        "fi": "Malmia ja lyhdyn valoa syvällä kaivoksessa",
+        "es": "Mineral y faroles en lo hondo de la mina",
+        "de": "Erz und Laternenlicht tief in der Mine",
+        "ja": "坑道の奥の鉱石とランタンの灯",
+        "fr": "Minerai et lueur des lanternes au fond de la mine",
+        "pt-BR": "Minério e luz de lanterna no fundo da mina",
+        "pl": "Ruda i światło latarni w głębi kopalni",
+        "it": "Minerale e luce di lanterne in fondo alla miniera"
+      }
+    },
+    {
+      "file": "40", "theme": "town",
+      "caption": {
+        "en": "The pumpkin's page in your journal",
+        "ru": "Страница о тыкве в вашем журнале",
+        "fi": "Kurpitsan sivu muistikirjassasi",
+        "es": "La página de la calabaza en tu cuaderno",
+        "de": "Die Kürbisseite in deinem Notizbuch",
+        "ja": "手帳のカボチャのページ",
+        "fr": "La page de la citrouille dans votre carnet",
+        "pt-BR": "A página da abóbora no seu caderno",
+        "pl": "Strona o dyni w twoim notatniku",
+        "it": "La pagina della zucca nel tuo taccuino"
+      }
+    },
+    {
+      "file": "21", "theme": "night",
+      "caption": {
+        "en": "Co-op: two heroes charge the raid",
+        "ru": "Вдвоём: два героя врываются в набег",
+        "fi": "Yhteispeli: kaksi sankaria rynnäköi hyökkääjiin",
+        "es": "Cooperativo: dos héroes cargan contra el asalto",
+        "de": "Koop: Zwei Helden stürmen dem Überfall entgegen",
+        "ja": "協力プレイ：二人で襲撃の群れに突撃",
+        "fr": "Coop : deux héros chargent en plein raid",
+        "pt-BR": "Cooperativo: dois heróis partem para cima do ataque",
+        "pl": "Kooperacja: dwoje bohaterów rusza na napad",
+        "it": "Co-op: due eroi alla carica contro l'assalto"
+      }
+    },
+    {
+      "file": "31", "theme": "world", "featured": true,
+      "caption": {
+        "en": "Blade to blade with the tower keeper",
+        "ru": "Клинок к клинку со стражем башни",
+        "fi": "Miekka miekkaa vastaan tornin vartijan kanssa",
+        "es": "Acero contra acero con el guardián de la torre",
+        "de": "Klinge an Klinge mit dem Turmwächter",
+        "ja": "塔の番人と刃を交える",
+        "fr": "Lame contre lame avec le gardien de la tour",
+        "pt-BR": "Lâmina contra lâmina com o guardião da torre",
+        "pl": "Ostrze w ostrze ze strażnikiem wieży",
+        "it": "Lama contro lama con il custode della torre"
+      }
+    },
+    {
+      "file": "41", "theme": "town",
+      "caption": {
+        "en": "Picking a sword at the workbench",
+        "ru": "Выбор меча у верстака",
+        "fi": "Miekan valintaa työpöydän ääressä",
+        "es": "Eligiendo espada en la mesa de trabajo",
+        "de": "Ein Schwert aussuchen an der Werkbank",
+        "ja": "作業台で剣を選ぶ",
+        "fr": "Choisir une épée à l'établi",
+        "pt-BR": "Escolhendo uma espada na bancada de trabalho",
+        "pl": "Wybór miecza przy stole warsztatowym",
+        "it": "La scelta di una spada al banco da lavoro"
+      }
+    },
+    {
+      "file": "32", "theme": "world", "featured": true,
+      "caption": {
+        "en": "Skeletons rise in a snowy graveyard",
+        "ru": "Скелеты встают на заснеженном кладбище",
+        "fi": "Luurankoja nousee lumiselta hautausmaalta",
+        "es": "Esqueletos que se alzan en un cementerio nevado",
+        "de": "Skelette erheben sich auf dem verschneiten Friedhof",
+        "ja": "雪の墓地からよみがえるガイコツ",
+        "fr": "Des squelettes se lèvent dans un cimetière enneigé",
+        "pt-BR": "Esqueletos se erguem num cemitério nevado",
+        "pl": "Szkielety powstają na ośnieżonym cmentarzu",
+        "it": "Scheletri si levano in un cimitero innevato"
+      }
+    },
+    {
+      "file": "42", "theme": "town",
+      "caption": {
+        "en": "The town map, with every shop marked",
+        "ru": "Карта города со всеми лавками",
+        "fi": "Kylän kartta, jossa kaikki puodit näkyvät",
+        "es": "El mapa del pueblo, con todas sus tiendas",
+        "de": "Der Ortsplan mit allen Läden",
+        "ja": "お店がひと目でわかる町の地図",
+        "fr": "Le plan du village et toutes ses boutiques",
+        "pt-BR": "O mapa da vila, com todas as lojas",
+        "pl": "Plan miasteczka ze wszystkimi sklepami",
+        "it": "La mappa del paese, con tutte le botteghe"
+      }
+    },
+    {
+      "file": "43", "theme": "town",
+      "caption": {
+        "en": "An evening skirmish, with the dog chasing goblins",
+        "ru": "Вечерняя стычка: пёс гоняет гоблинов",
+        "fi": "Iltakahakka, koira ajaa peikkoja",
+        "es": "Escaramuza al anochecer, con el perro persiguiendo goblins",
+        "de": "Gerangel am Abend, und der Hund jagt Goblins",
+        "ja": "夕暮れの小競り合い、犬もゴブリンを追う",
+        "fr": "Échauffourée du soir, le chien aux trousses des gobelins",
+        "pt-BR": "Escaramuça ao anoitecer, com o cachorro atrás dos goblins",
+        "pl": "Wieczorna potyczka, a pies goni gobliny",
+        "it": "Scaramuccia serale, col cane che insegue i goblin"
+      }
+    }
+  ]
+}

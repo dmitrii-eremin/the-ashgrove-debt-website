@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "Screenshots",
     "lede": "Alle Bilder stammen aus dem Spiel.",
-    "captions": {
-      "town-market": "Markttag im Winter",
-      "night-orchard": "Der Hof bei Nacht: Obstgarten und Gehege",
-      "autumn-ride": "Ausritt im Herbst",
-      "coast-ship": "Ein Schiff vor dem Strand",
-      "mine-entrance": "Der Mineneingang, von Wölfen bewacht",
-      "mine-tunnels": "Laternenlicht in der Mine",
-      "home-interior": "Zu Hause am Feuer",
-      "meadow-fight": "Ein Gerangel auf der Frühlingswiese",
-      "shore-fishing": "Angeln vom Ufer",
-      "fishmonger": "Einkauf beim Fischhändler",
-      "night-goblins": "Goblins im Regen",
-      "workbench": "Rezepte an der Werkbank",
-      "journal": "Das Glossar in deinem Notizbuch"
-    }
+    "filterLabel": "Screenshots filtern",
+    "highlights": "Höhepunkte",
+    "farm": "Hof und Heim",
+    "night": "Nacht und Magie",
+    "world": "Die weite Welt",
+    "town": "Orte und Leute",
+    "story": "Die Geschichte",
+    "showAll": "Alle {count} Screenshots zeigen",
+    "showLess": "Nur Höhepunkte zeigen",
+    "pause": "Diashow anhalten",
+    "play": "Diashow abspielen",
+    "slide": "Bild {number} zeigen",
+    "slides": "Ausgewählte Bilder"
   },
   "lightbox": {
     "open": "Screenshot vergrößern",

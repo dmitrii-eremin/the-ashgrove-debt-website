@@ -127,47 +127,258 @@
     document.body.appendChild(node);
   })();
 
-  /* ---------- screenshot lightbox ---------- */
+  /* ---------- screenshot gallery and viewer ---------- */
 
-  (function lightbox() {
+  (function gallery() {
+    var root = document.querySelector("[data-gallery]");
+    if (!root) return;
+
+    var all = function (selector, from) {
+      return Array.prototype.slice.call((from || root).querySelectorAll(selector));
+    };
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     var dialog = document.getElementById("lightbox");
-    var gallery = document.querySelector("[data-gallery]");
-    if (!dialog || !gallery || typeof dialog.showModal !== "function") return;
+    var tiles = all(".tile");
+    var links = tiles.map(function (tile) {
+      return tile.querySelector("a");
+    });
 
-    var buttons = Array.prototype.slice.call(gallery.querySelectorAll(".shots__btn"));
-    if (!buttons.length) return;
+    root.classList.add("is-enhanced");
+
+    /* ----- filters and the mosaic ----- */
+
+    var chips = all(".chip");
+    var more = root.querySelector("[data-show-all]");
+    var filter = "highlights";
+    var showAll = false;
+
+    // Rows of six columns: a big tile with two small ones, three thirds, mirrored, two halves.
+    var GROUPS = [
+      ["big", "side", "side"],
+      ["third lead", "third", "third"],
+      ["sidel", "sidel", "bigr"],
+      ["half", "half"]
+    ];
+
+    function arrange(shown) {
+      var i = 0;
+      var g = 0;
+      while (i < shown.length) {
+        var left = shown.length - i;
+        var group;
+        if (left === 1) group = ["full"];
+        else if (left === 2 || left === 4) group = ["half", "half"];
+        else {
+          group = GROUPS[g++ % GROUPS.length];
+          if (left === 3 && group.length === 2) group = GROUPS[1];
+        }
+        group.forEach(function (kind) {
+          var tile = shown[i++];
+          kind.split(" ").forEach(function (k) {
+            tile.classList.add("tile--" + k);
+          });
+        });
+      }
+    }
+
+    function apply() {
+      var shown = [];
+      tiles.forEach(function (tile) {
+        var on = filter !== "highlights" ? tile.dataset.theme === filter
+          : showAll || tile.hasAttribute("data-featured");
+        tile.hidden = !on;
+        tile.className = "tile";
+        if (on) shown.push(tile);
+      });
+      arrange(shown);
+      chips.forEach(function (chip) {
+        chip.setAttribute("aria-pressed", String(chip.dataset.filter === filter));
+      });
+      if (more) {
+        more.parentNode.hidden = filter !== "highlights";
+        more.textContent = showAll ? more.dataset.showLess : more.dataset.showAll;
+        more.setAttribute("aria-expanded", String(showAll));
+      }
+    }
+
+    chips.forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        filter = chip.dataset.filter;
+        showAll = false;
+        apply();
+      });
+    });
+    if (more) {
+      more.addEventListener("click", function () {
+        showAll = !showAll;
+        apply();
+        // Collapsing removes most of the page above the button: keep the button in view.
+        if (!showAll) more.scrollIntoView({ block: "center" });
+      });
+    }
+    apply();
+
+    /* ----- slideshow ----- */
+
+    var show = root.querySelector("[data-slideshow]");
+    var slides = all(".show__slide", show);
+    var dots = all(".show__dot", show);
+    var pause = show.querySelector(".show__pause");
+    var current = 0;
+    var stopped = reduced.matches;
+    var hovered = false;
+    var focused = false;
+    var visible = !("IntersectionObserver" in window);
+    var timer = null;
+
+    // Restart the clock whenever anything that could stop it changes.
+    function schedule() {
+      clearTimeout(timer);
+      if (stopped || hovered || focused || !visible || document.hidden || (dialog && dialog.open)) return;
+      if (slides.length < 2) return;
+      timer = setTimeout(function () {
+        slide(current + 1);
+      }, 6000);
+    }
+
+    function slide(i) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach(function (el, n) {
+        el.classList.toggle("is-on", n === current);
+      });
+      dots.forEach(function (el, n) {
+        el.setAttribute("aria-current", String(n === current));
+      });
+      schedule();
+    }
+
+    function syncPause() {
+      pause.classList.toggle("is-stopped", stopped);
+      pause.setAttribute("aria-label", stopped ? pause.dataset.play : pause.dataset.pause);
+      schedule();
+    }
+
+    dots.forEach(function (dot, n) {
+      dot.addEventListener("click", function () {
+        slide(n);
+      });
+    });
+    pause.addEventListener("click", function () {
+      stopped = !stopped;
+      // Pressing play must not be undone by the pointer and focus still being on the button.
+      hovered = focused = false;
+      syncPause();
+    });
+    show.addEventListener("pointerenter", function (e) {
+      if (e.pointerType === "mouse") {
+        hovered = true;
+        schedule();
+      }
+    });
+    show.addEventListener("pointerleave", function () {
+      hovered = false;
+      schedule();
+    });
+    show.addEventListener("focusin", function (e) {
+      focused = e.target.matches(":focus-visible");
+      schedule();
+    });
+    show.addEventListener("focusout", function () {
+      focused = false;
+      schedule();
+    });
+    document.addEventListener("visibilitychange", schedule);
+    reduced.addEventListener("change", function () {
+      stopped = reduced.matches;
+      syncPause();
+    });
+    if (!visible) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[entries.length - 1].isIntersecting;
+        schedule();
+      }, { threshold: 0.4 }).observe(show);
+    }
+    if (slides.length < 2) show.querySelector(".show__bar").hidden = true;
+    slide(0);
+    syncPause();
+
+    /* ----- viewer ----- */
+
+    // Without <dialog> the links simply open the picture.
+    if (!dialog || typeof dialog.showModal !== "function") return;
 
     var img = dialog.querySelector(".lb__img");
     var caption = dialog.querySelector(".lb__caption");
     var counter = dialog.querySelector(".lb__counter");
-    var counterTpl = counter.dataset.counterTemplate || "";
+    var list = [];
     var index = 0;
     var opener = null;
 
-    function show(i) {
-      index = (i + buttons.length) % buttons.length;
-      var btn = buttons[index];
-      img.src = btn.dataset.full;
-      img.alt = btn.dataset.caption;
-      caption.textContent = btn.dataset.caption;
-      counter.textContent = counterTpl
-        .replace("{current}", String(index + 1))
-        .replace("{total}", String(buttons.length));
+    var thumbOf = function (link) {
+      return link.querySelector("img");
+    };
+
+    // Keep the art's pixels sharp when enlarging; smooth it when the screen is smaller.
+    function sharpen() {
+      var scale = Math.min(img.clientWidth / img.naturalWidth, img.clientHeight / img.naturalHeight);
+      img.style.imageRendering = scale * window.devicePixelRatio >= 1 ? "pixelated" : "auto";
     }
 
-    buttons.forEach(function (btn, i) {
-      btn.addEventListener("click", function () {
-        opener = btn;
-        show(i);
+    function preload(i) {
+      new Image().src = list[(i + list.length) % list.length].href;
+    }
+
+    function view(i) {
+      index = (i + list.length) % list.length;
+      var link = list[index];
+      // The tile's small picture stands in until the large one has arrived.
+      var full = new Image();
+      img.src = thumbOf(link).currentSrc || thumbOf(link).src;
+      full.onload = function () {
+        if (dialog.open && list[index] === link) img.src = full.src;
+      };
+      full.src = link.href;
+      img.alt = thumbOf(link).alt;
+      caption.textContent = thumbOf(link).alt;
+      counter.textContent = counter.dataset.counterTemplate
+        .replace("{current}", String(index + 1))
+        .replace("{total}", String(list.length));
+      preload(index + 1);
+      preload(index - 1);
+    }
+
+    img.addEventListener("load", sharpen);
+    window.addEventListener("resize", function () {
+      if (dialog.open && img.naturalWidth) sharpen();
+    });
+
+    all("a[data-shot]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        // A tile opens what the grid shows; a slide opens the whole set.
+        list = a.closest(".tile")
+          ? links.filter(function (link) {
+              return !link.parentNode.hidden;
+            })
+          : links;
+        opener = a;
+        var at = list.findIndex(function (link) {
+          return link.dataset.shot === a.dataset.shot;
+        });
         dialog.showModal();
+        html.classList.add("is-viewing");
+        view(at);
+        dialog.querySelector(".lb__close").focus();
+        schedule();
       });
     });
 
     dialog.querySelector(".lb__prev").addEventListener("click", function () {
-      show(index - 1);
+      view(index - 1);
     });
     dialog.querySelector(".lb__next").addEventListener("click", function () {
-      show(index + 1);
+      view(index + 1);
     });
     dialog.querySelector(".lb__close").addEventListener("click", function () {
       dialog.close();
@@ -176,40 +387,48 @@
     dialog.addEventListener("keydown", function (e) {
       if (e.key === "ArrowLeft") {
         e.preventDefault();
-        show(index - 1);
+        view(index - 1);
       } else if (e.key === "ArrowRight") {
         e.preventDefault();
-        show(index + 1);
+        view(index + 1);
       }
       // Esc is handled natively by <dialog>.
     });
 
-    // Click the backdrop (outside .lb__inner) to dismiss.
-    dialog.addEventListener("click", function (e) {
-      if (e.target === dialog) dialog.close();
+    // A click beside the picture closes.
+    dialog.querySelector(".lb__stage").addEventListener("click", function (e) {
+      if (!img.naturalWidth) return;
+      var box = img.getBoundingClientRect();
+      var scale = Math.min(box.width / img.naturalWidth, box.height / img.naturalHeight);
+      var dx = Math.abs(e.clientX - (box.left + box.width / 2));
+      var dy = Math.abs(e.clientY - (box.top + box.height / 2));
+      if (dx > (img.naturalWidth * scale) / 2 || dy > (img.naturalHeight * scale) / 2) dialog.close();
     });
 
     dialog.addEventListener("close", function () {
+      html.classList.remove("is-viewing");
       img.removeAttribute("src");
       if (opener) opener.focus();
+      schedule();
     });
 
-    // Swipe between shots on touch.
-    var startX = null;
+    // Swipe sideways between pictures. Two fingers are a zoom, not a swipe.
+    var start = null;
     dialog.addEventListener(
       "touchstart",
       function (e) {
-        startX = e.changedTouches[0].clientX;
+        start = e.touches.length === 1 ? e.touches[0] : null;
       },
       { passive: true }
     );
     dialog.addEventListener(
       "touchend",
       function (e) {
-        if (startX === null) return;
-        var dx = e.changedTouches[0].clientX - startX;
-        if (Math.abs(dx) > 45) show(index + (dx < 0 ? 1 : -1));
-        startX = null;
+        if (!start) return;
+        var dx = e.changedTouches[0].clientX - start.clientX;
+        var dy = e.changedTouches[0].clientY - start.clientY;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) view(index + (dx < 0 ? 1 : -1));
+        start = null;
       },
       { passive: true }
     );

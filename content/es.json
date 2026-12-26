@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "Capturas",
     "lede": "Todas las imágenes están tomadas en el juego.",
-    "captions": {
-      "town-market": "Día de mercado en invierno",
-      "night-orchard": "La granja de noche: huerto y corral",
-      "autumn-ride": "A caballo en otoño",
-      "coast-ship": "Un barco fondeado junto a la playa",
-      "mine-entrance": "La entrada de la mina, vigilada por lobos",
-      "mine-tunnels": "La luz de un farol en la mina",
-      "home-interior": "En casa junto al fuego",
-      "meadow-fight": "Una refriega en un prado primaveral",
-      "shore-fishing": "Pescando desde la orilla",
-      "fishmonger": "Comprando al pescadero",
-      "night-goblins": "Goblins bajo la lluvia",
-      "workbench": "Recetas en la mesa de trabajo",
-      "journal": "El glosario de tu cuaderno"
-    }
+    "filterLabel": "Filtrar capturas",
+    "highlights": "Destacadas",
+    "farm": "Granja y hogar",
+    "night": "Noche y magia",
+    "world": "El ancho mundo",
+    "town": "Pueblos y gente",
+    "story": "La historia",
+    "showAll": "Ver las {count} capturas",
+    "showLess": "Ver solo las destacadas",
+    "pause": "Pausar la presentación",
+    "play": "Reanudar la presentación",
+    "slide": "Mostrar la imagen {number}",
+    "slides": "Imágenes destacadas"
   },
   "lightbox": {
     "open": "Ampliar captura",

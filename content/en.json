@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "Screenshots",
     "lede": "Every image below is captured in the game.",
-    "captions": {
-      "town-market": "Market day in winter",
-      "night-orchard": "The farm at night, orchard and animal pen",
-      "autumn-ride": "Riding out in autumn",
-      "coast-ship": "A ship moored off the beach",
-      "mine-entrance": "The mine entrance, watched by wolves",
-      "mine-tunnels": "Lantern light down in the mine",
-      "home-interior": "At home by the fire",
-      "meadow-fight": "A scuffle in a spring meadow",
-      "shore-fishing": "Fishing from the shore",
-      "fishmonger": "Buying from the fishmonger",
-      "night-goblins": "Goblins in the rain",
-      "workbench": "Recipes at the workbench",
-      "journal": "The glossary in your journal"
-    }
+    "filterLabel": "Filter screenshots",
+    "highlights": "Highlights",
+    "farm": "Farm and home",
+    "night": "Night and magic",
+    "world": "The wide world",
+    "town": "Towns and people",
+    "story": "The story",
+    "showAll": "Show all {count} screenshots",
+    "showLess": "Show highlights only",
+    "pause": "Pause slideshow",
+    "play": "Play slideshow",
+    "slide": "Show picture {number}",
+    "slides": "Featured pictures"
   },
   "lightbox": {
     "open": "Enlarge screenshot",

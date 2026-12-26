@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "Zrzuty ekranu",
     "lede": "Wszystkie obrazy pochodzą z gry.",
-    "captions": {
-      "town-market": "Zimowy dzień targowy",
-      "night-orchard": "Gospodarstwo nocą: sad i zagroda",
-      "autumn-ride": "Jesienna przejażdżka",
-      "coast-ship": "Statek zacumowany przy plaży",
-      "mine-entrance": "Wejście do kopalni pod okiem wilków",
-      "mine-tunnels": "Światło latarni w kopalni",
-      "home-interior": "W domu przy ogniu",
-      "meadow-fight": "Potyczka na wiosennej łące",
-      "shore-fishing": "Łowienie z brzegu",
-      "fishmonger": "Zakupy u handlarza ryb",
-      "night-goblins": "Gobliny w deszczu",
-      "workbench": "Przepisy na stole warsztatowym",
-      "journal": "Słownik w twoim notatniku"
-    }
+    "filterLabel": "Filtruj zrzuty ekranu",
+    "highlights": "Wybrane",
+    "farm": "Farma i dom",
+    "night": "Noc i magia",
+    "world": "Szeroki świat",
+    "town": "Miasteczka i ludzie",
+    "story": "Opowieść",
+    "showAll": "Pokaż wszystkie zrzuty ({count})",
+    "showLess": "Pokaż tylko wybrane",
+    "pause": "Wstrzymaj pokaz slajdów",
+    "play": "Odtwórz pokaz slajdów",
+    "slide": "Pokaż obraz {number}",
+    "slides": "Wyróżnione obrazy"
   },
   "lightbox": {
     "open": "Powiększ zrzut ekranu",

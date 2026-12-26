@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "Kuvakaappaukset",
     "lede": "Kaikki kuvat on otettu pelistä.",
-    "captions": {
-      "town-market": "Talvinen toripäivä",
-      "night-orchard": "Maatila yöllä: tarha ja eläinaitaus",
-      "autumn-ride": "Syksyinen ratsastus",
-      "coast-ship": "Laiva ankkurissa rannan edustalla",
-      "mine-entrance": "Kaivoksen suu susien vartioimana",
-      "mine-tunnels": "Lyhdyn valo kaivoksessa",
-      "home-interior": "Kotona takan ääressä",
-      "meadow-fight": "Kahakka keväisellä niityllä",
-      "shore-fishing": "Kalastusta rannalta",
-      "fishmonger": "Ostoksilla kalakauppiaalla",
-      "night-goblins": "Peikkoja sateessa",
-      "workbench": "Reseptit työpöydällä",
-      "journal": "Muistikirjan sanasto"
-    }
+    "filterLabel": "Suodata kuvakaappauksia",
+    "highlights": "Kohokohdat",
+    "farm": "Maatila ja koti",
+    "night": "Yö ja taikuus",
+    "world": "Avara maailma",
+    "town": "Kylät ja ihmiset",
+    "story": "Tarina",
+    "showAll": "Näytä kaikki kuvakaappaukset ({count})",
+    "showLess": "Näytä vain kohokohdat",
+    "pause": "Keskeytä diaesitys",
+    "play": "Käynnistä diaesitys",
+    "slide": "Näytä kuva {number}",
+    "slides": "Valitut kuvat"
   },
   "lightbox": {
     "open": "Suurenna kuvakaappaus",

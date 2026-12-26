@@ -132,24 +132,51 @@
     </div>
   </section>
 
-  <section class="shots" id="screenshots" aria-labelledby="shotsHeading">
-    <div class="wrap">
+  {{#if hasShots}}<section class="shots" id="screenshots" aria-labelledby="shotsHeading">
+    <div class="wrap" data-gallery>
       <h2 class="section__title" id="shotsHeading">{{t.screenshots.heading}}</h2>
       <p class="section__lede">{{t.screenshots.lede}}</p>
-      <ul class="shots__grid" data-gallery>
-{{#each gallery}}        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="{{@index}}"
-                  data-full="{{base}}static/img/{{id}}.webp"
-                  data-caption="{{caption}}"
-                  aria-label="{{t.lightbox.open}}: {{caption}}">
-            <img src="{{base}}static/img/{{id}}-thumb.webp" alt="{{caption}}" width="735" height="{{thumbHeight}}"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">{{caption}}</span>
-          </button>
+
+      <div class="show" data-slideshow role="group" aria-label="{{t.screenshots.slides}}">
+        <div class="show__stage">
+{{#each slides}}          <a class="show__slide{{#if @first}} is-on{{/if}}" href="{{base}}static/shots/{{file}}-1920.webp" data-shot="{{file}}">
+            <img src="{{base}}static/shots/{{file}}-960.webp" alt="{{caption}}" width="{{w}}" height="{{h}}"
+                 srcset="{{base}}static/shots/{{file}}-960.webp 960w, {{base}}static/shots/{{file}}-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">{{caption}}</span>
+          </a>
+{{/each}}        </div>
+        <div class="show__bar">
+          <button type="button" class="show__pause" data-pause="{{t.screenshots.pause}}" data-play="{{t.screenshots.play}}" aria-label="{{t.screenshots.pause}}"></button>
+          <div class="show__strip">
+{{#each slides}}            <button type="button" class="show__dot" aria-label="{{slideLabel}}: {{caption}}">
+              <img src="{{base}}static/shots/{{file}}-480.webp" alt="" width="{{tw}}" height="{{th}}" loading="lazy" decoding="async">
+            </button>
+{{/each}}          </div>
+        </div>
+      </div>
+
+      <div class="chips" role="group" aria-label="{{t.screenshots.filterLabel}}">
+        <button type="button" class="chip" data-filter="highlights" aria-pressed="true">{{t.screenshots.highlights}}</button>
+{{#each themes}}        <button type="button" class="chip" data-filter="{{id}}" aria-pressed="false">{{label}}</button>
+{{/each}}      </div>
+
+      <ul class="mosaic" id="mosaic">
+{{#each shots}}        <li class="tile" data-theme="{{theme}}"{{#if featured}} data-featured{{/if}}>
+          <a class="tile__link" href="{{base}}static/shots/{{file}}-1920.webp" data-shot="{{file}}">
+            <img src="{{base}}static/shots/{{file}}-480.webp" alt="{{caption}}" width="{{tw}}" height="{{th}}"
+                 srcset="{{base}}static/shots/{{file}}-480.webp 480w, {{base}}static/shots/{{file}}-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">{{caption}}</span>
+          </a>
         </li>
 {{/each}}      </ul>
+
+      <p class="shots__more">
+        <button type="button" class="btn btn--ghost" data-show-all="{{showAllLabel}}" data-show-less="{{t.screenshots.showLess}}" aria-controls="mosaic" aria-expanded="false">{{showAllLabel}}</button>
+      </p>
     </div>
-  </section>
+  </section>{{/if}}
 
   {{#if hasMoreVideos}}<section class="media" id="media" aria-labelledby="mediaHeading">
     <div class="wrap">
@@ -227,14 +254,18 @@
 </footer>
 
 <dialog class="lb" id="lightbox" aria-label="{{t.lightbox.label}}">
-  <div class="lb__inner">
-    <img class="lb__img" alt="">
-    <p class="lb__caption"></p>
-    <p class="lb__counter" data-counter-template="{{t.lightbox.counter}}"></p>
-    <button type="button" class="lb__btn lb__prev" aria-label="{{t.lightbox.prev}}"></button>
-    <button type="button" class="lb__btn lb__next" aria-label="{{t.lightbox.next}}"></button>
-    <button type="button" class="lb__btn lb__close" aria-label="{{t.lightbox.close}}"></button>
+  <div class="lb__stage">
+    <img class="lb__img" alt="" width="1920" height="1080">
   </div>
+  <div class="lb__bar">
+    <button type="button" class="lb__btn lb__prev" aria-label="{{t.lightbox.prev}}"></button>
+    <div class="lb__text" aria-live="polite">
+      <p class="lb__caption"></p>
+      <p class="lb__counter" data-counter-template="{{t.lightbox.counter}}"></p>
+    </div>
+    <button type="button" class="lb__btn lb__next" aria-label="{{t.lightbox.next}}"></button>
+  </div>
+  <button type="button" class="lb__btn lb__close" aria-label="{{t.lightbox.close}}"></button>
 </dialog>
 
 <template id="langBannerTemplate">

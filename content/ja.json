@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "スクリーンショット",
     "lede": "すべてゲーム内で撮影した画像です。",
-    "captions": {
-      "town-market": "冬の市場の日",
-      "night-orchard": "夜の農場：果樹園と家畜の囲い",
-      "autumn-ride": "秋の遠乗り",
-      "coast-ship": "浜辺の沖に停泊する船",
-      "mine-entrance": "狼が見張る坑道の入口",
-      "mine-tunnels": "坑道を照らすランタン",
-      "home-interior": "暖炉のそばのわが家",
-      "meadow-fight": "春の草原での小競り合い",
-      "shore-fishing": "岸辺で釣り",
-      "fishmonger": "魚屋で買い物",
-      "night-goblins": "雨の中のゴブリン",
-      "workbench": "作業台のレシピ",
-      "journal": "手帳の用語集"
-    }
+    "filterLabel": "スクリーンショットの絞り込み",
+    "highlights": "注目",
+    "farm": "農場とわが家",
+    "night": "夜と魔法",
+    "world": "広い世界",
+    "town": "町と人々",
+    "story": "物語",
+    "showAll": "スクリーンショットをすべて表示（{count}枚）",
+    "showLess": "注目のみ表示",
+    "pause": "スライドショーを一時停止",
+    "play": "スライドショーを再生",
+    "slide": "画像{number}を表示",
+    "slides": "注目の画像"
   },
   "lightbox": {
     "open": "スクリーンショットを拡大",

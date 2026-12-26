@@ -30,7 +30,8 @@ node tools/gen.mjs        # zero dependencies
 
 | Edit this | To change |
 |---|---|
-| [content/site.json](content/site.json) | External URLs, trailer/video IDs, which screenshots appear, roadmap structure, the language list |
+| [content/site.json](content/site.json) | External URLs, trailer/video IDs, the older captures used by the feature bands and wiki, roadmap structure, the language list |
+| [content/gallery.json](content/gallery.json) | The Screenshots section: its pictures, themes, order and captions (see "Screenshots gallery") |
 | `content/<lang>.json` | All user-facing copy, including alt text and ARIA labels |
 | [tools/template.html](tools/template.html) | Page structure and markup |
 | [tools/cta.html](tools/cta.html) | The download section, shown at the top and near the bottom |
@@ -40,6 +41,20 @@ All ten `content/<lang>.json` files must carry an identical key structure; `en` 
 reference. Any link in `site.json` with an empty `url` is omitted, as are sections left with
 nothing to show. `steamUrl` is empty until there is a store page; setting it adds the Steam
 button.
+
+## Screenshots gallery
+
+`content/gallery.json` is the only list of pictures: `file` (the number that starts the source PNG's
+name), `theme`, `hero` (slideshow) or `featured` (highlight tile), array order, and a caption in all ten
+languages. Pictures nobody has built are left out of the pages.
+
+```
+node tools/gallery.mjs ../evernight/marketing/screenshots   # static/shots/<file>-{480,960,1920}.webp
+node tools/gen.mjs
+```
+
+It needs ImageMagick and `cwebp`, only reads the source folder, and never takes a `*_spoiler_*` file.
+The marketing page stays spoiler-free: look at every new picture and its caption before publishing.
 
 ## Wiki
 

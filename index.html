@@ -212,141 +212,464 @@
   </section>
 
   <section class="shots" id="screenshots" aria-labelledby="shotsHeading">
-    <div class="wrap">
+    <div class="wrap" data-gallery>
       <h2 class="section__title" id="shotsHeading">Screenshots</h2>
       <p class="section__lede">Every image below is captured in the game.</p>
-      <ul class="shots__grid" data-gallery>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="0"
-                  data-full="static/img/town-market.webp"
-                  data-caption="Market day in winter"
-                  aria-label="Enlarge screenshot: Market day in winter">
-            <img src="static/img/town-market-thumb.webp" alt="Market day in winter" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Market day in winter</span>
-          </button>
+
+      <div class="show" data-slideshow role="group" aria-label="Featured pictures">
+        <div class="show__stage">
+          <a class="show__slide is-on" href="static/shots/01-1920.webp" data-shot="01">
+            <img src="static/shots/01-960.webp" alt="Pumpkin harvest at golden hour" width="1920" height="1080"
+                 srcset="static/shots/01-960.webp 960w, static/shots/01-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Pumpkin harvest at golden hour</span>
+          </a>
+          <a class="show__slide" href="static/shots/11-1920.webp" data-shot="11">
+            <img src="static/shots/11-960.webp" alt="Goblins in the night raid" width="1920" height="1080"
+                 srcset="static/shots/11-960.webp 960w, static/shots/11-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Goblins in the night raid</span>
+          </a>
+          <a class="show__slide" href="static/shots/22-1920.webp" data-shot="22">
+            <img src="static/shots/22-960.webp" alt="A gallop between two seas" width="1920" height="1080"
+                 srcset="static/shots/22-960.webp 960w, static/shots/22-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">A gallop between two seas</span>
+          </a>
+          <a class="show__slide" href="static/shots/48-1920.webp" data-shot="48">
+            <img src="static/shots/48-960.webp" alt="A flute under a giant mushroom on a Highshine night" width="1920" height="1080"
+                 srcset="static/shots/48-960.webp 960w, static/shots/48-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">A flute under a giant mushroom on a Highshine night</span>
+          </a>
+          <a class="show__slide" href="static/shots/33-1920.webp" data-shot="33">
+            <img src="static/shots/33-960.webp" alt="Summer market in full bustle" width="1920" height="1080"
+                 srcset="static/shots/33-960.webp 960w, static/shots/33-1920.webp 1920w"
+                 sizes="(max-width: 76rem) 100vw, 72rem" loading="lazy" decoding="async">
+            <span class="show__caption" aria-hidden="true">Summer market in full bustle</span>
+          </a>
+        </div>
+        <div class="show__bar">
+          <button type="button" class="show__pause" data-pause="Pause slideshow" data-play="Play slideshow" aria-label="Pause slideshow"></button>
+          <div class="show__strip">
+            <button type="button" class="show__dot" aria-label="Show picture 1: Pumpkin harvest at golden hour">
+              <img src="static/shots/01-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Show picture 2: Goblins in the night raid">
+              <img src="static/shots/11-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Show picture 3: A gallop between two seas">
+              <img src="static/shots/22-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Show picture 4: A flute under a giant mushroom on a Highshine night">
+              <img src="static/shots/48-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="show__dot" aria-label="Show picture 5: Summer market in full bustle">
+              <img src="static/shots/33-480.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips" role="group" aria-label="Filter screenshots">
+        <button type="button" class="chip" data-filter="highlights" aria-pressed="true">Highlights</button>
+        <button type="button" class="chip" data-filter="farm" aria-pressed="false">Farm and home</button>
+        <button type="button" class="chip" data-filter="night" aria-pressed="false">Night and magic</button>
+        <button type="button" class="chip" data-filter="world" aria-pressed="false">The wide world</button>
+        <button type="button" class="chip" data-filter="town" aria-pressed="false">Towns and people</button>
+        <button type="button" class="chip" data-filter="story" aria-pressed="false">The story</button>
+      </div>
+
+      <ul class="mosaic" id="mosaic">
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="static/shots/01-1920.webp" data-shot="01">
+            <img src="static/shots/01-480.webp" alt="Pumpkin harvest at golden hour" width="480" height="270"
+                 srcset="static/shots/01-480.webp 480w, static/shots/01-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Pumpkin harvest at golden hour</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="1"
-                  data-full="static/img/night-orchard.webp"
-                  data-caption="The farm at night, orchard and animal pen"
-                  aria-label="Enlarge screenshot: The farm at night, orchard and animal pen">
-            <img src="static/img/night-orchard-thumb.webp" alt="The farm at night, orchard and animal pen" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">The farm at night, orchard and animal pen</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/11-1920.webp" data-shot="11">
+            <img src="static/shots/11-480.webp" alt="Goblins in the night raid" width="480" height="270"
+                 srcset="static/shots/11-480.webp 480w, static/shots/11-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Goblins in the night raid</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="2"
-                  data-full="static/img/autumn-ride.webp"
-                  data-caption="Riding out in autumn"
-                  aria-label="Enlarge screenshot: Riding out in autumn">
-            <img src="static/img/autumn-ride-thumb.webp" alt="Riding out in autumn" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Riding out in autumn</span>
-          </button>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="static/shots/22-1920.webp" data-shot="22">
+            <img src="static/shots/22-480.webp" alt="A gallop between two seas" width="480" height="270"
+                 srcset="static/shots/22-480.webp 480w, static/shots/22-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A gallop between two seas</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="3"
-                  data-full="static/img/coast-ship.webp"
-                  data-caption="A ship moored off the beach"
-                  aria-label="Enlarge screenshot: A ship moored off the beach">
-            <img src="static/img/coast-ship-thumb.webp" alt="A ship moored off the beach" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">A ship moored off the beach</span>
-          </button>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="static/shots/48-1920.webp" data-shot="48">
+            <img src="static/shots/48-480.webp" alt="A flute under a giant mushroom on a Highshine night" width="480" height="270"
+                 srcset="static/shots/48-480.webp 480w, static/shots/48-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A flute under a giant mushroom on a Highshine night</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="4"
-                  data-full="static/img/mine-entrance.webp"
-                  data-caption="The mine entrance, watched by wolves"
-                  aria-label="Enlarge screenshot: The mine entrance, watched by wolves">
-            <img src="static/img/mine-entrance-thumb.webp" alt="The mine entrance, watched by wolves" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">The mine entrance, watched by wolves</span>
-          </button>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/33-1920.webp" data-shot="33">
+            <img src="static/shots/33-480.webp" alt="Summer market in full bustle" width="480" height="270"
+                 srcset="static/shots/33-480.webp 480w, static/shots/33-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Summer market in full bustle</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="5"
-                  data-full="static/img/mine-tunnels.webp"
-                  data-caption="Lantern light down in the mine"
-                  aria-label="Enlarge screenshot: Lantern light down in the mine">
-            <img src="static/img/mine-tunnels-thumb.webp" alt="Lantern light down in the mine" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Lantern light down in the mine</span>
-          </button>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="static/shots/07-1920.webp" data-shot="07">
+            <img src="static/shots/07-480.webp" alt="A cuddle for the cat by the fire" width="480" height="270"
+                 srcset="static/shots/07-480.webp 480w, static/shots/07-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A cuddle for the cat by the fire</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="6"
-                  data-full="static/img/home-interior.webp"
-                  data-caption="At home by the fire"
-                  aria-label="Enlarge screenshot: At home by the fire">
-            <img src="static/img/home-interior-thumb.webp" alt="At home by the fire" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">At home by the fire</span>
-          </button>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="static/shots/05-1920.webp" data-shot="05">
+            <img src="static/shots/05-480.webp" alt="The orchard heavy with fruit" width="480" height="270"
+                 srcset="static/shots/05-480.webp 480w, static/shots/05-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">The orchard heavy with fruit</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="7"
-                  data-full="static/img/meadow-fight.webp"
-                  data-caption="A scuffle in a spring meadow"
-                  aria-label="Enlarge screenshot: A scuffle in a spring meadow">
-            <img src="static/img/meadow-fight-thumb.webp" alt="A scuffle in a spring meadow" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">A scuffle in a spring meadow</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/19-1920.webp" data-shot="19">
+            <img src="static/shots/19-480.webp" alt="Holding the yard through a storm" width="480" height="270"
+                 srcset="static/shots/19-480.webp 480w, static/shots/19-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Holding the yard through a storm</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="8"
-                  data-full="static/img/shore-fishing.webp"
-                  data-caption="Fishing from the shore"
-                  aria-label="Enlarge screenshot: Fishing from the shore">
-            <img src="static/img/shore-fishing-thumb.webp" alt="Fishing from the shore" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Fishing from the shore</span>
-          </button>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/34-1920.webp" data-shot="34">
+            <img src="static/shots/34-480.webp" alt="A snowy market on a bright winter afternoon" width="480" height="270"
+                 srcset="static/shots/34-480.webp 480w, static/shots/34-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A snowy market on a bright winter afternoon</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="9"
-                  data-full="static/img/fishmonger.webp"
-                  data-caption="Buying from the fishmonger"
-                  aria-label="Enlarge screenshot: Buying from the fishmonger">
-            <img src="static/img/fishmonger-thumb.webp" alt="Buying from the fishmonger" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Buying from the fishmonger</span>
-          </button>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="static/shots/23-1920.webp" data-shot="23">
+            <img src="static/shots/23-480.webp" alt="Past a fallen giant in the Old Woods" width="480" height="270"
+                 srcset="static/shots/23-480.webp 480w, static/shots/23-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Past a fallen giant in the Old Woods</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="10"
-                  data-full="static/img/night-goblins.webp"
-                  data-caption="Goblins in the rain"
-                  aria-label="Enlarge screenshot: Goblins in the rain">
-            <img src="static/img/night-goblins-thumb.webp" alt="Goblins in the rain" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Goblins in the rain</span>
-          </button>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="static/shots/04-1920.webp" data-shot="04">
+            <img src="static/shots/04-480.webp" alt="A tune by the fire among the winter presents" width="480" height="270"
+                 srcset="static/shots/04-480.webp 480w, static/shots/04-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A tune by the fire among the winter presents</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="11"
-                  data-full="static/img/workbench.webp"
-                  data-caption="Recipes at the workbench"
-                  aria-label="Enlarge screenshot: Recipes at the workbench">
-            <img src="static/img/workbench-thumb.webp" alt="Recipes at the workbench" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">Recipes at the workbench</span>
-          </button>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/12-1920.webp" data-shot="12">
+            <img src="static/shots/12-480.webp" alt="A sword swing in a ring of goblins" width="480" height="270"
+                 srcset="static/shots/12-480.webp 480w, static/shots/12-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A sword swing in a ring of goblins</span>
+          </a>
         </li>
-        <li class="shots__item reveal">
-          <button type="button" class="shots__btn" data-shot="12"
-                  data-full="static/img/journal.webp"
-                  data-caption="The glossary in your journal"
-                  aria-label="Enlarge screenshot: The glossary in your journal">
-            <img src="static/img/journal-thumb.webp" alt="The glossary in your journal" width="735" height="462"
-                 loading="lazy" decoding="async">
-            <span class="shots__caption">The glossary in your journal</span>
-          </button>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="static/shots/24-1920.webp" data-shot="24">
+            <img src="static/shots/24-480.webp" alt="Fishing from the pier at sunset" width="480" height="270"
+                 srcset="static/shots/24-480.webp 480w, static/shots/24-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Fishing from the pier at sunset</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="static/shots/46-1920.webp" data-shot="46">
+            <img src="static/shots/46-480.webp" alt="The first night: visitors at the fence" width="480" height="270"
+                 srcset="static/shots/46-480.webp 480w, static/shots/46-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">The first night: visitors at the fence</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story" data-featured>
+          <a class="tile__link" href="static/shots/45-1920.webp" data-shot="45">
+            <img src="static/shots/45-480.webp" alt="Captain Bram at the gate" width="480" height="270"
+                 srcset="static/shots/45-480.webp 480w, static/shots/45-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Captain Bram at the gate</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/15-1920.webp" data-shot="15">
+            <img src="static/shots/15-480.webp" alt="The black cat among glowing motes" width="480" height="270"
+                 srcset="static/shots/15-480.webp 480w, static/shots/15-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">The black cat among glowing motes</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="static/shots/30-1920.webp" data-shot="30">
+            <img src="static/shots/30-480.webp" alt="At the door of the watchtower" width="480" height="270"
+                 srcset="static/shots/30-480.webp 480w, static/shots/30-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">At the door of the watchtower</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town" data-featured>
+          <a class="tile__link" href="static/shots/35-1920.webp" data-shot="35">
+            <img src="static/shots/35-480.webp" alt="A tune on the flute for the townsfolk" width="480" height="270"
+                 srcset="static/shots/35-480.webp 480w, static/shots/35-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A tune on the flute for the townsfolk</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="static/shots/02-1920.webp" data-shot="02">
+            <img src="static/shots/02-480.webp" alt="Watering the spring field" width="480" height="270"
+                 srcset="static/shots/02-480.webp 480w, static/shots/02-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Watering the spring field</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/17-1920.webp" data-shot="17">
+            <img src="static/shots/17-480.webp" alt="A summoned white fox joins the fight" width="480" height="270"
+                 srcset="static/shots/17-480.webp 480w, static/shots/17-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A summoned white fox joins the fight</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm" data-featured>
+          <a class="tile__link" href="static/shots/08-1920.webp" data-shot="08">
+            <img src="static/shots/08-480.webp" alt="Riding the minecart round the field" width="480" height="270"
+                 srcset="static/shots/08-480.webp 480w, static/shots/08-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Riding the minecart round the field</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="static/shots/03-1920.webp" data-shot="03">
+            <img src="static/shots/03-480.webp" alt="Reaping the autumn wheat" width="480" height="270"
+                 srcset="static/shots/03-480.webp 480w, static/shots/03-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Reaping the autumn wheat</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night" data-featured>
+          <a class="tile__link" href="static/shots/13-1920.webp" data-shot="13">
+            <img src="static/shots/13-480.webp" alt="An arrow for the goblins at the gap" width="480" height="270"
+                 srcset="static/shots/13-480.webp 480w, static/shots/13-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">An arrow for the goblins at the gap</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="static/shots/25-1920.webp" data-shot="25">
+            <img src="static/shots/25-480.webp" alt="A flute among the standing stones of the Highmoors" width="480" height="270"
+                 srcset="static/shots/25-480.webp 480w, static/shots/25-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A flute among the standing stones of the Highmoors</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town" data-featured>
+          <a class="tile__link" href="static/shots/36-1920.webp" data-shot="36">
+            <img src="static/shots/36-480.webp" alt="Selling at your own stall" width="480" height="270"
+                 srcset="static/shots/36-480.webp 480w, static/shots/36-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Selling at your own stall</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story">
+          <a class="tile__link" href="static/shots/44-1920.webp" data-shot="44">
+            <img src="static/shots/44-480.webp" alt="Lantern Night: neighbours gathered in the snow" width="480" height="270"
+                 srcset="static/shots/44-480.webp 480w, static/shots/44-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Lantern Night: neighbours gathered in the snow</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="static/shots/06-1920.webp" data-shot="06">
+            <img src="static/shots/06-480.webp" alt="A farmyard full of animals" width="480" height="270"
+                 srcset="static/shots/06-480.webp 480w, static/shots/06-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A farmyard full of animals</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/14-1920.webp" data-shot="14">
+            <img src="static/shots/14-480.webp" alt="A goblin bomb bursts at the fence" width="480" height="270"
+                 srcset="static/shots/14-480.webp 480w, static/shots/14-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A goblin bomb bursts at the fence</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="static/shots/26-1920.webp" data-shot="26">
+            <img src="static/shots/26-480.webp" alt="Skeletons at a rift in the Scarlands" width="480" height="270"
+                 srcset="static/shots/26-480.webp 480w, static/shots/26-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Skeletons at a rift in the Scarlands</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/37-1920.webp" data-shot="37">
+            <img src="static/shots/37-480.webp" alt="A family evening by the fire" width="480" height="270"
+                 srcset="static/shots/37-480.webp 480w, static/shots/37-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A family evening by the fire</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="story" data-featured>
+          <a class="tile__link" href="static/shots/47-1920.webp" data-shot="47">
+            <img src="static/shots/47-480.webp" alt="Corwin by the graves" width="480" height="270"
+                 srcset="static/shots/47-480.webp 480w, static/shots/47-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Corwin by the graves</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="static/shots/09-1920.webp" data-shot="09">
+            <img src="static/shots/09-480.webp" alt="Dawn after a long night, with a good dog" width="480" height="270"
+                 srcset="static/shots/09-480.webp 480w, static/shots/09-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Dawn after a long night, with a good dog</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/16-1920.webp" data-shot="16">
+            <img src="static/shots/16-480.webp" alt="A mote bolt in the dark" width="480" height="270"
+                 srcset="static/shots/16-480.webp 480w, static/shots/16-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A mote bolt in the dark</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="static/shots/27-1920.webp" data-shot="27">
+            <img src="static/shots/27-480.webp" alt="Wolves at the mine in the Greyfang foothills" width="480" height="270"
+                 srcset="static/shots/27-480.webp 480w, static/shots/27-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Wolves at the mine in the Greyfang foothills</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/38-1920.webp" data-shot="38">
+            <img src="static/shots/38-480.webp" alt="Picking a lock while the watch is near" width="480" height="270"
+                 srcset="static/shots/38-480.webp 480w, static/shots/38-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Picking a lock while the watch is near</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="farm">
+          <a class="tile__link" href="static/shots/10-1920.webp" data-shot="10">
+            <img src="static/shots/10-480.webp" alt="Rain, an umbrella and a line of chicks" width="480" height="270"
+                 srcset="static/shots/10-480.webp 480w, static/shots/10-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Rain, an umbrella and a line of chicks</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/18-1920.webp" data-shot="18">
+            <img src="static/shots/18-480.webp" alt="Goblins turned into small animals" width="480" height="270"
+                 srcset="static/shots/18-480.webp 480w, static/shots/18-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Goblins turned into small animals</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="static/shots/28-1920.webp" data-shot="28">
+            <img src="static/shots/28-480.webp" alt="A song at the wayfarers&#39; autumn campfire" width="480" height="270"
+                 srcset="static/shots/28-480.webp 480w, static/shots/28-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A song at the wayfarers&#39; autumn campfire</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/39-1920.webp" data-shot="39">
+            <img src="static/shots/39-480.webp" alt="A chat with a trader on market day" width="480" height="270"
+                 srcset="static/shots/39-480.webp 480w, static/shots/39-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">A chat with a trader on market day</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/20-1920.webp" data-shot="20">
+            <img src="static/shots/20-480.webp" alt="Co-op: back to back against the goblins" width="480" height="270"
+                 srcset="static/shots/20-480.webp 480w, static/shots/20-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Co-op: back to back against the goblins</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world">
+          <a class="tile__link" href="static/shots/29-1920.webp" data-shot="29">
+            <img src="static/shots/29-480.webp" alt="Ore and lantern light deep in the mine" width="480" height="270"
+                 srcset="static/shots/29-480.webp 480w, static/shots/29-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Ore and lantern light deep in the mine</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/40-1920.webp" data-shot="40">
+            <img src="static/shots/40-480.webp" alt="The pumpkin&#39;s page in your journal" width="480" height="270"
+                 srcset="static/shots/40-480.webp 480w, static/shots/40-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">The pumpkin&#39;s page in your journal</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="night">
+          <a class="tile__link" href="static/shots/21-1920.webp" data-shot="21">
+            <img src="static/shots/21-480.webp" alt="Co-op: two heroes charge the raid" width="480" height="270"
+                 srcset="static/shots/21-480.webp 480w, static/shots/21-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Co-op: two heroes charge the raid</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="static/shots/31-1920.webp" data-shot="31">
+            <img src="static/shots/31-480.webp" alt="Blade to blade with the tower keeper" width="480" height="270"
+                 srcset="static/shots/31-480.webp 480w, static/shots/31-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Blade to blade with the tower keeper</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/41-1920.webp" data-shot="41">
+            <img src="static/shots/41-480.webp" alt="Picking a sword at the workbench" width="480" height="270"
+                 srcset="static/shots/41-480.webp 480w, static/shots/41-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Picking a sword at the workbench</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="world" data-featured>
+          <a class="tile__link" href="static/shots/32-1920.webp" data-shot="32">
+            <img src="static/shots/32-480.webp" alt="Skeletons rise in a snowy graveyard" width="480" height="270"
+                 srcset="static/shots/32-480.webp 480w, static/shots/32-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">Skeletons rise in a snowy graveyard</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/42-1920.webp" data-shot="42">
+            <img src="static/shots/42-480.webp" alt="The town map, with every shop marked" width="480" height="270"
+                 srcset="static/shots/42-480.webp 480w, static/shots/42-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">The town map, with every shop marked</span>
+          </a>
+        </li>
+        <li class="tile" data-theme="town">
+          <a class="tile__link" href="static/shots/43-1920.webp" data-shot="43">
+            <img src="static/shots/43-480.webp" alt="An evening skirmish, with the dog chasing goblins" width="480" height="270"
+                 srcset="static/shots/43-480.webp 480w, static/shots/43-960.webp 960w"
+                 sizes="(max-width: 47.99em) 46vw, 24rem" loading="lazy" decoding="async">
+            <span class="tile__caption" aria-hidden="true">An evening skirmish, with the dog chasing goblins</span>
+          </a>
         </li>
       </ul>
+
+      <p class="shots__more">
+        <button type="button" class="btn btn--ghost" data-show-all="Show all 48 screenshots" data-show-less="Show highlights only" aria-controls="mosaic" aria-expanded="false">Show all 48 screenshots</button>
+      </p>
     </div>
   </section>
 
@@ -488,14 +811,18 @@
 </footer>
 
 <dialog class="lb" id="lightbox" aria-label="Screenshot viewer">
-  <div class="lb__inner">
-    <img class="lb__img" alt="">
-    <p class="lb__caption"></p>
-    <p class="lb__counter" data-counter-template="Screenshot {current} of {total}"></p>
-    <button type="button" class="lb__btn lb__prev" aria-label="Previous screenshot"></button>
-    <button type="button" class="lb__btn lb__next" aria-label="Next screenshot"></button>
-    <button type="button" class="lb__btn lb__close" aria-label="Close"></button>
+  <div class="lb__stage">
+    <img class="lb__img" alt="" width="1920" height="1080">
   </div>
+  <div class="lb__bar">
+    <button type="button" class="lb__btn lb__prev" aria-label="Previous screenshot"></button>
+    <div class="lb__text" aria-live="polite">
+      <p class="lb__caption"></p>
+      <p class="lb__counter" data-counter-template="Screenshot {current} of {total}"></p>
+    </div>
+    <button type="button" class="lb__btn lb__next" aria-label="Next screenshot"></button>
+  </div>
+  <button type="button" class="lb__btn lb__close" aria-label="Close"></button>
 </dialog>
 
 <template id="langBannerTemplate">

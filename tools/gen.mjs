@@ -9,7 +9,7 @@
  * tools/template.html and re-run. The wiki (wiki/) is built by tools/gen-wiki.mjs, called from here.
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildWiki } from "./gen-wiki.mjs";
@@ -139,6 +139,32 @@ function splitElse(body) {
   return [body, ""];
 }
 
+// --- gallery -----------------------------------------------------------------------
+
+/** Width and height of a WebP file, from its first chunk. */
+function webpSize(path) {
+  const b = readFileSync(join(ROOT, path));
+  const chunk = b.toString("ascii", 12, 16);
+  if (chunk === "VP8 ") return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+  if (chunk === "VP8L") {
+    const bits = b.readUInt32LE(21);
+    return [(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1];
+  }
+  if (chunk === "VP8X") return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
+  throw new Error(`not a WebP file: ${path}`);
+}
+
+/** content/gallery.json, without the pictures tools/gallery.mjs has not built yet. */
+const galleryData = readJson("content/gallery.json");
+const pictures = galleryData.pictures.flatMap((p) => {
+  if (!galleryData.themes.includes(p.theme)) throw new Error(`gallery ${p.file}: unknown theme "${p.theme}"`);
+  for (const l of site.languages) if (!p.caption[l.code]) throw new Error(`gallery ${p.file}: no ${l.code} caption`);
+  if (![480, 960, 1920].every((w) => existsSync(join(ROOT, `static/shots/${p.file}-${w}.webp`)))) return [];
+  const [w, h] = webpSize(`static/shots/${p.file}-1920.webp`);
+  const [tw, th] = webpSize(`static/shots/${p.file}-480.webp`);
+  return [{ ...p, hero: Boolean(p.hero), featured: Boolean(p.featured), w, h, tw, th }];
+});
+
 // --- build the per-language context ------------------------------------------------
 
 const langs = site.languages;
@@ -162,12 +188,14 @@ function buildContext(lang) {
       external: !/^(mailto|tel):/.test(l.url),
     }));
 
-  const gallery = site.gallery.map((g, i) => ({
-    ...g,
-    thumbHeight: Math.round(g.h * 735 / g.w),
-    caption: t.screenshots.captions[g.id] ?? "",
-    number: i + 1,
+  const shots = pictures.map((p) => ({ ...p, caption: p.caption[lang.code] }));
+  const slides = (shots.some((p) => p.hero) ? shots.filter((p) => p.hero) : shots.slice(0, 1)).map((p, i) => ({
+    ...p,
+    slideLabel: fmt(t.screenshots.slide, { number: i + 1 }),
   }));
+  const themes = galleryData.themes
+    .filter((id) => shots.some((p) => p.theme === id))
+    .map((id) => ({ id, label: t.screenshots[id] }));
 
   const features = site.features.map((f, i) => ({
     ...f,
@@ -208,7 +236,6 @@ function buildContext(lang) {
     ogLocale: { en: "en_US", ru: "ru_RU", fi: "fi_FI", es: "es_ES", de: "de_DE", ja: "ja_JP", fr: "fr_FR", "pt-BR": "pt_BR", pl: "pl_PL", it: "it_IT" }[lang.code],
     year,
     rights: fmt(t.footer.rights, { year }),
-    galleryCount: gallery.length,
     otherLangs: langs.map((l) => ({
       code: l.code,
       name: l.name,
@@ -222,7 +249,11 @@ function buildContext(lang) {
     hreflang: langs.map((l) => ({ code: l.code, url: urlFor(l) })),
     xDefault: site.origin + "/",
     links,
-    gallery,
+    shots,
+    slides,
+    themes,
+    hasShots: shots.length > 0,
+    showAllLabel: fmt(t.screenshots.showAll, { count: shots.length }),
     features,
     roadmap,
     videos,

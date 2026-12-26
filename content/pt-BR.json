@@ -63,21 +63,19 @@
   "screenshots": {
     "heading": "Capturas de tela",
     "lede": "Todas as imagens foram capturadas no jogo.",
-    "captions": {
-      "town-market": "Dia de feira no inverno",
-      "night-orchard": "A fazenda à noite: pomar e cercado",
-      "autumn-ride": "Cavalgada no outono",
-      "coast-ship": "Um navio ancorado perto da praia",
-      "mine-entrance": "A entrada da mina, vigiada por lobos",
-      "mine-tunnels": "Luz de lanterna dentro da mina",
-      "home-interior": "Em casa, junto ao fogo",
-      "meadow-fight": "Uma briga num prado de primavera",
-      "shore-fishing": "Pescando na margem",
-      "fishmonger": "Comprando com o peixeiro",
-      "night-goblins": "Goblins na chuva",
-      "workbench": "Receitas na bancada",
-      "journal": "O glossário do seu caderno"
-    }
+    "filterLabel": "Filtrar capturas de tela",
+    "highlights": "Destaques",
+    "farm": "Fazenda e lar",
+    "night": "Noite e magia",
+    "world": "O vasto mundo",
+    "town": "Vilas e gente",
+    "story": "A história",
+    "showAll": "Ver todas as {count} capturas",
+    "showLess": "Ver só os destaques",
+    "pause": "Pausar apresentação",
+    "play": "Retomar apresentação",
+    "slide": "Mostrar imagem {number}",
+    "slides": "Imagens em destaque"
   },
   "lightbox": {
     "open": "Ampliar captura",
