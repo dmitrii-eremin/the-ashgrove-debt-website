@@ -1,5 +1,5 @@
 ---
-source: febcc9262c
+source: 373f0500df
 title: Ohjaimet
 category: Guides
 summary: Näppäimistön ja peliohjaimen oletusnapit.
@@ -41,6 +41,8 @@ Kosketusnäytöllä samat toiminnot ovat näytön painikkeina. Napauta pikapalki
 ## Repussa
 
 X jakaa pinon kahtia, C jakaa sen toisella tavalla ja F siirtää sen nopeasti toiselle puolelle; peliohjaimella nämä ovat Neliö, R1 ja L1.
+
+Voit syödä, juoda tai lukea repusta kaksoisnapsauttamalla omenaa, juomaa tai kirjaa (kosketusnäytöllä napauta kahdesti) tai painamalla Z:tä paikan kohdalla (R2 peliohjaimella). Ateria vaikuttaa heti; kirja sulkee repun ja tuo sen takaisin, kun suljet kirjan.
 
 ## Hyvä tietää
 

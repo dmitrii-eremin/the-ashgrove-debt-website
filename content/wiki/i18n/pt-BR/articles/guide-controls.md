@@ -1,5 +1,5 @@
 ---
-source: febcc9262c
+source: 373f0500df
 title: Controles
 category: Guides
 summary: Teclas e botões do controle padrão.
@@ -41,6 +41,8 @@ Numa tela sensível ao toque, as mesmas ações são botões na tela. Toque num 
 ## No inventário
 
 X divide uma pilha ao meio, C divide de outro jeito e F a move rapidamente para o outro lado; num controle, são Quadrado, R1 e L1.
+
+Para comer, beber ou ler pelo inventário, dê um clique duplo em uma maçã, uma poção ou um livro (toque duplo em uma tela sensível ao toque) ou pressione Z no espaço (R2 no controle). Uma refeição faz efeito na hora; um livro fecha o inventário e o traz de volta quando você fecha o livro.
 
 ## Bom saber
 

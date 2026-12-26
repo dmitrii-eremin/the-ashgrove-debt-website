@@ -1,5 +1,5 @@
 ---
-source: febcc9262c
+source: 373f0500df
 title: Controles
 category: Guides
 summary: Teclas y botones de mando predeterminados.
@@ -41,6 +41,8 @@ En una pantalla táctil, las mismas acciones son botones en pantalla. Toca una c
 ## En el inventario
 
 X divide un montón por la mitad, C lo divide de otra manera y F lo mueve rápidamente; en un mando son Cuadrado, R1 y L1.
+
+Para comer, beber o leer desde el inventario, haz doble clic en una manzana, una poción o un libro (doble toque en una pantalla táctil), o pulsa Z sobre la casilla (R2 en un mando). La comida surte efecto al instante; un libro cierra el inventario y lo devuelve cuando cierras el libro.
 
 ## Conviene saber
 

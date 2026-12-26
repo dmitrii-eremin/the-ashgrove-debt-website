@@ -41,6 +41,8 @@ On a touch screen the same actions are buttons on the screen. Tap a hotbar slot 
 
 X splits a stack in half, C splits it another way and F moves it across quickly; on a gamepad these are Square, R1 and L1.
 
+To eat, drink or read from the inventory, double-click an apple, a potion or a book (double-tap on a touch screen), or press Z on the slot (R2 on a gamepad). A meal happens at once; a book closes the inventory and brings it back when you close the book.
+
 ## Good to know
 
 - Holding Drop throws out the rest of the stack, not just one.

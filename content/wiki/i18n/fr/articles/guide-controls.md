@@ -1,5 +1,5 @@
 ---
-source: febcc9262c
+source: 373f0500df
 title: Commandes
 category: Guides
 summary: Les touches et boutons de manette par défaut.
@@ -41,6 +41,8 @@ Sur un écran tactile, les mêmes actions sont des boutons à l'écran. Touchez 
 ## Dans l'inventaire
 
 X partage une pile en deux, C la partage d'une autre façon et F la déplace rapidement ; sur une manette, ce sont Carré, R1 et L1.
+
+Pour manger, boire ou lire depuis l'inventaire, double-clique sur une pomme, une potion ou un livre (double appui sur un écran tactile), ou appuie sur Z sur la case (R2 sur une manette). Un repas agit tout de suite ; un livre ferme l'inventaire et le rouvre quand tu refermes le livre.
 
 ## Bon à savoir
 

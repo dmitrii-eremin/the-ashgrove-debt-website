@@ -1,5 +1,5 @@
 ---
-source: febcc9262c
+source: 373f0500df
 title: Steuerung
 category: Guides
 summary: Standardtasten und Gamepad-Knöpfe.
@@ -41,6 +41,8 @@ Auf einem Touchscreen sind dieselben Aktionen Knöpfe auf dem Bildschirm. Tippe 
 ## Im Inventar
 
 X teilt einen Stapel in der Mitte, C teilt ihn anders, und F verschiebt ihn schnell; auf dem Gamepad sind das Quadrat, R1 und L1.
+
+Um im Inventar zu essen, zu trinken oder zu lesen, doppelklicke auf einen Apfel, einen Trank oder ein Buch (auf einem Touchscreen doppeltippen) oder drücke Z auf dem Feld (R2 auf dem Gamepad). Eine Mahlzeit wirkt sofort; ein Buch schließt das Inventar und bringt es zurück, wenn du das Buch schließt.
 
 ## Gut zu wissen
 

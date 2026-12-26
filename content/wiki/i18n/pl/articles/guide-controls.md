@@ -1,5 +1,5 @@
 ---
-source: febcc9262c
+source: 373f0500df
 title: Sterowanie
 category: Guides
 summary: Domyślne klawisze i przyciski pada.
@@ -41,6 +41,8 @@ Na ekranie dotykowym te same akcje to przyciski na ekranie. Stuknij pole paska, 
 ## W ekwipunku
 
 X dzieli stos na pół, C dzieli go inaczej, a F szybko przenosi; na padzie to Kwadrat, R1 i L1.
+
+Aby zjeść, wypić lub przeczytać coś z ekwipunku, kliknij dwukrotnie jabłko, miksturę lub książkę (na ekranie dotykowym dotknij dwukrotnie) albo naciśnij Z na polu (R2 na padzie). Posiłek działa od razu; książka zamyka ekwipunek i przywraca go po jej zamknięciu.
 
 ## Warto wiedzieć
 

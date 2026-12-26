@@ -1,5 +1,5 @@
 ---
-source: febcc9262c
+source: 373f0500df
 title: Comandi
 category: Guides
 summary: Tasti predefiniti e pulsanti del gamepad.
@@ -41,6 +41,8 @@ Su uno schermo tattile le stesse azioni sono pulsanti sullo schermo. Tocca una c
 ## Nell'inventario
 
 X divide a metà una pila, C la divide in un altro modo e F la sposta rapidamente; su un gamepad sono Quadrato, R1 e L1.
+
+Per mangiare, bere o leggere dall'inventario, fai doppio clic su una mela, una pozione o un libro (doppio tocco su un touch screen), oppure premi Z sulla casella (R2 su un gamepad). Un pasto ha effetto subito; un libro chiude l'inventario e lo riapre quando chiudi il libro.
 
 ## Utile sapere
 
