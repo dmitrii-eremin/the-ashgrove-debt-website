@@ -1,5 +1,5 @@
 ---
-source: 06b656ecfc
+source: febcc9262c
 title: Comandi
 category: Guides
 summary: Tasti predefiniti e pulsanti del gamepad.
@@ -19,9 +19,9 @@ I nomi del gamepad sono quelli di un controller PlayStation; gli altri gamepad f
 | Correre | Doppio tocco su un tasto di movimento | Tieni premuto L3 |
 | Attaccare | Z | Quadrato |
 | Usare l'oggetto in mano | Z | R2 |
-| Lanciare un incantesimo (tieni premuto per scegliere) | Q | R1 |
+| Lanciare un incantesimo (tieni premuto per scegliere) | X | R1 |
 | Schivare | Spazio | Cerchio |
-| Interagire | E | Croce |
+| Interagire | C | Croce |
 | Trasportare una cassa o un forziere | F | Croce direzionale giù |
 | Lasciare l'oggetto in mano | G | R3 |
 | Inventario | Tab o I | Triangolo |

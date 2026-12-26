@@ -1,5 +1,5 @@
 ---
-source: 06b656ecfc
+source: febcc9262c
 title: Controles
 category: Guides
 summary: Teclas y botones de mando predeterminados.
@@ -19,9 +19,9 @@ Los nombres del mando son los de un mando de PlayStation; otros mandos funcionan
 | Correr | Pulsar dos veces una tecla de movimiento | Mantener L3 |
 | Atacar | Z | Cuadrado |
 | Usar el objeto en la mano | Z | R2 |
-| Lanzar un hechizo (mantener para elegir) | Q | R1 |
+| Lanzar un hechizo (mantener para elegir) | X | R1 |
 | Esquivar | Espacio | Círculo |
-| Interactuar | E | Cruz |
+| Interactuar | C | Cruz |
 | Cargar una caja o un cofre | F | Cruceta abajo |
 | Soltar el objeto en la mano | G | R3 |
 | Inventario | Tab o I | Triángulo |

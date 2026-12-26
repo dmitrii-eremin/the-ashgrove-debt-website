@@ -1,5 +1,5 @@
 ---
-source: 06b656ecfc
+source: febcc9262c
 title: Sterowanie
 category: Guides
 summary: Domyślne klawisze i przyciski pada.
@@ -19,9 +19,9 @@ Nazwy przycisków pada pochodzą z kontrolera PlayStation; inne pady działają 
 | Bieg | Dwukrotne stuknięcie klawisza ruchu | Przytrzymaj L3 |
 | Atak | Z | Kwadrat |
 | Użycie trzymanego przedmiotu | Z | R2 |
-| Rzucenie czaru (przytrzymaj, by wybrać) | Q | R1 |
+| Rzucenie czaru (przytrzymaj, by wybrać) | X | R1 |
 | Unik | Spacja | Kółko |
-| Interakcja | E | Krzyżyk |
+| Interakcja | C | Krzyżyk |
 | Niesienie skrzyni lub kufra | F | D-pad w dół |
 | Upuszczenie trzymanego przedmiotu | G | R3 |
 | Ekwipunek | Tab lub I | Trójkąt |

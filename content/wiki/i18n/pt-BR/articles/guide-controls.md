@@ -1,5 +1,5 @@
 ---
-source: 06b656ecfc
+source: febcc9262c
 title: Controles
 category: Guides
 summary: Teclas e botões do controle padrão.
@@ -19,9 +19,9 @@ Os nomes do controle são os de um controle de PlayStation; outros controles fun
 | Correr | Toque duplo numa tecla de direção | Segurar L3 |
 | Atacar | Z | Quadrado |
 | Usar o item na mão | Z | R2 |
-| Lançar feitiço (segurar para escolher) | Q | R1 |
+| Lançar feitiço (segurar para escolher) | X | R1 |
 | Esquivar | Espaço | Círculo |
-| Interagir | E | Xis |
+| Interagir | C | Xis |
 | Carregar um caixote ou baú | F | Direcional para baixo |
 | Largar o item na mão | G | R3 |
 | Inventário | Tab ou I | Triângulo |

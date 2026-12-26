@@ -1,5 +1,5 @@
 ---
-source: 06b656ecfc
+source: febcc9262c
 title: Ohjaimet
 category: Guides
 summary: Näppäimistön ja peliohjaimen oletusnapit.
@@ -19,9 +19,9 @@ Peliohjaimen nimet ovat PlayStation-ohjaimen mukaiset; muut ohjaimet toimivat sa
 | Juokse | Napauta liikenäppäintä kahdesti | Pidä L3 pohjassa |
 | Hyökkää | Z | Neliö |
 | Käytä kädessä olevaa esinettä | Z | R2 |
-| Loitsi (pidä valitaksesi) | Q | R1 |
+| Loitsi (pidä valitaksesi) | X | R1 |
 | Väistä | Välilyönti | Ympyrä |
-| Toimi | E | Risti |
+| Toimi | C | Risti |
 | Kanna laatikkoa tai arkkua | F | Ristiohjain alas |
 | Pudota kädessä oleva esine | G | R3 |
 | Reppu | Tab tai I | Kolmio |

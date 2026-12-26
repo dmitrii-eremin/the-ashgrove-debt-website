@@ -1,5 +1,5 @@
 ---
-source: 06b656ecfc
+source: febcc9262c
 title: Commandes
 category: Guides
 summary: Les touches et boutons de manette par défaut.
@@ -19,9 +19,9 @@ Les noms des boutons sont ceux d'une manette PlayStation ; les autres manettes f
 | Courir | Double appui sur une touche de déplacement | Maintenir L3 |
 | Attaquer | Z | Carré |
 | Utiliser l'objet tenu | Z | R2 |
-| Lancer un sort (maintenir pour choisir) | Q | R1 |
+| Lancer un sort (maintenir pour choisir) | X | R1 |
 | Esquiver | Espace | Rond |
-| Interagir | E | Croix |
+| Interagir | C | Croix |
 | Porter une caisse ou un coffre | F | Croix directionnelle bas |
 | Lâcher l'objet tenu | G | R3 |
 | Inventaire | Tab ou I | Triangle |

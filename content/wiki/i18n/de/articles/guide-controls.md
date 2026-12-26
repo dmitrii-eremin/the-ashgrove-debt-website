@@ -1,5 +1,5 @@
 ---
-source: 06b656ecfc
+source: febcc9262c
 title: Steuerung
 category: Guides
 summary: Standardtasten und Gamepad-Knöpfe.
@@ -19,9 +19,9 @@ Die Gamepad-Namen sind die eines PlayStation-Controllers; andere Pads funktionie
 | Rennen | Bewegungstaste doppelt antippen | L3 halten |
 | Angreifen | Z | Quadrat |
 | Gehaltenen Gegenstand benutzen | Z | R2 |
-| Zauber wirken (halten zum Auswählen) | Q | R1 |
+| Zauber wirken (halten zum Auswählen) | X | R1 |
 | Ausweichen | Leertaste | Kreis |
-| Interagieren | E | Kreuz |
+| Interagieren | C | Kreuz |
 | Kiste oder Truhe tragen | F | Steuerkreuz unten |
 | Gehaltenen Gegenstand fallen lassen | G | R3 |
 | Inventar | Tab oder I | Dreieck |

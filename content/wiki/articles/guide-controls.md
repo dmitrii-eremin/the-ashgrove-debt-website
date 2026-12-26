@@ -18,9 +18,9 @@ Gamepad names are those of a PlayStation controller; other pads work with the sa
 | Run | Double-tap a move key | Hold L3 |
 | Attack | Z | Square |
 | Use the held item | Z | R2 |
-| Cast a spell (hold to pick) | Q | R1 |
+| Cast a spell (hold to pick) | X | R1 |
 | Dodge | Space | Circle |
-| Interact | E | Cross |
+| Interact | C | Cross |
 | Carry a crate or chest | F | D-pad down |
 | Drop the held item | G | R3 |
 | Inventory | Tab or I | Triangle |
