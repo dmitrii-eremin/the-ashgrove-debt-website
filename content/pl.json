@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Rodzina zostawiła ci coś więcej niż gospodarstwo",
-    "description": "Przytulne fantasy RPG akcji 2D z uprawą, budowaniem i nocną obroną, solo lub w kooperacji dla 1–4 graczy. Wczesna faza rozwoju; wersja testowa na itch.io.",
+    "description": "Przytulne fantasy RPG akcji 2D z uprawą, budowaniem i nocną obroną, solo lub w kooperacji dla 1–4 graczy. Wczesna faza rozwoju; wczesna wersja na itch.io.",
     "ogAlt": "Zimowy targ pełen straganów w The Ashgrove Debt"
   },
   "langName": "Polski",
@@ -25,9 +25,9 @@
     "tagline": "Rodzina zostawiła ci coś więcej niż gospodarstwo.",
     "lede": "Od 250 lat gobliny co noc wychodzą z ciemności i nikt nie wie dlaczego. Jesteś rolnikiem, który znajduje dziennik prapradziadka, niegdyś potężnego czarownika. Za dnia uprawiaj i buduj, nocą broń murów i odkryj, czego dziennik ci nie mówi.",
     "download": "Pobierz",
-    "downloadBuild": "Pobierz wersję testową",
+    "downloadBuild": "Zdobądź wczesną wersję",
     "wishlist": "Dodaj do listy życzeń Steam",
-    "status": "Wczesna faza rozwoju. Wersje testowe na Windows, macOS, Linux i Androida. Brakuje jeszcze wielu rzeczy i bywa szorstko."
+    "status": "Wczesna faza rozwoju. Wczesne wersje na Windows, macOS, Linux i Androida. Brakuje jeszcze wielu rzeczy i bywa szorstko."
   },
   "features": {
     "heading": "Już w grze",
@@ -138,7 +138,8 @@
   },
   "cta": {
     "heading": "Zagraj we wczesną wersję",
-    "text": "Wersja testowa kosztuje 5,99 $ na itch.io. Sprawdź ją i daj znać, co się psuje.",
+    "offer": "Zniżka na wczesną wersję: tylko 5,99 $ + VAT",
+    "text": "Połowa ceny pełnego wydania, czyli 12 $. Płacisz raz i gra jest twoja na zawsze.",
     "button": "Pobierz z itch.io",
     "note": "Na Windows, macOS, Linux i Androida."
   },

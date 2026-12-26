@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Your family left you more than a farm",
-    "description": "A 2D cozy-fantasy action RPG with farming, building and night defense, solo or in 1–4 player co-op. In early development; test build on itch.io.",
+    "description": "A 2D cozy-fantasy action RPG with farming, building and night defense, solo or in 1–4 player co-op. In early development; early build on itch.io.",
     "ogAlt": "A winter market full of stalls in The Ashgrove Debt"
   },
   "langName": "English",
@@ -25,9 +25,9 @@
     "tagline": "Your family left you more than a farm.",
     "lede": "For 250 years goblins have come out of the dark every night, and nobody knows why. You are a farmer who finds the diary of a great-great-grandfather who was once a powerful sorcerer. Farm and build by day, hold your walls by night, and find out what the diary is not telling you.",
     "download": "Download",
-    "downloadBuild": "Download the test build",
+    "downloadBuild": "Get the early build",
     "wishlist": "Wishlist on Steam",
-    "status": "In early development. Test builds for Windows, macOS, Linux and Android. Expect missing pieces and rough edges."
+    "status": "In early development. Early builds for Windows, macOS, Linux and Android. Expect missing pieces and rough edges."
   },
   "features": {
     "heading": "In the game now",
@@ -138,7 +138,8 @@
   },
   "cta": {
     "heading": "Play the early build",
-    "text": "The test build costs $5.99 on itch.io. Try it and tell us what breaks.",
+    "offer": "Early build discount: only $5.99 + VAT",
+    "text": "Half off the $12 full release price. Pay once and the game is yours forever.",
     "button": "Download from itch.io",
     "note": "For Windows, macOS, Linux and Android."
   },

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Tu familia te dejó algo más que una granja",
-    "description": "Un RPG de acción de fantasía acogedora en 2D con granja, construcción y defensa nocturna, en solitario o en cooperativo de 1 a 4 jugadores. En desarrollo temprano; versión de prueba en itch.io.",
+    "description": "Un RPG de acción de fantasía acogedora en 2D con granja, construcción y defensa nocturna, en solitario o en cooperativo de 1 a 4 jugadores. En desarrollo temprano; versión temprana en itch.io.",
     "ogAlt": "Un mercado de invierno lleno de puestos en The Ashgrove Debt"
   },
   "langName": "Español",
@@ -25,9 +25,9 @@
     "tagline": "Tu familia te dejó algo más que una granja.",
     "lede": "Desde hace 250 años, los goblins salen de la oscuridad cada noche y nadie sabe por qué. Eres un granjero que encuentra el diario de un tatarabuelo que fue un poderoso hechicero. Cultiva y construye de día, defiende tus muros de noche y descubre lo que el diario no te cuenta.",
     "download": "Descargar",
-    "downloadBuild": "Descargar la versión de prueba",
+    "downloadBuild": "Conseguir la versión temprana",
     "wishlist": "Añadir a deseados en Steam",
-    "status": "En desarrollo temprano. Versiones de prueba para Windows, macOS, Linux y Android. Faltan cosas y quedan asperezas."
+    "status": "En desarrollo temprano. Versiones tempranas para Windows, macOS, Linux y Android. Faltan cosas y quedan asperezas."
   },
   "features": {
     "heading": "Ya en el juego",
@@ -138,7 +138,8 @@
   },
   "cta": {
     "heading": "Prueba la versión temprana",
-    "text": "La versión de prueba cuesta 5,99 $ en itch.io. Juégala y cuéntanos qué falla.",
+    "offer": "Descuento por versión temprana: solo 5,99 $ + IVA",
+    "text": "A mitad del precio de lanzamiento completo, 12 $. Paga una vez y el juego es tuyo para siempre.",
     "button": "Descargar en itch.io",
     "note": "Para Windows, macOS, Linux y Android."
   },

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — La tua famiglia ti ha lasciato più di una fattoria",
-    "description": "Un action RPG 2D fantasy e rilassante con agricoltura, costruzione e difesa notturna, da soli o in cooperativa da 1 a 4 giocatori. In sviluppo iniziale; versione di prova su itch.io.",
+    "description": "Un action RPG 2D fantasy e rilassante con agricoltura, costruzione e difesa notturna, da soli o in cooperativa da 1 a 4 giocatori. In sviluppo iniziale; versione anticipata su itch.io.",
     "ogAlt": "Un mercato d’inverno pieno di bancarelle in The Ashgrove Debt"
   },
   "langName": "Italiano",
@@ -25,9 +25,9 @@
     "tagline": "La tua famiglia ti ha lasciato più di una fattoria.",
     "lede": "Da 250 anni i goblin escono dall’oscurità ogni notte, e nessuno sa perché. Sei un contadino che trova il diario di un trisavolo che un tempo fu un potente stregone. Coltiva e costruisci di giorno, difendi le tue mura di notte e scopri ciò che il diario non ti sta dicendo.",
     "download": "Scarica",
-    "downloadBuild": "Scarica la versione di prova",
+    "downloadBuild": "Ottieni la versione anticipata",
     "wishlist": "Aggiungi alla lista dei desideri di Steam",
-    "status": "In sviluppo iniziale. Versioni di prova per Windows, macOS, Linux e Android. Mancano ancora dei pezzi e c’è qualche spigolo da smussare."
+    "status": "In sviluppo iniziale. Versioni anticipate per Windows, macOS, Linux e Android. Mancano ancora dei pezzi e c’è qualche spigolo da smussare."
   },
   "features": {
     "heading": "Già nel gioco",
@@ -138,7 +138,8 @@
   },
   "cta": {
     "heading": "Prova la versione anticipata",
-    "text": "La versione di prova costa 5,99 $ su itch.io. Provala e dicci cosa si rompe.",
+    "offer": "Sconto versione anticipata: solo 5,99 $ + IVA",
+    "text": "Metà del prezzo pieno di 12 $ al lancio completo. Paghi una volta e il gioco è tuo per sempre.",
     "button": "Scarica da itch.io",
     "note": "Per Windows, macOS, Linux e Android."
   },

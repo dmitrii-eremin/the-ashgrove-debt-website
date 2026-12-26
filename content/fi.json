@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Perheesi jätti sinulle enemmän kuin maatilan",
-    "description": "Kodikas 2D-fantasiaroolipeli, jossa viljellään, rakennetaan ja puolustaudutaan öisin, yksin tai 1–4 pelaajan yhteistyössä. Varhaisessa kehityksessä; testiversio itch.iossa.",
+    "description": "Kodikas 2D-fantasiaroolipeli, jossa viljellään, rakennetaan ja puolustaudutaan öisin, yksin tai 1–4 pelaajan yhteistyössä. Varhaisessa kehityksessä; varhainen versio itch.iossa.",
     "ogAlt": "Talvinen tori täynnä kojuja pelissä The Ashgrove Debt"
   },
   "langName": "Suomi",
@@ -25,9 +25,9 @@
     "tagline": "Perheesi jätti sinulle enemmän kuin maatilan.",
     "lede": "250 vuoden ajan peikkoja on tullut pimeydestä joka yö, eikä kukaan tiedä miksi. Olet maanviljelijä, joka löytää isoisoisoisänsä päiväkirjan. Hän oli aikoinaan mahtava velho. Viljele ja rakenna päivisin, puolusta muurejasi öisin ja selvitä, mitä päiväkirja jättää kertomatta.",
     "download": "Lataa",
-    "downloadBuild": "Lataa testiversio",
+    "downloadBuild": "Hanki varhainen versio",
     "wishlist": "Lisää Steam-toivelistalle",
-    "status": "Varhaisessa kehityksessä. Testiversiot Windowsille, macOS:lle, Linuxille ja Androidille. Osia puuttuu vielä, ja särmiä löytyy."
+    "status": "Varhaisessa kehityksessä. Varhaiset versiot Windowsille, macOS:lle, Linuxille ja Androidille. Osia puuttuu vielä, ja särmiä löytyy."
   },
   "features": {
     "heading": "Pelissä nyt",
@@ -138,7 +138,8 @@
   },
   "cta": {
     "heading": "Kokeile varhaista versiota",
-    "text": "Testiversio maksaa itch.iossa 5,99 $. Kokeile ja kerro, mikä hajoaa.",
+    "offer": "Varhaisen version alennus: vain 5,99 $ + ALV",
+    "text": "Puolet valmiin julkaisun 12 $:n hinnasta. Maksa kerran, ja peli on sinun ikuisesti.",
     "button": "Lataa itch.iosta",
     "note": "Windowsille, macOS:lle, Linuxille ja Androidille."
   },

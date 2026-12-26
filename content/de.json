@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Deine Familie hat dir mehr als einen Hof hinterlassen",
-    "description": "Ein gemütliches 2D-Fantasy-Action-RPG mit Landwirtschaft, Bauen und nächtlicher Verteidigung, allein oder im Koop für 1–4 Spieler. In früher Entwicklung; Testversion auf itch.io.",
+    "description": "Ein gemütliches 2D-Fantasy-Action-RPG mit Landwirtschaft, Bauen und nächtlicher Verteidigung, allein oder im Koop für 1–4 Spieler. In früher Entwicklung; frühe Version auf itch.io.",
     "ogAlt": "Ein Wintermarkt voller Stände in The Ashgrove Debt"
   },
   "langName": "Deutsch",
@@ -25,9 +25,9 @@
     "tagline": "Deine Familie hat dir mehr als einen Hof hinterlassen.",
     "lede": "Seit 250 Jahren kommen jede Nacht Goblins aus der Dunkelheit, und niemand weiß, warum. Du bist ein Bauer, der das Tagebuch eines Ururgroßvaters findet, der einst ein mächtiger Zauberer war. Bestelle und baue am Tag, halte nachts deine Mauern und finde heraus, was das Tagebuch dir verschweigt.",
     "download": "Download",
-    "downloadBuild": "Testversion laden",
+    "downloadBuild": "Frühe Version holen",
     "wishlist": "Auf die Steam-Wunschliste",
-    "status": "In früher Entwicklung. Testversionen für Windows, macOS, Linux und Android. Es fehlt noch einiges, und nicht alles läuft rund."
+    "status": "In früher Entwicklung. Frühe Versionen für Windows, macOS, Linux und Android. Es fehlt noch einiges, und nicht alles läuft rund."
   },
   "features": {
     "heading": "Schon im Spiel",
@@ -138,7 +138,8 @@
   },
   "cta": {
     "heading": "Spiel die frühe Version",
-    "text": "Die Testversion kostet 5,99 $ auf itch.io. Probier sie aus und sag uns, was kaputtgeht.",
+    "offer": "Early-Build-Rabatt: nur 5,99 $ + MwSt.",
+    "text": "Die Hälfte vom Vollpreis von 12 $ zum fertigen Release. Einmal zahlen und das Spiel gehört dir für immer.",
     "button": "Von itch.io laden",
     "note": "Für Windows, macOS, Linux und Android."
   },

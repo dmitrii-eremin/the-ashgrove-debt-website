@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Ashgrove Debt — Sua família deixou mais do que uma fazenda",
-    "description": "Um RPG de ação 2D de fantasia aconchegante com fazenda, construção e defesa noturna, sozinho ou em cooperativo de 1 a 4 jogadores. Em desenvolvimento inicial; versão de teste no itch.io.",
+    "description": "Um RPG de ação 2D de fantasia aconchegante com fazenda, construção e defesa noturna, sozinho ou em cooperativo de 1 a 4 jogadores. Em desenvolvimento inicial; versão inicial no itch.io.",
     "ogAlt": "Uma feira de inverno cheia de barracas em The Ashgrove Debt"
   },
   "langName": "Português (Brasil)",
@@ -25,9 +25,9 @@
     "tagline": "Sua família deixou mais do que uma fazenda.",
     "lede": "Há 250 anos, goblins saem da escuridão todas as noites, e ninguém sabe por quê. Você é um fazendeiro que encontra o diário de um trisavô que já foi um poderoso feiticeiro. Plante e construa de dia, defenda seus muros à noite e descubra o que o diário não está contando.",
     "download": "Baixar",
-    "downloadBuild": "Baixar a versão de teste",
+    "downloadBuild": "Garantir a versão inicial",
     "wishlist": "Adicionar à lista de desejos da Steam",
-    "status": "Em desenvolvimento inicial. Versões de teste para Windows, macOS, Linux e Android. Ainda faltam partes e há arestas a aparar."
+    "status": "Em desenvolvimento inicial. Versões iniciais para Windows, macOS, Linux e Android. Ainda faltam partes e há arestas a aparar."
   },
   "features": {
     "heading": "Já está no jogo",
@@ -138,7 +138,8 @@
   },
   "cta": {
     "heading": "Jogue a versão inicial",
-    "text": "A versão de teste custa US$ 5,99 no itch.io. Experimente e conte o que quebrou.",
+    "offer": "Desconto da versão inicial: apenas US$ 5,99 + IVA",
+    "text": "Metade do preço do lançamento completo, US$ 12. Pague uma vez e o jogo é seu para sempre.",
     "button": "Baixar no itch.io",
     "note": "Para Windows, macOS, Linux e Android."
   },
