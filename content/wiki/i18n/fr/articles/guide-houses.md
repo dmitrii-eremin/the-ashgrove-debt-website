@@ -1,5 +1,5 @@
 ---
-source: b6c1fa9b5f
+source: cea1a6acdf
 title: Maisons et serrures
 category: Guides
 claims: topic:houses, topic:locks
@@ -22,7 +22,7 @@ Mettez-y tout ce qui figure sous [[Furniture|Meubles]] et [[Decorations|Décorat
 
 ## Les serrures
 
-Les gens du bourg ferment leur porte à clé. Une hache ou une pioche brise une serrure, mais ceux qui le voient s'enfuient et appellent le Guet de nuit là où il y en a un. Un armurier peut vous enseigner, contre rétribution, une méthode plus discrète quand vous êtes assez expérimenté. De toute façon, les habitants s'en offusqueront. Le sort [[Ward|Sceau protecteur]] rend votre propre coffre, caisse ou portail de bois à vous seul.
+Les gens du bourg ferment leur porte à clé. Une hache ou une pioche brise une serrure, mais ceux qui le voient s'enfuient et appellent le Guet de nuit là où il y en a un. Un armurier peut vous enseigner, contre rétribution, une méthode plus discrète quand vous êtes assez expérimenté. De toute façon, les habitants s'en offusqueront. Le sort [[Ward|Sceau protecteur]] rend votre propre coffre, caisse ou portail de bois à vous seul. Une porte est ouverte quand tu peux entrer, et reste fermée tant qu'elle t'est verrouillée. L'auberge et quelques maisons ont une seconde porte qui mène aux mêmes pièces.
 
 ## Erreurs courantes
 

@@ -1,5 +1,5 @@
 ---
-source: b6c1fa9b5f
+source: cea1a6acdf
 title: Talot ja lukot
 category: Guides
 claims: topic:houses, topic:locks
@@ -22,7 +22,7 @@ Sijoita taloon mitä tahansa sivuilta [[Furniture|Huonekalut]] ja [[Decorations|
 
 ## Lukot
 
-Kaupunkilaiset lukitsevat kotinsa. Kirves tai hakku rikkoo lukon, mutta sen näkevät juoksevat pois ja kutsuvat Yövartion, missä sellainen on. Aseseppä voi maksua vastaan opettaa hiljaisemman tavan, kunhan olet kyllin kokenut. Kummassakin tapauksessa talon väki pahastuu. [[Ward|Suojaloitsu]] tekee omasta arkustasi, laatikostasi tai puuportistasi vain sinun.
+Kaupunkilaiset lukitsevat kotinsa. Kirves tai hakku rikkoo lukon, mutta sen näkevät juoksevat pois ja kutsuvat Yövartion, missä sellainen on. Aseseppä voi maksua vastaan opettaa hiljaisemman tavan, kunhan olet kyllin kokenut. Kummassakin tapauksessa talon väki pahastuu. [[Ward|Suojaloitsu]] tekee omasta arkustasi, laatikostasi tai puuportistasi vain sinun. Ovi on auki, kun voit mennä sisään, ja pysyy kiinni, niin kauan kuin se on sinulta lukittu. Majatalolla ja muutamalla talolla on toinen ovi, joka vie samoihin huoneisiin.
 
 ## Yleisiä virheitä
 

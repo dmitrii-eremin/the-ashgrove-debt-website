@@ -21,7 +21,7 @@ Put anything under [[Furniture]] and [[Decorations]] in it.
 
 ## Locks
 
-Townsfolk lock their homes. An axe or a pickaxe breaks a lock, but people who see it run, and call the Night Watch where there is one. A weaponsmith can teach a quieter way for a fee once you are experienced enough. Either way, the people inside will mind. The [[Ward]] spell makes your own chest, crate or wooden gate yours alone.
+Townsfolk lock their homes. An axe or a pickaxe breaks a lock, but people who see it run, and call the Night Watch where there is one. A weaponsmith can teach a quieter way for a fee once you are experienced enough. Either way, the people inside will mind. The [[Ward]] spell makes your own chest, crate or wooden gate yours alone. A door stands open when you can go in, and stays shut while it is locked to you. The inn and a few houses have a second door that leads into the same rooms.
 
 ## Common mistakes
 

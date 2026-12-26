@@ -1,5 +1,5 @@
 ---
-source: b6c1fa9b5f
+source: cea1a6acdf
 title: Domy i zamki
 category: Guides
 claims: topic:houses, topic:locks
@@ -22,7 +22,7 @@ Wstaw do niego cokolwiek z działu [[Furniture|Meble]] i [[Decorations|Dekoracje
 
 ## Zamki
 
-Mieszkańcy zamykają domy. Siekiera lub kilof wyłamują zamek, ale ludzie, którzy to widzą, uciekają i wołają Nocną Straż, jeśli w okolicy jakaś jest. Kowal broni może za opłatą nauczyć cichszego sposobu, gdy nabierzesz dość doświadczenia. Tak czy inaczej domownicy będą mieli ci to za złe. Czar [[Ward|Pieczęć ochronna]] sprawia, że twój kufer, skrzynia lub drewniana brama są tylko twoje.
+Mieszkańcy zamykają domy. Siekiera lub kilof wyłamują zamek, ale ludzie, którzy to widzą, uciekają i wołają Nocną Straż, jeśli w okolicy jakaś jest. Kowal broni może za opłatą nauczyć cichszego sposobu, gdy nabierzesz dość doświadczenia. Tak czy inaczej domownicy będą mieli ci to za złe. Czar [[Ward|Pieczęć ochronna]] sprawia, że twój kufer, skrzynia lub drewniana brama są tylko twoje. Drzwi stoją otwarte, gdy możesz wejść, i pozostają zamknięte, dopóki są dla ciebie zamknięte na klucz. Karczma i kilka domów mają drugie drzwi, które prowadzą do tych samych izb.
 
 ## Częste błędy
 

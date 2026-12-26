@@ -1,5 +1,5 @@
 ---
-source: b6c1fa9b5f
+source: cea1a6acdf
 title: Häuser und Schlösser
 category: Guides
 claims: topic:houses, topic:locks
@@ -22,7 +22,7 @@ Stell alles hinein, was unter [[Furniture|Möbel]] und [[Decorations|Dekoration]
 
 ## Schlösser
 
-Die Dorfleute verschließen ihre Häuser. Eine Axt oder eine Spitzhacke bricht ein Schloss, doch wer es sieht, läuft los und ruft die Nachtwache, wo es eine gibt. Ein Waffenschmied lehrt gegen Entgelt eine leisere Art, sobald du erfahren genug bist. So oder so werden die Bewohner etwas dagegen haben. Der Zauber [[Ward|Schutzbann]] macht deine eigene Truhe, Kiste oder dein Holztor allein zu deinem.
+Die Dorfleute verschließen ihre Häuser. Eine Axt oder eine Spitzhacke bricht ein Schloss, doch wer es sieht, läuft los und ruft die Nachtwache, wo es eine gibt. Ein Waffenschmied lehrt gegen Entgelt eine leisere Art, sobald du erfahren genug bist. So oder so werden die Bewohner etwas dagegen haben. Der Zauber [[Ward|Schutzbann]] macht deine eigene Truhe, Kiste oder dein Holztor allein zu deinem. Eine Tür steht offen, wenn du hineingehen kannst, und bleibt zu, solange sie für dich verschlossen ist. Das Gasthaus und ein paar Häuser haben eine zweite Tür, die in dieselben Räume führt.
 
 ## Häufige Fehler
 

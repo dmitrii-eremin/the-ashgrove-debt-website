@@ -1,5 +1,5 @@
 ---
-source: b6c1fa9b5f
+source: cea1a6acdf
 title: Casas e fechaduras
 category: Guides
 claims: topic:houses, topic:locks
@@ -22,7 +22,7 @@ Coloque nela qualquer coisa de [[Furniture|Móveis]] e [[Decorations|Decoraçõe
 
 ## Fechaduras
 
-Os moradores trancam as casas. Um machado ou uma picareta quebra uma fechadura, mas quem vê foge e chama a Guarda Noturna onde houver uma. Um ferreiro de armas pode ensinar um jeito mais silencioso, por uma taxa, quando você tiver experiência suficiente. De um jeito ou de outro, quem está lá dentro vai se importar. O feitiço [[Ward|Selo de proteção]] faz com que seu próprio baú, caixote ou portão de madeira seja só seu.
+Os moradores trancam as casas. Um machado ou uma picareta quebra uma fechadura, mas quem vê foge e chama a Guarda Noturna onde houver uma. Um ferreiro de armas pode ensinar um jeito mais silencioso, por uma taxa, quando você tiver experiência suficiente. De um jeito ou de outro, quem está lá dentro vai se importar. O feitiço [[Ward|Selo de proteção]] faz com que seu próprio baú, caixote ou portão de madeira seja só seu. Uma porta fica aberta quando você pode entrar e continua fechada enquanto estiver trancada para você. A estalagem e algumas casas têm uma segunda porta que leva aos mesmos cômodos.
 
 ## Erros comuns
 

@@ -1,5 +1,5 @@
 ---
-source: b6c1fa9b5f
+source: cea1a6acdf
 title: Casas y cerraduras
 category: Guides
 claims: topic:houses, topic:locks
@@ -22,7 +22,7 @@ Pon en ella cualquier cosa de [[Furniture|Muebles]] y [[Decorations|Decoraciones
 
 ## Cerraduras
 
-Los vecinos cierran sus casas con llave. Un hacha o un pico rompen una cerradura, pero quienes lo ven huyen y llaman a la Guardia Nocturna donde la hay. Un forjador de armas puede enseñarte, previo pago, una manera más silenciosa cuando tengas experiencia suficiente. De un modo u otro, a los de dentro les importará. El hechizo [[Ward|Salvaguarda]] hace que tu cofre, caja o cancela de madera sean solo tuyos.
+Los vecinos cierran sus casas con llave. Un hacha o un pico rompen una cerradura, pero quienes lo ven huyen y llaman a la Guardia Nocturna donde la hay. Un forjador de armas puede enseñarte, previo pago, una manera más silenciosa cuando tengas experiencia suficiente. De un modo u otro, a los de dentro les importará. El hechizo [[Ward|Salvaguarda]] hace que tu cofre, caja o cancela de madera sean solo tuyos. Una puerta está abierta cuando puedes entrar y sigue cerrada mientras esté cerrada con llave para ti. La posada y algunas casas tienen una segunda puerta que lleva a las mismas habitaciones.
 
 ## Errores habituales
 
