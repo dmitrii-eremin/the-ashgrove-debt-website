@@ -9,7 +9,7 @@
  * tools/template.html and re-run. The wiki (wiki/) is built by tools/gen-wiki.mjs, called from here.
  */
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildWiki } from "./gen-wiki.mjs";
@@ -303,6 +303,47 @@ for (const lang of langs) {
   write(outPath, render(template, buildContext(lang)));
 }
 
+// --- press kit (English only) ------------------------------------------------------
+
+const press = readJson("content/press.json");
+const sizeOf = (p) => `${Math.round(statSync(join(ROOT, p)).size / 1e6)} MB`;
+const linkify = (s) =>
+  escapeHtml(s)
+    .replace(/https:\/\/[^\s<]+/g, (url) => `<a href="${url}">${url}</a>`)
+    .replace(/[\w.]+@[\w.]+\w/g, (mail) => `<a href="mailto:${mail}">${mail}</a>`);
+const en = readJson("content/en.json");
+write(
+  "press/index.html",
+  render(read("tools/press.html"), {
+    site,
+    p: { ...press, facts: press.facts.map((f) => ({ ...f, html: linkify(f.value) })) },
+    year: new Date().getFullYear(),
+    zipSize: sizeOf("static/press/The_Ashgrove_Debt_press_kit.zip"),
+    trailerSize: sizeOf("static/press/video/the-ashgrove-debt-trailer-1080p.mp4"),
+    clips: clipData.map((v) => ({ file: v.file, title: v.title.en })),
+    clipCount: clipData.length,
+    languages: langs
+      .filter((l) => !isDefault(l))
+      .map((l) => {
+        const t = readJson(`content/${l.code}.json`);
+        return { ...l, tagline: t.hero.tagline, text: t.meta.description };
+      }),
+    groups: galleryData.themes.map((id) => ({
+      label: en.screenshots[id],
+      shots: pictures.filter((p) => p.theme === id).map((p) => ({ ...p, alt: p.caption.en })),
+    })),
+    art: [
+      ["logo/the-ashgrove-debt-logo.png", "Game logo, transparent", 1124, 570, "pixel"],
+      ["art/the-ashgrove-debt-key-art.png", "Key art", 1260, 1000, "pixel"],
+      ["art/the-ashgrove-debt-icon.png", "App icon", 1024, 1024, "pixel"],
+      ["logo/peikko-labs-logo.png", "Peikko Labs logo", 1024, 1024, "smooth"],
+    ].map(([path, label, w, h, kind]) => ({ path, label, w, h, kind })),
+    links: site.links
+      .filter((l) => l.url && !/^mailto:/.test(l.url))
+      .map((l) => ({ url: l.url, label: en.links[l.id] })),
+  }),
+);
+
 const wikiUrls = buildWiki({ root: ROOT, site, render, write });
 
 write(
@@ -318,6 +359,9 @@ ${langs.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.code}" href="$
   </url>`,
   )
   .join("\n")}
+  <url>
+    <loc>${site.origin}/press/</loc>
+  </url>
 ${wikiUrls.map((url) => `  <url>\n    <loc>${url}</loc>\n  </url>`).join("\n")}
 </urlset>
 `,

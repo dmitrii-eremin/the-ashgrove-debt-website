@@ -255,7 +255,8 @@
       <p class="section__lede">{{t.links.lede}}</p>
       <ul class="links__list">
 {{#each links}}        <li><a class="btn btn--ghost" href="{{url}}"{{#if external}} target="_blank" rel="noopener"{{/if}}>{{label}}</a></li>
-{{/each}}      </ul>
+{{/each}}        <li><a class="btn btn--ghost" href="{{base}}press/">{{t.nav.press}}</a></li>
+      </ul>
     </div>
   </section>{{/if}}
 
@@ -277,6 +278,7 @@
 
     {{#if hasLinks}}<nav class="footer__links" aria-label="{{t.links.heading}}">
       <a href="wiki/">{{t.nav.wiki}}</a>
+      <a href="{{base}}press/">{{t.nav.press}}</a>
 {{#each links}}      <a href="{{url}}"{{#if external}} target="_blank" rel="noopener"{{/if}}>{{label}}</a>
 {{/each}}    </nav>{{/if}}
   </div>

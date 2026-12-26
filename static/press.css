@@ -1,0 +1,161 @@
+/* The press kit page (press/), on top of site.css. */
+
+.press__nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+}
+.press__nav a:not(.btn) {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.press a:not(.btn) {
+  color: var(--gold);
+}
+
+.press__section {
+  padding-block: clamp(1.5rem, 4vw, 2.75rem);
+  border-bottom: 3px solid var(--line);
+}
+.press__title {
+  margin-top: 0;
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 1.2;
+}
+.press__lede,
+.press__text {
+  max-width: var(--prose);
+}
+.press__actions,
+.press__toc,
+.press__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+.press__toc {
+  gap: 0.25rem 1.25rem;
+}
+
+.press__facts {
+  margin: 0;
+}
+.press__facts > div {
+  display: grid;
+  gap: 0.25rem 1.5rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.press__facts dt {
+  color: var(--text-soft);
+  font-weight: 700;
+}
+.press__facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 48em) {
+  .press__facts > div {
+    grid-template-columns: 15rem 1fr;
+  }
+}
+
+.press__copy {
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+}
+.press__copy header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.press__copy h3,
+.press__grid h3 {
+  margin: 0;
+}
+
+.press__more summary {
+  padding: 0.6rem 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+.press__more dt {
+  margin-top: 0.75rem;
+  font-weight: 700;
+}
+.press__more dd {
+  margin: 0;
+  max-width: var(--prose);
+}
+
+.press__grid,
+.press__shots,
+.press__art,
+.press__clips {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+.press__grid li,
+.press__art li {
+  padding: 1rem 1.25rem;
+}
+.press__grid p {
+  margin-bottom: 0;
+}
+.press__clips {
+  gap: 0.5rem 1.5rem;
+}
+
+.press__video {
+  display: block;
+  width: 100%;
+  max-width: 60rem;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.press__shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+.press__shots p {
+  margin: 0.4rem 0 0;
+  font-size: 0.95rem;
+  color: var(--text-soft);
+}
+
+.press__artframe {
+  height: 12rem;
+  padding: 0.75rem;
+  background: var(--sub);
+  border-radius: var(--radius);
+}
+.press__artframe img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.press__artframe img.pixel {
+  image-rendering: pixelated;
+}
+
+.press__fine {
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}

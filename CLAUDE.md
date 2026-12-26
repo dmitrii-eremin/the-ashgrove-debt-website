@@ -69,6 +69,19 @@ node tools/gen.mjs
 It needs ffmpeg and `cwebp` and only reads the source folder. The marketing page stays spoiler-free:
 watch every new video and read its title before publishing.
 
+## Press kit
+
+`press/` (English only) is built by `tools/gen.mjs` from [content/press.json](content/press.json) and
+[tools/press.html](tools/press.html); its downloads in `static/press/` by:
+
+```
+node tools/press.mjs ../evernight   # screenshots, key art, icon, trailer, fact-sheet.txt, ZIP
+node tools/gen.mjs
+```
+
+Run both after the gallery, the trailer or the facts (price, platforms, content counts) change.
+`--force` re-encodes the trailer. The page is spoiler-free like the marketing page.
+
 ## Wiki
 
 A read-only wiki in all ten languages (English under `wiki/`, the others under `<lang>/wiki/`), built by [tools/gen-wiki.mjs](tools/gen-wiki.mjs),
@@ -119,11 +132,11 @@ Page rules:
 
 ## Assets
 
-`static/img/**`, `static/fonts/*.woff2` and `static/press/*.zip` are derivatives built from
+`static/img/**` and `static/fonts/*.woff2` are derivatives built from
 originals that are **gitignored** and live only locally:
 
 ```
-python3 tools/optimize-images.py   # screenshots, favicons, press kit
+python3 tools/optimize-images.py   # screenshots, favicons
 python3 tools/subset-font.py       # re-run after changing copy: headings need new kanji
 node tools/gen.mjs
 ```

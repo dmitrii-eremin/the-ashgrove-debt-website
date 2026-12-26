@@ -1,0 +1,46 @@
+THE ASHGROVE DEBT - PRESS KIT
+https://ashgrove.peikkolabs.com/press/
+
+FACT SHEET
+Game: The Ashgrove Debt
+Developer and publisher: Peikko Labs, an independent studio in Helsinki, Finland
+Genre: 2D top-down cozy-fantasy action RPG with farming, building and night defense
+Players: Solo, or 1–4 player online co-op (one player hosts)
+Status: In early development. An early build is on sale now; no full release date yet
+Price: Early build $5.99 + VAT, half off the $12 full release price
+Where to get it: itch.io: https://peikko-labs.itch.io/the-ashgrove-debt
+Platforms: Windows, macOS (Apple Silicon), Linux and Android
+Controls: Keyboard and mouse, touchpad, gamepad and touch screen
+Languages: English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano
+Engine: Godot
+Website: https://ashgrove.peikkolabs.com
+Contact: peikko.labs@gmail.com
+
+ONE LINE
+The Ashgrove Debt is a cozy-fantasy farming RPG where goblins come out of the dark every night.
+
+SHORT
+The Ashgrove Debt is a 2D cozy-fantasy action RPG with farming, building and night defense. Inherit a farm, find an ancestor's diary, grow your crops by day and hold your walls against goblins by night, alone or with up to three friends.
+
+LONG
+Your family left you more than a farm. For 250 years goblins have come out of the dark every night, and nobody knows why. In The Ashgrove Debt you come from across the sea to take over your grandfather's land, and find the diary of an ancestor who was once a powerful sorcerer.
+By day you plant and harvest through four seasons, keep animals, fish, forage, cook, furnish your home and trade at market stalls in the towns of a world generated from a seed. By night you fight for your farm with swords, bows, a dodge roll and, in time, magic.
+A story in 30 chapters and 40 side quests leads from a diary in the attic to a choice at the end. Play it solo or in online co-op as siblings of one family, with up to four players. The game is in early development by Peikko Labs, and an early build is available on itch.io.
+
+IN THE GAME
+- Story: 30 chapters and 40 side quests, plus jobs from the notice boards.
+- Night raids: Goblins come for your farm every night. The host can switch raids off.
+- Farm and home: Crops and fruit trees through four seasons, animals and hives, cooking, fences and furniture, or a house bought in town.
+- Combat: Ten swords, ten bows and a quick dodge roll, against goblins and worse.
+- Magic: Throw mote bolts, hurry your crops, ward your chests or turn a goblin into a frog.
+- A wide world: Old woods, saltmarsh, mountains, moors and lived-in towns; monster-filled towers, mines and minecart rails.
+- Slow pleasures: Fishing, foraging, insect catching, horse riding, flute playing for tips, 64 books to read.
+- Company: Adopt cats and dogs (the dogs help in a fight), or invite up to three friends.
+
+USING THESE MATERIALS
+You may use the texts, screenshots, logos, key art and videos on this page in articles, reviews, videos and streams about The Ashgrove Debt, including monetised ones. No need to ask first.
+Please do not sell them on their own, or take art out of them to use in another project.
+The story keeps a few secrets. If you come across them while playing, please warn your readers or viewers before you tell.
+
+CREDITS
+Art: Tiny Farm RPG by EmanuelleDev (emanuelledev.itch.io), with monsters by pixelechoes, Tiny Tileset and Larchrow. Input icons by Kenney.

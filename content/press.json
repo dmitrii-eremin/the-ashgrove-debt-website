@@ -1,0 +1,70 @@
+{
+  "title": "Press kit — The Ashgrove Debt",
+  "description": "Press kit for The Ashgrove Debt: fact sheet, descriptions, trailer, screenshots, logos and contact for journalists, bloggers and creators.",
+  "heading": "Press kit",
+  "lede": "Everything you need to write, stream or make a video about The Ashgrove Debt. Copy the texts, download the pictures, and email us if something is missing.",
+  "facts": [
+    { "label": "Game", "value": "The Ashgrove Debt" },
+    { "label": "Developer and publisher", "value": "Peikko Labs, an independent studio in Helsinki, Finland" },
+    { "label": "Genre", "value": "2D top-down cozy-fantasy action RPG with farming, building and night defense" },
+    { "label": "Players", "value": "Solo, or 1–4 player online co-op (one player hosts)" },
+    { "label": "Status", "value": "In early development. An early build is on sale now; no full release date yet" },
+    { "label": "Price", "value": "Early build $5.99 + VAT, half off the $12 full release price" },
+    { "label": "Where to get it", "value": "itch.io: https://peikko-labs.itch.io/the-ashgrove-debt" },
+    { "label": "Platforms", "value": "Windows, macOS (Apple Silicon), Linux and Android" },
+    { "label": "Controls", "value": "Keyboard and mouse, touchpad, gamepad and touch screen" },
+    { "label": "Languages", "value": "English, Русский, Suomi, Español, Deutsch, 日本語, Français, Português (Brasil), Polski, Italiano" },
+    { "label": "Engine", "value": "Godot" },
+    { "label": "Website", "value": "https://ashgrove.peikkolabs.com" },
+    { "label": "Contact", "value": "peikko.labs@gmail.com" }
+  ],
+  "descriptions": [
+    {
+      "id": "line",
+      "title": "One line",
+      "paragraphs": ["The Ashgrove Debt is a cozy-fantasy farming RPG where goblins come out of the dark every night."]
+    },
+    {
+      "id": "short",
+      "title": "Short",
+      "paragraphs": ["The Ashgrove Debt is a 2D cozy-fantasy action RPG with farming, building and night defense. Inherit a farm, find an ancestor's diary, grow your crops by day and hold your walls against goblins by night, alone or with up to three friends."]
+    },
+    {
+      "id": "long",
+      "title": "Long",
+      "paragraphs": [
+        "Your family left you more than a farm. For 250 years goblins have come out of the dark every night, and nobody knows why. In The Ashgrove Debt you come from across the sea to take over your grandfather's land, and find the diary of an ancestor who was once a powerful sorcerer.",
+        "By day you plant and harvest through four seasons, keep animals, fish, forage, cook, furnish your home and trade at market stalls in the towns of a world generated from a seed. By night you fight for your farm with swords, bows, a dodge roll and, in time, magic.",
+        "A story in 30 chapters and 40 side quests leads from a diary in the attic to a choice at the end. Play it solo or in online co-op as siblings of one family, with up to four players. The game is in early development by Peikko Labs, and an early build is available on itch.io."
+      ]
+    }
+  ],
+  "features": [
+    { "title": "Story", "text": "30 chapters and 40 side quests, plus jobs from the notice boards." },
+    { "title": "Night raids", "text": "Goblins come for your farm every night. The host can switch raids off." },
+    { "title": "Farm and home", "text": "Crops and fruit trees through four seasons, animals and hives, cooking, fences and furniture, or a house bought in town." },
+    { "title": "Combat", "text": "Ten swords, ten bows and a quick dodge roll, against goblins and worse." },
+    { "title": "Magic", "text": "Throw mote bolts, hurry your crops, ward your chests or turn a goblin into a frog." },
+    { "title": "A wide world", "text": "Old woods, saltmarsh, mountains, moors and lived-in towns; monster-filled towers, mines and minecart rails." },
+    { "title": "Slow pleasures", "text": "Fishing, foraging, insect catching, horse riding, flute playing for tips, 64 books to read." },
+    { "title": "Company", "text": "Adopt cats and dogs (the dogs help in a fight), or invite up to three friends." }
+  ],
+  "angles": [
+    { "title": "Cozy until dusk", "text": "A farming game where the fence you build in the afternoon matters a few hours later." },
+    { "title": "A family game in the literal sense", "text": "In co-op every player is one of the same grandchildren, and the story puts some choices to a family vote." },
+    { "title": "Magic with side effects on your day", "text": "The same spells that fight the night can hurry your crops or turn your attacker into a hen." },
+    { "title": "Ten languages from the start", "text": "All of the game's text is available in ten languages while it is still in early development." },
+    { "title": "A small studio in Helsinki", "text": "Peikko Labs makes games at its own pace, independent of anyone else." }
+  ],
+  "studio": [
+    "Peikko Labs is a tiny but diligent game development studio based in Helsinki, Finland. The studio began its story in 2017, building games and worlds with its own rules, on its own terms. Other Peikko Labs games include Castlefolk, a pixel-art strategy game."
+  ],
+  "usage": [
+    "You may use the texts, screenshots, logos, key art and videos on this page in articles, reviews, videos and streams about The Ashgrove Debt, including monetised ones. No need to ask first.",
+    "Please do not sell them on their own, or take art out of them to use in another project.",
+    "The story keeps a few secrets. If you come across them while playing, please warn your readers or viewers before you tell."
+  ],
+  "credits": [
+    "Art: Tiny Farm RPG by EmanuelleDev (emanuelledev.itch.io), with monsters by pixelechoes, Tiny Tileset and Larchrow. Input icons by Kenney."
+  ]
+}
